@@ -1,9 +1,11 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Тирлист машин</title>
+  <title>Car Tierlist Maker | Rank Cars from S to F</title>
+  <meta name="description" content="Build your own car tierlist with models from Porsche, Nissan, Mazda, Ford, and Toyota. Rank cars from S to F and download your list as a PDF.">
+  <link rel="canonical" href="https://daniilprohorov.github.io/car-tierlist/">
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
@@ -51,19 +53,18 @@
     .car img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
     .car span { padding: 5px 6px; font-size: .75rem; font-weight: 650; }
     .car[aria-pressed="true"], button:focus-visible { outline: 3px solid #a6c8ff; outline-offset: 1px; }
-    details { margin-top: 18px; font-size: .875rem; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   </style>
 </head>
 <body>
   <main>
-    <a href="../">← На главную</a>
-    <h1>Тирлист машин</h1>
-    <p>Перетащите машину в нужный ряд или выберите карточку, затем уровень.</p>
-    <button id="download-pdf" type="button" disabled>Скачать PDF</button>
+    <a href="../">← Home</a>
+    <h1>Car Tierlist</h1>
+    <p>Rank your favorite cars from S to F. Drag a car into a tier, or select a car and then a tier.</p>
+    <button id="download-pdf" type="button" disabled>Download PDF</button>
     <p id="pdf-status" role="status" hidden></p>
 
-    <div class="board" aria-label="Уровни">
+    <div class="board" aria-label="Tiers">
       <div class="destination row"><button class="rank" type="button" style="--color:#ffb1ad">S</button><div class="cars" id="tier-S"></div></div>
       <div class="destination row"><button class="rank" type="button" style="--color:#ffd2aa">A</button><div class="cars" id="tier-A"></div></div>
       <div class="destination row"><button class="rank" type="button" style="--color:#ffeea8">B</button><div class="cars" id="tier-B"></div></div>
@@ -74,18 +75,12 @@
     </div>
 
     <div class="destination garage">
-      <button class="rank" type="button" style="--color:#e2e8f4">Без оценки</button>
+      <button class="rank" type="button" style="--color:#e2e8f4">Unranked</button>
       <div class="cars" id="unranked"></div>
     </div>
-    <p id="catalog-status" role="status">Загружаем список машин…</p>
+    <p id="catalog-status" role="status">Loading cars…</p>
     <output class="sr-only"></output>
-    <p id="save-error" role="status" hidden>Браузер не смог сохранить изменения.</p>
-
-    <details>
-      <summary>Авторы фотографий</summary>
-      <ul id="photo-credits"></ul>
-      <p>Фотографии уменьшены и кадрированы для карточек.</p>
-    </details>
+    <p id="save-error" role="status" hidden>Your browser could not save your ranking.</p>
   </main>
 
   <script>
@@ -99,21 +94,13 @@
     const catalog = new Map();
     const manufacturers = ['porsche', 'nissan', 'mazda', 'ford', 'toyota'];
     const unranked = document.querySelector('#unranked');
-    const credits = document.querySelector('#photo-credits');
     const catalogStatus = document.querySelector('#catalog-status');
     const downloadPdf = document.querySelector('#download-pdf');
     const pdfStatus = document.querySelector('#pdf-status');
     const tierRows = rows.filter(row => row !== unranked);
     let exportingPdf = false;
 
-    function link(text, href) {
-      const anchor = document.createElement('a');
-      anchor.textContent = text;
-      anchor.href = href;
-      return anchor;
-    }
-
-    function addCar({ id, name, image, source, author, license, licenseUrl }) {
+    function addCar({ id, name, image }) {
       const car = document.createElement('button');
       car.className = 'car';
       car.type = 'button';
@@ -131,10 +118,6 @@
       unranked.append(car);
       cards.set(id, car);
 
-      const credit = document.createElement('li');
-      credit.append(link(name, source), ' — ' + author + ', ', licenseUrl ? link(license, licenseUrl) : license);
-      credits.append(credit);
-
       car.addEventListener('click', () => selectCar(selectedCar === car ? null : car));
       car.addEventListener('dragstart', event => {
         draggedCar = car;
@@ -149,7 +132,7 @@
         const response = await fetch('./manufacturers/' + manufacturer + '.json');
         if (!response.ok) throw new Error('HTTP ' + response.status);
         const { cars } = await response.json();
-        if (!Array.isArray(cars)) throw new Error('Некорректный список машин');
+        if (!Array.isArray(cars)) throw new Error('Invalid car catalog');
         return cars;
       }));
 
@@ -227,15 +210,15 @@
       exportingPdf = true;
       updateDownloadButton();
       pdfStatus.hidden = false;
-      pdfStatus.textContent = 'Готовим PDF…';
+      pdfStatus.textContent = 'Preparing PDF…';
       try {
         const { saveTierlistPdf } = await import('./export-pdf.js');
         const missingPhotos = await saveTierlistPdf(tiers);
         pdfStatus.textContent = missingPhotos
-          ? 'PDF скачан. Некоторые фотографии не загрузились.'
-          : 'PDF скачан.';
+          ? 'PDF downloaded. Some photos could not be loaded.'
+          : 'PDF downloaded.';
       } catch (error) {
-        pdfStatus.textContent = 'Не удалось скачать PDF. Попробуйте ещё раз.';
+        pdfStatus.textContent = 'Could not download the PDF. Please try again.';
         console.error(error);
       } finally {
         exportingPdf = false;
@@ -269,8 +252,8 @@
     });
     loadCatalog().catch(error => {
       catalogStatus.textContent = location.protocol === 'file:'
-        ? 'Откройте страницу через локальный HTTP-сервер, чтобы загрузить список машин.'
-        : 'Не удалось загрузить список машин. Обновите страницу, чтобы повторить попытку.';
+        ? 'Open this page through a local HTTP server to load the car catalog.'
+        : 'Could not load the car catalog. Reload the page to try again.';
       console.error(error);
     });
   </script>

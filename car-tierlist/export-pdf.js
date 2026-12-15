@@ -14,7 +14,7 @@ async function loadPhoto(src) {
 
 export async function saveTierlistPdf(tiers) {
   const pdf = new globalThis.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
-  pdf.setProperties({ title: 'Тирлист машин' });
+  pdf.setProperties({ title: 'Car Tierlist' });
 
   const canvas = document.createElement('canvas');
   canvas.width = 1050;
@@ -28,7 +28,7 @@ export async function saveTierlistPdf(tiers) {
   const contentWidth = canvas.width - 2 * margin;
   const cardWidth = (contentWidth - (columns - 1) * gap) / columns;
   const photoHeight = 32;
-  const cardHeight = 65;
+  const cardHeight = 55;
   const rankedCars = tiers.flatMap(tier => tier.cars.map(car => ({ car, tier })));
   let page = 1;
   let y;
@@ -39,7 +39,7 @@ export async function saveTierlistPdf(tiers) {
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = '#17243b';
     ctx.font = 'bold 42px system-ui, sans-serif';
-    ctx.fillText('Тирлист машин', margin, 88);
+    ctx.fillText('Car Tierlist', margin, 88);
     y = 116;
   }
 
@@ -53,7 +53,7 @@ export async function saveTierlistPdf(tiers) {
   async function drawCars(cars) {
     // Load only one row of photos at a time, including on large exports.
     const photos = await Promise.all(cars.map(({ car }) => loadPhoto(car.image)));
-    cars.forEach(({ car: { name, author, license, source }, tier }, index) => {
+    cars.forEach(({ car: { name, source }, tier }, index) => {
       const x = margin + index * (cardWidth + gap);
       const photo = photos[index];
       ctx.fillStyle = '#f1f4f8';
@@ -76,16 +76,11 @@ export async function saveTierlistPdf(tiers) {
         missingPhotos++;
         ctx.fillStyle = '#526179';
         ctx.font = '12px system-ui, sans-serif';
-        ctx.fillText('Фото недоступно', x + 30, y + 23);
+        ctx.fillText('Photo unavailable', x + 30, y + 23);
       }
       ctx.fillStyle = '#17243b';
       ctx.font = 'bold 14px system-ui, sans-serif';
       ctx.fillText(name, x + 9, y + 47, cardWidth - 18);
-      if (photo) {
-        ctx.fillStyle = '#526179';
-        ctx.font = '10px system-ui, sans-serif';
-        ctx.fillText(author + ' · ' + license, x + 9, y + 58, cardWidth - 18);
-      }
     });
     y += cardHeight;
   }
