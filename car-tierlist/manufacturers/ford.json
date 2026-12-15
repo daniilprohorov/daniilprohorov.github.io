@@ -12,7 +12,12 @@
     {
       "id": "ford/aerostar/1",
       "name": "Ford Aerostar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/aerostar/g_1985_10866/"
+      "source": "https://www.drom.ru/catalog/ford/aerostar/g_1985_10866/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/1991_Ford_Aerostar_XL_in_Electric_Currant_Red%2C_Front_Left%2C_09-13-2022.jpg/330px-1991_Ford_Aerostar_XL_in_Electric_Currant_Red%2C_Front_Left%2C_09-13-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Ford_Aerostar_XL_in_Electric_Currant_Red,_Front_Left,_09-13-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/aspire/1",
@@ -22,37 +27,72 @@
     {
       "id": "ford/b-max/1",
       "name": "Ford B-MAX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/b-max/g_2012_2469/"
+      "source": "https://www.drom.ru/catalog/ford/b-max/g_2012_2469/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ford_B-Max_Titanium_%E2%80%93_Frontansicht%2C_22._Februar_2014%2C_Ratingen.jpg/330px-Ford_B-Max_Titanium_%E2%80%93_Frontansicht%2C_22._Februar_2014%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_B-Max_Titanium_%E2%80%93_Frontansicht,_22._Februar_2014,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "ford/bronco/1",
       "name": "Ford Bronco, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco/g_1965_15060/"
+      "source": "https://www.drom.ru/catalog/ford/bronco/g_1965_15060/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ford_Bronco.jpg/330px-Ford_Bronco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Bronco.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Andrew Duthie from Nashville, TN, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ford/bronco/2",
       "name": "Ford Bronco, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco/g_1977_15066/"
+      "source": "https://www.drom.ru/catalog/ford/bronco/g_1977_15066/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/1978_Ford_Bronco_Ranger_XLT_soft_top_Free_Wheeling_tribute%2C_front_left.jpg/330px-1978_Ford_Bronco_Ranger_XLT_soft_top_Free_Wheeling_tribute%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Ford_Bronco_Ranger_XLT_soft_top_Free_Wheeling_tribute,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/bronco/3",
       "name": "Ford Bronco, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco/g_1979_15072/"
+      "source": "https://www.drom.ru/catalog/ford/bronco/g_1979_15072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/1986_Ford_Bronco_Eddie_Bauer%2C_front_right%2C_09-09-2023.jpg/330px-1986_Ford_Bronco_Eddie_Bauer%2C_front_right%2C_09-09-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Ford_Bronco_Eddie_Bauer,_front_right,_09-09-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/bronco/4",
       "name": "Ford Bronco, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco/g_1986_15081/"
+      "source": "https://www.drom.ru/catalog/ford/bronco/g_1986_15081/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/FORD_BRONCO_WAGON.jpg/330px-FORD_BRONCO_WAGON.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FORD_BRONCO_WAGON.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Accord14",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/bronco/5",
       "name": "Ford Bronco, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco/g_1991_2505/"
+      "source": "https://www.drom.ru/catalog/ford/bronco/g_1991_2505/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/1996_Ford_Bronco_XLT_in_Oxford_White%2C_front_left.jpg/330px-1996_Ford_Bronco_XLT_in_Oxford_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Ford_Bronco_XLT_in_Oxford_White,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/bronco/6",
       "name": "Ford Bronco, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco/g_2020_24955/"
+      "source": "https://www.drom.ru/catalog/ford/bronco/g_2020_24955/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2021_Ford_Bronco_Big_Bend%2C_Front_Right%2C_07-11-2021.jpg/330px-2021_Ford_Bronco_Big_Bend%2C_Front_Right%2C_07-11-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Ford_Bronco_Big_Bend,_Front_Right,_07-11-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SsmIntrigue",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/bronco_basecamp/1",
@@ -62,37 +102,71 @@
     {
       "id": "ford/bronco_2/1",
       "name": "Ford Bronco II, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco_2/g_1983_15127/"
+      "source": "https://www.drom.ru/catalog/ford/bronco_2/g_1983_15127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ford_Bronco_II.jpg/330px-Ford_Bronco_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Bronco_II.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/bronco_sport/1",
       "name": "Ford Bronco Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco_sport/g_2020_11768/"
+      "source": "https://www.drom.ru/catalog/ford/bronco_sport/g_2020_11768/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2021_Ford_Bronco_Sport_Big_Bend%2C_front_3.15.21.jpg/330px-2021_Ford_Bronco_Sport_Big_Bend%2C_front_3.15.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Ford_Bronco_Sport_Big_Bend,_front_3.15.21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/c-max/1",
       "name": "Ford C-MAX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/c-max/g_2003_5518/"
+      "source": "https://www.drom.ru/catalog/ford/c-max/g_2003_5518/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2006_Ford_Focus_C-Max_Ghia_Automatic_2.0_Front.jpg/330px-2006_Ford_Focus_C-Max_Ghia_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Ford_Focus_C-Max_Ghia_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Makizox",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/c-max/2",
       "name": "Ford C-MAX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/c-max/g_2010_2466/"
+      "source": "https://www.drom.ru/catalog/ford/c-max/g_2010_2466/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ford_C-Max_1.6_TDCi_ECOnetic_Trend_%28II%29_%E2%80%93_Frontansicht%2C_23._September_2012%2C_D%C3%BCsseldorf.jpg/330px-Ford_C-Max_1.6_TDCi_ECOnetic_Trend_%28II%29_%E2%80%93_Frontansicht%2C_23._September_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_C-Max_1.6_TDCi_ECOnetic_Trend_(II)_%E2%80%93_Frontansicht,_23._September_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "ford/capri/1",
       "name": "Ford Capri, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/capri/g_1968_21664/"
+      "source": "https://www.drom.ru/catalog/ford/capri/g_1968_21664/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/1969_Ford_Capri_GT_2.0_Front.jpg/330px-1969_Ford_Capri_GT_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969_Ford_Capri_GT_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/capri/2",
       "name": "Ford Capri, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/capri/g_1974_2467/"
+      "source": "https://www.drom.ru/catalog/ford/capri/g_1974_2467/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ford_Capri_%281241491032%29.jpg/330px-Ford_Capri_%281241491032%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Capri_(1241491032).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "allen watkin from London, UK",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ford/capri/3",
       "name": "Ford Capri, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/capri/g_1978_21696/"
+      "source": "https://www.drom.ru/catalog/ford/capri/g_1978_21696/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/1978_Ford_Capri_II_S_3.0.jpg/330px-1978_Ford_Capri_II_S_3.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Ford_Capri_II_S_3.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/capri/4",
@@ -102,22 +176,39 @@
     {
       "id": "ford/contour/1",
       "name": "Ford Contour, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/contour/g_1994_2471/"
+      "source": "https://www.drom.ru/catalog/ford/contour/g_1994_2471/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ford-SVT-Contour.jpg/330px-Ford-SVT-Contour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford-SVT-Contour.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/cougar/1",
       "name": "Ford Cougar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/cougar/g_1998_2507/"
+      "source": "https://www.drom.ru/catalog/ford/cougar/g_1998_2507/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2001_Ford_Cougar_2_2.5_Front.jpg/330px-2001_Ford_Cougar_2_2.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Ford_Cougar_2_2.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/crown_victoria/1",
       "name": "Ford Crown Victoria, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/crown_victoria/g_1991_20833/"
+      "source": "https://www.drom.ru/catalog/ford/crown_victoria/g_1991_20833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1992_Ford_Crown_Victoria_LX.jpg/330px-1992_Ford_Crown_Victoria_LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Ford_Crown_Victoria_LX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/crown_victoria/2",
       "name": "Ford Crown Victoria, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/crown_victoria/g_1997_2468/"
+      "source": "https://www.drom.ru/catalog/ford/crown_victoria/g_1997_2468/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2007_Ford_Crown_Victoria_LX.jpg/330px-2007_Ford_Crown_Victoria_LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Ford_Crown_Victoria_LX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/econovan/1",
@@ -137,37 +228,70 @@
     {
       "id": "ford/ecosport/1",
       "name": "Ford EcoSport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/ecosport/g_2003_20347/"
+      "source": "https://www.drom.ru/catalog/ford/ecosport/g_2003_20347/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ford_EcoSport_2.0_XLT_4WD_2007_%2837142820410%29.jpg/330px-Ford_EcoSport_2.0_XLT_4WD_2007_%2837142820410%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_EcoSport_2.0_XLT_4WD_2007_(37142820410).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ford/ecosport/2",
       "name": "Ford EcoSport, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/ecosport/g_2014_2255/"
+      "source": "https://www.drom.ru/catalog/ford/ecosport/g_2014_2255/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2015_Ford_EcoSport_%28BK%29_Trend_wagon_%282015-07-03%29_01.jpg/330px-2015_Ford_EcoSport_%28BK%29_Trend_wagon_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Ford_EcoSport_(BK)_Trend_wagon_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/edge/1",
       "name": "Ford Edge, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/edge/g_2006_11465/"
+      "source": "https://www.drom.ru/catalog/ford/edge/g_2006_11465/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2007-2010_Ford_Edge_--_07-13-2011.jpg/330px-2007-2010_Ford_Edge_--_07-13-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007-2010_Ford_Edge_--_07-13-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/edge/2",
       "name": "Ford Edge, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/edge/g_2015_19712/"
+      "source": "https://www.drom.ru/catalog/ford/edge/g_2015_19712/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2017_Ford_Edge_%281%29.jpg/330px-2017_Ford_Edge_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Ford_Edge_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/edge/3",
       "name": "Ford Edge, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/edge/g_2023_19715/"
+      "source": "https://www.drom.ru/catalog/ford/edge/g_2023_19715/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2023_Chang%27an-Ford_Edge_L.jpg/330px-2023_Chang%27an-Ford_Edge_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Chang%27an-Ford_Edge_L.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/eifel/1",
       "name": "Ford Eifel, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/eifel/g_1935_17420/"
+      "source": "https://www.drom.ru/catalog/ford/eifel/g_1935_17420/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ford_Eifel_BW_2011-09-03_14-29-40.JPG/330px-Ford_Eifel_BW_2011-09-03_14-29-40.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Eifel_BW_2011-09-03_14-29-40.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Berthold Werner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/equator/1",
       "name": "Ford Equator, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/equator/g_2020_19720/"
+      "source": "https://www.drom.ru/catalog/ford/equator/g_2020_19720/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/FORD_EQUATOR_China_%284%29.jpg/330px-FORD_EQUATOR_China_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FORD_EQUATOR_China_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/equator_sport/1",
@@ -182,32 +306,61 @@
     {
       "id": "ford/escape/2",
       "name": "Ford Escape, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escape/g_2007_6528/"
+      "source": "https://www.drom.ru/catalog/ford/escape/g_2007_6528/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2012_Ford_Escape_XLT_in_Steel_Blue_Metallic%2C_Front_Left%2C_04-29-2023.jpg/330px-2012_Ford_Escape_XLT_in_Steel_Blue_Metallic%2C_Front_Left%2C_04-29-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Ford_Escape_XLT_in_Steel_Blue_Metallic,_Front_Left,_04-29-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/escape/3",
       "name": "Ford Escape, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escape/g_2012_12731/"
+      "source": "https://www.drom.ru/catalog/ford/escape/g_2012_12731/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2013_Ford_Escape_SE_--_07-11-2012.JPG/330px-2013_Ford_Escape_SE_--_07-11-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Ford_Escape_SE_--_07-11-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/escape/4",
       "name": "Ford Escape, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escape/g_2019_12733/"
+      "source": "https://www.drom.ru/catalog/ford/escape/g_2019_12733/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ford_Escape_%28fourth_generation%29_1X7A6220.jpg/330px-Ford_Escape_%28fourth_generation%29_1X7A6220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Escape_(fourth_generation)_1X7A6220.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/escort/1",
       "name": "Ford Escort, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escort/g_1967_13784/"
+      "source": "https://www.drom.ru/catalog/ford/escort/g_1967_13784/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ford_Escort_MkI_1100_1972.JPG/330px-Ford_Escort_MkI_1100_1972.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Escort_MkI_1100_1972.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/escort/2",
       "name": "Ford Escort, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escort/g_1974_13787/"
+      "source": "https://www.drom.ru/catalog/ford/escort/g_1974_13787/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/1977_Ford_Escort_1.3_two-door_%28base%29%2C_front_left_side.jpg/330px-1977_Ford_Escort_1.3_two-door_%28base%29%2C_front_left_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Ford_Escort_1.3_two-door_(base),_front_left_side.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/escort/3",
       "name": "Ford Escort, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escort/g_1983_13796/"
+      "source": "https://www.drom.ru/catalog/ford/escort/g_1983_13796/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ford_Escort_front_20071017.jpg/330px-Ford_Escort_front_20071017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Escort_front_20071017.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/escort/4",
@@ -217,112 +370,213 @@
     {
       "id": "ford/escort/5",
       "name": "Ford Escort, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escort/g_1990_13806/"
+      "source": "https://www.drom.ru/catalog/ford/escort/g_1990_13806/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1991_Ford_Escort_Ghia.jpg/330px-1991_Ford_Escort_Ghia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Ford_Escort_Ghia.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/escort/6",
       "name": "Ford Escort, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escort/g_1995_9108/"
+      "source": "https://www.drom.ru/catalog/ford/escort/g_1995_9108/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ford_Escort_first_reg_Jan_1997_1391cc.JPG/330px-Ford_Escort_first_reg_Jan_1997_1391cc.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Escort_first_reg_Jan_1997_1391cc.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/escort/7",
       "name": "Ford Escort, 7 поколение",
-      "source": "https://www.drom.ru/catalog/ford/escort/g_2014_21344/"
+      "source": "https://www.drom.ru/catalog/ford/escort/g_2014_21344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ford_Escort_2021MY_facelift_IMG001.jpg/330px-Ford_Escort_2021MY_facelift_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Escort_2021MY_facelift_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/everest/1",
       "name": "Ford Everest, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/everest/g_2003_2474/"
+      "source": "https://www.drom.ru/catalog/ford/everest/g_2003_2474/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ford_Everest_%28first_generation%29_%28front%29%2C_Serdang.jpg/330px-Ford_Everest_%28first_generation%29_%28front%29%2C_Serdang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Everest_(first_generation)_(front),_Serdang.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:Two hundred percent .",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/everest/2",
       "name": "Ford Everest, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/everest/g_2014_19057/"
+      "source": "https://www.drom.ru/catalog/ford/everest/g_2014_19057/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ford_Everest_U375_3.2_Titanium_4x4_Sunset.jpg/330px-Ford_Everest_U375_3.2_Titanium_4x4_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Everest_U375_3.2_Titanium_4x4_Sunset.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/everest/3",
       "name": "Ford Everest, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/everest/g_2022_19056/"
+      "source": "https://www.drom.ru/catalog/ford/everest/g_2022_19056/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2024_Ford_Everest_Trend_front.jpg/330px-2024_Ford_Everest_Trend_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Ford_Everest_Trend_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/evos/1",
       "name": "Ford Evos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/evos/g_2021_17157/"
+      "source": "https://www.drom.ru/catalog/ford/evos/g_2021_17157/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ford_Evos_009_%28cropped%29.jpg/330px-Ford_Evos_009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Evos_009_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ford/excursion/1",
       "name": "Ford Excursion, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/excursion/g_1999_2475/"
+      "source": "https://www.drom.ru/catalog/ford/excursion/g_1999_2475/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2000-04_Ford_Excursion.jpg/330px-2000-04_Ford_Excursion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-04_Ford_Excursion.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/expedition/1",
       "name": "Ford Expedition, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/expedition/g_1996_9102/"
+      "source": "https://www.drom.ru/catalog/ford/expedition/g_1996_9102/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/97-98_Ford_Expedition.jpg/330px-97-98_Ford_Expedition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:97-98_Ford_Expedition.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/expedition/2",
       "name": "Ford Expedition, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/expedition/g_2002_12816/"
+      "source": "https://www.drom.ru/catalog/ford/expedition/g_2002_12816/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/03-06_Ford_Expedition_EB.jpg/330px-03-06_Ford_Expedition_EB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:03-06_Ford_Expedition_EB.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/expedition/3",
       "name": "Ford Expedition, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/expedition/g_2006_12817/"
+      "source": "https://www.drom.ru/catalog/ford/expedition/g_2006_12817/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ford-Expedition-Eddie-Bauer.jpg/330px-Ford-Expedition-Eddie-Bauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford-Expedition-Eddie-Bauer.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/expedition/4",
       "name": "Ford Expedition, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/expedition/g_2017_12819/"
+      "source": "https://www.drom.ru/catalog/ford/expedition/g_2017_12819/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2019_Ford_Expedition_XLT%2C_front_1.21.20.jpg/330px-2019_Ford_Expedition_XLT%2C_front_1.21.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Ford_Expedition_XLT,_front_1.21.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/expedition/5",
       "name": "Ford Expedition, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/expedition/g_2024_25079/"
+      "source": "https://www.drom.ru/catalog/ford/expedition/g_2024_25079/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2025_Ford_Expedition_Platinum_MAX%2C_front_NYIAS_2025.jpg/330px-2025_Ford_Expedition_Platinum_MAX%2C_front_NYIAS_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_Platinum_MAX,_front_NYIAS_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/explorer/1",
       "name": "Ford Explorer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer/g_1990_3785/"
+      "source": "https://www.drom.ru/catalog/ford/explorer/g_1990_3785/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/1991-1994_Ford_Explorer%2C_Front_right.png/330px-1991-1994_Ford_Explorer%2C_Front_right.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991-1994_Ford_Explorer,_Front_right.png",
+      "license": "CC BY-SA 4.0",
+      "author": "LukaCali",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/explorer/2",
       "name": "Ford Explorer, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer/g_1994_9109/"
+      "source": "https://www.drom.ru/catalog/ford/explorer/g_1994_9109/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/1998_Ford_Explorer_XLT_4.0L%2C_front_11.22.19.jpg/330px-1998_Ford_Explorer_XLT_4.0L%2C_front_11.22.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Ford_Explorer_XLT_4.0L,_front_11.22.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/explorer/3",
       "name": "Ford Explorer, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer/g_2001_8147/"
+      "source": "https://www.drom.ru/catalog/ford/explorer/g_2001_8147/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2002-2005_Ford_Explorer_--_06-16-2011.jpg/330px-2002-2005_Ford_Explorer_--_06-16-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2005_Ford_Explorer_--_06-16-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/explorer/4",
       "name": "Ford Explorer, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer/g_2005_6608/"
+      "source": "https://www.drom.ru/catalog/ford/explorer/g_2005_6608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2006-2010_Ford_Explorer_--_01-07-2012.jpg/330px-2006-2010_Ford_Explorer_--_01-07-2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2010_Ford_Explorer_--_01-07-2012.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/explorer/5",
       "name": "Ford Explorer, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer/g_2010_1476/"
+      "source": "https://www.drom.ru/catalog/ford/explorer/g_2010_1476/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2011_Ford_Explorer_Limited_--_02-07-2011.jpg/330px-2011_Ford_Explorer_Limited_--_02-07-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Ford_Explorer_Limited_--_02-07-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/explorer/6",
       "name": "Ford Explorer, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer/g_2019_9396/"
+      "source": "https://www.drom.ru/catalog/ford/explorer/g_2019_9396/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2020_Ford_Explorer_XLT%2C_front_9.7.20.jpg/330px-2020_Ford_Explorer_XLT%2C_front_9.7.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Ford_Explorer_XLT,_front_9.7.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/explorer_ev/1",
       "name": "Ford Explorer EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer_ev/g_2023_21056/"
+      "source": "https://www.drom.ru/catalog/ford/explorer_ev/g_2023_21056/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2024_Ford_Explorer_in_Arctic_Blue_Metallic%2C_front_left.jpg/330px-2024_Ford_Explorer_in_Arctic_Blue_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Ford_Explorer_in_Arctic_Blue_Metallic,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/explorer_sport_trac/1",
       "name": "Ford Explorer Sport Trac, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer_sport_trac/g_2000_24200/"
+      "source": "https://www.drom.ru/catalog/ford/explorer_sport_trac/g_2000_24200/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/1st-Ford-Explorer-Sport-Trac.jpg/330px-1st-Ford-Explorer-Sport-Trac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Ford-Explorer-Sport-Trac.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/explorer_sport_trac/2",
       "name": "Ford Explorer Sport Trac, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/explorer_sport_trac/g_2007_24201/"
+      "source": "https://www.drom.ru/catalog/ford/explorer_sport_trac/g_2007_24201/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2009_Ford_Sport_Trac_XLT.jpg/330px-2009_Ford_Sport_Trac_XLT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Ford_Sport_Trac_XLT.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/f150/1",
@@ -332,42 +586,80 @@
     {
       "id": "ford/f150/2",
       "name": "Ford F150, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_1979_13858/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_1979_13858/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1986_Ford_F-150_XL.jpg/330px-1986_Ford_F-150_XL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Ford_F-150_XL.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bretbmorgan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/f150/3",
       "name": "Ford F150, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_1986_13860/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_1986_13860/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ford_F-150_--_09-07-2009.jpg/330px-Ford_F-150_--_09-07-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_F-150_--_09-07-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/f150/4",
       "name": "Ford F150, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_1991_13861/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_1991_13861/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1993_F-150_with_dual_gas_tanks.jpg/330px-1993_F-150_with_dual_gas_tanks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_F-150_with_dual_gas_tanks.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Henry.hilliard",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/f150/5",
       "name": "Ford F150, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_1995_13853/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_1995_13853/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2003_Ford_F150_Front.jpg/330px-2003_Ford_F150_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Ford_F150_Front.jpg",
+      "license": "CC0",
+      "author": "Bejara70",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ford/f150/6",
       "name": "Ford F150, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_2003_12425/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_2003_12425/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ford_F150_FX4_2004.jpg/330px-Ford_F150_FX4_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_F150_FX4_2004.jpg",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Lafayette at de.wikipedia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "ford/f150/7",
       "name": "Ford F150, 7 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_2008_2501/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_2008_2501/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2009_Ford_F-150_XLT_SuperCrew.jpg/330px-2009_Ford_F-150_XLT_SuperCrew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Ford_F-150_XLT_SuperCrew.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/f150/8",
       "name": "Ford F150, 8 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_2014_12434/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_2014_12434/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2016_Ford_F-150_Limited_Super_Crew_3.5L%2C_front_6.29.19.jpg/330px-2016_Ford_F-150_Limited_Super_Crew_3.5L%2C_front_6.29.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Ford_F-150_Limited_Super_Crew_3.5L,_front_6.29.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/f150/9",
       "name": "Ford F150, 9 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f150/g_2020_12811/"
+      "source": "https://www.drom.ru/catalog/ford/f150/g_2020_12811/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2021_Ford_F-150_SuperCrew%2C_front_4.28.21.jpg/330px-2021_Ford_F-150_SuperCrew%2C_front_4.28.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Ford_F-150_SuperCrew,_front_4.28.21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/f250/1",
@@ -417,7 +709,12 @@
     {
       "id": "ford/f450/3",
       "name": "Ford F450, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f450/g_2011_2504/"
+      "source": "https://www.drom.ru/catalog/ford/f450/g_2011_2504/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2014_Ford_F-450_Super_Duty_Crew_Cab_Platinum_in_Tuxedo_Black_Metallic%2C_front_right.jpg/330px-2014_Ford_F-450_Super_Duty_Crew_Cab_Platinum_in_Tuxedo_Black_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Ford_F-450_Super_Duty_Crew_Cab_Platinum_in_Tuxedo_Black_Metallic,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/f450/4",
@@ -462,12 +759,21 @@
     {
       "id": "ford/festiva/1",
       "name": "Ford Festiva, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/festiva/g_1986_7824/"
+      "source": "https://www.drom.ru/catalog/ford/festiva/g_1986_7824/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/1989_Ford_Festiva_L_Plus%2C_front_left%2C_09-27-2025.jpg/330px-1989_Ford_Festiva_L_Plus%2C_front_left%2C_09-27-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Ford_Festiva_L_Plus,_front_left,_09-27-2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/festiva/2",
       "name": "Ford Festiva, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/festiva/g_1993_2479/"
+      "source": "https://www.drom.ru/catalog/ford/festiva/g_1993_2479/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/1998_Ford_Festiva_%28WF%29_GLXi_5-door_hatchback_%282015-08-07%29_02.jpg/330px-1998_Ford_Festiva_%28WF%29_GLXi_5-door_hatchback_%282015-08-07%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Ford_Festiva_(WF)_GLXi_5-door_hatchback_(2015-08-07)_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/festiva/3",
@@ -477,67 +783,128 @@
     {
       "id": "ford/fiesta/1",
       "name": "Ford Fiesta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1976_11499/"
+      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1976_11499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Ford_Fiesta_MK1_front_20071023.jpg/330px-Ford_Fiesta_MK1_front_20071023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK1_front_20071023.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/fiesta/2",
       "name": "Ford Fiesta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1983_11506/"
+      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1983_11506/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ford_Fiesta_front_20070920.jpg/330px-Ford_Fiesta_front_20070920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_front_20070920.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/fiesta/3",
       "name": "Ford Fiesta, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1989_11514/"
+      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1989_11514/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ford_Fiesta_MK3_front_20070926.jpg/330px-Ford_Fiesta_MK3_front_20070926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK3_front_20070926.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/fiesta/4",
       "name": "Ford Fiesta, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1996_11529/"
+      "source": "https://www.drom.ru/catalog/ford/fiesta/g_1996_11529/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ford_Fiesta_MK4_%281995-1999%29_front.jpg/330px-Ford_Fiesta_MK4_%281995-1999%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK4_(1995-1999)_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/fiesta/5",
       "name": "Ford Fiesta, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fiesta/g_2001_9114/"
+      "source": "https://www.drom.ru/catalog/ford/fiesta/g_2001_9114/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2005_Ford_Fiesta_%28WP%29_Ghia_5-door_hatchback_%282015-07-24%29_01.jpg/330px-2005_Ford_Fiesta_%28WP%29_Ghia_5-door_hatchback_%282015-07-24%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Ford_Fiesta_(WP)_Ghia_5-door_hatchback_(2015-07-24)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/fiesta/6",
       "name": "Ford Fiesta, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fiesta/g_2008_9845/"
+      "source": "https://www.drom.ru/catalog/ford/fiesta/g_2008_9845/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2009-2010_Ford_Fiesta_%28WS%29_Zetec_5-door_hatchback_01.jpg/330px-2009-2010_Ford_Fiesta_%28WS%29_Zetec_5-door_hatchback_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009-2010_Ford_Fiesta_(WS)_Zetec_5-door_hatchback_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/fiesta/7",
       "name": "Ford Fiesta, 7 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fiesta/g_2016_11580/"
+      "source": "https://www.drom.ru/catalog/ford/fiesta/g_2016_11580/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2017_Ford_Fiesta_Zetec_1.1_Front.jpg/330px-2017_Ford_Fiesta_Zetec_1.1_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Ford_Fiesta_Zetec_1.1_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/five_hundred/1",
       "name": "Ford Five Hundred, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/five_hundred/g_2004_24625/"
+      "source": "https://www.drom.ru/catalog/ford/five_hundred/g_2004_24625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ford_Five_Hundred_--_09-07-2009.jpg/330px-Ford_Five_Hundred_--_09-07-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Five_Hundred_--_09-07-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/flex/1",
       "name": "Ford Flex, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/flex/g_2008_15537/"
+      "source": "https://www.drom.ru/catalog/ford/flex/g_2008_15537/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2010_Ford_Flex_Limited_1_--_11-25-2009.jpg/330px-2010_Ford_Flex_Limited_1_--_11-25-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Ford_Flex_Limited_1_--_11-25-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/focus/1",
       "name": "Ford Focus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/focus/g_1998_5171/"
+      "source": "https://www.drom.ru/catalog/ford/focus/g_1998_5171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/1999_Ford_Focus_Zetec_1.8_Front.jpg/330px-1999_Ford_Focus_Zetec_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Ford_Focus_Zetec_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/focus/2",
       "name": "Ford Focus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/focus/g_2006_5084/"
+      "source": "https://www.drom.ru/catalog/ford/focus/g_2006_5084/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ford_Focus_front_20080108.jpg/330px-Ford_Focus_front_20080108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Focus_front_20080108.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/focus/3",
       "name": "Ford Focus, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/focus/g_2010_1464/"
+      "source": "https://www.drom.ru/catalog/ford/focus/g_2010_1464/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ford_Focus_Trend_%28III%29_%E2%80%93_Frontansicht%2C_17._September_2011%2C_Ratingen.jpg/330px-Ford_Focus_Trend_%28III%29_%E2%80%93_Frontansicht%2C_17._September_2011%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Focus_Trend_(III)_%E2%80%93_Frontansicht,_17._September_2011,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "ford/focus/4",
       "name": "Ford Focus, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/focus/g_2018_23325/"
+      "source": "https://www.drom.ru/catalog/ford/focus/g_2018_23325/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2018_Ford_Focus_ST-Line_X_1.0.jpg/330px-2018_Ford_Focus_ST-Line_X_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_X_1.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/focus_rs/1",
@@ -582,47 +949,89 @@
     {
       "id": "ford/freestar/1",
       "name": "Ford Freestar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/freestar/g_2003_2484/"
+      "source": "https://www.drom.ru/catalog/ford/freestar/g_2003_2484/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2004_Ford_Freestar_SE%2C_front_3.11.20.jpg/330px-2004_Ford_Freestar_SE%2C_front_3.11.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Ford_Freestar_SE,_front_3.11.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/freestyle/1",
       "name": "Ford Freestyle, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/freestyle/g_2004_2485/"
+      "source": "https://www.drom.ru/catalog/ford/freestyle/g_2004_2485/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ford_Freestyle_1_--_02-22-2010.jpg/330px-Ford_Freestyle_1_--_02-22-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Freestyle_1_--_02-22-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/fusion/1",
       "name": "Ford Fusion, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fusion/g_2002_9115/"
+      "source": "https://www.drom.ru/catalog/ford/fusion/g_2002_9115/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ford_Fusion_front_20080222.jpg/330px-Ford_Fusion_front_20080222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Fusion_front_20080222.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/fusion/2",
       "name": "Ford Fusion, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/fusion/g_2012_3821/"
+      "source": "https://www.drom.ru/catalog/ford/fusion/g_2012_3821/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ford_Fusion_%282nd_generation%29_IMG_5310.jpg/330px-Ford_Fusion_%282nd_generation%29_IMG_5310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Fusion_(2nd_generation)_IMG_5310.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/galaxie/1",
       "name": "Ford Galaxie, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1958_13627/"
+      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1958_13627/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/1959_Ford_Fairlane_500_Galaxie_%28cropped%29.jpg/330px-1959_Ford_Fairlane_500_Galaxie_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1959_Ford_Fairlane_500_Galaxie_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/galaxie/2",
       "name": "Ford Galaxie, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1959_13635/"
+      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1959_13635/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/1960_Ford_Galaxie_Starliner_%28cropped%29.jpg/330px-1960_Ford_Galaxie_Starliner_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1960_Ford_Galaxie_Starliner_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/galaxie/3",
       "name": "Ford Galaxie, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1964_13690/"
+      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1964_13690/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1965_Ford_Galaxie_500_XL_Convertible_-_29481904545_%28cropped%29.jpg/330px-1965_Ford_Galaxie_500_XL_Convertible_-_29481904545_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Ford_Galaxie_500_XL_Convertible_-_29481904545_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/galaxie/4",
       "name": "Ford Galaxie, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1968_13708/"
+      "source": "https://www.drom.ru/catalog/ford/galaxie/g_1968_13708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1974FordGalaxie500.jpg/330px-1974FordGalaxie500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974FordGalaxie500.jpg",
+      "license": "CC BY 2.0",
+      "author": "dave_7",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/galaxy/1",
       "name": "Ford Galaxy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/galaxy/g_1995_12214/"
+      "source": "https://www.drom.ru/catalog/ford/galaxy/g_1995_12214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ford_Galaxy_-_first_generation.jpg/330px-Ford_Galaxy_-_first_generation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Galaxy_-_first_generation.jpg",
+      "license": "Public domain",
+      "author": "User:Bravada"
     },
     {
       "id": "ford/galaxy/2",
@@ -632,17 +1041,32 @@
     {
       "id": "ford/galaxy/3",
       "name": "Ford Galaxy, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/galaxy/g_2014_12606/"
+      "source": "https://www.drom.ru/catalog/ford/galaxy/g_2014_12606/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2018_Ford_Galaxy_Titanium_X_TDCi_2.0_Front.jpg/330px-2018_Ford_Galaxy_Titanium_X_TDCi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Ford_Galaxy_Titanium_X_TDCi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/granada/1",
       "name": "Ford Granada, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/granada/g_1972_19971/"
+      "source": "https://www.drom.ru/catalog/ford/granada/g_1972_19971/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ford_Granada_Mark_I_%28Europe%29.jpg/330px-Ford_Granada_Mark_I_%28Europe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Granada_Mark_I_(Europe).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "RobertG",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/granada/2",
       "name": "Ford Granada, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/granada/g_1977_19967/"
+      "source": "https://www.drom.ru/catalog/ford/granada/g_1977_19967/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/1982_Ford_Granada_2.8_Ghia_Automatic_%2814017431164%29.jpg/330px-1982_Ford_Granada_2.8_Ghia_Automatic_%2814017431164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Ford_Granada_2.8_Ghia_Automatic_(14017431164).jpg",
+      "license": "CC BY 2.0",
+      "author": "Kieran White from Manchester, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/granada/3",
@@ -657,12 +1081,22 @@
     {
       "id": "ford/gt/1",
       "name": "Ford GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/gt/g_2004_15083/"
+      "source": "https://www.drom.ru/catalog/ford/gt/g_2004_15083/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ford_GT_Carmel.jpg/330px-Ford_GT_Carmel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_GT_Carmel.jpg",
+      "license": "CC BY 2.0",
+      "author": "Winning Automotive Photography",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/gt/2",
       "name": "Ford GT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/gt/g_2015_15084/"
+      "source": "https://www.drom.ru/catalog/ford/gt/g_2015_15084/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2018_Ford_GT.jpg/330px-2018_Ford_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Ford_GT.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ruben de Rijcke",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/ixion/1",
@@ -672,7 +1106,12 @@
     {
       "id": "ford/ka/1",
       "name": "Ford Ka, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/ka/g_1996_9105/"
+      "source": "https://www.drom.ru/catalog/ford/ka/g_1996_9105/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2007_Ford_KA_Studio_1.3_Front.jpg/330px-2007_Ford_KA_Studio_1.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Ford_KA_Studio_1.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/ka/2",
@@ -682,37 +1121,71 @@
     {
       "id": "ford/ka/3",
       "name": "Ford Ka, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/ka/g_2013_14244/"
+      "source": "https://www.drom.ru/catalog/ford/ka/g_2013_14244/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2016_Ford_Ka%2B_1.2_in_Smoke_Grey%2C_front_left.jpg/330px-2016_Ford_Ka%2B_1.2_in_Smoke_Grey%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Ford_Ka%2B_1.2_in_Smoke_Grey,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/kuga/1",
       "name": "Ford Kuga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/kuga/g_2008_1474/"
+      "source": "https://www.drom.ru/catalog/ford/kuga/g_2008_1474/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2012_Ford_Kuga_%28TE%29_Trend_AWD_wagon_%282018-08-31%29_01.jpg/330px-2012_Ford_Kuga_%28TE%29_Trend_AWD_wagon_%282018-08-31%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Ford_Kuga_(TE)_Trend_AWD_wagon_(2018-08-31)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/kuga/2",
       "name": "Ford Kuga, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/kuga/g_2011_1999/"
+      "source": "https://www.drom.ru/catalog/ford/kuga/g_2011_1999/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2016_Ford_Kuga_%28TF_II_MY16%29_Titanium_TDCi_wagon_%282018-11-22%29_01.jpg/330px-2016_Ford_Kuga_%28TF_II_MY16%29_Titanium_TDCi_wagon_%282018-11-22%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Ford_Kuga_(TF_II_MY16)_Titanium_TDCi_wagon_(2018-11-22)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/kuga/3",
       "name": "Ford Kuga, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/kuga/g_2019_18919/"
+      "source": "https://www.drom.ru/catalog/ford/kuga/g_2019_18919/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ford_Kuga_%28third_generation%29_PHEV_IMG_3320.jpg/330px-Ford_Kuga_%28third_generation%29_PHEV_IMG_3320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Kuga_(third_generation)_PHEV_IMG_3320.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/laser/3",
       "name": "Ford Laser, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/laser/g_1989_11458/"
+      "source": "https://www.drom.ru/catalog/ford/laser/g_1989_11458/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1990_Ford_Laser_%28KF%29_Ghia_5-door_hatchback_%2820914599494%29.jpg/330px-1990_Ford_Laser_%28KF%29_Ghia_5-door_hatchback_%2820914599494%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Ford_Laser_(KF)_Ghia_5-door_hatchback_(20914599494).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/laser/4",
       "name": "Ford Laser, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/laser/g_1994_11456/"
+      "source": "https://www.drom.ru/catalog/ford/laser/g_1994_11456/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1995_Ford_Laser_%28KJ%29_Liata_LXi_5-door_hatchback_%282015-07-14%29_01.jpg/330px-1995_Ford_Laser_%28KJ%29_Liata_LXi_5-door_hatchback_%282015-07-14%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Ford_Laser_(KJ)_Liata_LXi_5-door_hatchback_(2015-07-14)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/laser/5",
       "name": "Ford Laser, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/laser/g_1998_2525/"
+      "source": "https://www.drom.ru/catalog/ford/laser/g_1998_2525/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ford_Laser_Lidea_Wagon_001.JPG/330px-Ford_Laser_Lidea_Wagon_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Laser_Lidea_Wagon_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/ltd_crown_victoria/1",
@@ -722,7 +1195,12 @@
     {
       "id": "ford/maverick/1",
       "name": "Ford Maverick, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/maverick/g_1969_12592/"
+      "source": "https://www.drom.ru/catalog/ford/maverick/g_1969_12592/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wdog_Maverick_%28cropped%29.jpg/330px-Wdog_Maverick_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wdog_Maverick_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:wallerdog",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/maverick/2",
@@ -737,12 +1215,21 @@
     {
       "id": "ford/maverick/4",
       "name": "Ford Maverick, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/maverick/g_2021_17208/"
+      "source": "https://www.drom.ru/catalog/ford/maverick/g_2021_17208/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2025_Ford_Maverick_XLT%2C_front_4.15.25.jpg/330px-2025_Ford_Maverick_XLT%2C_front_4.15.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Ford_Maverick_XLT,_front_4.15.25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/model_t/1",
       "name": "Ford Model T, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/model_t/g_1908_23037/"
+      "source": "https://www.drom.ru/catalog/ford/model_t/g_1908_23037/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1925_Ford_Model_T_touring.jpg/330px-1925_Ford_Model_T_touring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+      "license": "Public domain",
+      "author": "ModelTMitch"
     },
     {
       "id": "ford/mondeo/1",
@@ -782,42 +1269,82 @@
     {
       "id": "ford/mustang/1",
       "name": "Ford Mustang, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang/g_1964_10958/"
+      "source": "https://www.drom.ru/catalog/ford/mustang/g_1964_10958/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1965_Ford_Mustang_2D_Hardtop_Front.jpg/330px-1965_Ford_Mustang_2D_Hardtop_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_2D_Hardtop_Front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kroelleboelle",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/mustang/2",
       "name": "Ford Mustang, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang/g_1973_12401/"
+      "source": "https://www.drom.ru/catalog/ford/mustang/g_1973_12401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ford_Mustang_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_%285%29.jpg/330px-Ford_Mustang_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_(5).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ford/mustang/3",
       "name": "Ford Mustang, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang/g_1978_12404/"
+      "source": "https://www.drom.ru/catalog/ford/mustang/g_1978_12404/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1990_Ford_Mustang_GT_5.0_Hatchback_in_Ultra_Blue%2C_front_right.jpg/330px-1990_Ford_Mustang_GT_5.0_Hatchback_in_Ultra_Blue%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Ford_Mustang_GT_5.0_Hatchback_in_Ultra_Blue,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/mustang/4",
       "name": "Ford Mustang, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang/g_1993_12440/"
+      "source": "https://www.drom.ru/catalog/ford/mustang/g_1993_12440/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2002_Ford_Mustang_GT_Coupe_in_Mineral_Grey_Metallic%2C_Front_Right%2C_05-06-2023.jpg/330px-2002_Ford_Mustang_GT_Coupe_in_Mineral_Grey_Metallic%2C_Front_Right%2C_05-06-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Ford_Mustang_GT_Coupe_in_Mineral_Grey_Metallic,_Front_Right,_05-06-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/mustang/5",
       "name": "Ford Mustang, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang/g_2004_12444/"
+      "source": "https://www.drom.ru/catalog/ford/mustang/g_2004_12444/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2005_Ford_Mustang_V6_Coupe_%2814410972646%29.jpg/330px-2005_Ford_Mustang_V6_Coupe_%2814410972646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Ford_Mustang_V6_Coupe_(14410972646).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/mustang/6",
       "name": "Ford Mustang, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang/g_2013_2264/"
+      "source": "https://www.drom.ru/catalog/ford/mustang/g_2013_2264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2019_Ford_Mustang_GT_5.0_facelift.jpg/330px-2019_Ford_Mustang_GT_5.0_facelift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Ford_Mustang_GT_5.0_facelift.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/mustang/7",
       "name": "Ford Mustang, 7 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang/g_2022_16932/"
+      "source": "https://www.drom.ru/catalog/ford/mustang/g_2022_16932/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Seventh_generation_2024_Ford_Mustang_%28cropped%29.jpg/330px-Seventh_generation_2024_Ford_Mustang_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Seventh_generation_2024_Ford_Mustang_(cropped).jpg",
+      "license": "CC0",
+      "author": "WMrapids",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ford/mustang_mach_e/1",
       "name": "Ford Mustang Mach-E, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/mustang_mach_e/g_2019_18777/"
+      "source": "https://www.drom.ru/catalog/ford/mustang_mach_e/g_2019_18777/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2021_Ford_Mustang_Mach-E_Standard_Range_Front.jpg/330px-2021_Ford_Mustang_Mach-E_Standard_Range_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E_Standard_Range_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/orion/1",
@@ -837,12 +1364,21 @@
     {
       "id": "ford/probe/1",
       "name": "Ford Probe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/probe/g_1988_15086/"
+      "source": "https://www.drom.ru/catalog/ford/probe/g_1988_15086/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ford_Probe_GT_%2840406914970%29_%28cropped%29.jpg/330px-Ford_Probe_GT_%2840406914970%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Probe_GT_(40406914970)_(cropped).jpg",
+      "license": "CC0",
+      "author": "Guillaume Vachey from Chalon sur Saone, France",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ford/probe/2",
       "name": "Ford Probe, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/probe/g_1992_2494/"
+      "source": "https://www.drom.ru/catalog/ford/probe/g_1992_2494/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1994-1996_Ford_Probe_liftback_02.jpg/330px-1994-1996_Ford_Probe_liftback_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994-1996_Ford_Probe_liftback_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/puma/1",
@@ -857,7 +1393,12 @@
     {
       "id": "ford/ranger/1",
       "name": "Ford Ranger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/ranger/g_1982_13926/"
+      "source": "https://www.drom.ru/catalog/ford/ranger/g_1982_13926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ford_Ranger_first_generation_facelift_%28cropped%29.jpg/330px-Ford_Ranger_first_generation_facelift_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_first_generation_facelift_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/ranger/2",
@@ -867,7 +1408,12 @@
     {
       "id": "ford/ranger/3",
       "name": "Ford Ranger, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/ranger/g_2011_1475/"
+      "source": "https://www.drom.ru/catalog/ford/ranger/g_2011_1475/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ford_Ranger_2.2_TDCi_Limited_Doppelkabine_%28III%29_%E2%80%93_Frontansicht%2C_6._April_2012%2C_Velbert.jpg/330px-Ford_Ranger_2.2_TDCi_Limited_Doppelkabine_%28III%29_%E2%80%93_Frontansicht%2C_6._April_2012%2C_Velbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_2.2_TDCi_Limited_Doppelkabine_(III)_%E2%80%93_Frontansicht,_6._April_2012,_Velbert.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "ford/ranger/4",
@@ -887,17 +1433,32 @@
     {
       "id": "ford/s-max/2",
       "name": "Ford S-MAX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/s-max/g_2014_2533/"
+      "source": "https://www.drom.ru/catalog/ford/s-max/g_2014_2533/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ford_S-Max_Titanium_%28II%29_%E2%80%93_Frontansicht%2C_8._November_2015%2C_D%C3%BCsseldorf.jpg/330px-Ford_S-Max_Titanium_%28II%29_%E2%80%93_Frontansicht%2C_8._November_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_S-Max_Titanium_(II)_%E2%80%93_Frontansicht,_8._November_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "ford/scorpio/1",
       "name": "Ford Scorpio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/scorpio/g_1985_12127/"
+      "source": "https://www.drom.ru/catalog/ford/scorpio/g_1985_12127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ford_Scorpio_front_20080414.jpg/330px-Ford_Scorpio_front_20080414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Scorpio_front_20080414.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/scorpio/2",
       "name": "Ford Scorpio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/scorpio/g_1994_2493/"
+      "source": "https://www.drom.ru/catalog/ford/scorpio/g_1994_2493/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Ford_Scorpio_front_20080214.jpg/330px-Ford_Scorpio_front_20080214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Scorpio_front_20080214.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/sierra/1",
@@ -922,57 +1483,104 @@
     {
       "id": "ford/taurus/1",
       "name": "Ford Taurus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/taurus/g_1985_12167/"
+      "source": "https://www.drom.ru/catalog/ford/taurus/g_1985_12167/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/1991_Ford_Taurus_GL_sedan_--_09-07-2009.jpg/330px-1991_Ford_Taurus_GL_sedan_--_09-07-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Ford_Taurus_GL_sedan_--_09-07-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/taurus/2",
       "name": "Ford Taurus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/taurus/g_1991_12169/"
+      "source": "https://www.drom.ru/catalog/ford/taurus/g_1991_12169/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/91-95_Ford_Taurus_sedan.jpg/330px-91-95_Ford_Taurus_sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:91-95_Ford_Taurus_sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/taurus/3",
       "name": "Ford Taurus, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/taurus/g_1996_25059/"
+      "source": "https://www.drom.ru/catalog/ford/taurus/g_1996_25059/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/96-97_Ford_Taurus_.jpg/330px-96-97_Ford_Taurus_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:96-97_Ford_Taurus_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/taurus/4",
       "name": "Ford Taurus, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/taurus/g_1999_12161/"
+      "source": "https://www.drom.ru/catalog/ford/taurus/g_1999_12161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%2700-%2703_Ford_Taurus_SEL_Wagon.JPG/330px-%2700-%2703_Ford_Taurus_SEL_Wagon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2700-%2703_Ford_Taurus_SEL_Wagon.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "ford/taurus/5",
       "name": "Ford Taurus, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/taurus/g_2007_12160/"
+      "source": "https://www.drom.ru/catalog/ford/taurus/g_2007_12160/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2008_Ford_Taurus_SEL_.jpg/330px-2008_Ford_Taurus_SEL_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Ford_Taurus_SEL_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/taurus/6",
       "name": "Ford Taurus, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/taurus/g_2009_12159/"
+      "source": "https://www.drom.ru/catalog/ford/taurus/g_2009_12159/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2010_Ford_Taurus_--_03-13-2010.jpg/330px-2010_Ford_Taurus_--_03-13-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Ford_Taurus_--_03-13-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/telstar/1",
       "name": "Ford Telstar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/telstar/g_1982_15309/"
+      "source": "https://www.drom.ru/catalog/ford/telstar/g_1982_15309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/1984_Ford_Telstar_2.0_TX5_Liftback_%2815262627453%29.jpg/330px-1984_Ford_Telstar_2.0_TX5_Liftback_%2815262627453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Ford_Telstar_2.0_TX5_Liftback_(15262627453).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/telstar/2",
       "name": "Ford Telstar, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/telstar/g_1987_2520/"
+      "source": "https://www.drom.ru/catalog/ford/telstar/g_1987_2520/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/1987-1989_Ford_Telstar_%28AT%29_GL_sedan_%282010-12-28%29.jpg/330px-1987-1989_Ford_Telstar_%28AT%29_GL_sedan_%282010-12-28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987-1989_Ford_Telstar_(AT)_GL_sedan_(2010-12-28).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/telstar/3",
       "name": "Ford Telstar, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/telstar/g_1991_15300/"
+      "source": "https://www.drom.ru/catalog/ford/telstar/g_1991_15300/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/1993_Ford_Telstar_%28AX%29_GLX_sedan_%282015-07-16%29_01.jpg/330px-1993_Ford_Telstar_%28AX%29_GLX_sedan_%282015-07-16%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Ford_Telstar_(AX)_GLX_sedan_(2015-07-16)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "ford/telstar/4",
       "name": "Ford Telstar, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/telstar/g_1994_15301/"
+      "source": "https://www.drom.ru/catalog/ford/telstar/g_1994_15301/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1994_Ford_TelstarII_01.jpg/330px-1994_Ford_TelstarII_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Ford_TelstarII_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "ford/telstar/5",
       "name": "Ford Telstar, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/telstar/g_1997_15302/"
+      "source": "https://www.drom.ru/catalog/ford/telstar/g_1997_15302/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ford_Telstar_501.jpg/330px-Ford_Telstar_501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Telstar_501.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/tempo/1",
@@ -1002,57 +1610,111 @@
     {
       "id": "ford/thunderbird/1",
       "name": "Ford Thunderbird, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1954_21206/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1954_21206/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1955_T-Bird%2C_aqua.jpg/330px-1955_T-Bird%2C_aqua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1955_T-Bird,_aqua.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Pat Durkin",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ford/thunderbird/2",
       "name": "Ford Thunderbird, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1957_21219/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1957_21219/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/59_Ford_Thunderbird_%287367357208%29.jpg/330px-59_Ford_Thunderbird_%287367357208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:59_Ford_Thunderbird_(7367357208).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/thunderbird/3",
       "name": "Ford Thunderbird, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1960_21230/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1960_21230/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/1963_Thunderbird_%2814382613191%29.jpg/330px-1963_Thunderbird_%2814382613191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_Thunderbird_(14382613191).jpg",
+      "license": "CC BY 2.0",
+      "author": "GPS 56 from New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/thunderbird/4",
       "name": "Ford Thunderbird, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1963_21236/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1963_21236/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ford_Thunderbird_%281964-66%29_%2818147211664%29.jpg/330px-Ford_Thunderbird_%281964-66%29_%2818147211664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Thunderbird_(1964-66)_(18147211664).jpg",
+      "license": "CC BY 2.0",
+      "author": "Andrew Bone from Weymouth, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/thunderbird/5",
       "name": "Ford Thunderbird, 5 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1966_21241/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1966_21241/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1967_Ford_Thunderbird_Two-Door_Landau%2C_front_left_%282022_Ellwood_City_Fall_Fest_%26_Car_Cruise%29.jpg/330px-1967_Ford_Thunderbird_Two-Door_Landau%2C_front_left_%282022_Ellwood_City_Fall_Fest_%26_Car_Cruise%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1967_Ford_Thunderbird_Two-Door_Landau,_front_left_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/thunderbird/6",
       "name": "Ford Thunderbird, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1971_21246/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1971_21246/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ford_Thunderbird_%281971%29_%2C_Dutch_licence_registration_DH-14-92_pic1.JPG/330px-Ford_Thunderbird_%281971%29_%2C_Dutch_licence_registration_DH-14-92_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Thunderbird_(1971)_,_Dutch_licence_registration_DH-14-92_pic1.JPG",
+      "license": "CC0",
+      "author": "AlfvanBeem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ford/thunderbird/7",
       "name": "Ford Thunderbird, 7 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1976_21247/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1976_21247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/1977_Ford_Thunderbird_at_Belmont%2C_front_left.jpg/330px-1977_Ford_Thunderbird_at_Belmont%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Ford_Thunderbird_at_Belmont,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ford/thunderbird/8",
       "name": "Ford Thunderbird, 8 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1979_21248/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1979_21248/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/1982_Ford_Thunderbird.jpg/330px-1982_Ford_Thunderbird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Ford_Thunderbird.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "That Hartford Guy",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ford/thunderbird/9",
       "name": "Ford Thunderbird, 9 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1982_21249/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1982_21249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/1984_Ford_Thunderbird%3B_Annandale%2C_MN_%2842362510175%29.jpg/330px-1984_Ford_Thunderbird%3B_Annandale%2C_MN_%2842362510175%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Ford_Thunderbird;_Annandale,_MN_(42362510175).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ford/thunderbird/10",
       "name": "Ford Thunderbird, 10 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1988_21251/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_1988_21251/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ford_Thunderbird_1990_Il.JPG/330px-Ford_Thunderbird_1990_Il.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Thunderbird_1990_Il.JPG",
+      "license": "Public domain",
+      "author": "Charles01"
     },
     {
       "id": "ford/thunderbird/11",
       "name": "Ford Thunderbird, 11 поколение",
-      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_2001_2522/"
+      "source": "https://www.drom.ru/catalog/ford/thunderbird/g_2001_2522/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2005_Ford_Thunderbird_Hardtop_front_4.28.18.jpg/330px-2005_Ford_Thunderbird_Hardtop_front_4.28.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Ford_Thunderbird_Hardtop_front_4.28.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/torino/1",
@@ -1107,7 +1769,12 @@
     {
       "id": "ford/tourneo_connect/3",
       "name": "Ford Tourneo Connect, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ford/tourneo_connect/g_2022_25300/"
+      "source": "https://www.drom.ru/catalog/ford/tourneo_connect/g_2022_25300/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ford_Tourneo_Connect_Active_%283rd_generation%29_Leonberg_2022_1X7A0445.jpg/330px-Ford_Tourneo_Connect_Active_%283rd_generation%29_Leonberg_2022_1X7A0445.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_Tourneo_Connect_Active_(3rd_generation)_Leonberg_2022_1X7A0445.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/tourneo_courier/1",
@@ -1137,12 +1804,20 @@
     {
       "id": "ford/windstar/1",
       "name": "Ford Windstar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/windstar/g_1994_2491/"
+      "source": "https://www.drom.ru/catalog/ford/windstar/g_1994_2491/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/1st_Ford_Windstar.jpg/330px-1st_Ford_Windstar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Ford_Windstar.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "ford/windstar/2",
       "name": "Ford Windstar, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ford/windstar/g_1998_21260/"
+      "source": "https://www.drom.ru/catalog/ford/windstar/g_1998_21260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/99-00_Ford_Windstar_LX.jpg/330px-99-00_Ford_Windstar_LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:99-00_Ford_Windstar_LX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     }
   ]
 }

@@ -4,122 +4,241 @@
     {
       "id": "citroen/2cv/1",
       "name": "Citroen 2CV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/2cv/g_1949_2688/"
+      "source": "https://www.drom.ru/catalog/citroen/2cv/g_1949_2688/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Citroen_2CV_1X7A7979.jpg/330px-Citroen_2CV_1X7A7979.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/ami/1",
       "name": "Citroen Ami, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/ami/g_2020_21329/"
+      "source": "https://www.drom.ru/catalog/citroen/ami/g_2020_21329/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2021_Citroen_Ami.jpg/330px-2021_Citroen_Ami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Citroen_Ami.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "John K",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/berlingo/1",
       "name": "Citroen Berlingo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_1996_9298/"
+      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_1996_9298/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2000_Citroen_Berlingo_1.9_Front.jpg/330px-2000_Citroen_Berlingo_1.9_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Citroen_Berlingo_1.9_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/berlingo/2",
       "name": "Citroen Berlingo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_2008_1547/"
+      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_2008_1547/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Citroen_Berlingo_II_%282008%29_front.jpg/330px-Citroen_Berlingo_II_%282008%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_Berlingo_II_(2008)_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "citroen/berlingo/3",
       "name": "Citroen Berlingo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_2019_22336/"
+      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_2019_22336/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Citro%C3%ABn_Berlingo_III_IMG_9227.jpg/330px-Citro%C3%ABn_Berlingo_III_IMG_9227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Berlingo_III_IMG_9227.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/bx/1",
       "name": "Citroen BX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/bx/g_1985_2675/"
+      "source": "https://www.drom.ru/catalog/citroen/bx/g_1985_2675/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Citroen_BX_19_Digit_1985_Montlhery_Juin_12%27.jpg/330px-Citroen_BX_19_Digit_1985_Montlhery_Juin_12%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_BX_19_Digit_1985_Montlhery_Juin_12%27.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lebubu93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "citroen/c-crosser/1",
       "name": "Citroen C-Crosser, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c-crosser/g_2007_1543/"
+      "source": "https://www.drom.ru/catalog/citroen/c-crosser/g_2007_1543/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2007_Citro%C3%ABn_C-Crosser_2.2_HDi_Exclusive_in_Coventry%2C_England_02.jpg/330px-2007_Citro%C3%ABn_C-Crosser_2.2_HDi_Exclusive_in_Coventry%2C_England_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Citro%C3%ABn_C-Crosser_2.2_HDi_Exclusive_in_Coventry,_England_02.jpg",
+      "license": "CC0",
+      "author": "MoCars",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "citroen/c-elysee/1",
       "name": "Citroen C-Elysee, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c-elysee/g_2012_1958/"
+      "source": "https://www.drom.ru/catalog/citroen/c-elysee/g_2012_1958/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2016_Dongfeng-Citro%C3%ABn_C-Elys%C3%A9e%2C_front_8.5.18.jpg/330px-2016_Dongfeng-Citro%C3%ABn_C-Elys%C3%A9e%2C_front_8.5.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Dongfeng-Citro%C3%ABn_C-Elys%C3%A9e,_front_8.5.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c-zero/1",
       "name": "Citroen C-Zero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c-zero/g_2010_9507/"
+      "source": "https://www.drom.ru/catalog/citroen/c-zero/g_2010_9507/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Citroen_C-Zero.JPG/330px-Citroen_C-Zero.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_C-Zero.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "citroen/c1/1",
       "name": "Citroen C1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c1/g_2005_11231/"
+      "source": "https://www.drom.ru/catalog/citroen/c1/g_2005_11231/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2008_Citroen_C1_Rhythm_1.0_Front.jpg/330px-2008_Citroen_C1_Rhythm_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Citroen_C1_Rhythm_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c1/2",
       "name": "Citroen C1, 2 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c1/g_2014_11355/"
+      "source": "https://www.drom.ru/catalog/citroen/c1/g_2014_11355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2016_Citroen_C1_Flair_PureTech_-_1200cc_1.2_%2882PS%29_Petrol_-_Blue_Lagoon_-_04-2024%2C_Front.jpg/330px-2016_Citroen_C1_Flair_PureTech_-_1200cc_1.2_%2882PS%29_Petrol_-_Blue_Lagoon_-_04-2024%2C_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Citroen_C1_Flair_PureTech_-_1200cc_1.2_(82PS)_Petrol_-_Blue_Lagoon_-_04-2024,_Front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Harvey Bold",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "citroen/c15/1",
       "name": "Citroen C15, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c15/g_1984_2681/"
+      "source": "https://www.drom.ru/catalog/citroen/c15/g_1984_2681/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Citro%C3%ABn_C15%2C_lower_end_version.jpg/330px-Citro%C3%ABn_C15%2C_lower_end_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C15,_lower_end_version.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "citroen/c2/1",
       "name": "Citroen C2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c2/g_2003_2694/"
+      "source": "https://www.drom.ru/catalog/citroen/c2/g_2003_2694/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2009_Citro%C3%ABn_C2_in_Sport_Red%2C_front_left%2C_06-08-2025.jpg/330px-2009_Citro%C3%ABn_C2_in_Sport_Red%2C_front_left%2C_06-08-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Citro%C3%ABn_C2_in_Sport_Red,_front_left,_06-08-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "citroen/c25/1",
       "name": "Citroen C25, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c25/g_1982_11399/"
+      "source": "https://www.drom.ru/catalog/citroen/c25/g_1982_11399/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Citroen_C25_%2825724751148%29_%28cropped%29.jpg/330px-Citroen_C25_%2825724751148%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_C25_(25724751148)_(cropped).jpg",
+      "license": "CC0",
+      "author": "Guillaume Vachey",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "citroen/c3/1",
       "name": "Citroen C3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3/g_2003_2695/"
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2003_2695/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2003_Citro%C3%ABn_C3_Exclusive_hatchback_%282016-01-04%29_01.jpg/330px-2003_Citro%C3%ABn_C3_Exclusive_hatchback_%282016-01-04%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Citro%C3%ABn_C3_Exclusive_hatchback_(2016-01-04)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "citroen/c3/2",
       "name": "Citroen C3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3/g_2009_1538/"
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2009_1538/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2011_Citroen_C3_Connexion_1.4_Front.jpg/330px-2011_Citroen_C3_Connexion_1.4_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Citroen_C3_Connexion_1.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c3/3",
       "name": "Citroen C3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3/g_2017_24173/"
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2017_24173/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2019_Citro%C3%ABn_C3_in_Cumulus_Grey%2C_front_left%2C_06-08-2025.jpg/330px-2019_Citro%C3%ABn_C3_in_Cumulus_Grey%2C_front_left%2C_06-08-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Citro%C3%ABn_C3_in_Cumulus_Grey,_front_left,_06-08-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "citroen/c3/4",
       "name": "Citroen C3, 4 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3/g_2025_24172/"
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2025_24172/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Citro%C3%ABn_C3_Turbo_100_You_%28IV%29_%E2%80%93_f_01062025.jpg/330px-Citro%C3%ABn_C3_Turbo_100_You_%28IV%29_%E2%80%93_f_01062025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_Turbo_100_You_(IV)_%E2%80%93_f_01062025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "citroen/c3_aircross/1",
       "name": "Citroen C3 Aircross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3_aircross/g_2017_8214/"
+      "source": "https://www.drom.ru/catalog/citroen/c3_aircross/g_2017_8214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2019_Citroen_C3_Aircross_Flair_Puretech_1.2_Front.jpg/330px-2019_Citroen_C3_Aircross_Flair_Puretech_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Citroen_C3_Aircross_Flair_Puretech_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c3_aircross/2",
       "name": "Citroen C3 Aircross, 2 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3_aircross/g_2026_24885/"
+      "source": "https://www.drom.ru/catalog/citroen/c3_aircross/g_2026_24885/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Citro%C3%ABn_C3_Aircross_%282024%29_DSC_0591.jpg/330px-Citro%C3%ABn_C3_Aircross_%282024%29_DSC_0591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_Aircross_(2024)_DSC_0591.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c3_picasso/1",
       "name": "Citroen C3 Picasso, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3_picasso/g_2009_4020/"
+      "source": "https://www.drom.ru/catalog/citroen/c3_picasso/g_2009_4020/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2010_Citroen_C3_Picasso_VTR_Plus_HDi_1.6_Front.jpg/330px-2010_Citroen_C3_Picasso_VTR_Plus_HDi_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Citroen_C3_Picasso_VTR_Plus_HDi_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c3-xr/1",
       "name": "Citroen C3-XR, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3-xr/g_2014_23365/"
+      "source": "https://www.drom.ru/catalog/citroen/c3-xr/g_2014_23365/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2017_Dongfeng-Citro%C3%ABn_C3-XR%2C_front_8.3.18.jpg/330px-2017_Dongfeng-Citro%C3%ABn_C3-XR%2C_front_8.3.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Dongfeng-Citro%C3%ABn_C3-XR,_front_8.3.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c3l/1",
       "name": "Citroen C3L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c3l/g_2020_23380/"
+      "source": "https://www.drom.ru/catalog/citroen/c3l/g_2020_23380/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Citroen_C3L_001.jpg/330px-Citroen_C3L_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_C3L_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4/1",
       "name": "Citroen C4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4/g_2004_2676/"
+      "source": "https://www.drom.ru/catalog/citroen/c4/g_2004_2676/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2006_Citroen_C4_SX_1.6_Front.jpg/330px-2006_Citroen_C4_SX_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Citroen_C4_SX_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4/2",
@@ -129,42 +248,82 @@
     {
       "id": "citroen/c4/3",
       "name": "Citroen C4, 3 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4/g_2021_23534/"
+      "source": "https://www.drom.ru/catalog/citroen/c4/g_2021_23534/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Citroen_C4_%282020%29_IMG_4202.jpg/330px-Citroen_C4_%282020%29_IMG_4202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_C4_(2020)_IMG_4202.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4_aircross/1",
       "name": "Citroen C4 Aircross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4_aircross/g_2012_1822/"
+      "source": "https://www.drom.ru/catalog/citroen/c4_aircross/g_2012_1822/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Citro%C3%ABn_C4_Aircross_HDi_150_Stop_%26_Start_Exclusive_%E2%80%93_Frontansicht%2C_5._Mai_2012%2C_D%C3%BCsseldorf.jpg/330px-Citro%C3%ABn_C4_Aircross_HDi_150_Stop_%26_Start_Exclusive_%E2%80%93_Frontansicht%2C_5._Mai_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C4_Aircross_HDi_150_Stop_%26_Start_Exclusive_%E2%80%93_Frontansicht,_5._Mai_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "citroen/c4_aircross/2",
       "name": "Citroen C4 Aircross, 2 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4_aircross/g_2018_23438/"
+      "source": "https://www.drom.ru/catalog/citroen/c4_aircross/g_2018_23438/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Citro%C3%ABn_C4_Aircross_CN_01_China_2019-03-14.jpg/330px-Citro%C3%ABn_C4_Aircross_CN_01_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C4_Aircross_CN_01_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4_cactus/1",
       "name": "Citroen C4 Cactus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4_cactus/g_2014_3567/"
+      "source": "https://www.drom.ru/catalog/citroen/c4_cactus/g_2014_3567/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Citroen_C4_Cactus_%282018%29_IMG_4062.jpg/330px-Citroen_C4_Cactus_%282018%29_IMG_4062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citroen_C4_Cactus_(2018)_IMG_4062.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4_picasso/1",
       "name": "Citroen C4 Picasso, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4_picasso/g_2007_1545/"
+      "source": "https://www.drom.ru/catalog/citroen/c4_picasso/g_2007_1545/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2009_Citroen_C4_Picasso_5_Exclusive_HDi_S-A_2.0_Front.jpg/330px-2009_Citroen_C4_Picasso_5_Exclusive_HDi_S-A_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Citroen_C4_Picasso_5_Exclusive_HDi_S-A_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4_picasso/2",
       "name": "Citroen C4 Picasso, 2 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4_picasso/g_2014_2144/"
+      "source": "https://www.drom.ru/catalog/citroen/c4_picasso/g_2014_2144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Citro%C3%ABn_C4-Picasso_Mk2_in_Limburg.jpg/330px-Citro%C3%ABn_C4-Picasso_Mk2_in_Limburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C4-Picasso_Mk2_in_Limburg.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4_spacetourer/1",
       "name": "Citroen C4 Spacetourer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4_spacetourer/g_2018_9280/"
+      "source": "https://www.drom.ru/catalog/citroen/c4_spacetourer/g_2018_9280/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2018_Citroen_C4_Spacetourer_Flair_BlueHDi_1.6_Front.jpg/330px-2018_Citroen_C4_Spacetourer_Flair_BlueHDi_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Citroen_C4_Spacetourer_Flair_BlueHDi_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c4_x/3",
       "name": "Citroen C4 X, 3 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/c4_x/g_2022_21317/"
+      "source": "https://www.drom.ru/catalog/citroen/c4_x/g_2022_21317/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Citro%C3%ABn_e-C4_X_Automesse_Ludwigsburg_2023_1X7A0016.jpg/330px-Citro%C3%ABn_e-C4_X_Automesse_Ludwigsburg_2023_1X7A0016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_e-C4_X_Automesse_Ludwigsburg_2023_1X7A0016.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/c5/1",
@@ -269,17 +428,31 @@
     {
       "id": "citroen/grand_c4_picasso/1",
       "name": "Citroen Grand C4 Picasso, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/grand_c4_picasso/g_2007_1546/"
+      "source": "https://www.drom.ru/catalog/citroen/grand_c4_picasso/g_2007_1546/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2007-2010_Citro%C3%ABn_C4_Picasso_wagon_%282011-03-08%29_02.jpg/330px-2007-2010_Citro%C3%ABn_C4_Picasso_wagon_%282011-03-08%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007-2010_Citro%C3%ABn_C4_Picasso_wagon_(2011-03-08)_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "citroen/grand_c4_picasso/2",
       "name": "Citroen Grand C4 Picasso, 2 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/grand_c4_picasso/g_2014_2145/"
+      "source": "https://www.drom.ru/catalog/citroen/grand_c4_picasso/g_2014_2145/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Citro%C3%ABn_Grand_C4_Picasso_%28II%2C_Facelift%29_%E2%80%93_Frontansicht%2C_3._Juni_2017%2C_D%C3%BCsseldorf.jpg/330px-Citro%C3%ABn_Grand_C4_Picasso_%28II%2C_Facelift%29_%E2%80%93_Frontansicht%2C_3._Juni_2017%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Grand_C4_Picasso_(II,_Facelift)_%E2%80%93_Frontansicht,_3._Juni_2017,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "citroen/grand_c4_spacetourer/1",
       "name": "Citroen Grand C4 Spacetourer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/grand_c4_spacetourer/g_2018_9281/"
+      "source": "https://www.drom.ru/catalog/citroen/grand_c4_spacetourer/g_2018_9281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2018_Citroen_C4_Grand_Spacetourer_Feel_BlueHDi_S_1.5_Front.jpg/330px-2018_Citroen_C4_Grand_Spacetourer_Feel_BlueHDi_S_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Citroen_C4_Grand_Spacetourer_Feel_BlueHDi_S_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "citroen/gs/1",
@@ -289,7 +462,12 @@
     {
       "id": "citroen/jumper/1",
       "name": "Citroen Jumper, 1 поколение",
-      "source": "https://www.drom.ru/catalog/citroen/jumper/g_1994_11141/"
+      "source": "https://www.drom.ru/catalog/citroen/jumper/g_1994_11141/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/1995_Citro%C3%ABn_Jumper_1.9_TD_%2851411221350%29.jpg/330px-1995_Citro%C3%ABn_Jumper_1.9_TD_%2851411221350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Citro%C3%ABn_Jumper_1.9_TD_(51411221350).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "citroen/jumper/2",

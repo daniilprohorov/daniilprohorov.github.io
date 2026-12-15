@@ -913,82 +913,157 @@
     {
       "id": "toyota/crown/1",
       "name": "Toyota Crown, 1 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1955_11286/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1955_11286/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/1955_Toyopet_Crown_01.jpg/330px-1955_Toyopet_Crown_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1955_Toyopet_Crown_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "toyota/crown/2",
       "name": "Toyota Crown, 2 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1962_11284/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1962_11284/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/1967_Toyota_Crown_%28MS45%29_sedan_%2815696855227%29.jpg/330px-1967_Toyota_Crown_%28MS45%29_sedan_%2815696855227%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1967_Toyota_Crown_(MS45)_sedan_(15696855227).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "toyota/crown/3",
       "name": "Toyota Crown, 3 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1968_11276/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1968_11276/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/CrownS50.jpg/330px-CrownS50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CrownS50.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "toyota/crown/4",
       "name": "Toyota Crown, 4 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1971_11271/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1971_11271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/1973-1975_Toyota_Crown_%28MS65%29_SE_sedan_%282015-12-07%29_01.jpg/330px-1973-1975_Toyota_Crown_%28MS65%29_SE_sedan_%282015-12-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973-1975_Toyota_Crown_(MS65)_SE_sedan_(2015-12-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "toyota/crown/5",
       "name": "Toyota Crown, 5 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1974_11266/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1974_11266/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/1978_Toyota_Crown_2600_Saloon_%287862592240%29.jpg/330px-1978_Toyota_Crown_2600_Saloon_%287862592240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Toyota_Crown_2600_Saloon_(7862592240).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "toyota/crown/6",
       "name": "Toyota Crown, 6 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1979_6408/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1979_6408/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/110_crown_supersaloon.jpg/330px-110_crown_supersaloon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:110_crown_supersaloon.jpg",
+      "license": "Public domain",
+      "author": "Synclavier"
     },
     {
       "id": "toyota/crown/7",
       "name": "Toyota Crown, 7 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1983_6411/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1983_6411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/S120_CROWN_SD_1.jpg/330px-S120_CROWN_SD_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:S120_CROWN_SD_1.jpg",
+      "license": "Public domain",
+      "author": "jimbo 2006"
     },
     {
       "id": "toyota/crown/8",
       "name": "Toyota Crown, 8 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1987_687/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1987_687/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1991_Crown_JZS131_%28cropped%29.jpg/330px-1991_Crown_JZS131_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Crown_JZS131_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Robivy64",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "toyota/crown/9",
       "name": "Toyota Crown, 9 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1991_683/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1991_683/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/1993_Crown_Royal_Touring_S140_%28cropped%29.jpg/330px-1993_Crown_Royal_Touring_S140_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Crown_Royal_Touring_S140_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "CrownOwner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "toyota/crown/10",
       "name": "Toyota Crown, 10 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_1995_1185/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_1995_1185/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/1997_Toyota_Crown_Royal_Saloon_in_Alpine_Silver%2C_front_left.jpg/330px-1997_Toyota_Crown_Royal_Saloon_in_Alpine_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Crown_Royal_Saloon_in_Alpine_Silver,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "toyota/crown/11",
       "name": "Toyota Crown, 11 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_2001_689/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_2001_689/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/S170Crown.jpg/330px-S170Crown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:S170Crown.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "toyota/crown/12",
       "name": "Toyota Crown, 12 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_2003_692/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_2003_692/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/TOYOTA_CROWN_%28S180%29_China_%2829%29_%28cropped%29.jpg/330px-TOYOTA_CROWN_%28S180%29_China_%2829%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TOYOTA_CROWN_(S180)_China_(29)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "toyota/crown/13",
       "name": "Toyota Crown, 13 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_2008_1176/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_2008_1176/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2008_Toyota_Crown-Royal_01.jpg/330px-2008_Toyota_Crown-Royal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Toyota_Crown-Royal_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "toyota/crown/14",
       "name": "Toyota Crown, 14 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_2012_1950/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_2012_1950/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2012_Toyota_Crown-Royal_01.jpg/330px-2012_Toyota_Crown-Royal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Toyota_Crown-Royal_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "toyota/crown/15",
       "name": "Toyota Crown, 15 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_2017_8427/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_2017_8427/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Toyota_Crown_Hybrid_S220_White_Pearl_Crystal_Shine_%281%29_%28cropped%29.jpg/330px-Toyota_Crown_Hybrid_S220_White_Pearl_Crystal_Shine_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Hybrid_S220_White_Pearl_Crystal_Shine_(1)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "toyota/crown/16",
       "name": "Toyota Crown, 16 поколение",
-      "source": "https://www.drom.ru/catalog/toyota/crown/g_2022_15807/"
+      "source": "https://www.drom.ru/catalog/toyota/crown/g_2022_15807/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_front_left.jpg/330px-2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "toyota/crown_kluger/1",

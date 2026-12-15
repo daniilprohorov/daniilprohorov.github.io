@@ -65,6 +65,7 @@
     <p>Rank your favorite cars from S to F. Drag a car into a tier, or select a car and then a tier.</p>
     <button id="download-pdf" type="button" disabled>Download PDF</button>
     <p id="pdf-status" role="status" hidden></p>
+    <p id="photo-credit" hidden><a></a></p>
 
     <div class="board" aria-label="Tiers">
       <div class="destination row"><button class="rank" type="button" style="--color:#ffb1ad">S</button><div class="cars" id="tier-S"></div></div>
@@ -100,6 +101,8 @@
     const catalogStatus = document.querySelector('#catalog-status');
     const downloadPdf = document.querySelector('#download-pdf');
     const pdfStatus = document.querySelector('#pdf-status');
+    const photoCredit = document.querySelector('#photo-credit');
+    const photoCreditLink = photoCredit.querySelector('a');
     const tierRows = rows.filter(row => row !== unranked);
     let exportingPdf = false;
 
@@ -113,9 +116,11 @@
 
       if (image) {
         const photo = document.createElement('img');
-        photo.src = image;
+        photo.loading = 'lazy';
         photo.alt = '';
         photo.draggable = false;
+        photo.addEventListener('error', () => photo.remove(), { once: true });
+        photo.src = image;
         car.append(photo);
       }
       const label = document.createElement('span');
@@ -206,6 +211,13 @@
       selectedCar?.setAttribute('aria-pressed', 'false');
       selectedCar = car;
       selectedCar?.setAttribute('aria-pressed', 'true');
+      const entry = catalog.get(car?.dataset.car);
+      photoCredit.hidden = !entry?.image;
+      if (entry?.image) {
+        photoCreditLink.href = entry.imageSource || entry.source;
+        const credit = [entry.author, entry.license].filter(Boolean).join(' · ');
+        photoCreditLink.textContent = credit ? 'Photo credit: ' + credit : 'Photo credit on Wikimedia Commons';
+      }
     }
 
     function moveCar(car, destination) {

@@ -12,287 +12,558 @@
     {
       "id": "mazda/121/0",
       "name": "Mazda 121, 0 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/121/g_1975_16351/"
+      "source": "https://www.drom.ru/catalog/mazda/121/g_1975_16351/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mazda121left_02.jpg/330px-Mazda121left_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda121left_02.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/121/1",
       "name": "Mazda 121, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/121/g_1987_16350/"
+      "source": "https://www.drom.ru/catalog/mazda/121/g_1987_16350/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/1987-1989_Mazda_121_%28DA%29_Deluxe_3-door_hatchback_%2815419142697%29.jpg/330px-1987-1989_Mazda_121_%28DA%29_Deluxe_3-door_hatchback_%2815419142697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987-1989_Mazda_121_(DA)_Deluxe_3-door_hatchback_(15419142697).jpg",
+      "license": "CC BY 2.0",
+      "author": "TuRbO_J from Adelaide, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/121/2",
       "name": "Mazda 121, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/121/g_1991_16349/"
+      "source": "https://www.drom.ru/catalog/mazda/121/g_1991_16349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/1991-1993_Mazda_121_%28DB%29_1.3_sedan_%282008-11-14%29.jpg/330px-1991-1993_Mazda_121_%28DB%29_1.3_sedan_%282008-11-14%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991-1993_Mazda_121_(DB)_1.3_sedan_(2008-11-14).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/121/3",
       "name": "Mazda 121, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/121/g_1996_16348/"
+      "source": "https://www.drom.ru/catalog/mazda/121/g_1996_16348/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/1996-2002_Mazda_121_Front.jpg/330px-1996-2002_Mazda_121_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996-2002_Mazda_121_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/1500/1",
       "name": "Mazda 1500, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/1500/g_1966_16466/"
+      "source": "https://www.drom.ru/catalog/mazda/1500/g_1966_16466/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/1966_Mazda_Luce_1500_Deluxe.jpg/330px-1966_Mazda_Luce_1500_Deluxe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1966_Mazda_Luce_1500_Deluxe.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/323/1",
       "name": "Mazda 323, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323/g_1977_11944/"
+      "source": "https://www.drom.ru/catalog/mazda/323/g_1977_11944/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mazda_323_1980.jpg/330px-Mazda_323_1980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_323_1980.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/323/2",
       "name": "Mazda 323, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323/g_1980_11935/"
+      "source": "https://www.drom.ru/catalog/mazda/323/g_1980_11935/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/1980_Mazda_Familia_1.5_XG_%28BD%29_at_the_TMS_2009-1.JPG/330px-1980_Mazda_Familia_1.5_XG_%28BD%29_at_the_TMS_2009-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Mazda_Familia_1.5_XG_(BD)_at_the_TMS_2009-1.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "PekePON",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/323/3",
       "name": "Mazda 323, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323/g_1985_11916/"
+      "source": "https://www.drom.ru/catalog/mazda/323/g_1985_11916/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mazda_323_front_20080220.jpg/330px-Mazda_323_front_20080220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_323_front_20080220.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/323/4",
       "name": "Mazda 323, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323/g_1989_11910/"
+      "source": "https://www.drom.ru/catalog/mazda/323/g_1989_11910/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/1995_Mazda_323_%28BG_Series_2%29_1.6_sedan_%282015-07-15%29_01.jpg/330px-1995_Mazda_323_%28BG_Series_2%29_1.6_sedan_%282015-07-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mazda_323_(BG_Series_2)_1.6_sedan_(2015-07-15)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/323/5",
       "name": "Mazda 323, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323/g_1994_11902/"
+      "source": "https://www.drom.ru/catalog/mazda/323/g_1994_11902/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mazda_Familia_001.JPG/330px-Mazda_Familia_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Familia_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/323/6",
       "name": "Mazda 323, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323/g_1998_9912/"
+      "source": "https://www.drom.ru/catalog/mazda/323/g_1998_9912/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic%2C_Front_Left%2C_12-07-2022.jpg/330px-1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic%2C_Front_Left%2C_12-07-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic,_Front_Left,_12-07-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/323c/1",
       "name": "Mazda 323C, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323c/g_1994_2872/"
+      "source": "https://www.drom.ru/catalog/mazda/323c/g_1994_2872/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mazda_323C_front_20080226.jpg/330px-Mazda_323C_front_20080226.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_323C_front_20080226.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/323f/1",
       "name": "Mazda 323F, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323f/g_1989_11914/"
+      "source": "https://www.drom.ru/catalog/mazda/323f/g_1989_11914/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1990_Mazda_323_%28BG%29_Astina_5-door_hatchback_%2827224403224%29.jpg/330px-1990_Mazda_323_%28BG%29_Astina_5-door_hatchback_%2827224403224%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Mazda_323_(BG)_Astina_5-door_hatchback_(27224403224).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/323f/2",
       "name": "Mazda 323F, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323f/g_1993_9915/"
+      "source": "https://www.drom.ru/catalog/mazda/323f/g_1993_9915/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Mazda-Lantis.JPG/330px-Mazda-Lantis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-Lantis.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "韋駄天狗",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/323f/6",
       "name": "Mazda 323F, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/323f/g_1998_11905/"
+      "source": "https://www.drom.ru/catalog/mazda/323f/g_1998_11905/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2000_Mazda_323F_1.5_Front.jpg/330px-2000_Mazda_323F_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Mazda_323F_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/616/1",
       "name": "Mazda 616, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/616/g_1970_16335/"
+      "source": "https://www.drom.ru/catalog/mazda/616/g_1970_16335/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/1973_Mazda_616_front_left_Iceland.jpg/330px-1973_Mazda_616_front_left_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Mazda_616_front_left_Iceland.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/626/1",
       "name": "Mazda 626, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/626/g_1978_12093/"
+      "source": "https://www.drom.ru/catalog/mazda/626/g_1978_12093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/1980_Mazda_626_Front.jpg/330px-1980_Mazda_626_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Mazda_626_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Doctor Robert1966",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/626/2",
       "name": "Mazda 626, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/626/g_1982_12085/"
+      "source": "https://www.drom.ru/catalog/mazda/626/g_1982_12085/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/1985_Mazda_626_%28GC_Series_2%29_Super_Deluxe_sedan_%2825041581313%29.jpg/330px-1985_Mazda_626_%28GC_Series_2%29_Super_Deluxe_sedan_%2825041581313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Mazda_626_(GC_Series_2)_Super_Deluxe_sedan_(25041581313).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/626/3",
       "name": "Mazda 626, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/626/g_1987_5985/"
+      "source": "https://www.drom.ru/catalog/mazda/626/g_1987_5985/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1988_Mazda_626_%28GD%29_Turbo_hatchback_%285153051707%29_%28cropped%29.jpg/330px-1988_Mazda_626_%28GD%29_Turbo_hatchback_%285153051707%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mazda_626_(GD)_Turbo_hatchback_(5153051707)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "FotoSleuth",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/626/4",
       "name": "Mazda 626, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/626/g_1991_5981/"
+      "source": "https://www.drom.ru/catalog/mazda/626/g_1991_5981/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/1993_Mazda_626_%28GE%29_V6_sedan_%282011-10-25%29_01.jpg/330px-1993_Mazda_626_%28GE%29_V6_sedan_%282011-10-25%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Mazda_626_(GE)_V6_sedan_(2011-10-25)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/626/5",
       "name": "Mazda 626, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/626/g_1997_9895/"
+      "source": "https://www.drom.ru/catalog/mazda/626/g_1997_9895/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1999_Mazda_626_%28GF%29_Limited_sedan_%282010-07-08%29.jpg/330px-1999_Mazda_626_%28GF%29_Limited_sedan_%282010-07-08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_626_(GF)_Limited_sedan_(2010-07-08).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/818/1",
       "name": "Mazda 818, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/818/g_1975_16492/"
+      "source": "https://www.drom.ru/catalog/mazda/818/g_1975_16492/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mazda_818_DeLuxe_in_Portugal%2C_pic3_at_the_SPECIAAL_Auto_Evenement_Nijkerk_2011.JPG/330px-Mazda_818_DeLuxe_in_Portugal%2C_pic3_at_the_SPECIAAL_Auto_Evenement_Nijkerk_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_818_DeLuxe_in_Portugal,_pic3_at_the_SPECIAAL_Auto_Evenement_Nijkerk_2011.JPG",
+      "license": "CC0",
+      "author": "Alf van Beem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/929/1",
       "name": "Mazda 929, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/929/g_1975_16099/"
+      "source": "https://www.drom.ru/catalog/mazda/929/g_1975_16099/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mazda_929_per_European_nomenclature_photographed_in_Belgium_ie_Europe_but_aka_Mazda_Luce_elsewhere.JPG/330px-Mazda_929_per_European_nomenclature_photographed_in_Belgium_ie_Europe_but_aka_Mazda_Luce_elsewhere.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_929_per_European_nomenclature_photographed_in_Belgium_ie_Europe_but_aka_Mazda_Luce_elsewhere.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/929/2",
       "name": "Mazda 929, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/929/g_1980_16084/"
+      "source": "https://www.drom.ru/catalog/mazda/929/g_1980_16084/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1977_Mazda_Luce_Legato.jpg/330px-1977_Mazda_Luce_Legato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Mazda_Luce_Legato.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/929/3",
       "name": "Mazda 929, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/929/g_1982_16077/"
+      "source": "https://www.drom.ru/catalog/mazda/929/g_1982_16077/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1982_Mazda_Luce_Rotary_Limited.jpg/330px-1982_Mazda_Luce_Rotary_Limited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Mazda_Luce_Rotary_Limited.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/929/4",
       "name": "Mazda 929, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/929/g_1987_16075/"
+      "source": "https://www.drom.ru/catalog/mazda/929/g_1987_16075/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1987-1989_Mazda_929_%28HC%29_sedan_%282011-04-28%29_01.jpg/330px-1987-1989_Mazda_929_%28HC%29_sedan_%282011-04-28%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987-1989_Mazda_929_(HC)_sedan_(2011-04-28)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/929/5",
       "name": "Mazda 929, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/929/g_1991_2863/"
+      "source": "https://www.drom.ru/catalog/mazda/929/g_1991_2863/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1991-1992_Mazda_929_%28HD%29_sedan_%282011-11-08%29.jpg/330px-1991-1992_Mazda_929_%28HD%29_sedan_%282011-11-08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991-1992_Mazda_929_(HD)_sedan_(2011-11-08).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/atenza/1",
       "name": "Mazda Atenza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/atenza/g_2002_195/"
+      "source": "https://www.drom.ru/catalog/mazda/atenza/g_2002_195/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2003_Mazda_6_%28GG%29_Classic_hatchback_01.jpg/330px-2003_Mazda_6_%28GG%29_Classic_hatchback_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Mazda_6_(GG)_Classic_hatchback_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "jjron (photographer); Edited by OSX .",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/atenza/2",
       "name": "Mazda Atenza, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/atenza/g_2008_1058/"
+      "source": "https://www.drom.ru/catalog/mazda/atenza/g_2008_1058/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mazda_6_2.5_Sport_Liftback_2009.jpg/330px-Mazda_6_2.5_Sport_Liftback_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_6_2.5_Sport_Liftback_2009.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mazda/atenza/3",
       "name": "Mazda Atenza, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/atenza/g_2012_1938/"
+      "source": "https://www.drom.ru/catalog/mazda/atenza/g_2012_1938/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mazda6_2.0_SKYACTIV-G_Center-Line_%28GJ%29_%E2%80%93_Frontansicht%2C_14._April_2013%2C_D%C3%BCsseldorf.jpg/330px-Mazda6_2.0_SKYACTIV-G_Center-Line_%28GJ%29_%E2%80%93_Frontansicht%2C_14._April_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda6_2.0_SKYACTIV-G_Center-Line_(GJ)_%E2%80%93_Frontansicht,_14._April_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mazda/autozam_az-1/1",
       "name": "Mazda Autozam AZ-1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/autozam_az-1/g_1992_181/"
+      "source": "https://www.drom.ru/catalog/mazda/autozam_az-1/g_1992_181/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1992_Autozam_AZ-1_%28cropped%29.jpg/330px-1992_Autozam_AZ-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Autozam_AZ-1_(cropped).jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/autozam_az-3/1",
       "name": "Mazda Autozam AZ-3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/autozam_az-3/g_1991_182/"
+      "source": "https://www.drom.ru/catalog/mazda/autozam_az-3/g_1991_182/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Autozam_AZ-3_front.JPG/330px-Autozam_AZ-3_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Autozam_AZ-3_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/autozam_clef/1",
       "name": "Mazda Autozam Clef, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/autozam_clef/g_1992_211/"
+      "source": "https://www.drom.ru/catalog/mazda/autozam_clef/g_1992_211/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Autozam_Clef_%28Japan%29.jpg/330px-Autozam_Clef_%28Japan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Autozam_Clef_(Japan).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "NZ Car Freak",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/axela/1",
       "name": "Mazda Axela, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/axela/g_2003_194/"
+      "source": "https://www.drom.ru/catalog/mazda/axela/g_2003_194/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2003-2006_Mazda_Axela_Sport_%28cropped%29.jpg/330px-2003-2006_Mazda_Axela_Sport_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2006_Mazda_Axela_Sport_(cropped).jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/axela/2",
       "name": "Mazda Axela, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/axela/g_2009_1056/"
+      "source": "https://www.drom.ru/catalog/mazda/axela/g_2009_1056/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2009_Mazda3_Sport_2.0_Front.jpg/330px-2009_Mazda3_Sport_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Mazda3_Sport_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/axela/3",
       "name": "Mazda Axela, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/axela/g_2013_2057/"
+      "source": "https://www.drom.ru/catalog/mazda/axela/g_2013_2057/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2014_Mazda3_%28BM%29_SKYACTIV_hatchback_%282014-03-15%29_01.jpg/330px-2014_Mazda3_%28BM%29_SKYACTIV_hatchback_%282014-03-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Mazda3_(BM)_SKYACTIV_hatchback_(2014-03-15)_01.jpg",
+      "license": "CC BY 2.0",
+      "author": "Kārlis Dambrāns from Latvia; cropped and adjusted by uploader EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/az-offroad/1",
       "name": "Mazda AZ-Offroad, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/az-offroad/g_1998_183/"
+      "source": "https://www.drom.ru/catalog/mazda/az-offroad/g_1998_183/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mazda_AZ-Offroad_001.JPG/330px-Mazda_AZ-Offroad_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_AZ-Offroad_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/az-wagon/1",
       "name": "Mazda AZ-Wagon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_1994_184/"
+      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_1994_184/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Mazda_AZ_Wagon_1997.jpg/330px-Mazda_AZ_Wagon_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_AZ_Wagon_1997.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/az-wagon/2",
       "name": "Mazda AZ-Wagon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_1998_185/"
+      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_1998_185/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/1998-2000_Mazda_AZ-Wagon.jpg/330px-1998-2000_Mazda_AZ-Wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2000_Mazda_AZ-Wagon.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/az-wagon/3",
       "name": "Mazda AZ-Wagon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_2003_186/"
+      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_2003_186/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/3rd_generation_Mazda_AZ-Wagon.jpg/330px-3rd_generation_Mazda_AZ-Wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd_generation_Mazda_AZ-Wagon.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/az-wagon/4",
       "name": "Mazda AZ-Wagon, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_2008_1169/"
+      "source": "https://www.drom.ru/catalog/mazda/az-wagon/g_2008_1169/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2012_Mazda_AZ-Wagon_Custom_Style_XT_in_Mysterious_Violet_Pearl%2C_front_right.jpg/330px-2012_Mazda_AZ-Wagon_Custom_Style_XT_in_Mysterious_Violet_Pearl%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Mazda_AZ-Wagon_Custom_Style_XT_in_Mysterious_Violet_Pearl,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/b-series/1",
       "name": "Mazda B-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1961_16493/"
+      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1961_16493/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mazda_B1500.jpg/330px-Mazda_B1500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_B1500.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/b-series/2",
       "name": "Mazda B-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1965_16494/"
+      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1965_16494/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mazda_Pick_Up_%2813463733963%29.jpg/330px-Mazda_Pick_Up_%2813463733963%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Pick_Up_(13463733963).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/b-series/3",
       "name": "Mazda B-Series, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1977_16495/"
+      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1977_16495/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mazda-B2000.jpg/330px-Mazda-B2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-B2000.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/b-series/4",
       "name": "Mazda B-Series, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1985_11967/"
+      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1985_11967/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/1989_Mazda_B2200_Cab_Plus.jpg/330px-1989_Mazda_B2200_Cab_Plus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Mazda_B2200_Cab_Plus.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Shervin Nakhjavani",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/b-series/5",
       "name": "Mazda B-Series, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1998_9227/"
+      "source": "https://www.drom.ru/catalog/mazda/b-series/g_1998_9227/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2005_Mazda_Bravo_%28B2500%29_DX_2-door_cab_chassis_%282011-12-06%29.jpg/330px-2005_Mazda_Bravo_%28B2500%29_DX_2-door_cab_chassis_%282011-12-06%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Mazda_Bravo_(B2500)_DX_2-door_cab_chassis_(2011-12-06).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/biante/1",
       "name": "Mazda Biante, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/biante/g_2008_1184/"
+      "source": "https://www.drom.ru/catalog/mazda/biante/g_2008_1184/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mazda_Biante_01.JPG/330px-Mazda_Biante_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Biante_01.JPG",
+      "license": "Public domain",
+      "author": "Hatsukari715"
     },
     {
       "id": "mazda/bongo/1",
       "name": "Mazda Bongo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1966_17922/"
+      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1966_17922/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mazda-Bongo-1968-1st-Gen-Front.jpg/330px-Mazda-Bongo-1968-1st-Gen-Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-Bongo-1968-1st-Gen-Front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Tttkusoialonis",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/bongo/2",
       "name": "Mazda Bongo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1977_17908/"
+      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1977_17908/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Mazda_Bongo_201.JPG/330px-Mazda_Bongo_201.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Bongo_201.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/bongo/3",
       "name": "Mazda Bongo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1983_12519/"
+      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1983_12519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mazda_%28Bongo%29_E2000_IMG_0258.jpg/330px-Mazda_%28Bongo%29_E2000_IMG_0258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_(Bongo)_E2000_IMG_0258.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JoachimKohler-HB",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/bongo/4",
       "name": "Mazda Bongo, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1999_1135/"
+      "source": "https://www.drom.ru/catalog/mazda/bongo/g_1999_1135/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mazda_Bongo_Van.jpg/330px-Mazda_Bongo_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Bongo_Van.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/bongo/5",
       "name": "Mazda Bongo, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bongo/g_2020_11773/"
+      "source": "https://www.drom.ru/catalog/mazda/bongo/g_2020_11773/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mazda_BONGO_VAN_DX_%285BF-S403Z%29_front.jpg/330px-Mazda_BONGO_VAN_DX_%285BF-S403Z%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_BONGO_VAN_DX_(5BF-S403Z)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/bongo_brawny/3",
       "name": "Mazda Bongo Brawny, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bongo_brawny/g_1983_13021/"
+      "source": "https://www.drom.ru/catalog/mazda/bongo_brawny/g_1983_13021/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mazda_Bongo_Brawny.jpg/330px-Mazda_Bongo_Brawny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Bongo_Brawny.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/bongo_friendee/1",
       "name": "Mazda Bongo Friendee, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bongo_friendee/g_1995_242/"
+      "source": "https://www.drom.ru/catalog/mazda/bongo_friendee/g_1995_242/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Mazda_Bongo_Friendee_001.JPG/330px-Mazda_Bongo_Friendee_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Bongo_Friendee_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/bt-50/1",
       "name": "Mazda BT-50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bt-50/g_2006_1002/"
+      "source": "https://www.drom.ru/catalog/mazda/bt-50/g_2006_1002/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mazda_BT-50_front_20080103.jpg/330px-Mazda_BT-50_front_20080103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_BT-50_front_20080103.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/bt-50/3",
       "name": "Mazda BT-50, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/bt-50/g_2021_24411/"
+      "source": "https://www.drom.ru/catalog/mazda/bt-50/g_2021_24411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2021_Mazda_BT-50_Hi-Racer_Double-Cab_1.9_SP.jpg/330px-2021_Mazda_BT-50_Hi-Racer_Double-Cab_1.9_SP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Mazda_BT-50_Hi-Racer_Double-Cab_1.9_SP.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/capella/1",
       "name": "Mazda Capella, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/capella/g_1970_11373/"
+      "source": "https://www.drom.ru/catalog/mazda/capella/g_1970_11373/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/1973_Mazda_616_front_left_Iceland.jpg/330px-1973_Mazda_616_front_left_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Mazda_616_front_left_Iceland.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/capella/2",
@@ -302,197 +573,387 @@
     {
       "id": "mazda/capella/3",
       "name": "Mazda Capella, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/capella/g_1978_11366/"
+      "source": "https://www.drom.ru/catalog/mazda/capella/g_1978_11366/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/1980_Mazda_626_Front.jpg/330px-1980_Mazda_626_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Mazda_626_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Doctor Robert1966",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/capella/4",
       "name": "Mazda Capella, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/capella/g_1982_11363/"
+      "source": "https://www.drom.ru/catalog/mazda/capella/g_1982_11363/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/1985_Mazda_626_%28GC_Series_2%29_Super_Deluxe_sedan_%2825041581313%29.jpg/330px-1985_Mazda_626_%28GC_Series_2%29_Super_Deluxe_sedan_%2825041581313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Mazda_626_(GC_Series_2)_Super_Deluxe_sedan_(25041581313).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/capella/5",
       "name": "Mazda Capella, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/capella/g_1987_20210/"
+      "source": "https://www.drom.ru/catalog/mazda/capella/g_1987_20210/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1988_Mazda_626_%28GD%29_Turbo_hatchback_%285153051707%29_%28cropped%29.jpg/330px-1988_Mazda_626_%28GD%29_Turbo_hatchback_%285153051707%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mazda_626_(GD)_Turbo_hatchback_(5153051707)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "FotoSleuth",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/capella/6",
       "name": "Mazda Capella, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/capella/g_1994_205/"
+      "source": "https://www.drom.ru/catalog/mazda/capella/g_1994_205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mazda_Capella_1994_1.jpg/330px-Mazda_Capella_1994_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Capella_1994_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/capella/7",
       "name": "Mazda Capella, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/capella/g_1997_206/"
+      "source": "https://www.drom.ru/catalog/mazda/capella/g_1997_206/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1999_Mazda_626_%28GF%29_Limited_sedan_%282010-07-08%29.jpg/330px-1999_Mazda_626_%28GF%29_Limited_sedan_%282010-07-08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_626_(GF)_Limited_sedan_(2010-07-08).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/carol/1",
       "name": "Mazda Carol, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_1962_16293/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_1962_16293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mazda_carol360.jpg/330px-Mazda_carol360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_carol360.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "mazda/carol/2",
       "name": "Mazda Carol, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_1989_208/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_1989_208/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mazda_Carol_001.JPG/330px-Mazda_Carol_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Carol_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/carol/3",
       "name": "Mazda Carol, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_1995_209/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_1995_209/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Autozam_CAROL_%28AC6P%29_front.JPG/330px-Autozam_CAROL_%28AC6P%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Autozam_CAROL_(AC6P)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/carol/4",
       "name": "Mazda Carol, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_1998_10263/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_1998_10263/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mazda_CAROL_SG_%28HB12S%29_front.JPG/330px-Mazda_CAROL_SG_%28HB12S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CAROL_SG_(HB12S)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/carol/5",
       "name": "Mazda Carol, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_2004_856/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_2004_856/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mazdacarol.jpg/330px-Mazdacarol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazdacarol.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "mazda/carol/6",
       "name": "Mazda Carol, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_2009_1168/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_2009_1168/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Mazda_Carol_601.JPG/330px-Mazda_Carol_601.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Carol_601.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/carol/7",
       "name": "Mazda Carol, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_2015_3548/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_2015_3548/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mazda_CAROL_GX_%28DBA-HB36S%29_front.jpg/330px-Mazda_CAROL_GX_%28DBA-HB36S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CAROL_GX_(DBA-HB36S)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/carol/8",
       "name": "Mazda Carol, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/carol/g_2021_14708/"
+      "source": "https://www.drom.ru/catalog/mazda/carol/g_2021_14708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mazda_CAROL_HYBRID_GS_2WD_%285AA-HB97S%29.jpg/330px-Mazda_CAROL_HYBRID_GS_2WD_%285AA-HB97S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CAROL_HYBRID_GS_2WD_(5AA-HB97S).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/chantez/1",
       "name": "Mazda Chantez, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/chantez/g_1972_16045/"
+      "source": "https://www.drom.ru/catalog/mazda/chantez/g_1972_16045/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mazda_Chantez.jpg/330px-Mazda_Chantez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Chantez.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/cosmo/1",
       "name": "Mazda Cosmo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cosmo/g_1967_11419/"
+      "source": "https://www.drom.ru/catalog/mazda/cosmo/g_1967_11419/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mazda_Cosmo_L10A_front-right_2016_Shanghai_Auto_Museum.jpg/330px-Mazda_Cosmo_L10A_front-right_2016_Shanghai_Auto_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Cosmo_L10A_front-right_2016_Shanghai_Auto_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Morio",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cosmo/2",
       "name": "Mazda Cosmo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cosmo/g_1977_11418/"
+      "source": "https://www.drom.ru/catalog/mazda/cosmo/g_1977_11418/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mazda_Cosmo_AP_2000.jpg/330px-Mazda_Cosmo_AP_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Cosmo_AP_2000.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/cosmo/3",
       "name": "Mazda Cosmo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cosmo/g_1981_11411/"
+      "source": "https://www.drom.ru/catalog/mazda/cosmo/g_1981_11411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mazda_HB_Cosmo_001.JPG/330px-Mazda_HB_Cosmo_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_HB_Cosmo_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/cronos/1",
       "name": "Mazda Cronos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cronos/g_1991_7588/"
+      "source": "https://www.drom.ru/catalog/mazda/cronos/g_1991_7588/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mazda_Cronos_%28GE%29_%28front_three-quarter_view%29_at_Mazda_Museum.jpg/330px-Mazda_Cronos_%28GE%29_%28front_three-quarter_view%29_at_Mazda_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Cronos_(GE)_(front_three-quarter_view)_at_Mazda_Museum.jpg",
+      "license": "CC BY 4.0",
+      "author": "Aos.1905",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "mazda/cx-3/1",
       "name": "Mazda CX-3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-3/g_2014_3551/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-3/g_2014_3551/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2017_Mazda_CX-3_Sport_NAV_Automatic_2.0_Front.jpg/330px-2017_Mazda_CX-3_Sport_NAV_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Mazda_CX-3_Sport_NAV_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-30/1",
       "name": "Mazda CX-30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-30/g_2019_10602/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-30/g_2019_10602/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mazda_CX-30_Touring%2C_2020_front.jpg/330px-Mazda_CX-30_Touring%2C_2020_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CX-30_Touring,_2020_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-4/1",
       "name": "Mazda CX-4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-4/g_2016_16073/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-4/g_2016_16073/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/MAZDA_CX-4_China_%286%29_%282%29.jpg/330px-MAZDA_CX-4_China_%286%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MAZDA_CX-4_China_(6)_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-5/1",
       "name": "Mazda CX-5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-5/g_2011_1498/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-5/g_2011_1498/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mazda_CX-5_2.0_SKYACTIV-G_AWD_Sports-Line_%E2%80%93_Frontansicht%2C_3._September_2012%2C_D%C3%BCsseldorf.jpg/330px-Mazda_CX-5_2.0_SKYACTIV-G_AWD_Sports-Line_%E2%80%93_Frontansicht%2C_3._September_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CX-5_2.0_SKYACTIV-G_AWD_Sports-Line_%E2%80%93_Frontansicht,_3._September_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mazda/cx-5/2",
       "name": "Mazda CX-5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-5/g_2016_7512/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-5/g_2016_7512/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2020-2021_Mazda_CX-5_XD_AWD.jpg/330px-2020-2021_Mazda_CX-5_XD_AWD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020-2021_Mazda_CX-5_XD_AWD.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/cx-5/3",
       "name": "Mazda CX-5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-5/g_2026_24566/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-5/g_2026_24566/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Mazda_CX-5_G_2WD_%285AA-KMYSDP%29_front.jpg/330px-Mazda_CX-5_G_2WD_%285AA-KMYSDP%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CX-5_G_2WD_(5AA-KMYSDP)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/cx-50/1",
       "name": "Mazda CX-50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-50/g_2021_19799/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-50/g_2021_19799/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2023_Mazda_CX-50_GT_in_Zircon_Sand_Metallic%2C_Front_Left%2C_06-18-2022.jpg/330px-2023_Mazda_CX-50_GT_in_Zircon_Sand_Metallic%2C_Front_Left%2C_06-18-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Mazda_CX-50_GT_in_Zircon_Sand_Metallic,_Front_Left,_06-18-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-60/1",
       "name": "Mazda CX-60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-60/g_2022_15372/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-60/g_2022_15372/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mazda_CX-60_PHEV_Automesse_Ludwigsburg_2022_1X7A5890.jpg/330px-Mazda_CX-60_PHEV_Automesse_Ludwigsburg_2022_1X7A5890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CX-60_PHEV_Automesse_Ludwigsburg_2022_1X7A5890.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-6e/1",
       "name": "Mazda CX-6e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-6e/g_2026_23950/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-6e/g_2026_23950/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2026_Mazda_CX-6e_Premium_Sports.jpg/330px-2026_Mazda_CX-6e_Premium_Sports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Mazda_CX-6e_Premium_Sports.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-7/1",
       "name": "Mazda CX-7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-7/g_2006_1008/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-7/g_2006_1008/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2006-2009_Mazda_CX-7_%28ER%29_Luxury_wagon_%282010-06-17%29_01.jpg/330px-2006-2009_Mazda_CX-7_%28ER%29_Luxury_wagon_%282010-06-17%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2009_Mazda_CX-7_(ER)_Luxury_wagon_(2010-06-17)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/cx-70/1",
       "name": "Mazda CX-70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-70/g_2024_19996/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-70/g_2024_19996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2025_Mazda_CX-70_Mild_Hybrid_Inline_6_Turbo_Signature_in_Rhodium_White_Metallic%2C_front_left%2C_2025-05-18.jpg/330px-2025_Mazda_CX-70_Mild_Hybrid_Inline_6_Turbo_Signature_in_Rhodium_White_Metallic%2C_front_left%2C_2025-05-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Mazda_CX-70_Mild_Hybrid_Inline_6_Turbo_Signature_in_Rhodium_White_Metallic,_front_left,_2025-05-18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-8/1",
       "name": "Mazda CX-8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-8/g_2017_7830/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-8/g_2017_7830/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mazda_CX-8_Skyactiv-D_2.2_%E2%80%93_f_21032025.jpg/330px-Mazda_CX-8_Skyactiv-D_2.2_%E2%80%93_f_21032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CX-8_Skyactiv-D_2.2_%E2%80%93_f_21032025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mazda/cx-80/1",
       "name": "Mazda CX-80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-80/g_2024_21064/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-80/g_2024_21064/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mazda_CX-80_PHEV_DSC_6066.jpg/330px-Mazda_CX-80_PHEV_DSC_6066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CX-80_PHEV_DSC_6066.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-9/1",
       "name": "Mazda CX-9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-9/g_2007_1826/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-9/g_2007_1826/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2008_Mazda_CX-9_Grand_Touring%2C_front_right%2C_07-06-2023.jpg/330px-2008_Mazda_CX-9_Grand_Touring%2C_front_right%2C_07-06-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Mazda_CX-9_Grand_Touring,_front_right,_07-06-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-9/2",
       "name": "Mazda CX-9, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-9/g_2015_7782/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-9/g_2015_7782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Mazda_CX-9_%28TC%29_IMG_0001.jpg/330px-Mazda_CX-9_%28TC%29_IMG_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_CX-9_(TC)_IMG_0001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/cx-90/1",
       "name": "Mazda CX-90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/cx-90/g_2023_17232/"
+      "source": "https://www.drom.ru/catalog/mazda/cx-90/g_2023_17232/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2024_Mazda_CX-90_Mild_Hybrid_Inline_6_Turbo_GS-L_AWD_in_Deep_Crystal_Blue_Mica%2C_Front_Left%2C_09-10-2023.jpg/330px-2024_Mazda_CX-90_Mild_Hybrid_Inline_6_Turbo_GS-L_AWD_in_Deep_Crystal_Blue_Mica%2C_Front_Left%2C_09-10-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-90_Mild_Hybrid_Inline_6_Turbo_GS-L_AWD_in_Deep_Crystal_Blue_Mica,_Front_Left,_09-10-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/demio/1",
       "name": "Mazda Demio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/demio/g_1996_221/"
+      "source": "https://www.drom.ru/catalog/mazda/demio/g_1996_221/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mazda_Demio_001.JPG/330px-Mazda_Demio_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Demio_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/demio/2",
       "name": "Mazda Demio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/demio/g_2002_222/"
+      "source": "https://www.drom.ru/catalog/mazda/demio/g_2002_222/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mazda2_%28DY%29_%E2%80%93_Frontansicht%2C_25._August_2013%2C_D%C3%BCsseldorf.jpg/330px-Mazda2_%28DY%29_%E2%80%93_Frontansicht%2C_25._August_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda2_(DY)_%E2%80%93_Frontansicht,_25._August_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mazda/demio/3",
       "name": "Mazda Demio, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/demio/g_2007_1167/"
+      "source": "https://www.drom.ru/catalog/mazda/demio/g_2007_1167/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2009_Mazda2_TS2_1.3_Front.jpg/330px-2009_Mazda2_TS2_1.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Mazda2_TS2_1.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/demio/4",
       "name": "Mazda Demio, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/demio/g_2014_2425/"
+      "source": "https://www.drom.ru/catalog/mazda/demio/g_2014_2425/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2015_Mazda2_%28DJ%29_Genki_hatchback_%282018-08-27%29_01.jpg/330px-2015_Mazda2_%28DJ%29_Genki_hatchback_%282018-08-27%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Mazda2_(DJ)_Genki_hatchback_(2018-08-27)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/efini_mpv/1",
       "name": "Mazda Efini MPV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/efini_mpv/g_1991_198/"
+      "source": "https://www.drom.ru/catalog/mazda/efini_mpv/g_1991_198/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mazda_Efini_MPV.jpg/330px-Mazda_Efini_MPV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Efini_MPV.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Self-Proclaimed-Car-Enthusiast",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/efini_ms-6/1",
@@ -502,22 +963,40 @@
     {
       "id": "mazda/efini_ms-8/1",
       "name": "Mazda Efini MS-8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/efini_ms-8/g_1992_201/"
+      "source": "https://www.drom.ru/catalog/mazda/efini_ms-8/g_1992_201/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1992_%E1%BA%BCfini_MS-8_2.5_V6_front.JPG/330px-1992_%E1%BA%BCfini_MS-8_2.5_V6_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_%E1%BA%BCfini_MS-8_2.5_V6_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "VGBSpree",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/efini_ms-9/5",
       "name": "Mazda Efini MS-9, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/efini_ms-9/g_1991_202/"
+      "source": "https://www.drom.ru/catalog/mazda/efini_ms-9/g_1991_202/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mazda_%E1%BA%BCfini_MS-9_rear.jpg/330px-Mazda_%E1%BA%BCfini_MS-9_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_%E1%BA%BCfini_MS-9_rear.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/efini_rx-7/3",
       "name": "Mazda Efini RX-7, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/efini_rx-7/g_1991_203/"
+      "source": "https://www.drom.ru/catalog/mazda/efini_rx-7/g_1991_203/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mazda-rx7-3rd-generation01.jpg/330px-Mazda-rx7-3rd-generation01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-rx7-3rd-generation01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Taisyo",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/etude/1",
       "name": "Mazda Etude, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/etude/g_1987_16041/"
+      "source": "https://www.drom.ru/catalog/mazda/etude/g_1987_16041/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mazda_etude.jpg/330px-Mazda_etude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_etude.jpg",
+      "license": "Public domain",
+      "author": "Original uploaded by Jimbo 2006 (Transfered by Mr.choppers )"
     },
     {
       "id": "mazda/eunos_100/1",
@@ -527,17 +1006,31 @@
     {
       "id": "mazda/eunos_300/1",
       "name": "Mazda Eunos 300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/eunos_300/g_1989_247/"
+      "source": "https://www.drom.ru/catalog/mazda/eunos_300/g_1989_247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Eunos_300_20150114.JPG/330px-Eunos_300_20150114.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eunos_300_20150114.JPG",
+      "license": "CC BY 3.0",
+      "author": "Taisyo",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "mazda/eunos_500/1",
       "name": "Mazda Eunos 500, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/eunos_500/g_1992_248/"
+      "source": "https://www.drom.ru/catalog/mazda/eunos_500/g_1992_248/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/1992-1996_Eunos_500_sedan_01.jpg/330px-1992-1996_Eunos_500_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1996_Eunos_500_sedan_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/eunos_800/1",
       "name": "Mazda Eunos 800, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/eunos_800/g_1993_249/"
+      "source": "https://www.drom.ru/catalog/mazda/eunos_800/g_1993_249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Eunos_800_25F_%28TA5Y%29_front.JPG/330px-Eunos_800_25F_%28TA5Y%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eunos_800_25F_(TA5Y)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/eunos_cargo/1",
@@ -547,532 +1040,1040 @@
     {
       "id": "mazda/eunos_cosmo/1",
       "name": "Mazda Eunos Cosmo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/eunos_cosmo/g_1990_251/"
+      "source": "https://www.drom.ru/catalog/mazda/eunos_cosmo/g_1990_251/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Eunos_Cosmo_in_the_Mazda_Museum.jpg/330px-Eunos_Cosmo_in_the_Mazda_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eunos_Cosmo_in_the_Mazda_Museum.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "NAParish",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mazda/eunos_presso/1",
       "name": "Mazda Eunos Presso, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/eunos_presso/g_1991_252/"
+      "source": "https://www.drom.ru/catalog/mazda/eunos_presso/g_1991_252/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Eunos_PRESSO_Si_%28E-EC5S%29_front.jpg/330px-Eunos_PRESSO_Si_%28E-EC5S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Eunos_PRESSO_Si_(E-EC5S)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/eunos_roadster/1",
       "name": "Mazda Eunos Roadster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/eunos_roadster/g_1989_253/"
+      "source": "https://www.drom.ru/catalog/mazda/eunos_roadster/g_1989_253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg/330px-1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1993_Mazda_MX-5_(NA)_roadster_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/ez-6/1",
       "name": "Mazda EZ-6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/ez-6/g_2024_20464/"
+      "source": "https://www.drom.ru/catalog/mazda/ez-6/g_2024_20464/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Moscow%2C_Mazda_EZ-6_%28Changan%29%2C_Aug_2026_01.jpg/330px-Moscow%2C_Mazda_EZ-6_%28Changan%29%2C_Aug_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Mazda_EZ-6_(Changan),_Aug_2026_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/ez-60/1",
       "name": "Mazda EZ-60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/ez-60/g_2025_22329/"
+      "source": "https://www.drom.ru/catalog/mazda/ez-60/g_2025_22329/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mazda_EZ-60_EREV_China_2026-03-16.jpg/330px-Mazda_EZ-60_EREV_China_2026-03-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_EZ-60_EREV_China_2026-03-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/familia/1",
       "name": "Mazda Familia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1965_16316/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1965_16316/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mazda_Familia_in_the_Mazda_Museum.jpg/330px-Mazda_Familia_in_the_Mazda_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Familia_in_the_Mazda_Museum.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "NAParish",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mazda/familia/2",
       "name": "Mazda Familia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1968_16307/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1968_16307/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1970_Mazda_1200_2-door_%28Norway%29.jpg/330px-1970_Mazda_1200_2-door_%28Norway%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Mazda_1200_2-door_(Norway).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/familia/3",
       "name": "Mazda Familia, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1973_16300/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1973_16300/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mazda-FAMILIA-3rd-generation01_%28cropped%29.JPG/330px-Mazda-FAMILIA-3rd-generation01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-FAMILIA-3rd-generation01_(cropped).JPG",
+      "license": "CC BY 3.0",
+      "author": "Taisyo",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "mazda/familia/4",
       "name": "Mazda Familia, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1978_20237/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1978_20237/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mazda_323_1980.jpg/330px-Mazda_323_1980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_323_1980.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/familia/5",
       "name": "Mazda Familia, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1980_16297/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1980_16297/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/1980_Mazda_Familia_1.5_XG_%28BD%29_at_the_TMS_2009-1.JPG/330px-1980_Mazda_Familia_1.5_XG_%28BD%29_at_the_TMS_2009-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Mazda_Familia_1.5_XG_(BD)_at_the_TMS_2009-1.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "PekePON",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/familia/6",
       "name": "Mazda Familia, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1986_11474/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1986_11474/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mazda_323_front_20080220.jpg/330px-Mazda_323_front_20080220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_323_front_20080220.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/familia/7",
       "name": "Mazda Familia, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1989_224/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1989_224/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/1995_Mazda_323_%28BG_Series_2%29_1.6_sedan_%282015-07-15%29_01.jpg/330px-1995_Mazda_323_%28BG_Series_2%29_1.6_sedan_%282015-07-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mazda_323_(BG_Series_2)_1.6_sedan_(2015-07-15)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/familia/8",
       "name": "Mazda Familia, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1994_225/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1994_225/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mazda_Familia_001.JPG/330px-Mazda_Familia_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Familia_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/familia/9",
       "name": "Mazda Familia, 9 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_1998_226/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_1998_226/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic%2C_Front_Left%2C_12-07-2022.jpg/330px-1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic%2C_Front_Left%2C_12-07-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic,_Front_Left,_12-07-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/familia/10",
       "name": "Mazda Familia, 10 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_2007_1119/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_2007_1119/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mazda_FAMILIA_VAN_DX_%28DBA-BVY12%29_front.jpg/330px-Mazda_FAMILIA_VAN_DX_%28DBA-BVY12%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_FAMILIA_VAN_DX_(DBA-BVY12)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/familia/11",
       "name": "Mazda Familia, 11 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia/g_2018_8410/"
+      "source": "https://www.drom.ru/catalog/mazda/familia/g_2018_8410/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_frontview_of_Mazda_FAMILIA_VAN_DX_%28DBE-NCP160M%29.jpg/330px-The_frontview_of_Mazda_FAMILIA_VAN_DX_%28DBE-NCP160M%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Mazda_FAMILIA_VAN_DX_(DBE-NCP160M).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/familia_s-wagon/9",
       "name": "Mazda Familia S-Wagon, 9 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/familia_s-wagon/g_1998_1767/"
+      "source": "https://www.drom.ru/catalog/mazda/familia_s-wagon/g_1998_1767/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mazda_FAMILIA_S-WAGON_S_%28GF-BJ5W%29_front.jpg/330px-Mazda_FAMILIA_S-WAGON_S_%28GF-BJ5W%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_FAMILIA_S-WAGON_S_(GF-BJ5W)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/flair/1",
       "name": "Mazda Flair, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flair/g_2012_1942/"
+      "source": "https://www.drom.ru/catalog/mazda/flair/g_2012_1942/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/1st_generation_Mazda_Flair_XG.jpg/330px-1st_generation_Mazda_Flair_XG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_generation_Mazda_Flair_XG.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/flair/2",
       "name": "Mazda Flair, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flair/g_2017_7484/"
+      "source": "https://www.drom.ru/catalog/mazda/flair/g_2017_7484/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mazda_FLAIR_HYBRID_XG_%28DAA-MJ55S%29_front.jpg/330px-Mazda_FLAIR_HYBRID_XG_%28DAA-MJ55S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_HYBRID_XG_(DAA-MJ55S)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/flair_crossover/1",
       "name": "Mazda Flair Crossover, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flair_crossover/g_2014_2120/"
+      "source": "https://www.drom.ru/catalog/mazda/flair_crossover/g_2014_2120/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mazda_FLAIR_CROSSOVER_%28MS31S%29_front.JPG/330px-Mazda_FLAIR_CROSSOVER_%28MS31S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_CROSSOVER_(MS31S)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/flair_crossover/2",
       "name": "Mazda Flair Crossover, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flair_crossover/g_2020_11886/"
+      "source": "https://www.drom.ru/catalog/mazda/flair_crossover/g_2020_11886/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2022_Mazda_Flair_Crossover_Hybrid_XS_in_Denim_Blue%2C_front_right.jpg/330px-2022_Mazda_Flair_Crossover_Hybrid_XS_in_Denim_Blue%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Mazda_Flair_Crossover_Hybrid_XS_in_Denim_Blue,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/flairwagon/1",
       "name": "Mazda Flair Wagon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2012_1701/"
+      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2012_1701/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mazda_Flair_Wagon_%28MM21S%29_front.JPG/330px-Mazda_Flair_Wagon_%28MM21S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Flair_Wagon_(MM21S)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/flairwagon/2",
       "name": "Mazda Flair Wagon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2013_7425/"
+      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2013_7425/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2nd_generation_Mazda_Flair_Wagon_XS_front.jpg/330px-2nd_generation_Mazda_Flair_Wagon_XS_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_generation_Mazda_Flair_Wagon_XS_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/flairwagon/3",
       "name": "Mazda Flair Wagon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2017_8028/"
+      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2017_8028/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mazda_FLAIR_WAGON_HYBRID_XS_%28DAA-MM53S%29_front.jpg/330px-Mazda_FLAIR_WAGON_HYBRID_XS_%28DAA-MM53S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_FLAIR_WAGON_HYBRID_XS_(DAA-MM53S)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/flairwagon/4",
       "name": "Mazda Flair Wagon, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2023_19821/"
+      "source": "https://www.drom.ru/catalog/mazda/flairwagon/g_2023_19821/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2024_Mazda_Flair_Wagon_Custom_Style_XT_in_Pure_White_Pearl%2C_front_right.jpg/330px-2024_Mazda_Flair_Wagon_Custom_Style_XT_in_Pure_White_Pearl%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Mazda_Flair_Wagon_Custom_Style_XT_in_Pure_White_Pearl,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/grandfamilia/1",
       "name": "Mazda Grand Familia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/grandfamilia/g_1971_20253/"
+      "source": "https://www.drom.ru/catalog/mazda/grandfamilia/g_1971_20253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mazda_Grand_Familia_20150118-1_%28cropped%29.JPG/330px-Mazda_Grand_Familia_20150118-1_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Grand_Familia_20150118-1_(cropped).JPG",
+      "license": "CC BY 3.0",
+      "author": "Taisyo",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "mazda/lantis/1",
       "name": "Mazda Lantis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/lantis/g_1993_256/"
+      "source": "https://www.drom.ru/catalog/mazda/lantis/g_1993_256/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Mazda-Lantis.JPG/330px-Mazda-Lantis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-Lantis.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "韋駄天狗",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/laputa/1",
       "name": "Mazda Laputa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/laputa/g_1999_10264/"
+      "source": "https://www.drom.ru/catalog/mazda/laputa/g_1999_10264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mazda_laputa_hp22s_xturbo_1_f.jpg/330px-Mazda_laputa_hp22s_xturbo_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_laputa_hp22s_xturbo_1_f.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/luce/1",
       "name": "Mazda Luce, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/luce/g_1969_16278/"
+      "source": "https://www.drom.ru/catalog/mazda/luce/g_1969_16278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/1966_Mazda_Luce_1500_Deluxe.jpg/330px-1966_Mazda_Luce_1500_Deluxe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1966_Mazda_Luce_1500_Deluxe.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/luce/2",
       "name": "Mazda Luce, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/luce/g_1972_16275/"
+      "source": "https://www.drom.ru/catalog/mazda/luce/g_1972_16275/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/1975_Mazda_Luce_AP_Gran_Turismo.jpg/330px-1975_Mazda_Luce_AP_Gran_Turismo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Mazda_Luce_AP_Gran_Turismo.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/luce/3",
       "name": "Mazda Luce, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/luce/g_1977_11522/"
+      "source": "https://www.drom.ru/catalog/mazda/luce/g_1977_11522/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1977_Mazda_Luce_Legato.jpg/330px-1977_Mazda_Luce_Legato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Mazda_Luce_Legato.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/luce/4",
       "name": "Mazda Luce, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/luce/g_1981_11518/"
+      "source": "https://www.drom.ru/catalog/mazda/luce/g_1981_11518/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1982_Mazda_Luce_Rotary_Limited.jpg/330px-1982_Mazda_Luce_Rotary_Limited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Mazda_Luce_Rotary_Limited.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/luce/5",
       "name": "Mazda Luce, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/luce/g_1986_258/"
+      "source": "https://www.drom.ru/catalog/mazda/luce/g_1986_258/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1987-1989_Mazda_929_%28HC%29_sedan_%282011-04-28%29_01.jpg/330px-1987-1989_Mazda_929_%28HC%29_sedan_%282011-04-28%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987-1989_Mazda_929_(HC)_sedan_(2011-04-28)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/mazda2/1",
       "name": "Mazda Mazda2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2002_3539/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2002_3539/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mazda2_%28DY%29_%E2%80%93_Frontansicht%2C_25._August_2013%2C_D%C3%BCsseldorf.jpg/330px-Mazda2_%28DY%29_%E2%80%93_Frontansicht%2C_25._August_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda2_(DY)_%E2%80%93_Frontansicht,_25._August_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mazda/mazda2/2",
       "name": "Mazda Mazda2, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2007_1020/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2007_1020/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2009_Mazda2_TS2_1.3_Front.jpg/330px-2009_Mazda2_TS2_1.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Mazda2_TS2_1.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mazda2/3",
       "name": "Mazda Mazda2, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2014_11957/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2014_11957/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2015_Mazda2_%28DJ%29_Genki_hatchback_%282018-08-27%29_01.jpg/330px-2015_Mazda2_%28DJ%29_Genki_hatchback_%282018-08-27%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Mazda2_(DJ)_Genki_hatchback_(2018-08-27)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mazda2/4",
       "name": "Mazda Mazda2, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2021_16043/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda2/g_2021_16043/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mazda2_%28XP210%29_1X7A0382.jpg/330px-Mazda2_%28XP210%29_1X7A0382.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda2_(XP210)_1X7A0382.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mazda3/1",
       "name": "Mazda Mazda3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2003_931/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2003_931/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2003-2006_Mazda_Axela_Sport_%28cropped%29.jpg/330px-2003-2006_Mazda_Axela_Sport_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2006_Mazda_Axela_Sport_(cropped).jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/mazda3/2",
       "name": "Mazda Mazda3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2008_1416/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2008_1416/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2009_Mazda3_Sport_2.0_Front.jpg/330px-2009_Mazda3_Sport_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Mazda3_Sport_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mazda3/3",
       "name": "Mazda Mazda3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2013_2053/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2013_2053/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2014_Mazda3_%28BM%29_SKYACTIV_hatchback_%282014-03-15%29_01.jpg/330px-2014_Mazda3_%28BM%29_SKYACTIV_hatchback_%282014-03-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Mazda3_(BM)_SKYACTIV_hatchback_(2014-03-15)_01.jpg",
+      "license": "CC BY 2.0",
+      "author": "Kārlis Dambrāns from Latvia; cropped and adjusted by uploader EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/mazda3/4",
       "name": "Mazda Mazda3, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2018_9295/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda3/g_2018_9295/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2019_Mazda3_SE-L_2.0_Front.jpg/330px-2019_Mazda3_SE-L_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Mazda3_SE-L_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mazda3_mps/1",
       "name": "Mazda Mazda3 MPS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda3_mps/g_2006_992/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda3_mps/g_2006_992/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2007_Mazdaspeed_3.JPG/330px-2007_Mazdaspeed_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Mazdaspeed_3.JPG",
+      "license": "Public domain",
+      "author": "Alwayzamd at English Wikipedia"
     },
     {
       "id": "mazda/mazda3_mps/2",
       "name": "Mazda Mazda3 MPS, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda3_mps/g_2009_1535/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda3_mps/g_2009_1535/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mazda_3_Speed_2011_%2812095242205%29.jpg/330px-Mazda_3_Speed_2011_%2812095242205%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_3_Speed_2011_(12095242205).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mazda/mazda5/2",
       "name": "Mazda Mazda5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda5/g_2004_6873/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda5/g_2004_6873/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/06-07_Mazda5_.jpg/330px-06-07_Mazda5_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:06-07_Mazda5_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/mazda5/3",
       "name": "Mazda Mazda5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda5/g_2010_1417/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda5/g_2010_1417/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2012_Mazda5_Sport_in_Liquid_Silver%2C_front_left.jpg/330px-2012_Mazda5_Sport_in_Liquid_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Mazda5_Sport_in_Liquid_Silver,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/mazda6/1",
       "name": "Mazda Mazda6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda6/g_2002_934/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda6/g_2002_934/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2003_Mazda_6_%28GG%29_Classic_hatchback_01.jpg/330px-2003_Mazda_6_%28GG%29_Classic_hatchback_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Mazda_6_(GG)_Classic_hatchback_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "jjron (photographer); Edited by OSX .",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/mazda6/2",
       "name": "Mazda Mazda6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda6/g_2007_1018/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda6/g_2007_1018/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mazda_6_2.5_Sport_Liftback_2009.jpg/330px-Mazda_6_2.5_Sport_Liftback_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_6_2.5_Sport_Liftback_2009.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mazda/mazda6/3",
       "name": "Mazda Mazda6, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda6/g_2012_1790/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda6/g_2012_1790/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mazda6_2.0_SKYACTIV-G_Center-Line_%28GJ%29_%E2%80%93_Frontansicht%2C_14._April_2013%2C_D%C3%BCsseldorf.jpg/330px-Mazda6_2.0_SKYACTIV-G_Center-Line_%28GJ%29_%E2%80%93_Frontansicht%2C_14._April_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda6_2.0_SKYACTIV-G_Center-Line_(GJ)_%E2%80%93_Frontansicht,_14._April_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mazda/mazda6_mps/1",
       "name": "Mazda Mazda6 MPS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda6_mps/g_2005_979/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda6_mps/g_2005_979/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2005_Mazda_Mazdaspeed_6_%28465437995%29_%28cropped%29.jpg/330px-2005_Mazda_Mazdaspeed_6_%28465437995%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Mazda_Mazdaspeed_6_(465437995)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "dave_7 from Lethbridge, Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mazda/mazda6e/1",
       "name": "Mazda Mazda6e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda6e/g_2025_21885/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda6e/g_2025_21885/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mazda6e_IMG_6681.jpg/330px-Mazda6e_IMG_6681.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda6e_IMG_6681.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mazda8/1",
       "name": "Mazda Mazda8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mazda8/g_2005_16071/"
+      "source": "https://www.drom.ru/catalog/mazda/mazda8/g_2005_16071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Mazda8_%28front%29%2C_Tuban.jpg/330px-Mazda8_%28front%29%2C_Tuban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda8_(front),_Tuban.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Sabung.hamster",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/miata/1",
       "name": "Mazda Miata, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/miata/g_1989_16468/"
+      "source": "https://www.drom.ru/catalog/mazda/miata/g_1989_16468/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg/330px-1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1993_Mazda_MX-5_(NA)_roadster_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/miata/2",
       "name": "Mazda Miata, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/miata/g_1998_16471/"
+      "source": "https://www.drom.ru/catalog/mazda/miata/g_1998_16471/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic%2C_Front_Right%2C_06-29-2023.jpg/330px-1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic%2C_Front_Right%2C_06-29-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic,_Front_Right,_06-29-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/miata/3",
       "name": "Mazda Miata, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/miata/g_2005_22046/"
+      "source": "https://www.drom.ru/catalog/mazda/miata/g_2005_22046/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mazda_MX-5_NC_front.JPG/330px-Mazda_MX-5_NC_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_NC_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/miata/4",
       "name": "Mazda Miata, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/miata/g_2016_22007/"
+      "source": "https://www.drom.ru/catalog/mazda/miata/g_2016_22007/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mazda_MX-5_RF_IMG_7340.jpg/330px-Mazda_MX-5_RF_IMG_7340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_RF_IMG_7340.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/millenia/1",
       "name": "Mazda Millenia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/millenia/g_1997_245/"
+      "source": "https://www.drom.ru/catalog/mazda/millenia/g_1997_245/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/1998-2000_Mazda_Millenia.jpg/330px-1998-2000_Mazda_Millenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2000_Mazda_Millenia.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/mpv/1",
       "name": "Mazda MPV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mpv/g_1990_187/"
+      "source": "https://www.drom.ru/catalog/mazda/mpv/g_1990_187/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/89-95_Mazda_MPV.jpg/330px-89-95_Mazda_MPV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:89-95_Mazda_MPV.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/mpv/2",
       "name": "Mazda MPV, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mpv/g_1999_12052/"
+      "source": "https://www.drom.ru/catalog/mazda/mpv/g_1999_12052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2002_Mazda_MPV_LX_--_NHTSA.jpg/330px-2002_Mazda_MPV_LX_--_NHTSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Mazda_MPV_LX_--_NHTSA.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "mazda/mpv/3",
       "name": "Mazda MPV, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mpv/g_2006_1080/"
+      "source": "https://www.drom.ru/catalog/mazda/mpv/g_2006_1080/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2006_Mazda_MPV_02.jpg/330px-2006_Mazda_MPV_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Mazda_MPV_02.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/mx-3/1",
       "name": "Mazda MX-3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-3/g_1991_2871/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-3/g_1991_2871/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/1992_Mazda_MX-3_ABS_1.8_Front.jpg/330px-1992_Mazda_MX-3_ABS_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Mazda_MX-3_ABS_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mx-30/1",
       "name": "Mazda MX-30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-30/g_2020_12269/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-30/g_2020_12269/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2021_Mazda_MX-30_Front.jpg/330px-2021_Mazda_MX-30_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Mazda_MX-30_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mx-5/1",
       "name": "Mazda MX-5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_1989_3546/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_1989_3546/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg/330px-1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1993_Mazda_MX-5_(NA)_roadster_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/mx-5/2",
       "name": "Mazda MX-5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_1998_7349/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_1998_7349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic%2C_Front_Right%2C_06-29-2023.jpg/330px-1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic%2C_Front_Right%2C_06-29-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic,_Front_Right,_06-29-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mx-5/3",
       "name": "Mazda MX-5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_2007_1006/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_2007_1006/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mazda_MX-5_NC_front.JPG/330px-Mazda_MX-5_NC_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_NC_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/mx-5/4",
       "name": "Mazda MX-5, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_2016_7346/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-5/g_2016_7346/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mazda_MX-5_RF_IMG_7340.jpg/330px-Mazda_MX-5_RF_IMG_7340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_RF_IMG_7340.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/mx-6/1",
       "name": "Mazda MX-6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-6/g_1987_16055/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-6/g_1987_16055/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/1989_Mazda_MX-6_%28GD_Series_2%29_coupe_%282011-06-15%29.jpg/330px-1989_Mazda_MX-6_%28GD_Series_2%29_coupe_%282011-06-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Mazda_MX-6_(GD_Series_2)_coupe_(2011-06-15).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/mx-6/2",
       "name": "Mazda MX-6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/mx-6/g_1992_190/"
+      "source": "https://www.drom.ru/catalog/mazda/mx-6/g_1992_190/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2nd_Mazda_MX-6_--_04-27-2011_2.jpg/330px-2nd_Mazda_MX-6_--_04-27-2011_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Mazda_MX-6_--_04-27-2011_2.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/navajo/1",
       "name": "Mazda Navajo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/navajo/g_1990_2903/"
+      "source": "https://www.drom.ru/catalog/mazda/navajo/g_1990_2903/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mazda_Navajo_2.jpg/330px-Mazda_Navajo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Navajo_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "TKOIII",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/persona/1",
       "name": "Mazda Persona, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/persona/g_1988_239/"
+      "source": "https://www.drom.ru/catalog/mazda/persona/g_1988_239/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mazda_Persona.jpg/330px-Mazda_Persona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Persona.jpg",
+      "license": "CC BY 2.0",
+      "author": "Darren Reallyloud from Abingdon, UK Cropped, plates and faces blurred by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/premacy/1",
       "name": "Mazda Premacy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/premacy/g_1999_9225/"
+      "source": "https://www.drom.ru/catalog/mazda/premacy/g_1999_9225/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1999-2000_Mazda_Premacy.jpg/330px-1999-2000_Mazda_Premacy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2000_Mazda_Premacy.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mazda/premacy/2",
       "name": "Mazda Premacy, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/premacy/g_2005_857/"
+      "source": "https://www.drom.ru/catalog/mazda/premacy/g_2005_857/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/06-07_Mazda5_.jpg/330px-06-07_Mazda5_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:06-07_Mazda5_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/premacy/3",
       "name": "Mazda Premacy, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/premacy/g_2010_1272/"
+      "source": "https://www.drom.ru/catalog/mazda/premacy/g_2010_1272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2012_Mazda5_Sport_in_Liquid_Silver%2C_front_left.jpg/330px-2012_Mazda5_Sport_in_Liquid_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Mazda5_Sport_in_Liquid_Silver,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/proceed/3",
       "name": "Mazda Proceed, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/proceed/g_1990_234/"
+      "source": "https://www.drom.ru/catalog/mazda/proceed/g_1990_234/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mazda_PROCEED_4WD_CAB_PLUS_%28GA-UF66M%29_front.jpg/330px-Mazda_PROCEED_4WD_CAB_PLUS_%28GA-UF66M%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_PROCEED_4WD_CAB_PLUS_(GA-UF66M)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/proceed_levante/1",
       "name": "Mazda Proceed Levante, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/proceed_levante/g_1995_9997/"
+      "source": "https://www.drom.ru/catalog/mazda/proceed_levante/g_1995_9997/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1st_generation_Mazda_Proceed_Levante_front.JPG/330px-1st_generation_Mazda_Proceed_Levante_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_generation_Mazda_Proceed_Levante_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/proceed_levante/2",
       "name": "Mazda Proceed Levante, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/proceed_levante/g_1997_9998/"
+      "source": "https://www.drom.ru/catalog/mazda/proceed_levante/g_1997_9998/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mazda_Proceed_Levante_201.JPG/330px-Mazda_Proceed_Levante_201.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Proceed_Levante_201.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/proceed_marvie/1",
       "name": "Mazda Proceed Marvie, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/proceed_marvie/g_1991_235/"
+      "source": "https://www.drom.ru/catalog/mazda/proceed_marvie/g_1991_235/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mazda_proceedmarvie_uvl6r_basegrade_1_f.jpg/330px-Mazda_proceedmarvie_uvl6r_basegrade_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_proceedmarvie_uvl6r_basegrade_1_f.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/protege/1",
       "name": "Mazda Protege, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/protege/g_1989_12342/"
+      "source": "https://www.drom.ru/catalog/mazda/protege/g_1989_12342/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/1995_Mazda_323_%28BG_Series_2%29_1.6_sedan_%282015-07-15%29_01.jpg/330px-1995_Mazda_323_%28BG_Series_2%29_1.6_sedan_%282015-07-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mazda_323_(BG_Series_2)_1.6_sedan_(2015-07-15)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/protege/2",
       "name": "Mazda Protege, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/protege/g_1994_12341/"
+      "source": "https://www.drom.ru/catalog/mazda/protege/g_1994_12341/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mazda_Familia_001.JPG/330px-Mazda_Familia_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Familia_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/protege/3",
       "name": "Mazda Protege, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/protege/g_1998_12309/"
+      "source": "https://www.drom.ru/catalog/mazda/protege/g_1998_12309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic%2C_Front_Left%2C_12-07-2022.jpg/330px-1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic%2C_Front_Left%2C_12-07-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_Proteg%C3%A9_LX_in_Highlight_Silver_Metallic,_Front_Left,_12-07-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/revue/1",
       "name": "Mazda Revue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/revue/g_1990_259/"
+      "source": "https://www.drom.ru/catalog/mazda/revue/g_1990_259/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Autozam_Revue_%28Japan%29.jpg/330px-Autozam_Revue_%28Japan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Autozam_Revue_(Japan).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "NZ Car Freak",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/roadpacer/1",
       "name": "Mazda Roadpacer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/roadpacer/g_1975_16049/"
+      "source": "https://www.drom.ru/catalog/mazda/roadpacer/g_1975_16049/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mazda_Road_Pacer_AP-1975_%2810610769054%29.jpg/330px-Mazda_Road_Pacer_AP-1975_%2810610769054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Road_Pacer_AP-1975_(10610769054).jpg",
+      "license": "CC BY 2.0",
+      "author": "René",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/roadster/1",
       "name": "Mazda Roadster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/roadster/g_1989_1047/"
+      "source": "https://www.drom.ru/catalog/mazda/roadster/g_1989_1047/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg/330px-1992-1993_Mazda_MX-5_%28NA%29_roadster_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1993_Mazda_MX-5_(NA)_roadster_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mazda/roadster/2",
       "name": "Mazda Roadster, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/roadster/g_1998_260/"
+      "source": "https://www.drom.ru/catalog/mazda/roadster/g_1998_260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic%2C_Front_Right%2C_06-29-2023.jpg/330px-1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic%2C_Front_Right%2C_06-29-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mazda_MX-5_Miata_Leather_Package_in_Highlight_Silver_Metallic,_Front_Right,_06-29-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/roadster/3",
       "name": "Mazda Roadster, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/roadster/g_2005_858/"
+      "source": "https://www.drom.ru/catalog/mazda/roadster/g_2005_858/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mazda_MX-5_NC_front.JPG/330px-Mazda_MX-5_NC_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_NC_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/roadster/4",
       "name": "Mazda Roadster, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/roadster/g_2016_7339/"
+      "source": "https://www.drom.ru/catalog/mazda/roadster/g_2016_7339/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mazda_MX-5_RF_IMG_7340.jpg/330px-Mazda_MX-5_RF_IMG_7340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_RF_IMG_7340.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/rx-5/1",
       "name": "Mazda RX-5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/rx-5/g_1976_16072/"
+      "source": "https://www.drom.ru/catalog/mazda/rx-5/g_1976_16072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mazda_Cosmo_AP_2000.jpg/330px-Mazda_Cosmo_AP_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Cosmo_AP_2000.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/rx-7/1",
       "name": "Mazda RX-7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/rx-7/g_1978_16062/"
+      "source": "https://www.drom.ru/catalog/mazda/rx-7/g_1978_16062/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/1980_Mazda_RX-7_SE_Limited_%2817888386539%29_%28cropped%29.jpg/330px-1980_Mazda_RX-7_SE_Limited_%2817888386539%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Mazda_RX-7_SE_Limited_(17888386539)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mazda/rx-7/2",
       "name": "Mazda RX-7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/rx-7/g_1985_16065/"
+      "source": "https://www.drom.ru/catalog/mazda/rx-7/g_1985_16065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1988_Mazda_RX-7_GXL_in_Claret_Mica%2C_Front_Left%2C_09-10-2023.jpg/330px-1988_Mazda_RX-7_GXL_in_Claret_Mica%2C_Front_Left%2C_09-10-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mazda_RX-7_GXL_in_Claret_Mica,_Front_Left,_09-10-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/rx-7/3",
       "name": "Mazda RX-7, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/rx-7/g_1997_191/"
+      "source": "https://www.drom.ru/catalog/mazda/rx-7/g_1997_191/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mazda-rx7-3rd-generation01.jpg/330px-Mazda-rx7-3rd-generation01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-rx7-3rd-generation01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Taisyo",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/rx-8/1",
       "name": "Mazda RX-8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/rx-8/g_2003_938/"
+      "source": "https://www.drom.ru/catalog/mazda/rx-8/g_2003_938/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mazda_RX-8.jpg/330px-Mazda_RX-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/savanna/1",
       "name": "Mazda Savanna, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/savanna/g_1971_20311/"
+      "source": "https://www.drom.ru/catalog/mazda/savanna/g_1971_20311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mazda-rx3-1st-generation01_%28cropped%29.jpg/330px-Mazda-rx3-1st-generation01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda-rx3-1st-generation01_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Taisyo",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/savanna_rx-7/1",
       "name": "Mazda Savanna RX-7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/savanna_rx-7/g_1978_11578/"
+      "source": "https://www.drom.ru/catalog/mazda/savanna_rx-7/g_1978_11578/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mazda_Savanna_RX-7_101.JPG/330px-Mazda_Savanna_RX-7_101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Savanna_RX-7_101.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/savanna_rx-7/2",
       "name": "Mazda Savanna RX-7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/savanna_rx-7/g_1985_11574/"
+      "source": "https://www.drom.ru/catalog/mazda/savanna_rx-7/g_1985_11574/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1988_Mazda_RX-7_GXL_in_Claret_Mica%2C_Front_Left%2C_09-10-2023.jpg/330px-1988_Mazda_RX-7_GXL_in_Claret_Mica%2C_Front_Left%2C_09-10-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mazda_RX-7_GXL_in_Claret_Mica,_Front_Left,_09-10-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/scrum/1",
       "name": "Mazda Scrum, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/scrum/g_1989_18014/"
+      "source": "https://www.drom.ru/catalog/mazda/scrum/g_1989_18014/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/1989_Autozam_Scrum_pickup_truck.jpg/330px-1989_Autozam_Scrum_pickup_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Autozam_Scrum_pickup_truck.jpg",
+      "license": "Public domain",
+      "author": "Mr.choppers ( talk )"
     },
     {
       "id": "mazda/scrum/2",
       "name": "Mazda Scrum, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/scrum/g_1991_215/"
+      "source": "https://www.drom.ru/catalog/mazda/scrum/g_1991_215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mazda_Scrum_211.JPG/330px-Mazda_Scrum_211.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Scrum_211.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mazda/scrum/3",
       "name": "Mazda Scrum, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/scrum/g_1999_217/"
+      "source": "https://www.drom.ru/catalog/mazda/scrum/g_1999_217/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mazda_SCRUM_WAGON_%28DG52W%29_front.JPG/330px-Mazda_SCRUM_WAGON_%28DG52W%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_SCRUM_WAGON_(DG52W)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/scrum/4",
       "name": "Mazda Scrum, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/scrum/g_2005_1199/"
+      "source": "https://www.drom.ru/catalog/mazda/scrum/g_2005_1199/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mazda_SCRUM_VAN_%28DG64%29_front.JPG/330px-Mazda_SCRUM_VAN_%28DG64%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_SCRUM_VAN_(DG64)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/scrum/5",
       "name": "Mazda Scrum, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/scrum/g_2015_3579/"
+      "source": "https://www.drom.ru/catalog/mazda/scrum/g_2015_3579/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2019_Mazda_Scrum_Van.jpg/330px-2019_Mazda_Scrum_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Mazda_Scrum_Van.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mazda/sentia/1",
       "name": "Mazda Sentia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/sentia/g_1991_219/"
+      "source": "https://www.drom.ru/catalog/mazda/sentia/g_1991_219/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Mazda_929_.jpg/330px-Mazda_929_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_929_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/sentia/2",
       "name": "Mazda Sentia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/sentia/g_1995_220/"
+      "source": "https://www.drom.ru/catalog/mazda/sentia/g_1995_220/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2nd_Mazda_Sentia.jpg/330px-2nd_Mazda_Sentia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Mazda_Sentia.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/spiano/1",
       "name": "Mazda Spiano, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/spiano/g_2002_218/"
+      "source": "https://www.drom.ru/catalog/mazda/spiano/g_2002_218/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mazda_Spiano_G_%28UA-HF21S%29_front.jpg/330px-Mazda_Spiano_G_%28UA-HF21S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Spiano_G_(UA-HF21S)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/tribute/1",
       "name": "Mazda Tribute, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/tribute/g_2000_5996/"
+      "source": "https://www.drom.ru/catalog/mazda/tribute/g_2000_5996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2001-2004_Mazda_Tribute_--_03-21-2012.JPG/330px-2001-2004_Mazda_Tribute_--_03-21-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2004_Mazda_Tribute_--_03-21-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/tribute/2",
       "name": "Mazda Tribute, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/tribute/g_2007_11955/"
+      "source": "https://www.drom.ru/catalog/mazda/tribute/g_2007_11955/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/08_Mazda_Tribute.jpg/330px-08_Mazda_Tribute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:08_Mazda_Tribute.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mazda/verisa/1",
       "name": "Mazda Verisa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/verisa/g_2004_238/"
+      "source": "https://www.drom.ru/catalog/mazda/verisa/g_2004_238/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2004_Mazda_Verisa_01.jpg/330px-2004_Mazda_Verisa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Mazda_Verisa_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/xedos_6/1",
       "name": "Mazda Xedos 6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/xedos_6/g_1992_2867/"
+      "source": "https://www.drom.ru/catalog/mazda/xedos_6/g_1992_2867/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mazda_Xedos6_front_20071115.jpg/330px-Mazda_Xedos6_front_20071115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mazda_Xedos6_front_20071115.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mazda/xedos_9/1",
       "name": "Mazda Xedos 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/xedos_9/g_1993_7080/"
+      "source": "https://www.drom.ru/catalog/mazda/xedos_9/g_1993_7080/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/1995_Mazda_Xedos_9_%283847609037%29.jpg/330px-1995_Mazda_Xedos_9_%283847609037%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mazda_Xedos_9_(3847609037).jpg",
+      "license": "CC BY 2.0",
+      "author": "Spanish Coches",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     }
   ]
 }

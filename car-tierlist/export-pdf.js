@@ -54,7 +54,7 @@ export async function saveTierlistPdf(tiers) {
   async function drawCars(cars) {
     // Load only one row of photos at a time, including on large exports.
     const photos = await Promise.all(cars.map(({ car }) => loadPhoto(car.image)));
-    cars.forEach(({ car: { name, source, image }, tier }, index) => {
+    cars.forEach(({ car: { name, source, image, imageSource }, tier }, index) => {
       const x = margin + index * (cardWidth + gap);
       const photo = photos[index];
       ctx.fillStyle = '#f1f4f8';
@@ -71,14 +71,18 @@ export async function saveTierlistPdf(tiers) {
         const scale = Math.min((cardWidth - 52) / photo.naturalWidth, photoHeight / photo.naturalHeight);
         const width = photo.naturalWidth * scale;
         const height = photo.naturalHeight * scale;
-        ctx.drawImage(photo, x + (cardWidth - width) / 2, y + 2 + (photoHeight - height) / 2, width, height);
+        const photoX = x + (cardWidth - width) / 2;
+        const photoY = y + 2 + (photoHeight - height) / 2;
+        ctx.drawImage(photo, photoX, photoY, width, height);
+        pdf.link(photoX / 5, photoY / 5, width / 5, height / 5, { url: imageSource || source });
       } else if (image) {
         missingPhotos++;
         ctx.fillStyle = '#526179';
         ctx.font = '12px system-ui, sans-serif';
         ctx.fillText('Photo unavailable', x + 30, y + 23);
       }
-      pdf.link(x / 5, y / 5, cardWidth / 5, (cardHeight - 3) / 5, { url: source });
+      const sourceOffset = photo ? photoHeight + 2 : 0;
+      pdf.link(x / 5, (y + sourceOffset) / 5, cardWidth / 5, (cardHeight - sourceOffset - 3) / 5, { url: source });
       ctx.fillStyle = '#17243b';
       ctx.font = 'bold 14px system-ui, sans-serif';
       ctx.fillText(name, x + 9, y + 47, cardWidth - 18);

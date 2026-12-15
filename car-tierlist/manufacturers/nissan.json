@@ -12,12 +12,22 @@
     {
       "id": "nissan/100nx/1",
       "name": "Nissan 100NX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/100nx/g_1990_2556/"
+      "source": "https://www.drom.ru/catalog/nissan/100nx/g_1990_2556/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Nissan_100NX.JPG/330px-Nissan_100NX.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_100NX.JPG",
+      "author": "Teun Lucassen at nl.wikipedia",
+      "license": "CC BY 2.5 nl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/nl/deed.en"
     },
     {
       "id": "nissan/180sx/1",
       "name": "Nissan 180SX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/180sx/g_1989_23962/"
+      "source": "https://www.drom.ru/catalog/nissan/180sx/g_1989_23962/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Nissan_180SX_TYPE_X_%28E-RPS13%29_front.jpg/330px-Nissan_180SX_TYPE_X_%28E-RPS13%29_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_180SX_TYPE_X_(E-RPS13)_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/200sx/4",
@@ -37,37 +47,71 @@
     {
       "id": "nissan/240sx/1",
       "name": "Nissan 240SX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/240sx/g_1989_10053/"
+      "source": "https://www.drom.ru/catalog/nissan/240sx/g_1989_10053/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Red_240SX_II_%28cropped%29.jpg/330px-Red_240SX_II_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red_240SX_II_%28cropped%29.jpg",
+      "author": "Ernesto Andrade",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/240sx/2",
       "name": "Nissan 240SX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/240sx/g_1995_2558/"
+      "source": "https://www.drom.ru/catalog/nissan/240sx/g_1995_2558/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Nissan_240SX_S14_1.jpg/330px-Nissan_240SX_S14_1.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_240SX_S14_1.jpg",
+      "author": "Leg1t",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/300zx/1",
       "name": "Nissan 300ZX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/300zx/g_1983_10077/"
+      "source": "https://www.drom.ru/catalog/nissan/300zx/g_1983_10077/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nissan_300_ZX_%288490940358%29_%28cropped%29.jpg/330px-Nissan_300_ZX_%288490940358%29_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_300_ZX_%288490940358%29_%28cropped%29.jpg",
+      "author": "nakhon100",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/300zx/2",
       "name": "Nissan 300ZX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/300zx/g_1989_2559/"
+      "source": "https://www.drom.ru/catalog/nissan/300zx/g_1989_2559/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nissan_FairladyZ_300ZX_%28GCZ32%29%2C_1989%2C_front.jpg/330px-Nissan_FairladyZ_300ZX_%28GCZ32%29%2C_1989%2C_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_FairladyZ_300ZX_%28GCZ32%29%2C_1989%2C_front.jpg",
+      "author": "Kazyakuruma",
+      "license": "CC0"
     },
     {
       "id": "nissan/350z/5",
       "name": "Nissan 350Z, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/350z/g_2002_919/"
+      "source": "https://www.drom.ru/catalog/nissan/350z/g_2002_919/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2004_Nissan_350Z_3.5_Front.jpg/330px-2004_Nissan_350Z_3.5_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Nissan_350Z_3.5_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/370z/6",
       "name": "Nissan 370Z, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/370z/g_2009_10091/"
+      "source": "https://www.drom.ru/catalog/nissan/370z/g_2009_10091/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2012-2017_Nissan_Fairlady_Z.jpg/330px-2012-2017_Nissan_Fairlady_Z.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012-2017_Nissan_Fairlady_Z.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/adwagon/1",
       "name": "Nissan AD, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/adwagon/g_1982_12998/"
+      "source": "https://www.drom.ru/catalog/nissan/adwagon/g_1982_12998/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Nissan_Advan_1985.jpg/330px-Nissan_Advan_1985.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Advan_1985.jpg",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/adwagon/2",
@@ -77,32 +121,59 @@
     {
       "id": "nissan/adwagon/3",
       "name": "Nissan AD, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/adwagon/g_1999_15296/"
+      "source": "https://www.drom.ru/catalog/nissan/adwagon/g_1999_15296/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NISSAN_AD_Van_%28cropped%29.jpg/330px-NISSAN_AD_Van_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_AD_Van_(cropped).jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/adwagon/4",
       "name": "Nissan AD, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/adwagon/g_2006_1217/"
+      "source": "https://www.drom.ru/catalog/nissan/adwagon/g_2006_1217/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NISSAN_AD.jpg/330px-NISSAN_AD.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_AD.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/almera/1",
       "name": "Nissan Almera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/almera/g_1995_5975/"
+      "source": "https://www.drom.ru/catalog/nissan/almera/g_1995_5975/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/1996_Nissan_Almera_01.jpg/330px-1996_Nissan_Almera_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Nissan_Almera_01.jpg",
+      "author": "No machine-readable author provided. Ilya p assumed (based on copyright claims).",
+      "license": "Public domain"
     },
     {
       "id": "nissan/almera/2",
       "name": "Nissan Almera, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/almera/g_2000_5963/"
+      "source": "https://www.drom.ru/catalog/nissan/almera/g_2000_5963/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2003_Nissan_Almera_E_1.5_Front.jpg/330px-2003_Nissan_Almera_E_1.5_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Nissan_Almera_E_1.5_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/almera/3",
       "name": "Nissan Almera, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/almera/g_2012_1967/"
+      "source": "https://www.drom.ru/catalog/nissan/almera/g_2012_1967/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Nissan_Almera_in_Thailand.jpg/330px-Nissan_Almera_in_Thailand.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Almera_in_Thailand.jpg",
+      "author": "Ilya Plekhanov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/almera/4",
       "name": "Nissan Almera, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/almera/g_2019_23722/"
+      "source": "https://www.drom.ru/catalog/nissan/almera/g_2019_23722/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2020_Nissan_Almera_VLT_Turbo_front_view_%28Malaysia%29_01.png/330px-2020_Nissan_Almera_VLT_Turbo_front_view_%28Malaysia%29_01.png",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Almera_VLT_Turbo_front_view_(Malaysia)_01.png",
+      "author": "Automachi",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "nissan/almera_classic/1",
@@ -112,52 +183,98 @@
     {
       "id": "nissan/altima/1",
       "name": "Nissan Altima, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/altima/g_1992_10098/"
+      "source": "https://www.drom.ru/catalog/nissan/altima/g_1992_10098/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/95-97_Nissan_Altima.jpg/330px-95-97_Nissan_Altima.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:95-97_Nissan_Altima.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/altima/2",
       "name": "Nissan Altima, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/altima/g_1997_10100/"
+      "source": "https://www.drom.ru/catalog/nissan/altima/g_1997_10100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2nd-Nissan-Altima.jpg/330px-2nd-Nissan-Altima.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd-Nissan-Altima.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/altima/3",
       "name": "Nissan Altima, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/altima/g_2001_10102/"
+      "source": "https://www.drom.ru/catalog/nissan/altima/g_2001_10102/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2002-2004_Nissan_Altima_2.5S_%28cropped%29.jpg/330px-2002-2004_Nissan_Altima_2.5S_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2004_Nissan_Altima_2.5S_(cropped).jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/altima/4",
       "name": "Nissan Altima, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/altima/g_2007_10110/"
+      "source": "https://www.drom.ru/catalog/nissan/altima/g_2007_10110/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2008_Nissan_Altima_2.5_S_in_Silver_Mist%2C_Front_Left%2C_2021-05-19.jpg/330px-2008_Nissan_Altima_2.5_S_in_Silver_Mist%2C_Front_Left%2C_2021-05-19.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Nissan_Altima_2.5_S_in_Silver_Mist,_Front_Left,_2021-05-19.jpg",
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/altima/5",
       "name": "Nissan Altima, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/altima/g_2012_2567/"
+      "source": "https://www.drom.ru/catalog/nissan/altima/g_2012_2567/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2015_Nissan_Altima_in_Java_Metallic%2C_front_left%2C_10-11-2025.jpg/330px-2015_Nissan_Altima_in_Java_Metallic%2C_front_left%2C_10-11-2025.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Nissan_Altima_in_Java_Metallic,_front_left,_10-11-2025.jpg",
+      "author": "Cutlass",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/altima/6",
       "name": "Nissan Altima, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/altima/g_2018_23101/"
+      "source": "https://www.drom.ru/catalog/nissan/altima/g_2018_23101/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2019_Nissan_Altima_SR_AWD%2C_front_9.30.19.jpg/330px-2019_Nissan_Altima_SR_AWD%2C_front_9.30.19.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Altima_SR_AWD,_front_9.30.19.jpg",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/ariya/1",
       "name": "Nissan Ariya, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/ariya/g_2020_13077/"
+      "source": "https://www.drom.ru/catalog/nissan/ariya/g_2020_13077/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2022_Nissan_Ariya_Advance_2WD_in_White_Pearl%2C_front_left.jpg/330px-2022_Nissan_Ariya_Advance_2WD_in_White_Pearl%2C_front_left.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Nissan_Ariya_Advance_2WD_in_White_Pearl,_front_left.jpg",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/armada/1",
       "name": "Nissan Armada, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/armada/g_2003_6291/"
+      "source": "https://www.drom.ru/catalog/nissan/armada/g_2003_6291/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2008_Nissan_Armada_--_NHTSA.jpg/330px-2008_Nissan_Armada_--_NHTSA.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Nissan_Armada_--_NHTSA.jpg",
+      "author": "U.S. National Highway Traffic Safety Administration",
+      "license": "Public domain"
     },
     {
       "id": "nissan/armada/2",
       "name": "Nissan Armada, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/armada/g_2016_10119/"
+      "source": "https://www.drom.ru/catalog/nissan/armada/g_2016_10119/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2017_Nissan_Armada_Platinum_%28cropped%29.jpg/330px-2017_Nissan_Armada_Platinum_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Armada_Platinum_(cropped).jpg",
+      "author": "Bravosser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/armada/3",
       "name": "Nissan Armada, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/armada/g_2024_21088/"
+      "source": "https://www.drom.ru/catalog/nissan/armada/g_2024_21088/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/25_Nissan_Armada_Platinum_Reserve_%28cropped%29.jpg/330px-25_Nissan_Armada_Platinum_Reserve_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:25_Nissan_Armada_Platinum_Reserve_(cropped).jpg",
+      "author": "HJUdall",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/aura/1",
@@ -182,12 +299,21 @@
     {
       "id": "nissan/avenir/1",
       "name": "Nissan Avenir, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/avenir/g_1990_8111/"
+      "source": "https://www.drom.ru/catalog/nissan/avenir/g_1990_8111/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nissan_Avenir_1990_%28cropped%29.jpg/330px-Nissan_Avenir_1990_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Avenir_1990_%28cropped%29.jpg",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/avenir/2",
       "name": "Nissan Avenir, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/avenir/g_1998_369/"
+      "source": "https://www.drom.ru/catalog/nissan/avenir/g_1998_369/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Av1.jpg/330px-Av1.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Av1.jpg",
+      "author": "Ross Tangye",
+      "license": "Public domain"
     },
     {
       "id": "nissan/avenir_salut/1",
@@ -197,22 +323,42 @@
     {
       "id": "nissan/bassara/1",
       "name": "Nissan Bassara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bassara/g_1999_455/"
+      "source": "https://www.drom.ru/catalog/nissan/bassara/g_1999_455/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Nissan_Bassara.jpg/330px-Nissan_Bassara.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Bassara.jpg",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/be-1/1",
       "name": "Nissan BE-1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/be-1/g_1987_365/"
+      "source": "https://www.drom.ru/catalog/nissan/be-1/g_1987_365/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Nissan_Be-1_%28cropped%29.JPG/330px-Nissan_Be-1_%28cropped%29.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Be-1_%28cropped%29.JPG",
+      "author": "Mi-ta'smetro",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/bluebird/1",
       "name": "Nissan Bluebird, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1959_17603/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1959_17603/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/1962-1963_Datsun_Bluebird_1200_Deluxe.jpg/330px-1962-1963_Datsun_Bluebird_1200_Deluxe.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962-1963_Datsun_Bluebird_1200_Deluxe.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/bluebird/2",
       "name": "Nissan Bluebird, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1963_17600/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1963_17600/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1966_Datsun_Bluebird_1300_Deluxe.jpg/330px-1966_Datsun_Bluebird_1300_Deluxe.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1966_Datsun_Bluebird_1300_Deluxe.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/bluebird/3",
@@ -222,37 +368,68 @@
     {
       "id": "nissan/bluebird/4",
       "name": "Nissan Bluebird, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1971_17593/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1971_17593/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/1975_Datsun_Bluebird_U_Sedan_2000GTX.jpg/330px-1975_Datsun_Bluebird_U_Sedan_2000GTX.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Datsun_Bluebird_U_Sedan_2000GTX.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/bluebird/5",
       "name": "Nissan Bluebird, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1976_17588/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1976_17588/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Datsun_Bluebird_1979_Castle_Hedingham_2008.JPG/330px-Datsun_Bluebird_1979_Castle_Hedingham_2008.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun_Bluebird_1979_Castle_Hedingham_2008.JPG",
+      "author": "Charles01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/bluebird/6",
       "name": "Nissan Bluebird, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1979_12550/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1979_12550/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nissan_Bluebird_Sedan_Turbo_SSS-S_910.jpg/330px-Nissan_Bluebird_Sedan_Turbo_SSS-S_910.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Bluebird_Sedan_Turbo_SSS-S_910.jpg",
+      "author": "TTTNIS",
+      "license": "CC0"
     },
     {
       "id": "nissan/bluebird/7",
       "name": "Nissan Bluebird, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1983_12544/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1983_12544/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nissan_U11_Bluebird_SSS.jpg/330px-Nissan_U11_Bluebird_SSS.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_U11_Bluebird_SSS.jpg",
+      "author": "Jimbo 2006 at Japanese Wikipedia",
+      "license": "Public domain"
     },
     {
       "id": "nissan/bluebird/8",
       "name": "Nissan Bluebird, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1987_8382/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1987_8382/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nissan_Bluebird_U12_003.JPG/330px-Nissan_Bluebird_U12_003.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Bluebird_U12_003.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/bluebird/9",
       "name": "Nissan Bluebird, 9 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1991_869/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1991_869/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/1993-1995_Nissan_Bluebird_%28U13%29_SSS_sedan_02.jpg/330px-1993-1995_Nissan_Bluebird_%28U13%29_SSS_sedan_02.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-1995_Nissan_Bluebird_(U13)_SSS_sedan_02.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/bluebird/10",
       "name": "Nissan Bluebird, 10 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1996_472/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird/g_1996_472/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1998_Nissan_Bluebird_01.jpg/330px-1998_Nissan_Bluebird_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Nissan_Bluebird_01.jpg",
+      "author": "No machine-readable author provided. Ilya p assumed (based on copyright claims).",
+      "license": "Public domain"
     },
     {
       "id": "nissan/bluebird_maxima/2",
@@ -262,32 +439,60 @@
     {
       "id": "nissan/bluebird_sylphy/1",
       "name": "Nissan Bluebird Sylphy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird_sylphy/g_2000_473/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird_sylphy/g_2000_473/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2000-2003_NISSAN_BLUEBIRD_SYLPHY.jpg/330px-2000-2003_NISSAN_BLUEBIRD_SYLPHY.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2003_NISSAN_BLUEBIRD_SYLPHY.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/bluebird_sylphy/2",
       "name": "Nissan Bluebird Sylphy, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/bluebird_sylphy/g_2005_1085/"
+      "source": "https://www.drom.ru/catalog/nissan/bluebird_sylphy/g_2005_1085/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2005_Nissan_Bluebird-Sylphy_03.jpg/330px-2005_Nissan_Bluebird-Sylphy_03.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Nissan_Bluebird-Sylphy_03.jpg",
+      "author": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/caravan/1",
       "name": "Nissan Caravan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/caravan/g_1973_17614/"
+      "source": "https://www.drom.ru/catalog/nissan/caravan/g_1973_17614/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nissan_Caravan_E20_001.jpg/330px-Nissan_Caravan_E20_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Caravan_E20_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/caravan/2",
       "name": "Nissan Caravan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/caravan/g_1980_17610/"
+      "source": "https://www.drom.ru/catalog/nissan/caravan/g_1980_17610/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Nissan_Caravan_1980.jpg/330px-Nissan_Caravan_1980.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Caravan_1980.jpg",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/caravan/3",
       "name": "Nissan Caravan, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/caravan/g_1986_379/"
+      "source": "https://www.drom.ru/catalog/nissan/caravan/g_1986_379/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Nissan_Caravan_E24_003.JPG/330px-Nissan_Caravan_E24_003.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Caravan_E24_003.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/caravan/4",
       "name": "Nissan Caravan, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/caravan/g_2001_381/"
+      "source": "https://www.drom.ru/catalog/nissan/caravan/g_2001_381/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2001-2005_NISSAN_CARAVAN.jpg/330px-2001-2005_NISSAN_CARAVAN.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2005_NISSAN_CARAVAN.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/caravan/5",
@@ -297,57 +502,107 @@
     {
       "id": "nissan/caravan_elgrand/1",
       "name": "Nissan Caravan Elgrand, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/caravan_elgrand/g_1997_382/"
+      "source": "https://www.drom.ru/catalog/nissan/caravan_elgrand/g_1997_382/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/NISSAN_Caravan_Elgrand.jpg/330px-NISSAN_Caravan_Elgrand.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_Caravan_Elgrand.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cedric/1",
       "name": "Nissan Cedric, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1960_17622/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1960_17622/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/1960_Nissan_Cedric_01.jpg/330px-1960_Nissan_Cedric_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1960_Nissan_Cedric_01.jpg",
+      "author": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/cedric/2",
       "name": "Nissan Cedric, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1965_17618/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1965_17618/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/130Cedric.jpg/330px-130Cedric.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:130Cedric.jpg",
+      "author": "Ypy31",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cedric/3",
       "name": "Nissan Cedric, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1971_19789/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1971_19789/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nissan-Cedric2600GX.JPG/330px-Nissan-Cedric2600GX.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-Cedric2600GX.JPG",
+      "author": "Ypy31",
+      "license": "CC0"
     },
     {
       "id": "nissan/cedric/4",
       "name": "Nissan Cedric, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1975_10168/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1975_10168/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nissan-Cedric330.JPG/330px-Nissan-Cedric330.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-Cedric330.JPG",
+      "author": "Ypy31",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/cedric/5",
       "name": "Nissan Cedric, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1979_7884/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1979_7884/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1979-1981_Nissan_Cedric_Sedan.jpg/330px-1979-1981_Nissan_Cedric_Sedan.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979-1981_Nissan_Cedric_Sedan.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/cedric/6",
       "name": "Nissan Cedric, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1983_7896/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1983_7896/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/NISSAN_Cedric_Y30.jpg/330px-NISSAN_Cedric_Y30.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_Cedric_Y30.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cedric/7",
       "name": "Nissan Cedric, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1987_1221/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1987_1221/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Y31_CEDRIC_%28front%29.jpg/330px-Y31_CEDRIC_%28front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Y31_CEDRIC_(front).jpg",
+      "author": "JUKAIN2015",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/cedric/8",
       "name": "Nissan Cedric, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1991_433/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1991_433/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1991_Nissan_Cedric_Brougham_VIP.jpg/330px-1991_Nissan_Cedric_Brougham_VIP.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Nissan_Cedric_Brougham_VIP.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/cedric/9",
       "name": "Nissan Cedric, 9 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1995_434/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1995_434/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1997_Nissan_Cedric_01.jpg/330px-1997_Nissan_Cedric_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Nissan_Cedric_01.jpg",
+      "author": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/cedric/10",
       "name": "Nissan Cedric, 10 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1999_435/"
+      "source": "https://www.drom.ru/catalog/nissan/cedric/g_1999_435/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NISSAN_Cedric.jpg/330px-NISSAN_Cedric.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_Cedric.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cedric_cima/1",
@@ -357,17 +612,29 @@
     {
       "id": "nissan/cefiro/1",
       "name": "Nissan Cefiro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cefiro/g_1988_440/"
+      "source": "https://www.drom.ru/catalog/nissan/cefiro/g_1988_440/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1988-1990_Nissan_Cefiro_%28A31%29_sedan_03.jpg/330px-1988-1990_Nissan_Cefiro_%28A31%29_sedan_03.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988-1990_Nissan_Cefiro_(A31)_sedan_03.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cefiro/2",
       "name": "Nissan Cefiro, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cefiro/g_1994_441/"
+      "source": "https://www.drom.ru/catalog/nissan/cefiro/g_1994_441/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nissan_Cefiro_A32.jpg/330px-Nissan_Cefiro_A32.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Cefiro_A32.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cefiro/3",
       "name": "Nissan Cefiro, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cefiro/g_1998_4170/"
+      "source": "https://www.drom.ru/catalog/nissan/cefiro/g_1998_4170/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1999-2001_Nissan_Maxima_%28A33%29_ST_sedan_01.jpg/330px-1999-2001_Nissan_Maxima_%28A33%29_ST_sedan_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2001_Nissan_Maxima_(A33)_ST_sedan_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cefiro/4",
@@ -377,37 +644,69 @@
     {
       "id": "nissan/cherry/1",
       "name": "Nissan Cherry, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cherry/g_1970_17627/"
+      "source": "https://www.drom.ru/catalog/nissan/cherry/g_1970_17627/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Datsun_Cherry_First_iteration_Kent.jpg/330px-Datsun_Cherry_First_iteration_Kent.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun_Cherry_First_iteration_Kent.jpg",
+      "author": "Charles01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/cherry/2",
       "name": "Nissan Cherry, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cherry/g_1974_17630/"
+      "source": "https://www.drom.ru/catalog/nissan/cherry/g_1974_17630/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Datsun_100A_1977.jpg/330px-Datsun_100A_1977.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun_100A_1977.jpg",
+      "author": "Johnnysomersett at English Wikipedia",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cherry/4",
       "name": "Nissan Cherry, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cherry/g_1982_10133/"
+      "source": "https://www.drom.ru/catalog/nissan/cherry/g_1982_10133/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Nissan_Cherry_N12_in_UK_Carpark.jpg/330px-Nissan_Cherry_N12_in_UK_Carpark.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Cherry_N12_in_UK_Carpark.jpg",
+      "author": "Charles01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/cima/2",
       "name": "Nissan Cima, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cima/g_1991_407/"
+      "source": "https://www.drom.ru/catalog/nissan/cima/g_1991_407/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nissan_Cima_1991.JPG/330px-Nissan_Cima_1991.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Cima_1991.JPG",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/cima/3",
       "name": "Nissan Cima, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cima/g_1996_408/"
+      "source": "https://www.drom.ru/catalog/nissan/cima/g_1996_408/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/NISSAN_Cima_Grand_Touring_FY33.jpg/330px-NISSAN_Cima_Grand_Touring_FY33.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_Cima_Grand_Touring_FY33.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cima/4",
       "name": "Nissan Cima, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cima/g_2001_409/"
+      "source": "https://www.drom.ru/catalog/nissan/cima/g_2001_409/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2008_Nissan_Cima_01.JPG/330px-2008_Nissan_Cima_01.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Nissan_Cima_01.JPG",
+      "author": "Hatsukari715",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cima/5",
       "name": "Nissan Cima, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cima/g_2012_1637/"
+      "source": "https://www.drom.ru/catalog/nissan/cima/g_2012_1637/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Nissan_Cima_Singapore_01.jpg/330px-Nissan_Cima_Singapore_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Cima_Singapore_01.jpg",
+      "author": "Leongyy02",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/clipper/1",
@@ -417,22 +716,41 @@
     {
       "id": "nissan/crew/1",
       "name": "Nissan Crew, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/crew/g_1993_388/"
+      "source": "https://www.drom.ru/catalog/nissan/crew/g_1993_388/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nissan_Crew_GLX_QK30.jpg/330px-Nissan_Crew_GLX_QK30.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Crew_GLX_QK30.jpg",
+      "author": "Ypy31",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/cube/1",
       "name": "Nissan Cube, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cube/g_1998_383/"
+      "source": "https://www.drom.ru/catalog/nissan/cube/g_1998_383/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1999_Nissan_Cube_01.jpg/330px-1999_Nissan_Cube_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Nissan_Cube_01.jpg",
+      "author": "Ilya Plekhanov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/cube/2",
       "name": "Nissan Cube, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cube/g_2002_384/"
+      "source": "https://www.drom.ru/catalog/nissan/cube/g_2002_384/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/NISSAN_cube.jpg/330px-NISSAN_cube.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_cube.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/cube/3",
       "name": "Nissan Cube, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/cube/g_2008_1150/"
+      "source": "https://www.drom.ru/catalog/nissan/cube/g_2008_1150/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2009_Nissan_Cube_1.8_S%2C_front_left%2C_09-09-2023.jpg/330px-2009_Nissan_Cube_1.8_S%2C_front_left%2C_09-09-2023.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Nissan_Cube_1.8_S,_front_left,_09-09-2023.jpg",
+      "author": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/cube_cubic/2",
@@ -507,7 +825,12 @@
     {
       "id": "nissan/dualis/1",
       "name": "Nissan Dualis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/dualis/g_2007_1125/"
+      "source": "https://www.drom.ru/catalog/nissan/dualis/g_2007_1125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nissan_Qashqai_Cafelatte.JPG/330px-Nissan_Qashqai_Cafelatte.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Qashqai_Cafelatte.JPG",
+      "author": "Thomas doerfer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/e-nv200/1",
@@ -517,22 +840,39 @@
     {
       "id": "nissan/elgrand/1",
       "name": "Nissan Elgrand, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_1997_376/"
+      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_1997_376/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/NISSAN_Caravan_Elgrand.jpg/330px-NISSAN_Caravan_Elgrand.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_Caravan_Elgrand.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/elgrand/2",
       "name": "Nissan Elgrand, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_2002_377/"
+      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_2002_377/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2002-2004_NISSAN_ELGRAND.jpg/330px-2002-2004_NISSAN_ELGRAND.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2004_NISSAN_ELGRAND.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/elgrand/3",
       "name": "Nissan Elgrand, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_2010_1282/"
+      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_2010_1282/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2011-2014_Nissan_Elgrand_Highway_Star_Urban_Chrome.jpg/330px-2011-2014_Nissan_Elgrand_Highway_Star_Urban_Chrome.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011-2014_Nissan_Elgrand_Highway_Star_Urban_Chrome.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/elgrand/4",
       "name": "Nissan Elgrand, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_2025_23524/"
+      "source": "https://www.drom.ru/catalog/nissan/elgrand/g_2025_23524/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nissan_ELGRAND_G_e-4ORCE_%286AA-NE53%29_with_dealer_accessories_%282%29.jpg/330px-Nissan_ELGRAND_G_e-4ORCE_%286AA-NE53%29_with_dealer_accessories_%282%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_ELGRAND_G_e-4ORCE_%286AA-NE53%29_with_dealer_accessories_%282%29.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0"
     },
     {
       "id": "nissan/exa/1",
@@ -552,42 +892,82 @@
     {
       "id": "nissan/fairlady_z/1",
       "name": "Nissan Fairlady Z, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1969_16194/"
+      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1969_16194/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/1977_Nissan_Fairlady_Z.jpg/330px-1977_Nissan_Fairlady_Z.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Nissan_Fairlady_Z.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/fairlady_z/2",
       "name": "Nissan Fairlady Z, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1978_16193/"
+      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1978_16193/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mondial_de_l%27Automobile_2010%2C_Paris_-_France_%285058943600%29.jpg/330px-Mondial_de_l%27Automobile_2010%2C_Paris_-_France_%285058943600%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mondial_de_l%27Automobile_2010,_Paris_-_France_(5058943600).jpg",
+      "author": "Mic from Reading - Berkshire, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/fairlady_z/3",
       "name": "Nissan Fairlady Z, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1983_465/"
+      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1983_465/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nissan_300_ZX_%288490940358%29_%28cropped%29.jpg/330px-Nissan_300_ZX_%288490940358%29_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_300_ZX_(8490940358)_(cropped).jpg",
+      "author": "nakhon100",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/fairlady_z/4",
       "name": "Nissan Fairlady Z, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1992_467/"
+      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_1992_467/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nissan_FairladyZ_300ZX_%28GCZ32%29%2C_1989%2C_front.jpg/330px-Nissan_FairladyZ_300ZX_%28GCZ32%29%2C_1989%2C_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_FairladyZ_300ZX_(GCZ32),_1989,_front.jpg",
+      "author": "Kazyakuruma",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/fairlady_z/5",
       "name": "Nissan Fairlady Z, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_2003_469/"
+      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_2003_469/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2004_Nissan_350Z_3.5_Front.jpg/330px-2004_Nissan_350Z_3.5_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Nissan_350Z_3.5_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/fairlady_z/6",
       "name": "Nissan Fairlady Z, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_2009_1045/"
+      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_2009_1045/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2012-2017_Nissan_Fairlady_Z.jpg/330px-2012-2017_Nissan_Fairlady_Z.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012-2017_Nissan_Fairlady_Z.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/fairlady_z/7",
       "name": "Nissan Fairlady Z, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_2022_14902/"
+      "source": "https://www.drom.ru/catalog/nissan/fairlady_z/g_2022_14902/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nissan_FAIRLADY_Z_%28Z34%29_Version_ST%2C_2022%2C_left-front.jpg/330px-Nissan_FAIRLADY_Z_%28Z34%29_Version_ST%2C_2022%2C_left-front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_FAIRLADY_Z_(Z34)_Version_ST,_2022,_left-front.jpg",
+      "author": "Kazyakuruma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/figaro/1",
       "name": "Nissan Figaro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/figaro/g_1991_464/"
+      "source": "https://www.drom.ru/catalog/nissan/figaro/g_1991_464/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/1991_Nissan_Figaro_1.0_Front.jpg/330px-1991_Nissan_Figaro_1.0_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Nissan_Figaro_1.0_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/frontier/1",
@@ -612,67 +992,127 @@
     {
       "id": "nissan/fuga/1",
       "name": "Nissan Fuga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fuga/g_2004_868/"
+      "source": "https://www.drom.ru/catalog/nissan/fuga/g_2004_868/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nissan_FUGA_250GT_%28CBA-Y50%29_front.jpg/330px-Nissan_FUGA_250GT_%28CBA-Y50%29_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_FUGA_250GT_(CBA-Y50)_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/fuga/2",
       "name": "Nissan Fuga, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/fuga/g_2009_1152/"
+      "source": "https://www.drom.ru/catalog/nissan/fuga/g_2009_1152/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/The_frontview_of_Nissan_FUGA_HYBRID_VIP_%28DAA-HY51%29_with_optional_parts_%28cropped%29.jpg/330px-The_frontview_of_Nissan_FUGA_HYBRID_VIP_%28DAA-HY51%29_with_optional_parts_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Nissan_FUGA_HYBRID_VIP_(DAA-HY51)_with_optional_parts_(cropped).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/gloria/1",
       "name": "Nissan Gloria, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1959_17655/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1959_17655/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Prince-GloriaBLSI.jpg/330px-Prince-GloriaBLSI.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Prince-GloriaBLSI.jpg",
+      "author": "Kzaral",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/gloria/2",
       "name": "Nissan Gloria, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1962_17653/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1962_17653/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/PrinceGloria-super6.jpg/330px-PrinceGloria-super6.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PrinceGloria-super6.jpg",
+      "author": "Ypy31",
+      "license": "Public domain"
     },
     {
       "id": "nissan/gloria/3",
       "name": "Nissan Gloria, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1967_17648/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1967_17648/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nissan-GloriaA30-1967.JPG/330px-Nissan-GloriaA30-1967.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-GloriaA30-1967.JPG",
+      "author": "Ypy31",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/gloria/4",
       "name": "Nissan Gloria, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1971_17647/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1971_17647/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/1973_Nissan_Gloria_4_door_Hardtop_Custom_Deluxe.jpg/330px-1973_Nissan_Gloria_4_door_Hardtop_Custom_Deluxe.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Nissan_Gloria_4_door_Hardtop_Custom_Deluxe.jpg",
+      "author": "TTTNIS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/gloria/5",
       "name": "Nissan Gloria, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1975_17645/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1975_17645/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nissan_Gloria_330_4_door_hardtop.jpg/330px-Nissan_Gloria_330_4_door_hardtop.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Gloria_330_4_door_hardtop.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/gloria/6",
       "name": "Nissan Gloria, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1979_10314/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1979_10314/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nissan-Gloria430.JPG/330px-Nissan-Gloria430.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-Gloria430.JPG",
+      "author": "Ypy31",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/gloria/7",
       "name": "Nissan Gloria, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1983_10317/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1983_10317/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Nissan-GloriaJackNicklausVersion.JPG/330px-Nissan-GloriaJackNicklausVersion.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-GloriaJackNicklausVersion.JPG",
+      "author": "Ypy31",
+      "license": "CC0"
     },
     {
       "id": "nissan/gloria/8",
       "name": "Nissan Gloria, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1987_393/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1987_393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nissan_Gloria_V30E_Brougham_VIP_PAY31.jpg/330px-Nissan_Gloria_V30E_Brougham_VIP_PAY31.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Gloria_V30E_Brougham_VIP_PAY31.jpg",
+      "author": "Ypy31",
+      "license": "CC0"
     },
     {
       "id": "nissan/gloria/9",
       "name": "Nissan Gloria, 9 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1991_390/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1991_390/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/1991_Nissan_Gloria_01.jpg/330px-1991_Nissan_Gloria_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Nissan_Gloria_01.jpg",
+      "author": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/gloria/10",
       "name": "Nissan Gloria, 10 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1995_391/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1995_391/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/NISSAN_Gloria_Y33.jpg/330px-NISSAN_Gloria_Y33.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_Gloria_Y33.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/gloria/11",
       "name": "Nissan Gloria, 11 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1999_4506/"
+      "source": "https://www.drom.ru/catalog/nissan/gloria/g_1999_4506/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/1999_Nissan_Gloria_01.jpg/330px-1999_Nissan_Gloria_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Nissan_Gloria_01.jpg",
+      "author": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/gloria_cima/1",
@@ -682,7 +1122,11 @@
     {
       "id": "nissan/gt-r/1",
       "name": "Nissan GT-R, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/gt-r/g_2007_1174/"
+      "source": "https://www.drom.ru/catalog/nissan/gt-r/g_2007_1174/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2009-2010_Nissan_GT-R_%28R35%29_coupe_01.jpg/330px-2009-2010_Nissan_GT-R_%28R35%29_coupe_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/homy/1",
@@ -712,27 +1156,52 @@
     {
       "id": "nissan/hypermini/1",
       "name": "Nissan Hypermini, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/hypermini/g_1999_454/"
+      "source": "https://www.drom.ru/catalog/nissan/hypermini/g_1999_454/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/NissanHypermini.jpg/330px-NissanHypermini.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NissanHypermini.jpg",
+      "author": "Bernat",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "nissan/juke/1",
       "name": "Nissan Juke, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/juke/g_2011_1288/"
+      "source": "https://www.drom.ru/catalog/nissan/juke/g_2011_1288/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2013_Nissan_Juke_Tekna_1.6.jpg/330px-2013_Nissan_Juke_Tekna_1.6.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Nissan_Juke_Tekna_1.6.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/juke/2",
       "name": "Nissan Juke, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/juke/g_2019_14672/"
+      "source": "https://www.drom.ru/catalog/nissan/juke/g_2019_14672/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2020_Nissan_Juke_N-Connecta_DiG-T_S-A_1.0_Front.jpg/330px-2020_Nissan_Juke_N-Connecta_DiG-T_S-A_1.0_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Juke_N-Connecta_DiG-T_S-A_1.0_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/kait/1",
       "name": "Nissan Kait, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/kait/g_2025_23758/"
+      "source": "https://www.drom.ru/catalog/nissan/kait/g_2025_23758/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2026_Nissan_Kicks_e-Power_SV_%28Thailand%29_front_view.jpg/330px-2026_Nissan_Kicks_e-Power_SV_%28Thailand%29_front_view.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Kicks_e-Power_SV_(Thailand)_front_view.jpg",
+      "author": "Andra Febrian",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "nissan/kicks/1",
       "name": "Nissan Kicks, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/kicks/g_2016_20288/"
+      "source": "https://www.drom.ru/catalog/nissan/kicks/g_2016_20288/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2018_Nissan_Kicks_SV_front_3.30.19.jpg/330px-2018_Nissan_Kicks_SV_front_3.30.19.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Kicks_SV_front_3.30.19.jpg",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/kicks/2",
@@ -747,12 +1216,22 @@
     {
       "id": "nissan/lafesta/1",
       "name": "Nissan Lafesta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/lafesta/g_2004_872/"
+      "source": "https://www.drom.ru/catalog/nissan/lafesta/g_2004_872/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2004_Nissan_Lafesta_%28front%29.jpg/330px-2004_Nissan_Lafesta_%28front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Nissan_Lafesta_(front).jpg",
+      "author": "User3204",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/lafesta/2",
       "name": "Nissan Lafesta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/lafesta/g_2011_1397/"
+      "source": "https://www.drom.ru/catalog/nissan/lafesta/g_2011_1397/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2012_Nissan_Lafesta_Highway_Star_G_in_Crystal_Pearl_White%2C_front_left.jpg/330px-2012_Nissan_Lafesta_Highway_Star_G_in_Crystal_Pearl_White%2C_front_left.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Nissan_Lafesta_Highway_Star_G_in_Crystal_Pearl_White,_front_left.jpg",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/langley/1",
@@ -772,7 +1251,12 @@
     {
       "id": "nissan/lannia/1",
       "name": "Nissan Lannia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/lannia/g_2015_19062/"
+      "source": "https://www.drom.ru/catalog/nissan/lannia/g_2015_19062/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2017_Dongfeng-Nissan_Lannia%2C_front_8.2.18.jpg/330px-2017_Dongfeng-Nissan_Lannia%2C_front_8.2.18.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Dongfeng-Nissan_Lannia,_front_8.2.18.jpg",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/largo/1",
@@ -802,37 +1286,70 @@
     {
       "id": "nissan/laurel/2",
       "name": "Nissan Laurel, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1972_17662/"
+      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1972_17662/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1974_Nissan_Laurel_Hadtop_2000SGX.jpg/330px-1974_Nissan_Laurel_Hadtop_2000SGX.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Nissan_Laurel_Hadtop_2000SGX.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/laurel/3",
       "name": "Nissan Laurel, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1977_10373/"
+      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1977_10373/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nissan-Laurel2800SGL_01.JPG/330px-Nissan-Laurel2800SGL_01.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-Laurel2800SGL_01.JPG",
+      "author": "Ypy31",
+      "license": "CC0"
     },
     {
       "id": "nissan/laurel/4",
       "name": "Nissan Laurel, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1980_10366/"
+      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1980_10366/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Nissan_Laurel_London_1980.jpg/330px-Nissan_Laurel_London_1980.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Laurel_London_1980.jpg",
+      "author": "Charles01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/laurel/5",
       "name": "Nissan Laurel, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1984_10362/"
+      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1984_10362/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/C32_Nissan_Laurel.jpg/330px-C32_Nissan_Laurel.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:C32_Nissan_Laurel.jpg",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/laurel/6",
       "name": "Nissan Laurel, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1988_517/"
+      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1988_517/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MEDALIST_TWINCAM_TURBO_%E5%BE%8C%E6%9C%9F%E3%81%AE%E5%89%8D%E6%9C%9F.jpg/330px-MEDALIST_TWINCAM_TURBO_%E5%BE%8C%E6%9C%9F%E3%81%AE%E5%89%8D%E6%9C%9F.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MEDALIST_TWINCAM_TURBO_%E5%BE%8C%E6%9C%9F%E3%81%AE%E5%89%8D%E6%9C%9F.jpg",
+      "author": "Nabedai211",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/laurel/7",
       "name": "Nissan Laurel, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1993_518/"
+      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1993_518/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nissan_LAUREL_CLUB_S_%28E-HC34%29_front_%28cropped%29.jpg/330px-Nissan_LAUREL_CLUB_S_%28E-HC34%29_front_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_LAUREL_CLUB_S_(E-HC34)_front_(cropped).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/laurel/8",
       "name": "Nissan Laurel, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1997_519/"
+      "source": "https://www.drom.ru/catalog/nissan/laurel/g_1997_519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2000_Nissan_Laurel_01.jpg/330px-2000_Nissan_Laurel_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Nissan_Laurel_01.jpg",
+      "author": "No machine-readable author provided. Ilya p assumed (based on copyright claims).",
+      "license": "Public domain"
     },
     {
       "id": "nissan/laurel_spirit/1",
@@ -847,27 +1364,51 @@
     {
       "id": "nissan/leaf/1",
       "name": "Nissan Leaf, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/leaf/g_2009_1372/"
+      "source": "https://www.drom.ru/catalog/nissan/leaf/g_2009_1372/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2017_Nissan_LEAF_%28ZE0_MY17%29_hatchback_%282018-11-02%29_01.jpg/330px-2017_Nissan_LEAF_%28ZE0_MY17%29_hatchback_%282018-11-02%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Nissan_LEAF_(ZE0_MY17)_hatchback_(2018-11-02)_01.jpg",
+      "author": "EurovisionNim",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/leaf/2",
       "name": "Nissan Leaf, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/leaf/g_2017_7820/"
+      "source": "https://www.drom.ru/catalog/nissan/leaf/g_2017_7820/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2018_Nissan_Leaf_Tekna_Front_%281%29.jpg/330px-2018_Nissan_Leaf_Tekna_Front_%281%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Leaf_Tekna_Front_(1).jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/leaf/3",
       "name": "Nissan Leaf, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/leaf/g_2025_23422/"
+      "source": "https://www.drom.ru/catalog/nissan/leaf/g_2025_23422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nissan_Leaf_%28ZE2%29_Auto_Zuerich_2025_DSC_3011.jpg/330px-Nissan_Leaf_%28ZE2%29_Auto_Zuerich_2025_DSC_3011.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_(ZE2)_Auto_Zuerich_2025_DSC_3011.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/leopard/1",
       "name": "Nissan Leopard, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/leopard/g_1980_19837/"
+      "source": "https://www.drom.ru/catalog/nissan/leopard/g_1980_19837/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Nissan_Leopard_TR-X_Front.JPG/330px-Nissan_Leopard_TR-X_Front.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Leopard_TR-X_Front.JPG",
+      "author": "Ozizo",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/leopard/2",
       "name": "Nissan Leopard, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/leopard/g_1986_515/"
+      "source": "https://www.drom.ru/catalog/nissan/leopard/g_1986_515/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/1986-1988_Nissan_Leopard_XJ-II.jpg/330px-1986-1988_Nissan_Leopard_XJ-II.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986-1988_Nissan_Leopard_XJ-II.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/leopard/3",
@@ -877,7 +1418,12 @@
     {
       "id": "nissan/leopard/4",
       "name": "Nissan Leopard, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/leopard/g_1996_514/"
+      "source": "https://www.drom.ru/catalog/nissan/leopard/g_1996_514/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nissan_Leopard_011.jpg/330px-Nissan_Leopard_011.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Leopard_011.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/liberta_villa/1",
@@ -897,17 +1443,32 @@
     {
       "id": "nissan/livina/1",
       "name": "Nissan Livina, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/livina/g_2006_24842/"
+      "source": "https://www.drom.ru/catalog/nissan/livina/g_2006_24842/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/NISSAN_LIVINA_%28L10%29_China_%284%29_%28cropped%29.jpg/330px-NISSAN_LIVINA_%28L10%29_China_%284%29_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_LIVINA_(L10)_China_(4)_(cropped).jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/livina/2",
       "name": "Nissan Livina, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/livina/g_2019_24844/"
+      "source": "https://www.drom.ru/catalog/nissan/livina/g_2019_24844/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nissan_Livina_ND1W_1.5_VL_Diamond_Pearl_White_01.jpg/330px-Nissan_Livina_ND1W_1.5_VL_Diamond_Pearl_White_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Livina_ND1W_1.5_VL_Diamond_Pearl_White_01.jpg",
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/lucino/1",
       "name": "Nissan Lucino, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/lucino/g_1994_510/"
+      "source": "https://www.drom.ru/catalog/nissan/lucino/g_1994_510/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Nissan_Lucino_001.JPG/330px-Nissan_Lucino_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Lucino_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/magnite/1",
@@ -917,22 +1478,41 @@
     {
       "id": "nissan/march/1",
       "name": "Nissan March, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/march/g_1982_10202/"
+      "source": "https://www.drom.ru/catalog/nissan/march/g_1982_10202/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nissan_Micra_1982_Cambridge.jpg/330px-Nissan_Micra_1982_Cambridge.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Micra_1982_Cambridge.jpg",
+      "author": "Charles01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/march/2",
       "name": "Nissan March, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/march/g_1992_9457/"
+      "source": "https://www.drom.ru/catalog/nissan/march/g_1992_9457/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1995_Nissan_Micra_L_1.0_Front.jpg/330px-1995_Nissan_Micra_L_1.0_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Nissan_Micra_L_1.0_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/march/3",
       "name": "Nissan March, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/march/g_2002_9455/"
+      "source": "https://www.drom.ru/catalog/nissan/march/g_2002_9455/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Nissan_March_K12_005_%28cropped%29.JPG/330px-Nissan_March_K12_005_%28cropped%29.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_March_K12_005_(cropped).JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/march/4",
       "name": "Nissan March, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/march/g_2010_1273/"
+      "source": "https://www.drom.ru/catalog/nissan/march/g_2010_1273/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2012_Nissan_Micra_%28K13_MY12%29_ST_hatchback_%282015-07-03%29_01.jpg/330px-2012_Nissan_Micra_%28K13_MY12%29_ST_hatchback_%282015-07-03%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Nissan_Micra_(K13_MY12)_ST_hatchback_(2015-07-03)_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/march_box/2",
@@ -942,62 +1522,118 @@
     {
       "id": "nissan/maxima/3",
       "name": "Nissan Maxima, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/maxima/g_1988_504/"
+      "source": "https://www.drom.ru/catalog/nissan/maxima/g_1988_504/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/1989_Nissan_Maxima_in_Blueish_Silver%2C_front_left_%28Queens_Village%29.jpg/330px-1989_Nissan_Maxima_in_Blueish_Silver%2C_front_left_%28Queens_Village%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Nissan_Maxima_in_Blueish_Silver,_front_left_(Queens_Village).jpg",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/maxima/4",
       "name": "Nissan Maxima, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/maxima/g_1994_5791/"
+      "source": "https://www.drom.ru/catalog/nissan/maxima/g_1994_5791/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/1995-1996_Nissan_Maxima_--_03-21-2012.JPG/330px-1995-1996_Nissan_Maxima_--_03-21-2012.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995-1996_Nissan_Maxima_--_03-21-2012.JPG",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/maxima/5",
       "name": "Nissan Maxima, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2000_918/"
+      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2000_918/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/00-01_Nissan_Maxima_4.jpg/330px-00-01_Nissan_Maxima_4.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:00-01_Nissan_Maxima_4.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/maxima/6",
       "name": "Nissan Maxima, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2003_7924/"
+      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2003_7924/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2005_Nissan_Maxima_3.5_SL%2C_front_right.jpg/330px-2005_Nissan_Maxima_3.5_SL%2C_front_right.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Nissan_Maxima_3.5_SL,_front_right.jpg",
+      "author": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/maxima/7",
       "name": "Nissan Maxima, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2008_7926/"
+      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2008_7926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2010_Nissan_Maxima_SV_Sport_--_05-03-2010.jpg/330px-2010_Nissan_Maxima_SV_Sport_--_05-03-2010.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Nissan_Maxima_SV_Sport_--_05-03-2010.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/maxima/8",
       "name": "Nissan Maxima, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2015_23445/"
+      "source": "https://www.drom.ru/catalog/nissan/maxima/g_2015_23445/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nissan_Maxima_%28A36%29_IMG_0337.jpg/330px-Nissan_Maxima_%28A36%29_IMG_0337.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Maxima_(A36)_IMG_0337.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/micra/1",
       "name": "Nissan Micra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/micra/g_1982_10137/"
+      "source": "https://www.drom.ru/catalog/nissan/micra/g_1982_10137/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nissan_Micra_1982_Cambridge.jpg/330px-Nissan_Micra_1982_Cambridge.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Micra_1982_Cambridge.jpg",
+      "author": "Charles01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/micra/2",
       "name": "Nissan Micra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/micra/g_1992_10139/"
+      "source": "https://www.drom.ru/catalog/nissan/micra/g_1992_10139/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1995_Nissan_Micra_L_1.0_Front.jpg/330px-1995_Nissan_Micra_L_1.0_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Nissan_Micra_L_1.0_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/micra/3",
       "name": "Nissan Micra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/micra/g_2002_9854/"
+      "source": "https://www.drom.ru/catalog/nissan/micra/g_2002_9854/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Nissan_March_K12_005_%28cropped%29.JPG/330px-Nissan_March_K12_005_%28cropped%29.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_March_K12_005_(cropped).JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/micra/4",
       "name": "Nissan Micra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/micra/g_2010_8413/"
+      "source": "https://www.drom.ru/catalog/nissan/micra/g_2010_8413/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2012_Nissan_Micra_%28K13_MY12%29_ST_hatchback_%282015-07-03%29_01.jpg/330px-2012_Nissan_Micra_%28K13_MY12%29_ST_hatchback_%282015-07-03%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Nissan_Micra_(K13_MY12)_ST_hatchback_(2015-07-03)_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/micra/5",
       "name": "Nissan Micra, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/micra/g_2016_16552/"
+      "source": "https://www.drom.ru/catalog/nissan/micra/g_2016_16552/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2017_Nissan_Micra_N-Connecta_IG-T_900cc_Front_%281%29.jpg/330px-2017_Nissan_Micra_N-Connecta_IG-T_900cc_Front_%281%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Micra_N-Connecta_IG-T_900cc_Front_(1).jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/micra/6",
       "name": "Nissan Micra, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/micra/g_2025_22483/"
+      "source": "https://www.drom.ru/catalog/nissan/micra/g_2025_22483/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Nissan_Micra_Evolve_%28VI%29_%E2%80%93_f_11042026.jpg/330px-Nissan_Micra_Evolve_%28VI%29_%E2%80%93_f_11042026.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Micra_Evolve_(VI)_%E2%80%93_f_11042026.jpg",
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "nissan/micra_c_c/3",
@@ -1027,12 +1663,20 @@
     {
       "id": "nissan/murano/1",
       "name": "Nissan Murano, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/murano/g_2002_924/"
+      "source": "https://www.drom.ru/catalog/nissan/murano/g_2002_924/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nissan--Murano.jpg/330px-Nissan--Murano.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan--Murano.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/murano/2",
       "name": "Nissan Murano, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/murano/g_2007_4922/"
+      "source": "https://www.drom.ru/catalog/nissan/murano/g_2007_4922/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2009_Nissan_Murano_S_--_11-24-2009.jpg/330px-2009_Nissan_Murano_S_--_11-24-2009.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Nissan_Murano_S_--_11-24-2009.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/murano/3",
@@ -1047,12 +1691,22 @@
     {
       "id": "nissan/n6/1",
       "name": "Nissan N6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/n6/g_2025_23252/"
+      "source": "https://www.drom.ru/catalog/nissan/n6/g_2025_23252/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nissan_N6_For_Guangzhou_Auto_Show_2025.jpg/330px-Nissan_N6_For_Guangzhou_Auto_Show_2025.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_N6_For_Guangzhou_Auto_Show_2025.jpg",
+      "author": "Nissangeniss",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/n7/1",
       "name": "Nissan N7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/n7/g_2024_21631/"
+      "source": "https://www.drom.ru/catalog/nissan/n7/g_2024_21631/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nissan_N7_006.jpg/330px-Nissan_N7_006.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_N7_006.jpg",
+      "author": "JustAnotherCarDesigner",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/navara/1",
@@ -1062,7 +1716,11 @@
     {
       "id": "nissan/navara/2",
       "name": "Nissan Navara, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/navara/g_2004_8134/"
+      "source": "https://www.drom.ru/catalog/nissan/navara/g_2004_8134/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2010_Nissan_Navara_%28D40%29_ST_4-door_utility_%282011-04-22%29_01.jpg/330px-2010_Nissan_Navara_%28D40%29_ST_4-door_utility_%282011-04-22%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Nissan_Navara_(D40)_ST_4-door_utility_(2011-04-22)_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/navara/3",
@@ -1077,17 +1735,31 @@
     {
       "id": "nissan/note/1",
       "name": "Nissan Note, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/note/g_2005_1396/"
+      "source": "https://www.drom.ru/catalog/nissan/note/g_2005_1396/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2005_Nissan_Note_01.jpg/330px-2005_Nissan_Note_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Nissan_Note_01.jpg",
+      "author": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/note/2",
       "name": "Nissan Note, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/note/g_2012_1786/"
+      "source": "https://www.drom.ru/catalog/nissan/note/g_2012_1786/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Nissan_Note_%28E12%29_IMG_0338.jpg/330px-Nissan_Note_%28E12%29_IMG_0338.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Note_%28E12%29_IMG_0338.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/note/3",
       "name": "Nissan Note, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/note/g_2020_12498/"
+      "source": "https://www.drom.ru/catalog/nissan/note/g_2020_12498/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nissan_Note_e-POWER_%28E13%29%2C_2021%2C_front-left.jpg/330px-Nissan_Note_e-POWER_%28E13%29%2C_2021%2C_front-left.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Note_e-POWER_%28E13%29%2C_2021%2C_front-left.jpg",
+      "author": "Kazyakuruma",
+      "license": "CC0"
     },
     {
       "id": "nissan/np300/1",
@@ -1112,7 +1784,12 @@
     {
       "id": "nissan/nv200/1",
       "name": "Nissan NV200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/nv200/g_2009_10749/"
+      "source": "https://www.drom.ru/catalog/nissan/nv200/g_2009_10749/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2021_Nissan_NV200_Vanette.jpg/330px-2021_Nissan_NV200_Vanette.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Nissan_NV200_Vanette.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/nv200/2",
@@ -1142,7 +1819,12 @@
     {
       "id": "nissan/nx8/1",
       "name": "Nissan NX8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/nx8/g_2025_23755/"
+      "source": "https://www.drom.ru/catalog/nissan/nx8/g_2025_23755/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Nissan_NX8_EV_01_China_2026-03-19.jpg/330px-Nissan_NX8_EV_01_China_2026-03-19.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_NX8_EV_01_China_2026-03-19.jpg",
+      "author": "Navigator84",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/otti/1",
@@ -1157,67 +1839,125 @@
     {
       "id": "nissan/pao/1",
       "name": "Nissan Pao, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pao/g_1989_458/"
+      "source": "https://www.drom.ru/catalog/nissan/pao/g_1989_458/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nissan_Pao_001.JPG/330px-Nissan_Pao_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Pao_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/pathfinder/1",
       "name": "Nissan Pathfinder, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_1985_8579/"
+      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_1985_8579/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/90-92_Nissan_Pathfinder.jpg/330px-90-92_Nissan_Pathfinder.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:90-92_Nissan_Pathfinder.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/pathfinder/2",
       "name": "Nissan Pathfinder, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_1997_12535/"
+      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_1997_12535/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1997_Nissan_Pathfinder_%28WX%29_RX_wagon_%28front%29.jpg/330px-1997_Nissan_Pathfinder_%28WX%29_RX_wagon_%28front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Nissan_Pathfinder_(WX)_RX_wagon_(front).jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/pathfinder/3",
       "name": "Nissan Pathfinder, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_2004_5597/"
+      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_2004_5597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/05-07_Nissan_Pathfinder_.jpg/330px-05-07_Nissan_Pathfinder_.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:05-07_Nissan_Pathfinder_.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/pathfinder/4",
       "name": "Nissan Pathfinder, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_2014_2253/"
+      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_2014_2253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2014_Nissan_Pathfinder_%28R52_MY14%29_Ti_4WD_wagon_%282015-07-09%29_02.jpg/330px-2014_Nissan_Pathfinder_%28R52_MY14%29_Ti_4WD_wagon_%282015-07-09%29_02.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Nissan_Pathfinder_(R52_MY14)_Ti_4WD_wagon_(2015-07-09)_02.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/pathfinder/5",
       "name": "Nissan Pathfinder, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_2021_12918/"
+      "source": "https://www.drom.ru/catalog/nissan/pathfinder/g_2021_12918/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2023_Nissan_Pathfinder_SL%2C_front_4.5.23.jpg/330px-2023_Nissan_Pathfinder_SL%2C_front_4.5.23.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Pathfinder_SL,_front_4.5.23.jpg",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/patrol/1",
       "name": "Nissan Patrol, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1951_20722/"
+      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1951_20722/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NissanPatrol4W61.jpg/330px-NissanPatrol4W61.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NissanPatrol4W61.jpg",
+      "author": "ATAC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/patrol/2",
       "name": "Nissan Patrol, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1961_20716/"
+      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1961_20716/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/NissanPatrol.jpg/330px-NissanPatrol.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NissanPatrol.jpg",
+      "author": "ATAC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/patrol/3",
       "name": "Nissan Patrol, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1979_10179/"
+      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1979_10179/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Nissan_Patrol_160_3door.JPG/330px-Nissan_Patrol_160_3door.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Patrol_160_3door.JPG",
+      "author": "Corvettec6r",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/patrol/4",
       "name": "Nissan Patrol, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1987_6275/"
+      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1987_6275/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/1992_Nissan_Patrol_%28GQ_II%29_ST_wagon_%282010-09-23%29.jpg/330px-1992_Nissan_Patrol_%28GQ_II%29_ST_wagon_%282010-09-23%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Nissan_Patrol_(GQ_II)_ST_wagon_(2010-09-23).jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/patrol/5",
       "name": "Nissan Patrol, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1997_8372/"
+      "source": "https://www.drom.ru/catalog/nissan/patrol/g_1997_8372/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nissan_Patrol_front_20080227.jpg/330px-Nissan_Patrol_front_20080227.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Patrol_front_20080227.jpg",
+      "author": "Rudolf Stricker",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/patrol/6",
       "name": "Nissan Patrol, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/patrol/g_2010_1399/"
+      "source": "https://www.drom.ru/catalog/nissan/patrol/g_2010_1399/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2014_Nissan_Patrol_%28Y62%29_ST-L_wagon_%282015-08-07%29_01.jpg/330px-2014_Nissan_Patrol_%28Y62%29_ST-L_wagon_%282015-08-07%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Nissan_Patrol_(Y62)_ST-L_wagon_(2015-08-07)_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/patrol/7",
       "name": "Nissan Patrol, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/patrol/g_2024_21087/"
+      "source": "https://www.drom.ru/catalog/nissan/patrol/g_2024_21087/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nissan_Patrol_V6T_LE_Titanium.jpg/330px-Nissan_Patrol_V6T_LE_Titanium.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Patrol_V6T_LE_Titanium.jpg",
+      "author": "TTTNIS",
+      "license": "CC0"
     },
     {
       "id": "nissan/pick-up/1",
@@ -1242,12 +1982,22 @@
     {
       "id": "nissan/prairie/1",
       "name": "Nissan Prairie, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/prairie/g_1982_13536/"
+      "source": "https://www.drom.ru/catalog/nissan/prairie/g_1982_13536/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/The_frontview_of_Nissan_PRAIRIE_JW-G_mid-year_1984.jpg/330px-The_frontview_of_Nissan_PRAIRIE_JW-G_mid-year_1984.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Nissan_PRAIRIE_JW-G_mid-year_1984.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/prairie/2",
       "name": "Nissan Prairie, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/prairie/g_1988_485/"
+      "source": "https://www.drom.ru/catalog/nissan/prairie/g_1988_485/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nissan_Prairie_1988.jpg/330px-Nissan_Prairie_1988.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Prairie_1988.jpg",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/prairie_joy/2",
@@ -1257,12 +2007,20 @@
     {
       "id": "nissan/presage/1",
       "name": "Nissan Presage, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/presage/g_1998_490/"
+      "source": "https://www.drom.ru/catalog/nissan/presage/g_1998_490/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1998-2001_NISSAN_Presage.jpg/330px-1998-2001_NISSAN_Presage.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2001_NISSAN_Presage.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/presage/2",
       "name": "Nissan Presage, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/presage/g_2003_491/"
+      "source": "https://www.drom.ru/catalog/nissan/presage/g_2003_491/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2003-2006_NISSAN_PRESAGE_X_3.5.jpg/330px-2003-2006_NISSAN_PRESAGE_X_3.5.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2006_NISSAN_PRESAGE_X_3.5.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/presea/1",
@@ -1277,22 +2035,42 @@
     {
       "id": "nissan/president/1",
       "name": "Nissan President, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/president/g_1965_12937/"
+      "source": "https://www.drom.ru/catalog/nissan/president/g_1965_12937/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Nissan-President150.JPG/330px-Nissan-President150.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-President150.JPG",
+      "author": "Ypy31",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/president/2",
       "name": "Nissan President, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/president/g_1973_12934/"
+      "source": "https://www.drom.ru/catalog/nissan/president/g_1973_12934/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Nissan_President_H250_%281976%29_Classic-Days_2022_IMG_7103.jpg/330px-Nissan_President_H250_%281976%29_Classic-Days_2022_IMG_7103.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_President_H250_%281976%29_Classic-Days_2022_IMG_7103.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/president/3",
       "name": "Nissan President, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/president/g_1989_492/"
+      "source": "https://www.drom.ru/catalog/nissan/president/g_1989_492/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Nissan_presidentjs_pg50_typel_1_f.jpg/330px-Nissan_presidentjs_pg50_typel_1_f.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_presidentjs_pg50_typel_1_f.jpg",
+      "author": "Toyotacoronaexsaloon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/president/4",
       "name": "Nissan President, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/president/g_2003_493/"
+      "source": "https://www.drom.ru/catalog/nissan/president/g_2003_493/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nissan_President.png/330px-Nissan_President.png",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_President.png",
+      "author": "早霜改二(2代目)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/primastar/1",
@@ -1307,17 +2085,31 @@
     {
       "id": "nissan/primera/1",
       "name": "Nissan Primera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/primera/g_1991_481/"
+      "source": "https://www.drom.ru/catalog/nissan/primera/g_1991_481/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nissan_Primera_SRi_%2822126083970%29.jpg/330px-Nissan_Primera_SRi_%2822126083970%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Primera_SRi_(22126083970).jpg",
+      "author": "TuRbO_J from Adelaide, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/primera/2",
       "name": "Nissan Primera, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/primera/g_1995_477/"
+      "source": "https://www.drom.ru/catalog/nissan/primera/g_1995_477/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Nissan_Primera_001.JPG/330px-Nissan_Primera_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Primera_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/primera/3",
       "name": "Nissan Primera, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/primera/g_2002_916/"
+      "source": "https://www.drom.ru/catalog/nissan/primera/g_2002_916/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2001-2003_NISSAN_PRIMERA_WAGON.jpg/330px-2001-2003_NISSAN_PRIMERA_WAGON.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2003_NISSAN_PRIMERA_WAGON.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/primera/4",
@@ -1332,47 +2124,90 @@
     {
       "id": "nissan/pulsar/1",
       "name": "Nissan Pulsar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1978_17668/"
+      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1978_17668/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nissan_Cherry_in_Autumn_1981.jpg/330px-Nissan_Cherry_in_Autumn_1981.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Cherry_in_Autumn_1981.jpg",
+      "author": "Charles01",
+      "license": "Public domain"
     },
     {
       "id": "nissan/pulsar/2",
       "name": "Nissan Pulsar, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1982_10129/"
+      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1982_10129/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nissan_Cherry_per_UK_nomenclature_first_registered_sep_1984_1270cc.JPG/330px-Nissan_Cherry_per_UK_nomenclature_first_registered_sep_1984_1270cc.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Cherry_per_UK_nomenclature_first_registered_sep_1984_1270cc.JPG",
+      "author": "Charles01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/pulsar/3",
       "name": "Nissan Pulsar, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1986_10106/"
+      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1986_10106/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/1990_Nissan_Pulsar_Q_%2835611811390%29.jpg/330px-1990_Nissan_Pulsar_Q_%2835611811390%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Nissan_Pulsar_Q_(35611811390).jpg",
+      "author": "Riley from Christchurch, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/pulsar/4",
       "name": "Nissan Pulsar, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1990_8182/"
+      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1990_8182/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/1993_Nissan_Pulsar_%28N14_CBU%29_LX_5-door_hatchback_%282015-07-14%29_01.jpg/330px-1993_Nissan_Pulsar_%28N14_CBU%29_LX_5-door_hatchback_%282015-07-14%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Nissan_Pulsar_(N14_CBU)_LX_5-door_hatchback_(2015-07-14)_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/pulsar/5",
       "name": "Nissan Pulsar, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1995_460/"
+      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_1995_460/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nissan_N15_Pulsar_4Door_CJ-%E2%85%A1_%28cropped%29.JPG/330px-Nissan_N15_Pulsar_4Door_CJ-%E2%85%A1_%28cropped%29.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_N15_Pulsar_4Door_CJ-%E2%85%A1_(cropped).JPG",
+      "author": "DY5W-sport",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/pulsar/6",
       "name": "Nissan Pulsar, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_2014_10205/"
+      "source": "https://www.drom.ru/catalog/nissan/pulsar/g_2014_10205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2018_Nissan_Pulsar_Tekna_DIG-T_CVT_1.2_Front.jpg/330px-2018_Nissan_Pulsar_Tekna_DIG-T_CVT_1.2_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Pulsar_Tekna_DIG-T_CVT_1.2_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/qashqai/1",
       "name": "Nissan Qashqai, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/qashqai/g_2006_4115/"
+      "source": "https://www.drom.ru/catalog/nissan/qashqai/g_2006_4115/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2007_Nissan_Qashqai_Visia_DCi_2WD_1.5_Front.jpg/330px-2007_Nissan_Qashqai_Visia_DCi_2WD_1.5_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Nissan_Qashqai_Visia_DCi_2WD_1.5_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/qashqai/2",
       "name": "Nissan Qashqai, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/qashqai/g_2013_2151/"
+      "source": "https://www.drom.ru/catalog/nissan/qashqai/g_2013_2151/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2015_Nissan_Qashqai_Acenta_dCi_-_1461cc_1.5_%28110PS%29_Diesel_-_White_-_04-2024%2C_Front.jpg/330px-2015_Nissan_Qashqai_Acenta_dCi_-_1461cc_1.5_%28110PS%29_Diesel_-_White_-_04-2024%2C_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Nissan_Qashqai_Acenta_dCi_-_1461cc_1.5_(110PS)_Diesel_-_White_-_04-2024,_Front.jpg",
+      "author": "Harvey Bold",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "nissan/qashqai/3",
       "name": "Nissan Qashqai, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/qashqai/g_2021_20945/"
+      "source": "https://www.drom.ru/catalog/nissan/qashqai/g_2021_20945/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Nissan_Qashqai_%28III%29_%E2%80%93_f_11102025.jpg/330px-Nissan_Qashqai_%28III%29_%E2%80%93_f_11102025.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Qashqai_(III)_%E2%80%93_f_11102025.jpg",
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "nissan/qashqai_2/1",
@@ -1382,42 +2217,77 @@
     {
       "id": "nissan/quest/1",
       "name": "Nissan Quest, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/quest/g_1995_25439/"
+      "source": "https://www.drom.ru/catalog/nissan/quest/g_1995_25439/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/1993_Nissan_Quest_GXE_minivan.jpg/330px-1993_Nissan_Quest_GXE_minivan.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Nissan_Quest_GXE_minivan.jpg",
+      "author": "MisterFuzzy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/quest/2",
       "name": "Nissan Quest, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/quest/g_1998_10195/"
+      "source": "https://www.drom.ru/catalog/nissan/quest/g_1998_10195/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/99-02_Nissan_Quest.jpg/330px-99-02_Nissan_Quest.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:99-02_Nissan_Quest.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/quest/3",
       "name": "Nissan Quest, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/quest/g_2003_7391/"
+      "source": "https://www.drom.ru/catalog/nissan/quest/g_2003_7391/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/3rd-Nissan-Quest.jpg/330px-3rd-Nissan-Quest.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd-Nissan-Quest.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/quest/4",
       "name": "Nissan Quest, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/quest/g_2010_7393/"
+      "source": "https://www.drom.ru/catalog/nissan/quest/g_2010_7393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2011_Nissan_Quest_SL_--_04-22-2011.jpg/330px-2011_Nissan_Quest_SL_--_04-22-2011.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Nissan_Quest_SL_--_04-22-2011.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/rasheen/1",
       "name": "Nissan Rasheen, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/rasheen/g_1994_24330/"
+      "source": "https://www.drom.ru/catalog/nissan/rasheen/g_1994_24330/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/1997-2000_NISSAN_Rasheen.jpg/330px-1997-2000_NISSAN_Rasheen.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997-2000_NISSAN_Rasheen.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/rogue/1",
       "name": "Nissan Rogue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/rogue/g_2007_10199/"
+      "source": "https://www.drom.ru/catalog/nissan/rogue/g_2007_10199/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2008-Nissan-Rogue.jpg/330px-2008-Nissan-Rogue.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-Nissan-Rogue.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/rogue/2",
       "name": "Nissan Rogue, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/rogue/g_2014_2583/"
+      "source": "https://www.drom.ru/catalog/nissan/rogue/g_2014_2583/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2016_Nissan_Rogue_SV_in_Brilliant_Silver%2C_front_left%2C_2021-04-13.jpg/330px-2016_Nissan_Rogue_SV_in_Brilliant_Silver%2C_front_left%2C_2021-04-13.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Nissan_Rogue_SV_in_Brilliant_Silver,_front_left,_2021-04-13.jpg",
+      "author": "Elise240SX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/rogue/3",
       "name": "Nissan Rogue, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/rogue/g_2020_16341/"
+      "source": "https://www.drom.ru/catalog/nissan/rogue/g_2020_16341/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2021_Nissan_Rogue_SV_AWD%2C_front_1.1.21.jpg/330px-2021_Nissan_Rogue_SV_AWD%2C_front_1.1.21.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Rogue_SV_AWD,_front_1.1.21.jpg",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/rogue/4",
@@ -1452,7 +2322,12 @@
     {
       "id": "nissan/s-cargo/1",
       "name": "Nissan S-Cargo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/s-cargo/g_1989_375/"
+      "source": "https://www.drom.ru/catalog/nissan/s-cargo/g_1989_375/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nissan_S-Cargo_001.JPG/330px-Nissan_S-Cargo_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_S-Cargo_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/safari/1",
@@ -1472,37 +2347,67 @@
     {
       "id": "nissan/sakura/1",
       "name": "Nissan Sakura, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sakura/g_2022_15560/"
+      "source": "https://www.drom.ru/catalog/nissan/sakura/g_2022_15560/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2024_Nissan_Sakura_G.jpg/330px-2024_Nissan_Sakura_G.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Sakura_G.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/sentra/1",
       "name": "Nissan Sentra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1982_12969/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1982_12969/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1st-Nissan-Sentra-sedan.jpg/330px-1st-Nissan-Sentra-sedan.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Nissan-Sentra-sedan.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/sentra/2",
       "name": "Nissan Sentra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1986_12979/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1986_12979/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Nissan-Sentra-coupe.jpg/330px-Nissan-Sentra-coupe.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan-Sentra-coupe.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/sentra/3",
       "name": "Nissan Sentra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1990_10210/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1990_10210/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Nissan_Sentra_E_sedan.jpg/330px-Nissan_Sentra_E_sedan.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_E_sedan.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/sentra/4",
       "name": "Nissan Sentra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1994_10212/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_1994_10212/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/1995-1997_Nissan_Sentra_--_03-21-2012.JPG/330px-1995-1997_Nissan_Sentra_--_03-21-2012.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995-1997_Nissan_Sentra_--_03-21-2012.JPG",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/sentra/5",
       "name": "Nissan Sentra, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2000_10214/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2000_10214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2002_Nissan_Sentra_GXE_in_Radium_Metallic%2C_front_left.jpg/330px-2002_Nissan_Sentra_GXE_in_Radium_Metallic%2C_front_left.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Nissan_Sentra_GXE_in_Radium_Metallic,_front_left.jpg",
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/sentra/6",
       "name": "Nissan Sentra, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2006_10215/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2006_10215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nissan_Sentra_SL.jpg/330px-Nissan_Sentra_SL.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_SL.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/sentra/7",
@@ -1512,142 +2417,277 @@
     {
       "id": "nissan/sentra/8",
       "name": "Nissan Sentra, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2019_16487/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2019_16487/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2020_Nissan_Sentra_SV%2C_front_10.22.20.jpg/330px-2020_Nissan_Sentra_SV%2C_front_10.22.20.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Sentra_SV,_front_10.22.20.jpg",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/sentra/9",
       "name": "Nissan Sentra, 9 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2025_23358/"
+      "source": "https://www.drom.ru/catalog/nissan/sentra/g_2025_23358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2026_Nissan_Sentra_front_view.jpg/330px-2026_Nissan_Sentra_front_view.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Sentra_front_view.jpg",
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "nissan/serena/1",
       "name": "Nissan Serena, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/serena/g_1991_8526/"
+      "source": "https://www.drom.ru/catalog/nissan/serena/g_1991_8526/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nissan_Serena_C23_001.JPG/330px-Nissan_Serena_C23_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Serena_C23_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/serena/2",
       "name": "Nissan Serena, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/serena/g_1999_445/"
+      "source": "https://www.drom.ru/catalog/nissan/serena/g_1999_445/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/1999-2001_Nissan_Serena.jpg/330px-1999-2001_Nissan_Serena.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2001_Nissan_Serena.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/serena/3",
       "name": "Nissan Serena, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/serena/g_2005_864/"
+      "source": "https://www.drom.ru/catalog/nissan/serena/g_2005_864/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/NISSAN_SERENA_C25.jpg/330px-NISSAN_SERENA_C25.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_SERENA_C25.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/serena/4",
       "name": "Nissan Serena, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/serena/g_2010_1354/"
+      "source": "https://www.drom.ru/catalog/nissan/serena/g_2010_1354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/NISSAN_SERENA_C26_20G.jpg/330px-NISSAN_SERENA_C26_20G.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_SERENA_C26_20G.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/serena/5",
       "name": "Nissan Serena, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/serena/g_2016_7153/"
+      "source": "https://www.drom.ru/catalog/nissan/serena/g_2016_7153/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2016_Nissan_Serena_X_hybrid_%28pre-facelift%2C_front%29.jpg/330px-2016_Nissan_Serena_X_hybrid_%28pre-facelift%2C_front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Nissan_Serena_X_hybrid_(pre-facelift,_front).jpg",
+      "author": "User3204",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/serena/6",
       "name": "Nissan Serena, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/serena/g_2022_16801/"
+      "source": "https://www.drom.ru/catalog/nissan/serena/g_2022_16801/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Nissan_SERENA_e-POWER_XV_%286AA-GC28%29_front.jpg/330px-Nissan_SERENA_e-POWER_XV_%286AA-GC28%29_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_SERENA_e-POWER_XV_%286AA-GC28%29_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/silvia/1",
       "name": "Nissan Silvia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1965_17681/"
+      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1965_17681/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nissan_Silvia_CSP311.jpg/330px-Nissan_Silvia_CSP311.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Silvia_CSP311.jpg",
+      "author": "Rikita",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/silvia/2",
       "name": "Nissan Silvia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1975_17679/"
+      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1975_17679/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/1975_Nissan_New_Silvia_LS_Type_S.jpg/330px-1975_Nissan_New_Silvia_LS_Type_S.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Nissan_New_Silvia_LS_Type_S.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/silvia/3",
       "name": "Nissan Silvia, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1979_17677/"
+      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1979_17677/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Silvia2000ZSE-X_16.jpg/330px-Silvia2000ZSE-X_16.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Silvia2000ZSE-X_16.jpg",
+      "author": "Communi core by S.Fujioka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/silvia/4",
       "name": "Nissan Silvia, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1983_12568/"
+      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1983_12568/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1985_Nissan_Silvia_Coupe_RS-X_Turbo.jpg/330px-1985_Nissan_Silvia_Coupe_RS-X_Turbo.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Nissan_Silvia_Coupe_RS-X_Turbo.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/silvia/5",
       "name": "Nissan Silvia, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1988_410/"
+      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1988_410/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/1988_Nissan_Silvia_Q%27s.jpg/330px-1988_Nissan_Silvia_Q%27s.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Nissan_Silvia_Q%27s.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/silvia/6",
       "name": "Nissan Silvia, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1993_411/"
+      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1993_411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Nissan_Silvia_Q%27s_%28E-S14%29_front.jpg/330px-Nissan_Silvia_Q%27s_%28E-S14%29_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Silvia_Q%27s_(E-S14)_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/silvia/7",
       "name": "Nissan Silvia, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1999_412/"
+      "source": "https://www.drom.ru/catalog/nissan/silvia/g_1999_412/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/The_frontview_of_Nissan_Silvia_spec_S_%28S15%29_%28cropped%29.JPG/330px-The_frontview_of_Nissan_Silvia_spec_S_%28S15%29_%28cropped%29.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Nissan_Silvia_spec_S_(S15)_(cropped).JPG",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/skyline/1",
       "name": "Nissan Skyline, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1962_15842/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1962_15842/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Prince_Skyline_ALSI-1_001.jpg/330px-Prince_Skyline_ALSI-1_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Prince_Skyline_ALSI-1_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/skyline/2",
       "name": "Nissan Skyline, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1963_15839/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1963_15839/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prince_Skyline_S50_1500_Deluxe_001.jpg/330px-Prince_Skyline_S50_1500_Deluxe_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Prince_Skyline_S50_1500_Deluxe_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/skyline/3",
       "name": "Nissan Skyline, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1970_15837/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1970_15837/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Nissan_Skyline_C10_001.jpg/330px-Nissan_Skyline_C10_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_C10_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/skyline/4",
       "name": "Nissan Skyline, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1972_15833/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1972_15833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nissan_Skyline_C111_2000_GTX-E_001.jpg/330px-Nissan_Skyline_C111_2000_GTX-E_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_C111_2000_GTX-E_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/skyline/5",
       "name": "Nissan Skyline, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1977_15827/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1977_15827/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Nissan_Skyline_C211_2000_GT-EL_001.jpg/330px-Nissan_Skyline_C211_2000_GT-EL_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_C211_2000_GT-EL_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/skyline/6",
       "name": "Nissan Skyline, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1981_10464/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1981_10464/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/1983_Nissan_Skyline_%28R30%29_2.4E_hatchback_%282015-08-07%29_01.jpg/330px-1983_Nissan_Skyline_%28R30%29_2.4E_hatchback_%282015-08-07%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Nissan_Skyline_(R30)_2.4E_hatchback_(2015-08-07)_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/skyline/7",
       "name": "Nissan Skyline, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1986_415/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1986_415/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/1986_Nissan_Skyline_%28R31%29_GXE_sedan_%2825969891463%29.jpg/330px-1986_Nissan_Skyline_%28R31%29_GXE_sedan_%2825969891463%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Nissan_Skyline_(R31)_GXE_sedan_(25969891463).jpg",
+      "author": "Jeremy from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/skyline/8",
       "name": "Nissan Skyline, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1989_416/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1989_416/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nissan_skyline_hcr32_gtstypes_1_f_%28cropped%29.jpg/330px-Nissan_skyline_hcr32_gtstypes_1_f_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_skyline_hcr32_gtstypes_1_f_(cropped).jpg",
+      "author": "Toyotacoronaexsaloon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/skyline/9",
       "name": "Nissan Skyline, 9 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1993_417/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1993_417/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/1993-1996_Nissan_Skyline_%28R33%29_GTS25t_sedan_01.jpg/330px-1993-1996_Nissan_Skyline_%28R33%29_GTS25t_sedan_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-1996_Nissan_Skyline_(R33)_GTS25t_sedan_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/skyline/10",
       "name": "Nissan Skyline, 10 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1998_418/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_1998_418/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nissan_SKYLINE_SEDAN_25GT_%28GF-ER34%29_front_%28cropped%29.jpg/330px-Nissan_SKYLINE_SEDAN_25GT_%28GF-ER34%29_front_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_SKYLINE_SEDAN_25GT_(GF-ER34)_front_(cropped).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/skyline/11",
       "name": "Nissan Skyline, 11 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_2003_426/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_2003_426/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2004-2006_NISSAN_SKYLINE_SEDAN_V35_250GT_FOUR.jpg/330px-2004-2006_NISSAN_SKYLINE_SEDAN_V35_250GT_FOUR.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2006_NISSAN_SKYLINE_SEDAN_V35_250GT_FOUR.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/skyline/12",
       "name": "Nissan Skyline, 12 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_2007_1048/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_2007_1048/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2006-2008_NISSAN_SKYLINE.jpg/330px-2006-2008_NISSAN_SKYLINE.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2008_NISSAN_SKYLINE.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/skyline/13",
       "name": "Nissan Skyline, 13 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline/g_2013_2068/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline/g_2013_2068/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nissan_Skyline_350GT_Hybrid_Type_P.jpg/330px-Nissan_Skyline_350GT_Hybrid_Type_P.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_350GT_Hybrid_Type_P.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/skyline_crossover/12",
@@ -1657,27 +2697,51 @@
     {
       "id": "nissan/skyline_gt-r/8",
       "name": "Nissan Skyline GT-R, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline_gt-r/g_1989_427/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline_gt-r/g_1989_427/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nissan_Skyline_R32_GT-R_001.jpg/330px-Nissan_Skyline_R32_GT-R_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R32_GT-R_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/skyline_gt-r/9",
       "name": "Nissan Skyline GT-R, 9 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline_gt-r/g_1995_428/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline_gt-r/g_1995_428/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Nissan_Skyline_R33_GT-R_001.jpg/330px-Nissan_Skyline_R33_GT-R_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R33_GT-R_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/skyline_gt-r/10",
       "name": "Nissan Skyline GT-R, 10 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/skyline_gt-r/g_1999_429/"
+      "source": "https://www.drom.ru/catalog/nissan/skyline_gt-r/g_1999_429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nissan_Skyline_R34_GT-R_N%C3%BCr_001.jpg/330px-Nissan_Skyline_R34_GT-R_N%C3%BCr_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R34_GT-R_N%C3%BCr_001.jpg",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "nissan/stagea/1",
       "name": "Nissan Stagea, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/stagea/g_1996_430/"
+      "source": "https://www.drom.ru/catalog/nissan/stagea/g_1996_430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/1996_Nissan_Stagea_C34.jpg/330px-1996_Nissan_Stagea_C34.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Nissan_Stagea_C34.jpg",
+      "author": "ja:User:Junjun",
+      "license": "Public domain"
     },
     {
       "id": "nissan/stagea/2",
       "name": "Nissan Stagea, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/stagea/g_2001_431/"
+      "source": "https://www.drom.ru/catalog/nissan/stagea/g_2001_431/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nissan_Stagea_M35_AR-X_Four_001.JPG/330px-Nissan_Stagea_M35_AR-X_Four_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Stagea_M35_AR-X_Four_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/stanza/1",
@@ -1702,42 +2766,81 @@
     {
       "id": "nissan/sunny/2",
       "name": "Nissan Sunny, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1970_17712/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1970_17712/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/1971_Datsun_1200_Saloon_%289048869754%29.jpg/330px-1971_Datsun_1200_Saloon_%289048869754%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1971_Datsun_1200_Saloon_(9048869754).jpg",
+      "author": "Riley from Christchurch, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/sunny/3",
       "name": "Nissan Sunny, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1973_17708/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1973_17708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Datsun_Sunny_Excellent_Sedan_PB210_1.4GL.jpg/330px-Datsun_Sunny_Excellent_Sedan_PB210_1.4GL.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun_Sunny_Excellent_Sedan_PB210_1.4GL.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/sunny/4",
       "name": "Nissan Sunny, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1977_19999/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1977_19999/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Datsun-SunnyB310.JPG/330px-Datsun-SunnyB310.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun-SunnyB310.JPG",
+      "author": "Ypy31",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/sunny/5",
       "name": "Nissan Sunny, 5 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1981_17688/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1981_17688/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/A931GLJ_NIssan_Sunny_1.5_Gl.jpg/330px-A931GLJ_NIssan_Sunny_1.5_Gl.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A931GLJ_NIssan_Sunny_1.5_Gl.jpg",
+      "author": "kitmasterbloke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "nissan/sunny/6",
       "name": "Nissan Sunny, 6 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1985_10075/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1985_10075/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nissan_Sunny_1987.JPG/330px-Nissan_Sunny_1987.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Sunny_1987.JPG",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/sunny/7",
       "name": "Nissan Sunny, 7 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1990_398/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1990_398/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Nissan_Sunny_B13_071.JPG/330px-Nissan_Sunny_B13_071.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Sunny_B13_071.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/sunny/8",
       "name": "Nissan Sunny, 8 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1993_399/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1993_399/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/1995_Nissan_Sunny_%28B14%29_EX_Saloon_%28front%29.jpg/330px-1995_Nissan_Sunny_%28B14%29_EX_Saloon_%28front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Nissan_Sunny_(B14)_EX_Saloon_(front).jpg",
+      "author": "M.rJirapat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/sunny/9",
       "name": "Nissan Sunny, 9 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1998_400/"
+      "source": "https://www.drom.ru/catalog/nissan/sunny/g_1998_400/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NISSAN_Sunny.jpg/330px-NISSAN_Sunny.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_Sunny.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/sunny/10",
@@ -1802,12 +2905,20 @@
     {
       "id": "nissan/teana/1",
       "name": "Nissan Teana, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/teana/g_2003_449/"
+      "source": "https://www.drom.ru/catalog/nissan/teana/g_2003_449/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/NISSAN_TEANA.jpg/330px-NISSAN_TEANA.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_TEANA.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain"
     },
     {
       "id": "nissan/teana/2",
       "name": "Nissan Teana, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/teana/g_2008_5258/"
+      "source": "https://www.drom.ru/catalog/nissan/teana/g_2008_5258/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2008_Nissan_Teana_01.JPG/330px-2008_Nissan_Teana_01.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Nissan_Teana_01.JPG",
+      "author": "Hatsukari715",
+      "license": "Public domain"
     },
     {
       "id": "nissan/teana/3",
@@ -1827,7 +2938,12 @@
     {
       "id": "nissan/terra/1",
       "name": "Nissan Terra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/terra/g_2018_18694/"
+      "source": "https://www.drom.ru/catalog/nissan/terra/g_2018_18694/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2019_Nissan_Terra_2.5_VE_4x2_in_Fiery_Red%2C_front_right.jpg/330px-2019_Nissan_Terra_2.5_VE_4x2_in_Fiery_Red%2C_front_right.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Terra_2.5_VE_4x2_in_Fiery_Red,_front_right.jpg",
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/terrano/1",
@@ -1852,7 +2968,12 @@
     {
       "id": "nissan/terrano_ii/1",
       "name": "Nissan Terrano II, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/terrano_ii/g_1993_12137/"
+      "source": "https://www.drom.ru/catalog/nissan/terrano_ii/g_1993_12137/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1994_Nissan_Terrano_II_SLX_2.4_Front.jpg/330px-1994_Nissan_Terrano_II_SLX_2.4_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Nissan_Terrano_II_SLX_2.4_Front.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/terrano_regulus/1",
@@ -1862,7 +2983,12 @@
     {
       "id": "nissan/tiida/1",
       "name": "Nissan Tiida, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/tiida/g_2007_5270/"
+      "source": "https://www.drom.ru/catalog/nissan/tiida/g_2007_5270/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Nissan_Tiida_%E2%80%93_Frontansicht%2C_7._Juni_2011%2C_Mettmann.jpg/330px-Nissan_Tiida_%E2%80%93_Frontansicht%2C_7._Juni_2011%2C_Mettmann.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Tiida_%E2%80%93_Frontansicht,_7._Juni_2011,_Mettmann.jpg",
+      "author": "M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "nissan/tiida/2",
@@ -1887,12 +3013,21 @@
     {
       "id": "nissan/titan/1",
       "name": "Nissan Titan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/titan/g_2003_10218/"
+      "source": "https://www.drom.ru/catalog/nissan/titan/g_2003_10218/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2008_Nissan_Titan.jpg/330px-2008_Nissan_Titan.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Nissan_Titan.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/titan/2",
       "name": "Nissan Titan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/titan/g_2015_10031/"
+      "source": "https://www.drom.ru/catalog/nissan/titan/g_2015_10031/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2017_Nissan_Titan_XD_SV_4x4_Single_Cab_5.0L%2C_Hagerty_6.1.19.jpg/330px-2017_Nissan_Titan_XD_SV_4x4_Single_Cab_5.0L%2C_Hagerty_6.1.19.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Titan_XD_SV_4x4_Single_Cab_5.0L,_Hagerty_6.1.19.jpg",
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/urvan/1",
@@ -1907,12 +3042,22 @@
     {
       "id": "nissan/vanette/1",
       "name": "Nissan Vanette, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/vanette/g_1978_17737/"
+      "source": "https://www.drom.ru/catalog/nissan/vanette/g_1978_17737/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Datsun-VanetteCoach.JPG/330px-Datsun-VanetteCoach.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun-VanetteCoach.JPG",
+      "author": "Ypy31",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "nissan/vanette/2",
       "name": "Nissan Vanette, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/vanette/g_1985_12558/"
+      "source": "https://www.drom.ru/catalog/nissan/vanette/g_1985_12558/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nissan_Vanette_001.JPG/330px-Nissan_Vanette_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_Vanette_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/vanette/3",
@@ -1952,12 +3097,22 @@
     {
       "id": "nissan/violet/1",
       "name": "Nissan Violet, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/violet/g_1973_20057/"
+      "source": "https://www.drom.ru/catalog/nissan/violet/g_1973_20057/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datsun_Violet_710_001.JPG/330px-Datsun_Violet_710_001.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun_Violet_710_001.JPG",
+      "author": "天然ガス",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/violet/2",
       "name": "Nissan Violet, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/violet/g_1977_17561/"
+      "source": "https://www.drom.ru/catalog/nissan/violet/g_1977_17561/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Datsun_Violet_140J_1981.jpg/330px-Datsun_Violet_140J_1981.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Datsun_Violet_140J_1981.jpg",
+      "author": "Tony Harrison from Farnborough, UK;cropped, rotated, faces blurred, and plates cleared by uploader Mr.choppers",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "nissan/violet/3",
@@ -1987,32 +3142,60 @@
     {
       "id": "nissan/x-trail/1",
       "name": "Nissan X-Trail, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2001_920/"
+      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2001_920/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2001-2003_Nissan_X-Trail_%28T30%29_ST_wagon_%282018-08-31%29_01.jpg/330px-2001-2003_Nissan_X-Trail_%28T30%29_ST_wagon_%282018-08-31%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2003_Nissan_X-Trail_(T30)_ST_wagon_(2018-08-31)_01.jpg",
+      "author": "EurovisionNim",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/x-trail/2",
       "name": "Nissan X-Trail, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2007_3971/"
+      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2007_3971/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/NISSAN_X-TRAIL_%28T31%29_China_%284%29_%28cropped%29.jpg/330px-NISSAN_X-TRAIL_%28T31%29_China_%284%29_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:NISSAN_X-TRAIL_(T31)_China_(4)_(cropped).jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "nissan/x-trail/3",
       "name": "Nissan X-Trail, 3 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2013_2893/"
+      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2013_2893/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_Nissan_X-Trail_%28T32%29_ST_2WD_wagon_%282015-08-07%29_01.jpg/330px-2014_Nissan_X-Trail_%28T32%29_ST_2WD_wagon_%282015-08-07%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Nissan_X-Trail_(T32)_ST_2WD_wagon_(2015-08-07)_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "nissan/x-trail/4",
       "name": "Nissan X-Trail, 4 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2022_15849/"
+      "source": "https://www.drom.ru/catalog/nissan/x-trail/g_2022_15849/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2023_Nissan_X-Trail_Acenta_Premium_DIG-T_-_1497cc_1.5_%28163PS%29_Petrol_-_Gun_Metallic_-_02-2024%2C_Front.jpg/330px-2023_Nissan_X-Trail_Acenta_Premium_DIG-T_-_1497cc_1.5_%28163PS%29_Petrol_-_Gun_Metallic_-_02-2024%2C_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Acenta_Premium_DIG-T_-_1497cc_1.5_(163PS)_Petrol_-_Gun_Metallic_-_02-2024,_Front.jpg",
+      "author": "Harvey Bold",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "nissan/xterra/1",
       "name": "Nissan Xterra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/xterra/g_1999_10227/"
+      "source": "https://www.drom.ru/catalog/nissan/xterra/g_1999_10227/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2001Xterra.JPG/330px-2001Xterra.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001Xterra.JPG",
+      "author": "The original uploader was Brownings at English Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "nissan/xterra/2",
       "name": "Nissan Xterra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/xterra/g_2005_7389/"
+      "source": "https://www.drom.ru/catalog/nissan/xterra/g_2005_7389/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2nd_Nissan_Xterra_.jpg/330px-2nd_Nissan_Xterra_.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Nissan_Xterra_.jpg",
+      "author": "IFCAR",
+      "license": "Public domain"
     },
     {
       "id": "nissan/xterra/3",
@@ -2022,7 +3205,12 @@
     {
       "id": "nissan/z/1",
       "name": "Nissan Z, 1 поколение",
-      "source": "https://www.drom.ru/catalog/nissan/z/g_2021_13910/"
+      "source": "https://www.drom.ru/catalog/nissan/z/g_2021_13910/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nissan_FAIRLADY_Z_%28Z34%29_Version_ST%2C_2022%2C_left-front.jpg/330px-Nissan_FAIRLADY_Z_%28Z34%29_Version_ST%2C_2022%2C_left-front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nissan_FAIRLADY_Z_(Z34)_Version_ST,_2022,_left-front.jpg",
+      "author": "Kazyakuruma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }
