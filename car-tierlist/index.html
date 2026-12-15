@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тирлист машин</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #10141c;
+      color: #eef2fa;
+      font: 16px system-ui, sans-serif;
+    }
+    main { width: min(940px, calc(100% - 32px)); margin: 24px auto; }
+    a { color: #a6c8ff; }
+    h1 { margin: 16px 0 4px; font-size: clamp(2rem, 5vw, 3rem); }
+    p { margin: 0 0 20px; color: #b7c3d7; }
+    .board, .garage { padding: 8px; border: 1px solid #414e65; background: #1a2230; }
+    .row { display: grid; grid-template-columns: 58px minmax(0, 1fr); }
+    .row + .row { border-top: 1px solid #414e65; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    .rank {
+      min-height: 44px;
+      border: 0;
+      background: var(--color);
+      color: #17243b;
+      font-size: 1.3rem;
+      font-weight: 800;
+    }
+    .cars { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px; padding: 6px; }
+    .garage { margin-top: 12px; }
+    .garage .rank { padding: 6px 12px; font-size: 1rem; min-height: 36px; }
+    .garage .cars { min-height: 42px; }
+    .destination.over { background: #2e4569; }
+    .car {
+      display: grid;
+      align-content: start;
+      width: 120px;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid #526179;
+      border-radius: 4px;
+      background: #263248;
+      text-align: left;
+      cursor: grab;
+    }
+    .car img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .car span { padding: 5px 6px; font-size: .75rem; font-weight: 650; }
+    .car[aria-pressed="true"], button:focus-visible { outline: 3px solid #a6c8ff; outline-offset: 1px; }
+    details { margin-top: 18px; font-size: .875rem; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="../">← На главную</a>
+    <h1>Тирлист машин</h1>
+    <p>Перетащите машину в нужный ряд или выберите карточку, затем уровень.</p>
+
+    <div class="board" aria-label="Уровни">
+      <div class="destination row"><button class="rank" type="button" style="--color:#ffb1ad">S</button><div class="cars" id="tier-S"></div></div>
+      <div class="destination row"><button class="rank" type="button" style="--color:#ffd2aa">A</button><div class="cars" id="tier-A"></div></div>
+      <div class="destination row"><button class="rank" type="button" style="--color:#ffeea8">B</button><div class="cars" id="tier-B"></div></div>
+      <div class="destination row"><button class="rank" type="button" style="--color:#d8ecae">C</button><div class="cars" id="tier-C"></div></div>
+      <div class="destination row"><button class="rank" type="button" style="--color:#afe4d9">D</button><div class="cars" id="tier-D"></div></div>
+      <div class="destination row"><button class="rank" type="button" style="--color:#b4d8ff">E</button><div class="cars" id="tier-E"></div></div>
+      <div class="destination row"><button class="rank" type="button" style="--color:#d6c6fb">F</button><div class="cars" id="tier-F"></div></div>
+    </div>
+
+    <div class="destination garage">
+      <button class="rank" type="button" style="--color:#e2e8f4">Без оценки</button>
+      <div class="cars" id="unranked"></div>
+    </div>
+    <p id="catalog-status" role="status">Загружаем список машин…</p>
+    <output class="sr-only"></output>
+    <p id="save-error" role="status" hidden>Браузер не смог сохранить изменения.</p>
+
+    <details>
+      <summary>Авторы фотографий</summary>
+      <ul id="photo-credits"></ul>
+      <p>Фотографии уменьшены и кадрированы для карточек.</p>
+    </details>
+  </main>
+
+  <script>
+    let selectedCar = null;
+    let draggedCar = null;
+    const status = document.querySelector('output');
+    const saveError = document.querySelector('#save-error');
+    const storageKey = 'car-tierlist:ranking';
+    const rows = [...document.querySelectorAll('.cars')];
+    const cards = new Map();
+    const manufacturers = ['porsche', 'nissan', 'mazda', 'ford', 'toyota'];
+    const unranked = document.querySelector('#unranked');
+    const credits = document.querySelector('#photo-credits');
+    const catalogStatus = document.querySelector('#catalog-status');
+
+    function link(text, href) {
+      const anchor = document.createElement('a');
+      anchor.textContent = text;
+      anchor.href = href;
+      return anchor;
+    }
+
+    function addCar({ id, name, image, source, author, license, licenseUrl }) {
+      const car = document.createElement('button');
+      car.className = 'car';
+      car.type = 'button';
+      car.draggable = true;
+      car.dataset.car = id;
+      car.setAttribute('aria-pressed', 'false');
+
+      const photo = document.createElement('img');
+      photo.src = image;
+      photo.alt = '';
+      photo.draggable = false;
+      const label = document.createElement('span');
+      label.textContent = name;
+      car.append(photo, label);
+      unranked.append(car);
+      cards.set(id, car);
+
+      const credit = document.createElement('li');
+      credit.append(link(name, source), ' — ' + author + ', ', licenseUrl ? link(license, licenseUrl) : license);
+      credits.append(credit);
+
+      car.addEventListener('click', () => selectCar(selectedCar === car ? null : car));
+      car.addEventListener('dragstart', event => {
+        draggedCar = car;
+        event.dataTransfer.effectAllowed = 'move';
+        event.dataTransfer.setData('text/plain', car.textContent);
+      });
+      car.addEventListener('dragend', () => { draggedCar = null; });
+    }
+
+    async function loadCatalog() {
+      const catalogs = await Promise.all(manufacturers.map(async manufacturer => {
+        const response = await fetch('./manufacturers/' + manufacturer + '.json');
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        const { cars } = await response.json();
+        if (!Array.isArray(cars)) throw new Error('Некорректный список машин');
+        return cars;
+      }));
+
+      catalogs.flat().forEach(addCar);
+      restoreRanking();
+      catalogStatus.hidden = true;
+    }
+
+    function restoreRanking() {
+      let ranking;
+      try {
+        ranking = JSON.parse(localStorage.getItem(storageKey));
+      } catch {
+        return;
+      }
+
+      const restored = new Set();
+      for (const row of rows) {
+        const ids = ranking?.[row.id];
+        if (!Array.isArray(ids)) continue;
+        for (const id of ids) {
+          const card = cards.get(id);
+          if (!card || restored.has(id)) continue;
+          row.append(card);
+          restored.add(id);
+        }
+      }
+    }
+
+    function saveRanking() {
+      const ranking = Object.fromEntries(rows.map(row => [
+        row.id,
+        [...row.children].map(car => car.dataset.car),
+      ]));
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(ranking));
+        saveError.hidden = true;
+      } catch {
+        saveError.hidden = false;
+      }
+    }
+
+    function selectCar(car) {
+      selectedCar?.setAttribute('aria-pressed', 'false');
+      selectedCar = car;
+      selectedCar?.setAttribute('aria-pressed', 'true');
+    }
+
+    function moveCar(car, destination) {
+      destination.querySelector('.cars').append(car);
+      saveRanking();
+      selectCar(null);
+      status.textContent = car.textContent + ' → ' + destination.querySelector('.rank').textContent;
+    }
+
+    document.querySelectorAll('.destination').forEach(destination => {
+      destination.addEventListener('click', event => {
+        if (selectedCar && !event.target.closest('.car')) {
+          const car = selectedCar;
+          moveCar(car, destination);
+          car.focus();
+        }
+      });
+      destination.addEventListener('dragover', event => {
+        if (!draggedCar) return;
+        event.preventDefault();
+        event.dataTransfer.dropEffect = 'move';
+        destination.classList.add('over');
+      });
+      destination.addEventListener('dragleave', event => {
+        if (!destination.contains(event.relatedTarget)) destination.classList.remove('over');
+      });
+      destination.addEventListener('drop', event => {
+        if (!draggedCar) return;
+        event.preventDefault();
+        destination.classList.remove('over');
+        moveCar(draggedCar, destination);
+      });
+    });
+    loadCatalog().catch(error => {
+      catalogStatus.textContent = location.protocol === 'file:'
+        ? 'Откройте страницу через локальный HTTP-сервер, чтобы загрузить список машин.'
+        : 'Не удалось загрузить список машин. Обновите страницу, чтобы повторить попытку.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>
