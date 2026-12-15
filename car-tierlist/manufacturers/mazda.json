@@ -1,0 +1,13 @@
+{
+  "manufacturer": "Mazda",
+  "cars": [
+    {
+      "id": "mazda",
+      "name": "Mazda MX-5",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mazda_MX-5_ND.jpg/330px-Mazda_MX-5_ND.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mazda_MX-5_ND.jpg",
+      "author": "2538O",
+      "license": "CC0"
+    }
+  ]
+}

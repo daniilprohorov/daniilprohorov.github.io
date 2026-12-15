@@ -1,0 +1,13 @@
+{
+  "manufacturer": "Ford",
+  "cars": [
+    {
+      "id": "ford",
+      "name": "Ford Mustang GT",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ford_MUSTANG_GT_(S550)_front.jpg/330px-Ford_MUSTANG_GT_(S550)_front.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ford_MUSTANG_GT_(S550)_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+    }
+  ]
+}

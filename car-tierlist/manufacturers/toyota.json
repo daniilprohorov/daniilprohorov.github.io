@@ -1,0 +1,14 @@
+{
+  "manufacturer": "Toyota",
+  "cars": [
+    {
+      "id": "toyota",
+      "name": "Toyota GR Yaris",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Toyota_GR_YARIS_RZ_(4BA-GXPA16-AGFGZ)_front.jpg/330px-Toyota_GR_YARIS_RZ_(4BA-GXPA16-AGFGZ)_front.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_GR_YARIS_RZ_(4BA-GXPA16-AGFGZ)_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ]
+}

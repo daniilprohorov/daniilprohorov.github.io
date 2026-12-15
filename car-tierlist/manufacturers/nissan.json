@@ -1,0 +1,13 @@
+{
+  "manufacturer": "Nissan",
+  "cars": [
+    {
+      "id": "nissan",
+      "name": "Nissan GT-R",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nissan_GT-R_(CBA-R35)_front.jpg/330px-Nissan_GT-R_(CBA-R35)_front.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_GT-R_(CBA-R35)_front.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0"
+    }
+  ]
+}
