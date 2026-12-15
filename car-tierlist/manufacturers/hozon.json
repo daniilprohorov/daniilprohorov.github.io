@@ -1,0 +1,50 @@
+{
+  "manufacturer": "Hozon",
+  "cars": [
+    {
+      "id": "hozon/neta_aya/1",
+      "name": "Hozon Neta Aya, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_aya/g_2023_18960/"
+    },
+    {
+      "id": "hozon/neta_gt/1",
+      "name": "Hozon Neta GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_gt/g_2023_18128/"
+    },
+    {
+      "id": "hozon/neta_l/1",
+      "name": "Hozon Neta L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_l/g_2024_20733/"
+    },
+    {
+      "id": "hozon/neta_n01/1",
+      "name": "Hozon Neta N01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_n01/g_2018_18112/"
+    },
+    {
+      "id": "hozon/neta_s/1",
+      "name": "Hozon Neta S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_s/g_2022_18111/"
+    },
+    {
+      "id": "hozon/neta_u/1",
+      "name": "Hozon Neta U, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_u/g_2019_16157/"
+    },
+    {
+      "id": "hozon/neta_u-ii/1",
+      "name": "Hozon Neta U-II, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_u-ii/g_2022_18793/"
+    },
+    {
+      "id": "hozon/neta_v/1",
+      "name": "Hozon Neta V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_v/g_2020_16159/"
+    },
+    {
+      "id": "hozon/neta_x/1",
+      "name": "Hozon Neta X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hozon/neta_x/g_2023_19493/"
+    }
+  ]
+}

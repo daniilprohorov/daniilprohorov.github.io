@@ -1,0 +1,175 @@
+{
+  "manufacturer": "MG",
+  "cars": [
+    {
+      "id": "mg/3/1",
+      "name": "MG 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/3/g_2008_17389/"
+    },
+    {
+      "id": "mg/3/2",
+      "name": "MG 3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mg/3/g_2010_17378/"
+    },
+    {
+      "id": "mg/07/1",
+      "name": "MG 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/07/g_2026_24777/"
+    },
+    {
+      "id": "mg/4_ev/1",
+      "name": "MG 4 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/4_ev/g_2023_21851/"
+    },
+    {
+      "id": "mg/4_ev/2",
+      "name": "MG 4 EV, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mg/4_ev/g_2025_24309/"
+    },
+    {
+      "id": "mg/4x/1",
+      "name": "MG 4X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/4x/g_2026_24295/"
+    },
+    {
+      "id": "mg/5/1",
+      "name": "MG 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/5/g_2012_18357/"
+    },
+    {
+      "id": "mg/5/2",
+      "name": "MG 5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mg/5/g_2020_18358/"
+    },
+    {
+      "id": "mg/5/3",
+      "name": "MG 5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mg/5/g_2023_19352/"
+    },
+    {
+      "id": "mg/5_scorpio/1",
+      "name": "MG 5 Scorpio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/5_scorpio/g_2022_18374/"
+    },
+    {
+      "id": "mg/6/1",
+      "name": "MG 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/6/g_2009_17409/"
+    },
+    {
+      "id": "mg/6/2",
+      "name": "MG 6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mg/6/g_2017_19353/"
+    },
+    {
+      "id": "mg/6_pro/1",
+      "name": "MG 6 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/6_pro/g_2021_17414/"
+    },
+    {
+      "id": "mg/7/1",
+      "name": "MG 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/7/g_2007_18353/"
+    },
+    {
+      "id": "mg/7/2",
+      "name": "MG 7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mg/7/g_2022_23275/"
+    },
+    {
+      "id": "mg/cyberster/1",
+      "name": "MG Cyberster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/cyberster/g_2023_23300/"
+    },
+    {
+      "id": "mg/es5/1",
+      "name": "MG ES5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/es5/g_2024_23290/"
+    },
+    {
+      "id": "mg/ezs/1",
+      "name": "MG EZS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/ezs/g_2018_18342/"
+    },
+    {
+      "id": "mg/f/1",
+      "name": "MG F, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/f/g_1995_17407/"
+    },
+    {
+      "id": "mg/hs/1",
+      "name": "MG HS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/hs/g_2018_19354/"
+    },
+    {
+      "id": "mg/hs/2",
+      "name": "MG HS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mg/hs/g_2024_23282/"
+    },
+    {
+      "id": "mg/mgb/1",
+      "name": "MG MGB, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/mgb/g_1962_14907/"
+    },
+    {
+      "id": "mg/mulan/1",
+      "name": "MG Mulan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/mulan/g_2022_18345/"
+    },
+    {
+      "id": "mg/one/1",
+      "name": "MG One, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/one/g_2021_18349/"
+    },
+    {
+      "id": "mg/pilot/1",
+      "name": "MG Pilot, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/pilot/g_2020_18343/"
+    },
+    {
+      "id": "mg/rui_teng/1",
+      "name": "MG Rui Teng, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/rui_teng/g_2015_18355/"
+    },
+    {
+      "id": "mg/rx5_plus/1",
+      "name": "MG RX5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/rx5_plus/g_2024_23284/"
+    },
+    {
+      "id": "mg/rx8/1",
+      "name": "MG RX8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/rx8/g_2019_23298/"
+    },
+    {
+      "id": "mg/rx9/1",
+      "name": "MG RX9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/rx9/g_2024_23274/"
+    },
+    {
+      "id": "mg/sharp/1",
+      "name": "MG Sharp, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/sharp/g_2014_18359/"
+    },
+    {
+      "id": "mg/tf/1",
+      "name": "MG TF, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/tf/g_2002_18222/"
+    },
+    {
+      "id": "mg/u9/1",
+      "name": "MG U9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/u9/g_2025_23373/"
+    },
+    {
+      "id": "mg/zs/1",
+      "name": "MG ZS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mg/zs/g_2001_15454/"
+    },
+    {
+      "id": "mg/zs/2",
+      "name": "MG ZS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mg/zs/g_2017_18361/"
+    }
+  ]
+}

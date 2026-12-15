@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Rimac",
+  "cars": [
+    {
+      "id": "rimac/nevera/1",
+      "name": "Rimac Nevera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rimac/nevera/g_2021_14003/"
+    }
+  ]
+}

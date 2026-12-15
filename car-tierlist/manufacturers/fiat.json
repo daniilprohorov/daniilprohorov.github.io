@@ -1,0 +1,270 @@
+{
+  "manufacturer": "Fiat",
+  "cars": [
+    {
+      "id": "fiat/124/1",
+      "name": "Fiat 124, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/124/g_1967_24467/"
+    },
+    {
+      "id": "fiat/124_spider/1",
+      "name": "Fiat 124 Spider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/124_spider/g_2015_24481/"
+    },
+    {
+      "id": "fiat/125/1",
+      "name": "Fiat 125, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/125/g_1967_18133/"
+    },
+    {
+      "id": "fiat/128/1",
+      "name": "Fiat 128, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/128/g_1976_21085/"
+    },
+    {
+      "id": "fiat/500/1",
+      "name": "Fiat 500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/500/g_1957_22888/"
+    },
+    {
+      "id": "fiat/500/2",
+      "name": "Fiat 500, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/500/g_2007_1823/"
+    },
+    {
+      "id": "fiat/500/3",
+      "name": "Fiat 500, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/500/g_2022_23455/"
+    },
+    {
+      "id": "fiat/500x/1",
+      "name": "Fiat 500X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/500x/g_2015_23482/"
+    },
+    {
+      "id": "fiat/600/1",
+      "name": "Fiat 600, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/600/g_1955_24726/"
+    },
+    {
+      "id": "fiat/600/2",
+      "name": "Fiat 600, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/600/g_2023_24723/"
+    },
+    {
+      "id": "fiat/albea/1",
+      "name": "Fiat Albea, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/albea/g_2002_19927/"
+    },
+    {
+      "id": "fiat/brava/1",
+      "name": "Fiat Brava, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/brava/g_1978_21977/"
+    },
+    {
+      "id": "fiat/brava/2",
+      "name": "Fiat Brava, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/brava/g_1995_21968/"
+    },
+    {
+      "id": "fiat/bravo/1",
+      "name": "Fiat Bravo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/bravo/g_1995_12279/"
+    },
+    {
+      "id": "fiat/bravo/2",
+      "name": "Fiat Bravo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/bravo/g_2007_2737/"
+    },
+    {
+      "id": "fiat/coupe-model/1",
+      "name": "Fiat Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/coupe-model/g_1994_2731/"
+    },
+    {
+      "id": "fiat/croma/1",
+      "name": "Fiat Croma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/croma/g_1985_12400/"
+    },
+    {
+      "id": "fiat/croma/2",
+      "name": "Fiat Croma, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/croma/g_2005_9056/"
+    },
+    {
+      "id": "fiat/doblo/1",
+      "name": "Fiat Doblo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/doblo/g_2001_6046/"
+    },
+    {
+      "id": "fiat/doblo/2",
+      "name": "Fiat Doblo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/doblo/g_2009_6042/"
+    },
+    {
+      "id": "fiat/doblo/3",
+      "name": "Fiat Doblo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/doblo/g_2022_24133/"
+    },
+    {
+      "id": "fiat/freemont/1",
+      "name": "Fiat Freemont, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/freemont/g_2013_2027/"
+    },
+    {
+      "id": "fiat/fullback/1",
+      "name": "Fiat Fullback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/fullback/g_2015_6871/"
+    },
+    {
+      "id": "fiat/grande_punto/3",
+      "name": "Fiat Grande Punto, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/grande_punto/g_2006_7214/"
+    },
+    {
+      "id": "fiat/linea/1",
+      "name": "Fiat Linea, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/linea/g_2007_1529/"
+    },
+    {
+      "id": "fiat/multipla/1",
+      "name": "Fiat Multipla, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/multipla/g_1998_2748/"
+    },
+    {
+      "id": "fiat/multipla/2",
+      "name": "Fiat Multipla, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/multipla/g_2004_20247/"
+    },
+    {
+      "id": "fiat/palio/1",
+      "name": "Fiat Palio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/palio/g_1996_12421/"
+    },
+    {
+      "id": "fiat/panda/1",
+      "name": "Fiat Panda, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/panda/g_1980_11781/"
+    },
+    {
+      "id": "fiat/panda/2",
+      "name": "Fiat Panda, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/panda/g_2003_8663/"
+    },
+    {
+      "id": "fiat/panda/3",
+      "name": "Fiat Panda, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/panda/g_2013_23518/"
+    },
+    {
+      "id": "fiat/panda/4",
+      "name": "Fiat Panda, 4 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/panda/g_2026_25253/"
+    },
+    {
+      "id": "fiat/punto/1",
+      "name": "Fiat Punto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/punto/g_1994_12253/"
+    },
+    {
+      "id": "fiat/punto/2",
+      "name": "Fiat Punto, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/punto/g_1999_12249/"
+    },
+    {
+      "id": "fiat/punto/3",
+      "name": "Fiat Punto, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/punto/g_2005_6064/"
+    },
+    {
+      "id": "fiat/qubo/1",
+      "name": "Fiat Qubo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/qubo/g_2008_20325/"
+    },
+    {
+      "id": "fiat/regata/1",
+      "name": "Fiat Regata, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/regata/g_1983_22495/"
+    },
+    {
+      "id": "fiat/ritmo/1",
+      "name": "Fiat Ritmo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/ritmo/g_1978_24242/"
+    },
+    {
+      "id": "fiat/scudo/1",
+      "name": "Fiat Scudo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/scudo/g_1995_12930/"
+    },
+    {
+      "id": "fiat/scudo/2",
+      "name": "Fiat Scudo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/scudo/g_2006_19763/"
+    },
+    {
+      "id": "fiat/scudo/3",
+      "name": "Fiat Scudo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/scudo/g_2021_23654/"
+    },
+    {
+      "id": "fiat/sedici/1",
+      "name": "Fiat Sedici, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/sedici/g_2005_24591/"
+    },
+    {
+      "id": "fiat/seicento/1",
+      "name": "Fiat Seicento, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/seicento/g_2000_9525/"
+    },
+    {
+      "id": "fiat/stilo/1",
+      "name": "Fiat Stilo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/stilo/g_2001_9053/"
+    },
+    {
+      "id": "fiat/strada/1",
+      "name": "Fiat Strada, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/strada/g_1979_20180/"
+    },
+    {
+      "id": "fiat/strada/3",
+      "name": "Fiat Strada, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/strada/g_2020_20201/"
+    },
+    {
+      "id": "fiat/talento/1",
+      "name": "Fiat Talento, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/talento/g_1990_20176/"
+    },
+    {
+      "id": "fiat/talento/2",
+      "name": "Fiat Talento, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/talento/g_2016_12475/"
+    },
+    {
+      "id": "fiat/tipo/1",
+      "name": "Fiat Tipo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/tipo/g_1988_19319/"
+    },
+    {
+      "id": "fiat/tipo/2",
+      "name": "Fiat Tipo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/tipo/g_2015_19320/"
+    },
+    {
+      "id": "fiat/ulysse/2",
+      "name": "Fiat Ulysse, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/ulysse/g_2002_2751/"
+    },
+    {
+      "id": "fiat/ulysse/3",
+      "name": "Fiat Ulysse, 3 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/ulysse/g_2022_19086/"
+    },
+    {
+      "id": "fiat/uno/2",
+      "name": "Fiat Uno, 2 поколение",
+      "source": "https://www.drom.ru/catalog/fiat/uno/g_2014_2730/"
+    }
+  ]
+}

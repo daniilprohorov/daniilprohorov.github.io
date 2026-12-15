@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Lynk & Co",
+  "cars": [
+    {
+      "id": "lynk_and_co/01/1",
+      "name": "Lynk & Co 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/01/g_2016_17073/"
+    },
+    {
+      "id": "lynk_and_co/02/1",
+      "name": "Lynk & Co 02, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/02/g_2018_17079/"
+    },
+    {
+      "id": "lynk_and_co/03/1",
+      "name": "Lynk & Co 03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/03/g_2018_17087/"
+    },
+    {
+      "id": "lynk_and_co/05/1",
+      "name": "Lynk & Co 05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/05/g_2019_17081/"
+    },
+    {
+      "id": "lynk_and_co/06/1",
+      "name": "Lynk & Co 06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/06/g_2020_17075/"
+    },
+    {
+      "id": "lynk_and_co/07/1",
+      "name": "Lynk & Co 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/07/g_2024_21048/"
+    },
+    {
+      "id": "lynk_and_co/07gt/1",
+      "name": "Lynk & Co 07GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/07gt/g_2026_25127/"
+    },
+    {
+      "id": "lynk_and_co/08/1",
+      "name": "Lynk & Co 08, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/08/g_2023_19758/"
+    },
+    {
+      "id": "lynk_and_co/09/1",
+      "name": "Lynk & Co 09, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/09/g_2021_17057/"
+    },
+    {
+      "id": "lynk_and_co/10/1",
+      "name": "Lynk & Co 10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/10/g_2025_23989/"
+    },
+    {
+      "id": "lynk_and_co/900/1",
+      "name": "Lynk & Co 900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/900/g_2025_22289/"
+    },
+    {
+      "id": "lynk_and_co/z10/1",
+      "name": "Lynk & Co Z10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/z10/g_2024_21049/"
+    },
+    {
+      "id": "lynk_and_co/z20/1",
+      "name": "Lynk & Co Z20, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lynk_and_co/z20/g_2024_21304/"
+    }
+  ]
+}

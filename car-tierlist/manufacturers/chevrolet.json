@@ -1,0 +1,880 @@
+{
+  "manufacturer": "Chevrolet",
+  "cars": [
+    {
+      "id": "chevrolet/3600/1",
+      "name": "Chevrolet 3600, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/3600/g_1947_18593/"
+    },
+    {
+      "id": "chevrolet/3600/2",
+      "name": "Chevrolet 3600, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/3600/g_1954_18594/"
+    },
+    {
+      "id": "chevrolet/3600/3",
+      "name": "Chevrolet 3600, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/3600/g_1957_18595/"
+    },
+    {
+      "id": "chevrolet/alero/1",
+      "name": "Chevrolet Alero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/alero/g_1998_2312/"
+    },
+    {
+      "id": "chevrolet/astro/1",
+      "name": "Chevrolet Astro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/astro/g_1984_11813/"
+    },
+    {
+      "id": "chevrolet/astro/2",
+      "name": "Chevrolet Astro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/astro/g_1994_2653/"
+    },
+    {
+      "id": "chevrolet/avalanche/1",
+      "name": "Chevrolet Avalanche, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/avalanche/g_2001_11263/"
+    },
+    {
+      "id": "chevrolet/avalanche/2",
+      "name": "Chevrolet Avalanche, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/avalanche/g_2006_2666/"
+    },
+    {
+      "id": "chevrolet/aveo/1",
+      "name": "Chevrolet Aveo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/aveo/g_2002_7906/"
+    },
+    {
+      "id": "chevrolet/aveo/2",
+      "name": "Chevrolet Aveo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/aveo/g_2011_1654/"
+    },
+    {
+      "id": "chevrolet/beretta/1",
+      "name": "Chevrolet Beretta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/beretta/g_1987_15479/"
+    },
+    {
+      "id": "chevrolet/blazer/2",
+      "name": "Chevrolet Blazer, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer/g_1995_7418/"
+    },
+    {
+      "id": "chevrolet/blazer/3",
+      "name": "Chevrolet Blazer, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer/g_2018_13849/"
+    },
+    {
+      "id": "chevrolet/blazer_ev/1",
+      "name": "Chevrolet Blazer EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer_ev/g_2023_21788/"
+    },
+    {
+      "id": "chevrolet/blazer_k5/1",
+      "name": "Chevrolet Blazer K5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer_k5/g_1968_12287/"
+    },
+    {
+      "id": "chevrolet/blazer_k5/2",
+      "name": "Chevrolet Blazer K5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer_k5/g_1972_12289/"
+    },
+    {
+      "id": "chevrolet/blazer_k5/3",
+      "name": "Chevrolet Blazer K5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer_k5/g_1991_10398/"
+    },
+    {
+      "id": "chevrolet/blazer_s-10/1",
+      "name": "Chevrolet Blazer S-10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer_s-10/g_1982_14135/"
+    },
+    {
+      "id": "chevrolet/blazer_s-10/2",
+      "name": "Chevrolet Blazer S-10, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/blazer_s-10/g_1994_14142/"
+    },
+    {
+      "id": "chevrolet/bolt/1",
+      "name": "Chevrolet Bolt, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/bolt/g_2016_24960/"
+    },
+    {
+      "id": "chevrolet/bolt/2",
+      "name": "Chevrolet Bolt, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/bolt/g_2025_24581/"
+    },
+    {
+      "id": "chevrolet/c10/1",
+      "name": "Chevrolet C/K, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/c10/g_1959_22341/"
+    },
+    {
+      "id": "chevrolet/c10/2",
+      "name": "Chevrolet C/K, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/c10/g_1966_22343/"
+    },
+    {
+      "id": "chevrolet/c10/3",
+      "name": "Chevrolet C/K, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/c10/g_1972_22346/"
+    },
+    {
+      "id": "chevrolet/c10/4",
+      "name": "Chevrolet C/K, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/c10/g_1991_22349/"
+    },
+    {
+      "id": "chevrolet/camaro/1",
+      "name": "Chevrolet Camaro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/camaro/g_1966_11860/"
+    },
+    {
+      "id": "chevrolet/camaro/2",
+      "name": "Chevrolet Camaro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/camaro/g_1970_11871/"
+    },
+    {
+      "id": "chevrolet/camaro/3",
+      "name": "Chevrolet Camaro, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/camaro/g_1981_11875/"
+    },
+    {
+      "id": "chevrolet/camaro/4",
+      "name": "Chevrolet Camaro, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/camaro/g_1992_6807/"
+    },
+    {
+      "id": "chevrolet/camaro/5",
+      "name": "Chevrolet Camaro, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/camaro/g_2008_1661/"
+    },
+    {
+      "id": "chevrolet/camaro/6",
+      "name": "Chevrolet Camaro, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/camaro/g_2015_6795/"
+    },
+    {
+      "id": "chevrolet/caprice/1",
+      "name": "Chevrolet Caprice, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/caprice/g_1964_22066/"
+    },
+    {
+      "id": "chevrolet/caprice/2",
+      "name": "Chevrolet Caprice, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/caprice/g_1970_22083/"
+    },
+    {
+      "id": "chevrolet/caprice/3",
+      "name": "Chevrolet Caprice, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/caprice/g_1976_12110/"
+    },
+    {
+      "id": "chevrolet/caprice/4",
+      "name": "Chevrolet Caprice, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/caprice/g_1990_12191/"
+    },
+    {
+      "id": "chevrolet/caprice/5",
+      "name": "Chevrolet Caprice, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/caprice/g_1999_22099/"
+    },
+    {
+      "id": "chevrolet/caprice/6",
+      "name": "Chevrolet Caprice, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/caprice/g_2006_22098/"
+    },
+    {
+      "id": "chevrolet/captiva/1",
+      "name": "Chevrolet Captiva, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/captiva/g_2006_1343/"
+    },
+    {
+      "id": "chevrolet/captiva/2",
+      "name": "Chevrolet Captiva, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/captiva/g_2019_18652/"
+    },
+    {
+      "id": "chevrolet/cavalier/1",
+      "name": "Chevrolet Cavalier, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cavalier/g_1981_11826/"
+    },
+    {
+      "id": "chevrolet/cavalier/2",
+      "name": "Chevrolet Cavalier, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cavalier/g_1987_11837/"
+    },
+    {
+      "id": "chevrolet/cavalier/3",
+      "name": "Chevrolet Cavalier, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cavalier/g_1994_11839/"
+    },
+    {
+      "id": "chevrolet/cavalier/4",
+      "name": "Chevrolet Cavalier, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cavalier/g_2016_19348/"
+    },
+    {
+      "id": "chevrolet/celebrity/1",
+      "name": "Chevrolet Celebrity, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/celebrity/g_1982_12625/"
+    },
+    {
+      "id": "chevrolet/cobalt/1",
+      "name": "Chevrolet Cobalt, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cobalt/g_2004_2636/"
+    },
+    {
+      "id": "chevrolet/cobalt/2",
+      "name": "Chevrolet Cobalt, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cobalt/g_2013_1968/"
+    },
+    {
+      "id": "chevrolet/colorado/1",
+      "name": "Chevrolet Colorado, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/colorado/g_2003_15623/"
+    },
+    {
+      "id": "chevrolet/colorado/2",
+      "name": "Chevrolet Colorado, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/colorado/g_2013_2667/"
+    },
+    {
+      "id": "chevrolet/corsica/1",
+      "name": "Chevrolet Corsica, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corsica/g_1987_15224/"
+    },
+    {
+      "id": "chevrolet/corvette/1",
+      "name": "Chevrolet Corvette, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_1953_11319/"
+    },
+    {
+      "id": "chevrolet/corvette/2",
+      "name": "Chevrolet Corvette, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_1962_11338/"
+    },
+    {
+      "id": "chevrolet/corvette/3",
+      "name": "Chevrolet Corvette, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_1967_11344/"
+    },
+    {
+      "id": "chevrolet/corvette/4",
+      "name": "Chevrolet Corvette, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_1983_11655/"
+    },
+    {
+      "id": "chevrolet/corvette/5",
+      "name": "Chevrolet Corvette, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_1996_11665/"
+    },
+    {
+      "id": "chevrolet/corvette/6",
+      "name": "Chevrolet Corvette, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_2004_11670/"
+    },
+    {
+      "id": "chevrolet/corvette/7",
+      "name": "Chevrolet Corvette, 7 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_2014_2129/"
+    },
+    {
+      "id": "chevrolet/corvette/8",
+      "name": "Chevrolet Corvette, 8 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/corvette/g_2020_13967/"
+    },
+    {
+      "id": "chevrolet/cruze/1",
+      "name": "Chevrolet Cruze, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cruze/g_2008_1344/"
+    },
+    {
+      "id": "chevrolet/cruze/2",
+      "name": "Chevrolet Cruze, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/cruze/g_2014_20122/"
+    },
+    {
+      "id": "chevrolet/damas/1",
+      "name": "Chevrolet Damas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/damas/g_2011_15870/"
+    },
+    {
+      "id": "chevrolet/damas_move_max/1",
+      "name": "Chevrolet Damas Move Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/damas_move_max/g_2026_25013/"
+    },
+    {
+      "id": "chevrolet/epica/1",
+      "name": "Chevrolet Epica, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/epica/g_2003_21941/"
+    },
+    {
+      "id": "chevrolet/epica/2",
+      "name": "Chevrolet Epica, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/epica/g_2006_1342/"
+    },
+    {
+      "id": "chevrolet/equinox/1",
+      "name": "Chevrolet Equinox, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/equinox/g_2003_11677/"
+    },
+    {
+      "id": "chevrolet/equinox/2",
+      "name": "Chevrolet Equinox, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/equinox/g_2009_11678/"
+    },
+    {
+      "id": "chevrolet/equinox/3",
+      "name": "Chevrolet Equinox, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/equinox/g_2016_17101/"
+    },
+    {
+      "id": "chevrolet/equinox/4",
+      "name": "Chevrolet Equinox, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/equinox/g_2024_19607/"
+    },
+    {
+      "id": "chevrolet/equinox_ev/1",
+      "name": "Chevrolet Equinox EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/equinox_ev/g_2022_21787/"
+    },
+    {
+      "id": "chevrolet/equinox_plus/1",
+      "name": "Chevrolet Equinox Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/equinox_plus/g_2024_21786/"
+    },
+    {
+      "id": "chevrolet/evanda/1",
+      "name": "Chevrolet Evanda, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/evanda/g_2004_2638/"
+    },
+    {
+      "id": "chevrolet/groove/1",
+      "name": "Chevrolet Groove, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/groove/g_2020_16501/"
+    },
+    {
+      "id": "chevrolet/groove/2",
+      "name": "Chevrolet Groove, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/groove/g_2025_24767/"
+    },
+    {
+      "id": "chevrolet/hhr/1",
+      "name": "Chevrolet HHR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/hhr/g_2005_10869/"
+    },
+    {
+      "id": "chevrolet/impala/1",
+      "name": "Chevrolet Impala, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1957_14385/"
+    },
+    {
+      "id": "chevrolet/impala/2",
+      "name": "Chevrolet Impala, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1958_14388/"
+    },
+    {
+      "id": "chevrolet/impala/3",
+      "name": "Chevrolet Impala, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1960_14408/"
+    },
+    {
+      "id": "chevrolet/impala/4",
+      "name": "Chevrolet Impala, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1964_14455/"
+    },
+    {
+      "id": "chevrolet/impala/5",
+      "name": "Chevrolet Impala, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1970_14539/"
+    },
+    {
+      "id": "chevrolet/impala/6",
+      "name": "Chevrolet Impala, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1976_14648/"
+    },
+    {
+      "id": "chevrolet/impala/7",
+      "name": "Chevrolet Impala, 7 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1994_14669/"
+    },
+    {
+      "id": "chevrolet/impala/8",
+      "name": "Chevrolet Impala, 8 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_1999_14670/"
+    },
+    {
+      "id": "chevrolet/impala/9",
+      "name": "Chevrolet Impala, 9 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_2005_14671/"
+    },
+    {
+      "id": "chevrolet/impala/10",
+      "name": "Chevrolet Impala, 10 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/impala/g_2012_2639/"
+    },
+    {
+      "id": "chevrolet/lacetti/1",
+      "name": "Chevrolet Lacetti, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/lacetti/g_2004_1339/"
+    },
+    {
+      "id": "chevrolet/lanos/1",
+      "name": "Chevrolet Lanos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/lanos/g_2005_1747/"
+    },
+    {
+      "id": "chevrolet/lumina/1",
+      "name": "Chevrolet Lumina, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/lumina/g_1989_11802/"
+    },
+    {
+      "id": "chevrolet/lumina/2",
+      "name": "Chevrolet Lumina, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/lumina/g_1994_11806/"
+    },
+    {
+      "id": "chevrolet/lumina_apv/1",
+      "name": "Chevrolet Lumina APV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/lumina_apv/g_1989_11807/"
+    },
+    {
+      "id": "chevrolet/malibu/1",
+      "name": "Chevrolet Malibu, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_1963_11715/"
+    },
+    {
+      "id": "chevrolet/malibu/2",
+      "name": "Chevrolet Malibu, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_1967_11752/"
+    },
+    {
+      "id": "chevrolet/malibu/3",
+      "name": "Chevrolet Malibu, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_1972_11762/"
+    },
+    {
+      "id": "chevrolet/malibu/4",
+      "name": "Chevrolet Malibu, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_1977_11778/"
+    },
+    {
+      "id": "chevrolet/malibu/5",
+      "name": "Chevrolet Malibu, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_1996_11779/"
+    },
+    {
+      "id": "chevrolet/malibu/6",
+      "name": "Chevrolet Malibu, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_2003_11786/"
+    },
+    {
+      "id": "chevrolet/malibu/7",
+      "name": "Chevrolet Malibu, 7 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_2007_11789/"
+    },
+    {
+      "id": "chevrolet/malibu/8",
+      "name": "Chevrolet Malibu, 8 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_2012_1819/"
+    },
+    {
+      "id": "chevrolet/malibu/9",
+      "name": "Chevrolet Malibu, 9 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/malibu/g_2015_19993/"
+    },
+    {
+      "id": "chevrolet/menlo/1",
+      "name": "Chevrolet Menlo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/menlo/g_2019_15766/"
+    },
+    {
+      "id": "chevrolet/metro/2",
+      "name": "Chevrolet Metro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/metro/g_1997_2642/"
+    },
+    {
+      "id": "chevrolet/monte_carlo/1",
+      "name": "Chevrolet Monte Carlo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/monte_carlo/g_1969_20869/"
+    },
+    {
+      "id": "chevrolet/monte_carlo/2",
+      "name": "Chevrolet Monte Carlo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/monte_carlo/g_1972_20873/"
+    },
+    {
+      "id": "chevrolet/monte_carlo/3",
+      "name": "Chevrolet Monte Carlo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/monte_carlo/g_1977_20881/"
+    },
+    {
+      "id": "chevrolet/monte_carlo/4",
+      "name": "Chevrolet Monte Carlo, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/monte_carlo/g_1983_20887/"
+    },
+    {
+      "id": "chevrolet/monte_carlo/5",
+      "name": "Chevrolet Monte Carlo, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/monte_carlo/g_1994_2650/"
+    },
+    {
+      "id": "chevrolet/monte_carlo/6",
+      "name": "Chevrolet Monte Carlo, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/monte_carlo/g_1999_20911/"
+    },
+    {
+      "id": "chevrolet/monza/4",
+      "name": "Chevrolet Monza, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/monza/g_2019_18340/"
+    },
+    {
+      "id": "chevrolet/mw/1",
+      "name": "Chevrolet MW, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/mw/g_2000_12489/"
+    },
+    {
+      "id": "chevrolet/nexia/1",
+      "name": "Chevrolet Nexia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/nexia/g_2020_11663/"
+    },
+    {
+      "id": "chevrolet/niva/1",
+      "name": "Chevrolet Niva, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/niva/g_1998_5083/"
+    },
+    {
+      "id": "chevrolet/nova/1",
+      "name": "Chevrolet Nova, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/nova/g_1961_20292/"
+    },
+    {
+      "id": "chevrolet/nova/2",
+      "name": "Chevrolet Nova, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/nova/g_1965_20296/"
+    },
+    {
+      "id": "chevrolet/nova/3",
+      "name": "Chevrolet Nova, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/nova/g_1967_20299/"
+    },
+    {
+      "id": "chevrolet/nova/4",
+      "name": "Chevrolet Nova, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/nova/g_1974_20306/"
+    },
+    {
+      "id": "chevrolet/nova/5",
+      "name": "Chevrolet Nova, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/nova/g_1984_20308/"
+    },
+    {
+      "id": "chevrolet/nubira/1",
+      "name": "Chevrolet Nubira, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/nubira/g_2004_2644/"
+    },
+    {
+      "id": "chevrolet/onix/1",
+      "name": "Chevrolet Onix, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/onix/g_2012_16924/"
+    },
+    {
+      "id": "chevrolet/onix/2",
+      "name": "Chevrolet Onix, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/onix/g_2019_16928/"
+    },
+    {
+      "id": "chevrolet/optra/1",
+      "name": "Chevrolet Optra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/optra/g_2002_13960/"
+    },
+    {
+      "id": "chevrolet/optra/2",
+      "name": "Chevrolet Optra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/optra/g_2014_13965/"
+    },
+    {
+      "id": "chevrolet/orlando/1",
+      "name": "Chevrolet Orlando, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/orlando/g_2009_1659/"
+    },
+    {
+      "id": "chevrolet/orlando/2",
+      "name": "Chevrolet Orlando, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/orlando/g_2018_19174/"
+    },
+    {
+      "id": "chevrolet/prizm/3",
+      "name": "Chevrolet Prizm, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/prizm/g_1997_23947/"
+    },
+    {
+      "id": "chevrolet/rezzo/1",
+      "name": "Chevrolet Rezzo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/rezzo/g_2004_2654/"
+    },
+    {
+      "id": "chevrolet/s10/1",
+      "name": "Chevrolet S10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/s10/g_1982_20841/"
+    },
+    {
+      "id": "chevrolet/s10/2",
+      "name": "Chevrolet S10, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/s10/g_1994_20843/"
+    },
+    {
+      "id": "chevrolet/seeker/1",
+      "name": "Chevrolet Seeker, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/seeker/g_2022_23079/"
+    },
+    {
+      "id": "chevrolet/silverado/1",
+      "name": "Chevrolet Silverado, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/silverado/g_1998_10716/"
+    },
+    {
+      "id": "chevrolet/silverado/2",
+      "name": "Chevrolet Silverado, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/silverado/g_2006_10710/"
+    },
+    {
+      "id": "chevrolet/silverado/3",
+      "name": "Chevrolet Silverado, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/silverado/g_2012_2670/"
+    },
+    {
+      "id": "chevrolet/silverado/4",
+      "name": "Chevrolet Silverado, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/silverado/g_2017_10711/"
+    },
+    {
+      "id": "chevrolet/sonic/1",
+      "name": "Chevrolet Sonic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/sonic/g_2011_15411/"
+    },
+    {
+      "id": "chevrolet/spark/1",
+      "name": "Chevrolet Spark, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/spark/g_2004_15551/"
+    },
+    {
+      "id": "chevrolet/spark/2",
+      "name": "Chevrolet Spark, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/spark/g_2005_1334/"
+    },
+    {
+      "id": "chevrolet/spark/3",
+      "name": "Chevrolet Spark, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/spark/g_2009_1335/"
+    },
+    {
+      "id": "chevrolet/spark/4",
+      "name": "Chevrolet Spark, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/spark/g_2015_14092/"
+    },
+    {
+      "id": "chevrolet/ssr/1",
+      "name": "Chevrolet SSR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/ssr/g_2003_2672/"
+    },
+    {
+      "id": "chevrolet/suburban/1",
+      "name": "Chevrolet Suburban, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1934_22280/"
+    },
+    {
+      "id": "chevrolet/suburban/2",
+      "name": "Chevrolet Suburban, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1940_22281/"
+    },
+    {
+      "id": "chevrolet/suburban/3",
+      "name": "Chevrolet Suburban, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1946_22282/"
+    },
+    {
+      "id": "chevrolet/suburban/4",
+      "name": "Chevrolet Suburban, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1955_22283/"
+    },
+    {
+      "id": "chevrolet/suburban/5",
+      "name": "Chevrolet Suburban, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1959_22284/"
+    },
+    {
+      "id": "chevrolet/suburban/6",
+      "name": "Chevrolet Suburban, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1966_22286/"
+    },
+    {
+      "id": "chevrolet/suburban/7",
+      "name": "Chevrolet Suburban, 7 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1972_19218/"
+    },
+    {
+      "id": "chevrolet/suburban/8",
+      "name": "Chevrolet Suburban, 8 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1990_11975/"
+    },
+    {
+      "id": "chevrolet/suburban/9",
+      "name": "Chevrolet Suburban, 9 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_1999_11978/"
+    },
+    {
+      "id": "chevrolet/suburban/10",
+      "name": "Chevrolet Suburban, 10 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_2006_7395/"
+    },
+    {
+      "id": "chevrolet/suburban/11",
+      "name": "Chevrolet Suburban, 11 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_2014_2661/"
+    },
+    {
+      "id": "chevrolet/suburban/12",
+      "name": "Chevrolet Suburban, 12 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/suburban/g_2019_14236/"
+    },
+    {
+      "id": "chevrolet/tacuma/1",
+      "name": "Chevrolet Tacuma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tacuma/g_2004_2656/"
+    },
+    {
+      "id": "chevrolet/tahoe/1",
+      "name": "Chevrolet Tahoe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tahoe/g_1995_9940/"
+    },
+    {
+      "id": "chevrolet/tahoe/2",
+      "name": "Chevrolet Tahoe, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tahoe/g_1999_7923/"
+    },
+    {
+      "id": "chevrolet/tahoe/3",
+      "name": "Chevrolet Tahoe, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tahoe/g_2006_1660/"
+    },
+    {
+      "id": "chevrolet/tahoe/4",
+      "name": "Chevrolet Tahoe, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tahoe/g_2013_2613/"
+    },
+    {
+      "id": "chevrolet/tahoe/5",
+      "name": "Chevrolet Tahoe, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tahoe/g_2019_13532/"
+    },
+    {
+      "id": "chevrolet/tracker/1",
+      "name": "Chevrolet Tracker, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tracker/g_1988_11676/"
+    },
+    {
+      "id": "chevrolet/tracker/2",
+      "name": "Chevrolet Tracker, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tracker/g_1998_11228/"
+    },
+    {
+      "id": "chevrolet/tracker/3",
+      "name": "Chevrolet Tracker, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tracker/g_2013_2662/"
+    },
+    {
+      "id": "chevrolet/tracker/4",
+      "name": "Chevrolet Tracker, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/tracker/g_2019_23073/"
+    },
+    {
+      "id": "chevrolet/trailblazer/1",
+      "name": "Chevrolet TrailBlazer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/trailblazer/g_2001_6019/"
+    },
+    {
+      "id": "chevrolet/trailblazer/2",
+      "name": "Chevrolet TrailBlazer, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/trailblazer/g_2012_1976/"
+    },
+    {
+      "id": "chevrolet/trailblazer/3",
+      "name": "Chevrolet TrailBlazer, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/trailblazer/g_2019_13917/"
+    },
+    {
+      "id": "chevrolet/trans_sport/1",
+      "name": "Chevrolet Trans Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/trans_sport/g_1997_20707/"
+    },
+    {
+      "id": "chevrolet/traverse/1",
+      "name": "Chevrolet Traverse, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/traverse/g_2008_11103/"
+    },
+    {
+      "id": "chevrolet/traverse/2",
+      "name": "Chevrolet Traverse, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/traverse/g_2017_7684/"
+    },
+    {
+      "id": "chevrolet/traverse/3",
+      "name": "Chevrolet Traverse, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/traverse/g_2023_23277/"
+    },
+    {
+      "id": "chevrolet/trax/1",
+      "name": "Chevrolet Trax, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/trax/g_2012_23071/"
+    },
+    {
+      "id": "chevrolet/trax/2",
+      "name": "Chevrolet Trax, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/trax/g_2022_24310/"
+    },
+    {
+      "id": "chevrolet/uplander/1",
+      "name": "Chevrolet Uplander, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/uplander/g_2004_2657/"
+    },
+    {
+      "id": "chevrolet/van-model/1",
+      "name": "Chevrolet Van, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/van-model/g_1964_13367/"
+    },
+    {
+      "id": "chevrolet/van-model/2",
+      "name": "Chevrolet Van, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/van-model/g_1966_13369/"
+    },
+    {
+      "id": "chevrolet/van-model/3",
+      "name": "Chevrolet Van, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/van-model/g_1970_13371/"
+    },
+    {
+      "id": "chevrolet/venture/1",
+      "name": "Chevrolet Venture, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/venture/g_1996_2658/"
+    },
+    {
+      "id": "chevrolet/viva/1",
+      "name": "Chevrolet Viva, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/viva/g_2004_2633/"
+    },
+    {
+      "id": "chevrolet/volt/1",
+      "name": "Chevrolet Volt, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/volt/g_2010_9504/"
+    },
+    {
+      "id": "chevrolet/volt/2",
+      "name": "Chevrolet Volt, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chevrolet/volt/g_2015_3536/"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Bestune",
+  "cars": [
+    {
+      "id": "bestune/b70/3",
+      "name": "Bestune B70, 3 поколение",
+      "source": "https://www.drom.ru/catalog/bestune/b70/g_2024_22924/"
+    },
+    {
+      "id": "bestune/b70/4",
+      "name": "Bestune B70, 4 поколение",
+      "source": "https://www.drom.ru/catalog/bestune/b70/g_2024_22915/"
+    },
+    {
+      "id": "bestune/t55/1",
+      "name": "Bestune T55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bestune/t55/g_2024_22979/"
+    },
+    {
+      "id": "bestune/t77/1",
+      "name": "Bestune T77, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bestune/t77/g_2024_22951/"
+    },
+    {
+      "id": "bestune/t90/1",
+      "name": "Bestune T90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bestune/t90/g_2024_22952/"
+    }
+  ]
+}

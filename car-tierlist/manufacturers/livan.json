@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Livan",
+  "cars": [
+    {
+      "id": "livan/7/1",
+      "name": "Livan 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/livan/7/g_2023_20400/"
+    },
+    {
+      "id": "livan/9/1",
+      "name": "Livan 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/livan/9/g_2022_20424/"
+    },
+    {
+      "id": "livan/s6_pro/1",
+      "name": "Livan S6 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/livan/s6_pro/g_2023_19463/"
+    },
+    {
+      "id": "livan/x3_pro/1",
+      "name": "Livan X3 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/livan/x3_pro/g_2022_18344/"
+    },
+    {
+      "id": "livan/x6_pro/1",
+      "name": "Livan X6 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/livan/x6_pro/g_2023_19466/"
+    }
+  ]
+}

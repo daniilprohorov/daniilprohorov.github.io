@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Qingling",
+  "cars": [
+    {
+      "id": "qingling/taga/1",
+      "name": "Qingling Taga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/qingling/taga/g_2017_18717/"
+    },
+    {
+      "id": "qingling/taga_h/1",
+      "name": "Qingling Taga H, 1 поколение",
+      "source": "https://www.drom.ru/catalog/qingling/taga_h/g_2021_18720/"
+    }
+  ]
+}

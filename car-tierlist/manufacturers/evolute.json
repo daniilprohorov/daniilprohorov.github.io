@@ -1,0 +1,40 @@
+{
+  "manufacturer": "Evolute",
+  "cars": [
+    {
+      "id": "evolute/i-jet/1",
+      "name": "Evolute i-Jet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/evolute/i-jet/g_2022_16258/"
+    },
+    {
+      "id": "evolute/i-joy/1",
+      "name": "Evolute i-Joy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/evolute/i-joy/g_2022_16255/"
+    },
+    {
+      "id": "evolute/i-pro/1",
+      "name": "Evolute i-Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/evolute/i-pro/g_2022_16254/"
+    },
+    {
+      "id": "evolute/i-sky/1",
+      "name": "Evolute i-Sky, 1 поколение",
+      "source": "https://www.drom.ru/catalog/evolute/i-sky/g_2023_17890/"
+    },
+    {
+      "id": "evolute/i-sky/2",
+      "name": "Evolute i-Sky, 2 поколение",
+      "source": "https://www.drom.ru/catalog/evolute/i-sky/g_2026_24521/"
+    },
+    {
+      "id": "evolute/i-space/1",
+      "name": "Evolute i-Space, 1 поколение",
+      "source": "https://www.drom.ru/catalog/evolute/i-space/g_2023_19750/"
+    },
+    {
+      "id": "evolute/i-van/1",
+      "name": "Evolute i-Van, 1 поколение",
+      "source": "https://www.drom.ru/catalog/evolute/i-van/g_2022_16257/"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Lamborghini",
+  "cars": [
+    {
+      "id": "lamborghini/aventador/1",
+      "name": "Lamborghini Aventador, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/aventador/g_2011_1895/"
+    },
+    {
+      "id": "lamborghini/countach/1",
+      "name": "Lamborghini Countach, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/countach/g_1974_3086/"
+    },
+    {
+      "id": "lamborghini/countach/2",
+      "name": "Lamborghini Countach, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/countach/g_2021_13903/"
+    },
+    {
+      "id": "lamborghini/diablo/1",
+      "name": "Lamborghini Diablo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/diablo/g_1990_11728/"
+    },
+    {
+      "id": "lamborghini/gallardo/1",
+      "name": "Lamborghini Gallardo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/gallardo/g_2005_11746/"
+    },
+    {
+      "id": "lamborghini/huracan/1",
+      "name": "Lamborghini Huracan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/huracan/g_2014_2216/"
+    },
+    {
+      "id": "lamborghini/lm_002/1",
+      "name": "Lamborghini LM 002, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/lm_002/g_1985_3080/"
+    },
+    {
+      "id": "lamborghini/murcielago/1",
+      "name": "Lamborghini Murcielago, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/murcielago/g_2001_19897/"
+    },
+    {
+      "id": "lamborghini/revuelto/1",
+      "name": "Lamborghini Revuelto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/revuelto/g_2023_17918/"
+    },
+    {
+      "id": "lamborghini/sian/1",
+      "name": "Lamborghini Sian, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/sian/g_2019_13904/"
+    },
+    {
+      "id": "lamborghini/temerario/1",
+      "name": "Lamborghini Temerario, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/temerario/g_2024_21124/"
+    },
+    {
+      "id": "lamborghini/urus/1",
+      "name": "Lamborghini Urus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lamborghini/urus/g_2017_7982/"
+    }
+  ]
+}

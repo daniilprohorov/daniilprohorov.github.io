@@ -1,0 +1,825 @@
+{
+  "manufacturer": "Audi",
+  "cars": [
+    {
+      "id": "audi/50/1",
+      "name": "Audi 50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/50/g_1974_16124/"
+    },
+    {
+      "id": "audi/80/1",
+      "name": "Audi 80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/80/g_1972_10633/"
+    },
+    {
+      "id": "audi/80/2",
+      "name": "Audi 80, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/80/g_1978_10629/"
+    },
+    {
+      "id": "audi/80/3",
+      "name": "Audi 80, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/80/g_1986_5520/"
+    },
+    {
+      "id": "audi/80/4",
+      "name": "Audi 80, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/80/g_1991_1754/"
+    },
+    {
+      "id": "audi/90/2",
+      "name": "Audi 90, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/90/g_1984_2307/"
+    },
+    {
+      "id": "audi/90/3",
+      "name": "Audi 90, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/90/g_1986_7067/"
+    },
+    {
+      "id": "audi/90/4",
+      "name": "Audi 90, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/90/g_1991_10635/"
+    },
+    {
+      "id": "audi/100/1",
+      "name": "Audi 100, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/100/g_1969_10609/"
+    },
+    {
+      "id": "audi/100/2",
+      "name": "Audi 100, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/100/g_1977_10613/"
+    },
+    {
+      "id": "audi/100/3",
+      "name": "Audi 100, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/100/g_1982_5536/"
+    },
+    {
+      "id": "audi/100/4",
+      "name": "Audi 100, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/100/g_1990_1756/"
+    },
+    {
+      "id": "audi/200/2",
+      "name": "Audi 200, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/200/g_1979_7069/"
+    },
+    {
+      "id": "audi/200/3",
+      "name": "Audi 200, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/200/g_1983_10614/"
+    },
+    {
+      "id": "audi/a1/1",
+      "name": "Audi A1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a1/g_2010_1261/"
+    },
+    {
+      "id": "audi/a1/2",
+      "name": "Audi A1, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a1/g_2019_14681/"
+    },
+    {
+      "id": "audi/a2/1",
+      "name": "Audi A2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a2/g_1999_2916/"
+    },
+    {
+      "id": "audi/a2/2",
+      "name": "Audi A2, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a2/g_2026_25074/"
+    },
+    {
+      "id": "audi/a3/1",
+      "name": "Audi A3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a3/g_1996_9966/"
+    },
+    {
+      "id": "audi/a3/2",
+      "name": "Audi A3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a3/g_2003_5692/"
+    },
+    {
+      "id": "audi/a3/3",
+      "name": "Audi A3, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a3/g_2014_2133/"
+    },
+    {
+      "id": "audi/a3/4",
+      "name": "Audi A3, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a3/g_2020_13188/"
+    },
+    {
+      "id": "audi/a4/1",
+      "name": "Audi A4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a4/g_1995_16251/"
+    },
+    {
+      "id": "audi/a4/2",
+      "name": "Audi A4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2000_5257/"
+    },
+    {
+      "id": "audi/a4/3",
+      "name": "Audi A4, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2006_2380/"
+    },
+    {
+      "id": "audi/a4/4",
+      "name": "Audi A4, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2007_7278/"
+    },
+    {
+      "id": "audi/a4/5",
+      "name": "Audi A4, 5 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2015_3875/"
+    },
+    {
+      "id": "audi/a4_allroad_quattro/1",
+      "name": "Audi A4 allroad quattro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a4_allroad_quattro/g_2009_1312/"
+    },
+    {
+      "id": "audi/a4_allroad_quattro/2",
+      "name": "Audi A4 allroad quattro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a4_allroad_quattro/g_2015_5438/"
+    },
+    {
+      "id": "audi/a5/1",
+      "name": "Audi A5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a5/g_2007_2390/"
+    },
+    {
+      "id": "audi/a5/2",
+      "name": "Audi A5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a5/g_2016_6759/"
+    },
+    {
+      "id": "audi/a5/3",
+      "name": "Audi A5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a5/g_2025_23310/"
+    },
+    {
+      "id": "audi/a5l/3",
+      "name": "Audi A5L, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a5l/g_2025_21636/"
+    },
+    {
+      "id": "audi/a6/1",
+      "name": "Audi A6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6/g_1994_5658/"
+    },
+    {
+      "id": "audi/a6/2",
+      "name": "Audi A6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6/g_1997_5227/"
+    },
+    {
+      "id": "audi/a6/3",
+      "name": "Audi A6, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2004_1267/"
+    },
+    {
+      "id": "audi/a6/4",
+      "name": "Audi A6, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2010_1616/"
+    },
+    {
+      "id": "audi/a6/5",
+      "name": "Audi A6, 5 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2018_8217/"
+    },
+    {
+      "id": "audi/a6/6",
+      "name": "Audi A6, 6 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2026_25249/"
+    },
+    {
+      "id": "audi/a6_allroad_quattro/1",
+      "name": "Audi A6 allroad quattro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2000_10059/"
+    },
+    {
+      "id": "audi/a6_allroad_quattro/2",
+      "name": "Audi A6 allroad quattro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2006_1319/"
+    },
+    {
+      "id": "audi/a6_allroad_quattro/3",
+      "name": "Audi A6 allroad quattro, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2012_2115/"
+    },
+    {
+      "id": "audi/a6_allroad_quattro/4",
+      "name": "Audi A6 allroad quattro, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2019_9904/"
+    },
+    {
+      "id": "audi/a6_allroad_quattro/5",
+      "name": "Audi A6 allroad quattro, 5 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2026_24680/"
+    },
+    {
+      "id": "audi/a6_e-tron/1",
+      "name": "Audi A6 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a6_e-tron/g_2025_22437/"
+    },
+    {
+      "id": "audi/a7/1",
+      "name": "Audi A7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a7/g_2010_1327/"
+    },
+    {
+      "id": "audi/a7/2",
+      "name": "Audi A7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a7/g_2017_7946/"
+    },
+    {
+      "id": "audi/a8/1",
+      "name": "Audi A8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a8/g_1994_5542/"
+    },
+    {
+      "id": "audi/a8/2",
+      "name": "Audi A8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a8/g_2002_5540/"
+    },
+    {
+      "id": "audi/a8/3",
+      "name": "Audi A8, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a8/g_2009_1260/"
+    },
+    {
+      "id": "audi/a8/4",
+      "name": "Audi A8, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/a8/g_2017_7706/"
+    },
+    {
+      "id": "audi/cabriolet/1",
+      "name": "Audi Cabriolet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/cabriolet/g_1991_21905/"
+    },
+    {
+      "id": "audi/coupe-model/1",
+      "name": "Audi Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/coupe-model/g_1980_16120/"
+    },
+    {
+      "id": "audi/coupe-model/2",
+      "name": "Audi Coupe, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/coupe-model/g_1988_16119/"
+    },
+    {
+      "id": "audi/e-tron/1",
+      "name": "Audi e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/e-tron/g_2018_11653/"
+    },
+    {
+      "id": "audi/e-tron_gt/1",
+      "name": "Audi e-tron GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/e-tron_gt/g_2021_18481/"
+    },
+    {
+      "id": "audi/e-tron_s/1",
+      "name": "Audi e-tron S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/e-tron_s/g_2020_14693/"
+    },
+    {
+      "id": "audi/e-tron_sportback/1",
+      "name": "Audi e-tron Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/e-tron_sportback/g_2019_12926/"
+    },
+    {
+      "id": "audi/e-tron_sportback_s/1",
+      "name": "Audi e-tron Sportback S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/e-tron_sportback_s/g_2020_14695/"
+    },
+    {
+      "id": "audi/e5_sportback/1",
+      "name": "Audi E5 Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/e5_sportback/g_2025_22432/"
+    },
+    {
+      "id": "audi/e7x/1",
+      "name": "Audi E7X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/e7x/g_2026_24454/"
+    },
+    {
+      "id": "audi/nuvolari/1",
+      "name": "Audi Nuvolari, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/nuvolari/g_2026_24642/"
+    },
+    {
+      "id": "audi/q2/1",
+      "name": "Audi Q2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q2/g_2017_16424/"
+    },
+    {
+      "id": "audi/q2_e-tron/1",
+      "name": "Audi Q2 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q2_e-tron/g_2019_16948/"
+    },
+    {
+      "id": "audi/q3/1",
+      "name": "Audi Q3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q3/g_2011_1617/"
+    },
+    {
+      "id": "audi/q3/2",
+      "name": "Audi Q3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q3/g_2018_8543/"
+    },
+    {
+      "id": "audi/q3/3",
+      "name": "Audi Q3, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q3/g_2026_25251/"
+    },
+    {
+      "id": "audi/q3_sportback/1",
+      "name": "Audi Q3 Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q3_sportback/g_2019_10640/"
+    },
+    {
+      "id": "audi/q3_sportback/2",
+      "name": "Audi Q3 Sportback, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q3_sportback/g_2026_25252/"
+    },
+    {
+      "id": "audi/q4_e-tron/1",
+      "name": "Audi Q4 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q4_e-tron/g_2022_18500/"
+    },
+    {
+      "id": "audi/q4_sportback_e-tron/1",
+      "name": "Audi Q4 Sportback e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q4_sportback_e-tron/g_2022_18501/"
+    },
+    {
+      "id": "audi/q5/1",
+      "name": "Audi Q5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q5/g_2008_1262/"
+    },
+    {
+      "id": "audi/q5/2",
+      "name": "Audi Q5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q5/g_2016_7569/"
+    },
+    {
+      "id": "audi/q5/3",
+      "name": "Audi Q5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q5/g_2025_23361/"
+    },
+    {
+      "id": "audi/q5_e-tron/1",
+      "name": "Audi Q5 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q5_e-tron/g_2021_17052/"
+    },
+    {
+      "id": "audi/q5_sportback/1",
+      "name": "Audi Q5 Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q5_sportback/g_2020_12215/"
+    },
+    {
+      "id": "audi/q5_sportback/2",
+      "name": "Audi Q5 Sportback, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q5_sportback/g_2025_23363/"
+    },
+    {
+      "id": "audi/q6/1",
+      "name": "Audi Q6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q6/g_2022_15880/"
+    },
+    {
+      "id": "audi/q6_e-tron/1",
+      "name": "Audi Q6 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q6_e-tron/g_2024_25018/"
+    },
+    {
+      "id": "audi/q6_e-tron_sportback/1",
+      "name": "Audi Q6 e-tron Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q6_e-tron_sportback/g_2024_21322/"
+    },
+    {
+      "id": "audi/q7/1",
+      "name": "Audi Q7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q7/g_2005_5235/"
+    },
+    {
+      "id": "audi/q7/2",
+      "name": "Audi Q7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q7/g_2015_3524/"
+    },
+    {
+      "id": "audi/q7/3",
+      "name": "Audi Q7, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q7/g_2026_24664/"
+    },
+    {
+      "id": "audi/q8/1",
+      "name": "Audi Q8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q8/g_2018_8396/"
+    },
+    {
+      "id": "audi/q8_e-tron/1",
+      "name": "Audi Q8 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q8_e-tron/g_2022_23451/"
+    },
+    {
+      "id": "audi/q8_sportback_e-tron/1",
+      "name": "Audi Q8 Sportback e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q8_sportback_e-tron/g_2022_23459/"
+    },
+    {
+      "id": "audi/q9/1",
+      "name": "Audi Q9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/q9/g_2026_24900/"
+    },
+    {
+      "id": "audi/quattro/1",
+      "name": "Audi Quattro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/quattro/g_1980_2393/"
+    },
+    {
+      "id": "audi/quattro_sport/1",
+      "name": "Audi Quattro Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/quattro_sport/g_1983_20404/"
+    },
+    {
+      "id": "audi/r8/1",
+      "name": "Audi R8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/r8/g_2006_13954/"
+    },
+    {
+      "id": "audi/r8/2",
+      "name": "Audi R8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/r8/g_2015_3570/"
+    },
+    {
+      "id": "audi/rs_e-tron_gt/1",
+      "name": "Audi RS e-tron GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs_e-tron_gt/g_2021_18492/"
+    },
+    {
+      "id": "audi/rs_q3/1",
+      "name": "Audi RS Q3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs_q3/g_2013_7142/"
+    },
+    {
+      "id": "audi/rs_q3/2",
+      "name": "Audi RS Q3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs_q3/g_2019_10379/"
+    },
+    {
+      "id": "audi/rs_q3_sportback/1",
+      "name": "Audi RS Q3 Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs_q3_sportback/g_2019_10393/"
+    },
+    {
+      "id": "audi/rs_q8/1",
+      "name": "Audi RS Q8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs_q8/g_2019_10591/"
+    },
+    {
+      "id": "audi/rs2/1",
+      "name": "Audi RS2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs2/g_1994_16118/"
+    },
+    {
+      "id": "audi/rs3/1",
+      "name": "Audi RS3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs3/g_2011_1998/"
+    },
+    {
+      "id": "audi/rs3/2",
+      "name": "Audi RS3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs3/g_2015_3527/"
+    },
+    {
+      "id": "audi/rs3/3",
+      "name": "Audi RS3, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs3/g_2021_15207/"
+    },
+    {
+      "id": "audi/rs4/1",
+      "name": "Audi RS4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2000_9211/"
+    },
+    {
+      "id": "audi/rs4/3",
+      "name": "Audi RS4, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2005_2308/"
+    },
+    {
+      "id": "audi/rs4/4",
+      "name": "Audi RS4, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2012_1983/"
+    },
+    {
+      "id": "audi/rs4/5",
+      "name": "Audi RS4, 5 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2017_7879/"
+    },
+    {
+      "id": "audi/rs5/1",
+      "name": "Audi RS5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs5/g_2010_7146/"
+    },
+    {
+      "id": "audi/rs5/2",
+      "name": "Audi RS5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs5/g_2017_7640/"
+    },
+    {
+      "id": "audi/rs5/3",
+      "name": "Audi RS5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs5/g_2026_24198/"
+    },
+    {
+      "id": "audi/rs6/2",
+      "name": "Audi RS6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2002_11150/"
+    },
+    {
+      "id": "audi/rs6/3",
+      "name": "Audi RS6, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2008_11140/"
+    },
+    {
+      "id": "audi/rs6/4",
+      "name": "Audi RS6, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2013_7143/"
+    },
+    {
+      "id": "audi/rs6/5",
+      "name": "Audi RS6, 5 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2019_10309/"
+    },
+    {
+      "id": "audi/rs7/1",
+      "name": "Audi RS7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs7/g_2013_7144/"
+    },
+    {
+      "id": "audi/rs7/2",
+      "name": "Audi RS7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/rs7/g_2019_10377/"
+    },
+    {
+      "id": "audi/s1/1",
+      "name": "Audi S1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s1/g_2014_20143/"
+    },
+    {
+      "id": "audi/s2/1",
+      "name": "Audi S2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s2/g_1993_16117/"
+    },
+    {
+      "id": "audi/s3/1",
+      "name": "Audi S3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s3/g_1999_19503/"
+    },
+    {
+      "id": "audi/s3/2",
+      "name": "Audi S3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s3/g_2008_1309/"
+    },
+    {
+      "id": "audi/s3/3",
+      "name": "Audi S3, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s3/g_2014_2384/"
+    },
+    {
+      "id": "audi/s3/4",
+      "name": "Audi S3, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s3/g_2020_13740/"
+    },
+    {
+      "id": "audi/s4/1",
+      "name": "Audi S4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s4/g_1991_15272/"
+    },
+    {
+      "id": "audi/s4/2",
+      "name": "Audi S4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s4/g_1997_15271/"
+    },
+    {
+      "id": "audi/s4/3",
+      "name": "Audi S4, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2004_15933/"
+    },
+    {
+      "id": "audi/s4/4",
+      "name": "Audi S4, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2006_9222/"
+    },
+    {
+      "id": "audi/s4/5",
+      "name": "Audi S4, 5 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2008_9723/"
+    },
+    {
+      "id": "audi/s4/6",
+      "name": "Audi S4, 6 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2016_18668/"
+    },
+    {
+      "id": "audi/s5/1",
+      "name": "Audi S5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s5/g_2007_9476/"
+    },
+    {
+      "id": "audi/s5/2",
+      "name": "Audi S5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s5/g_2016_6761/"
+    },
+    {
+      "id": "audi/s5/3",
+      "name": "Audi S5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s5/g_2025_23312/"
+    },
+    {
+      "id": "audi/s6/1",
+      "name": "Audi S6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s6/g_1994_11172/"
+    },
+    {
+      "id": "audi/s6/2",
+      "name": "Audi S6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s6/g_1997_11170/"
+    },
+    {
+      "id": "audi/s6/3",
+      "name": "Audi S6, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s6/g_2004_11165/"
+    },
+    {
+      "id": "audi/s6/4",
+      "name": "Audi S6, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s6/g_2011_7049/"
+    },
+    {
+      "id": "audi/s6/5",
+      "name": "Audi S6, 5 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s6/g_2019_11565/"
+    },
+    {
+      "id": "audi/s6_e-tron/1",
+      "name": "Audi S6 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s6_e-tron/g_2024_23481/"
+    },
+    {
+      "id": "audi/s7/1",
+      "name": "Audi S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s7/g_2012_7145/"
+    },
+    {
+      "id": "audi/s7/2",
+      "name": "Audi S7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s7/g_2019_11566/"
+    },
+    {
+      "id": "audi/s8/1",
+      "name": "Audi S8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s8/g_1996_11184/"
+    },
+    {
+      "id": "audi/s8/2",
+      "name": "Audi S8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s8/g_2006_11181/"
+    },
+    {
+      "id": "audi/s8/3",
+      "name": "Audi S8, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s8/g_2011_7052/"
+    },
+    {
+      "id": "audi/s8/4",
+      "name": "Audi S8, 4 поколение",
+      "source": "https://www.drom.ru/catalog/audi/s8/g_2019_11105/"
+    },
+    {
+      "id": "audi/sq2/1",
+      "name": "Audi SQ2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq2/g_2019_21624/"
+    },
+    {
+      "id": "audi/sq5/1",
+      "name": "Audi SQ5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq5/g_2013_2084/"
+    },
+    {
+      "id": "audi/sq5/2",
+      "name": "Audi SQ5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq5/g_2016_7571/"
+    },
+    {
+      "id": "audi/sq5/3",
+      "name": "Audi SQ5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq5/g_2025_23362/"
+    },
+    {
+      "id": "audi/sq5_sportback/1",
+      "name": "Audi SQ5 Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq5_sportback/g_2020_14880/"
+    },
+    {
+      "id": "audi/sq5_sportback/2",
+      "name": "Audi SQ5 Sportback, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq5_sportback/g_2025_23364/"
+    },
+    {
+      "id": "audi/sq5_sportback/3",
+      "name": "Audi SQ5 Sportback, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq5_sportback/g_2024_22896/"
+    },
+    {
+      "id": "audi/sq6_e-tron/1",
+      "name": "Audi SQ6 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq6_e-tron/g_2023_23486/"
+    },
+    {
+      "id": "audi/sq6_e-tron_sportback/1",
+      "name": "Audi SQ6 e-tron Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq6_e-tron_sportback/g_2024_21325/"
+    },
+    {
+      "id": "audi/sq7/1",
+      "name": "Audi SQ7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq7/g_2016_6763/"
+    },
+    {
+      "id": "audi/sq7/3",
+      "name": "Audi SQ7, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq7/g_2026_24944/"
+    },
+    {
+      "id": "audi/sq8/1",
+      "name": "Audi SQ8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq8/g_2019_11513/"
+    },
+    {
+      "id": "audi/sq8/2",
+      "name": "Audi SQ8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq8/g_2023_19242/"
+    },
+    {
+      "id": "audi/sq8_e-tron/1",
+      "name": "Audi SQ8 e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq8_e-tron/g_2022_20795/"
+    },
+    {
+      "id": "audi/sq8_sportback_e-tron/1",
+      "name": "Audi SQ8 Sportback e-tron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq8_sportback_e-tron/g_2022_20794/"
+    },
+    {
+      "id": "audi/sq9/1",
+      "name": "Audi SQ9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/sq9/g_2026_24903/"
+    },
+    {
+      "id": "audi/tt/1",
+      "name": "Audi TT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/tt/g_1998_9214/"
+    },
+    {
+      "id": "audi/tt/2",
+      "name": "Audi TT, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/tt/g_2007_6852/"
+    },
+    {
+      "id": "audi/tt/3",
+      "name": "Audi TT, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/tt/g_2014_3573/"
+    },
+    {
+      "id": "audi/tt_rs/2",
+      "name": "Audi TT RS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/tt_rs/g_2009_1325/"
+    },
+    {
+      "id": "audi/tt_rs/3",
+      "name": "Audi TT RS, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/tt_rs/g_2016_7509/"
+    },
+    {
+      "id": "audi/tts/2",
+      "name": "Audi TTS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/audi/tts/g_2008_1323/"
+    },
+    {
+      "id": "audi/tts/3",
+      "name": "Audi TTS, 3 поколение",
+      "source": "https://www.drom.ru/catalog/audi/tts/g_2014_3792/"
+    },
+    {
+      "id": "audi/v8/1",
+      "name": "Audi V8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/audi/v8/g_1988_2387/"
+    }
+  ]
+}

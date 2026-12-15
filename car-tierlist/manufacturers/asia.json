@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Asia",
+  "cars": [
+    {
+      "id": "asia/rocsta/1",
+      "name": "Asia Rocsta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/asia/rocsta/g_1990_23330/"
+    }
+  ]
+}

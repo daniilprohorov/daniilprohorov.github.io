@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Атом",
+  "cars": [
+    {
+      "id": "kama-atom/atom/1",
+      "name": "Атом Атом, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kama-atom/atom/g_2026_23904/"
+    }
+  ]
+}

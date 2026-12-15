@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Geo",
+  "cars": [
+    {
+      "id": "geo/metro/1",
+      "name": "Geo Metro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geo/metro/g_1990_15240/"
+    },
+    {
+      "id": "geo/metro/2",
+      "name": "Geo Metro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/geo/metro/g_1994_15237/"
+    },
+    {
+      "id": "geo/prizm/1",
+      "name": "Geo Prizm, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geo/prizm/g_1989_18916/"
+    },
+    {
+      "id": "geo/prizm/2",
+      "name": "Geo Prizm, 2 поколение",
+      "source": "https://www.drom.ru/catalog/geo/prizm/g_1992_18917/"
+    },
+    {
+      "id": "geo/storm/1",
+      "name": "Geo Storm, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geo/storm/g_1990_14528/"
+    },
+    {
+      "id": "geo/tracker/1",
+      "name": "Geo Tracker, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geo/tracker/g_1988_18897/"
+    }
+  ]
+}

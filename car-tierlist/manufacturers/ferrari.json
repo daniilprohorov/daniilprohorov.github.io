@@ -1,0 +1,225 @@
+{
+  "manufacturer": "Ferrari",
+  "cars": [
+    {
+      "id": "ferrari/12cilindri/1",
+      "name": "Ferrari 12Cilindri, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/12cilindri/g_2024_20555/"
+    },
+    {
+      "id": "ferrari/296_gtb/1",
+      "name": "Ferrari 296 GTB, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/296_gtb/g_2021_13714/"
+    },
+    {
+      "id": "ferrari/296_gts/1",
+      "name": "Ferrari 296 GTS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/296_gts/g_2022_15480/"
+    },
+    {
+      "id": "ferrari/296_speciale/1",
+      "name": "Ferrari 296 Speciale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/296_speciale/g_2025_24774/"
+    },
+    {
+      "id": "ferrari/328/1",
+      "name": "Ferrari 328, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/328/g_1986_3072/"
+    },
+    {
+      "id": "ferrari/348/1",
+      "name": "Ferrari 348, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/348/g_1989_3074/"
+    },
+    {
+      "id": "ferrari/360/1",
+      "name": "Ferrari 360, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/360/g_1999_3070/"
+    },
+    {
+      "id": "ferrari/458_italia/1",
+      "name": "Ferrari 458 Italia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/458_italia/g_2009_1877/"
+    },
+    {
+      "id": "ferrari/458_spider/1",
+      "name": "Ferrari 458 Spider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/458_spider/g_2011_1878/"
+    },
+    {
+      "id": "ferrari/458_speciale/1",
+      "name": "Ferrari 458 Speciale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/458_speciale/g_2013_2242/"
+    },
+    {
+      "id": "ferrari/488_gtb/1",
+      "name": "Ferrari 488 GTB, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/488_gtb/g_2015_5079/"
+    },
+    {
+      "id": "ferrari/488_spider/1",
+      "name": "Ferrari 488 Spider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/488_spider/g_2015_4062/"
+    },
+    {
+      "id": "ferrari/488_pista/1",
+      "name": "Ferrari 488 Pista, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/488_pista/g_2018_8360/"
+    },
+    {
+      "id": "ferrari/575m_maranello/1",
+      "name": "Ferrari 575M Maranello, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/575m_maranello/g_2002_3067/"
+    },
+    {
+      "id": "ferrari/599_gtb_fiorano/1",
+      "name": "Ferrari 599 GTB Fiorano, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/599_gtb_fiorano/g_2006_3066/"
+    },
+    {
+      "id": "ferrari/599_gto/1",
+      "name": "Ferrari 599 GTO, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/599_gto/g_2010_3065/"
+    },
+    {
+      "id": "ferrari/612_scaglietti/1",
+      "name": "Ferrari 612 Scaglietti, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/612_scaglietti/g_2004_3064/"
+    },
+    {
+      "id": "ferrari/812_gts/1",
+      "name": "Ferrari 812 GTS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/812_gts/g_2019_10325/"
+    },
+    {
+      "id": "ferrari/812_superfast/1",
+      "name": "Ferrari 812 Superfast, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/812_superfast/g_2017_7680/"
+    },
+    {
+      "id": "ferrari/849_testarossa/1",
+      "name": "Ferrari 849 Testarossa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/849_testarossa/g_2025_23337/"
+    },
+    {
+      "id": "ferrari/amalfi/1",
+      "name": "Ferrari Amalfi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/amalfi/g_2025_23050/"
+    },
+    {
+      "id": "ferrari/california/1",
+      "name": "Ferrari California, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/california/g_2008_1879/"
+    },
+    {
+      "id": "ferrari/california/2",
+      "name": "Ferrari California, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/california/g_2014_2247/"
+    },
+    {
+      "id": "ferrari/daytona_sp3/1",
+      "name": "Ferrari Daytona SP3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/daytona_sp3/g_2022_14574/"
+    },
+    {
+      "id": "ferrari/enzo_ferrari/1",
+      "name": "Ferrari Enzo Ferrari, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/enzo_ferrari/g_2002_3063/"
+    },
+    {
+      "id": "ferrari/f12_berlinetta/1",
+      "name": "Ferrari F12 Berlinetta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f12_berlinetta/g_2012_2240/"
+    },
+    {
+      "id": "ferrari/f12_tdf/1",
+      "name": "Ferrari F12 TDF, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f12_tdf/g_2015_7450/"
+    },
+    {
+      "id": "ferrari/f355/1",
+      "name": "Ferrari F355, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f355/g_1994_3062/"
+    },
+    {
+      "id": "ferrari/f40/1",
+      "name": "Ferrari F40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f40/g_1987_15626/"
+    },
+    {
+      "id": "ferrari/f430/1",
+      "name": "Ferrari F430, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f430/g_2004_3059/"
+    },
+    {
+      "id": "ferrari/f50/1",
+      "name": "Ferrari F50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f50/g_1995_3057/"
+    },
+    {
+      "id": "ferrari/f8_spider/1",
+      "name": "Ferrari F8 Spider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f8_spider/g_2019_10326/"
+    },
+    {
+      "id": "ferrari/f8_tributo/1",
+      "name": "Ferrari F8 Tributo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f8_tributo/g_2019_9730/"
+    },
+    {
+      "id": "ferrari/f80/1",
+      "name": "Ferrari F80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/f80/g_2024_21382/"
+    },
+    {
+      "id": "ferrari/ff/1",
+      "name": "Ferrari FF, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/ff/g_2011_1881/"
+    },
+    {
+      "id": "ferrari/gtc4lusso/1",
+      "name": "Ferrari GTC4Lusso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/gtc4lusso/g_2016_4607/"
+    },
+    {
+      "id": "ferrari/laferrari/1",
+      "name": "Ferrari LaFerrari, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/laferrari/g_2013_2246/"
+    },
+    {
+      "id": "ferrari/luce/1",
+      "name": "Ferrari Luce, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/luce/g_2026_24576/"
+    },
+    {
+      "id": "ferrari/monza_sp/1",
+      "name": "Ferrari Monza SP, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/monza_sp/g_2018_14384/"
+    },
+    {
+      "id": "ferrari/portofino/1",
+      "name": "Ferrari Portofino, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/portofino/g_2017_7818/"
+    },
+    {
+      "id": "ferrari/purosangue/1",
+      "name": "Ferrari Purosangue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/purosangue/g_2022_16283/"
+    },
+    {
+      "id": "ferrari/roma/1",
+      "name": "Ferrari Roma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/roma/g_2019_10541/"
+    },
+    {
+      "id": "ferrari/sf90_stradale/1",
+      "name": "Ferrari SF90 Stradale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/sf90_stradale/g_2019_9943/"
+    },
+    {
+      "id": "ferrari/testarossa/1",
+      "name": "Ferrari Testarossa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ferrari/testarossa/g_1984_15625/"
+    }
+  ]
+}

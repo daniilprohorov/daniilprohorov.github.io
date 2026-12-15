@@ -1,0 +1,165 @@
+{
+  "manufacturer": "Maxus",
+  "cars": [
+    {
+      "id": "maxus/d60/1",
+      "name": "Maxus D60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/d60/g_2019_17532/"
+    },
+    {
+      "id": "maxus/d90/1",
+      "name": "Maxus D90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/d90/g_2016_17533/"
+    },
+    {
+      "id": "maxus/d90_pro/1",
+      "name": "Maxus D90 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/d90_pro/g_2020_17535/"
+    },
+    {
+      "id": "maxus/dana_m1/1",
+      "name": "Maxus Dana M1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/dana_m1/g_2024_21722/"
+    },
+    {
+      "id": "maxus/dana_v1/1",
+      "name": "Maxus Dana V1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/dana_v1/g_2024_21718/"
+    },
+    {
+      "id": "maxus/eg10/1",
+      "name": "Maxus EG10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/eg10/g_2016_17545/"
+    },
+    {
+      "id": "maxus/euniq_5/1",
+      "name": "Maxus EUNIQ 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/euniq_5/g_2019_17540/"
+    },
+    {
+      "id": "maxus/euniq_6/1",
+      "name": "Maxus EUNIQ 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/euniq_6/g_2020_17539/"
+    },
+    {
+      "id": "maxus/g10/1",
+      "name": "Maxus G10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g10/g_2013_17542/"
+    },
+    {
+      "id": "maxus/g10_max/1",
+      "name": "Maxus G10 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g10_max/g_2024_21706/"
+    },
+    {
+      "id": "maxus/g20/1",
+      "name": "Maxus G20, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g20/g_2019_17541/"
+    },
+    {
+      "id": "maxus/g20_plus/1",
+      "name": "Maxus G20 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g20_plus/g_2020_17971/"
+    },
+    {
+      "id": "maxus/g50/1",
+      "name": "Maxus G50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g50/g_2018_17402/"
+    },
+    {
+      "id": "maxus/g50_max/1",
+      "name": "Maxus G50 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g50_max/g_2025_22185/"
+    },
+    {
+      "id": "maxus/g50_plus/1",
+      "name": "Maxus G50 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g50_plus/g_2021_17983/"
+    },
+    {
+      "id": "maxus/g70/1",
+      "name": "Maxus G70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g70/g_2023_21717/"
+    },
+    {
+      "id": "maxus/g90/1",
+      "name": "Maxus G90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/g90/g_2022_18017/"
+    },
+    {
+      "id": "maxus/interstellar_ev/1",
+      "name": "Maxus Interstellar EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_ev/g_2023_21847/"
+    },
+    {
+      "id": "maxus/interstellar_h/1",
+      "name": "Maxus Interstellar H, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_h/g_2023_21845/"
+    },
+    {
+      "id": "maxus/interstellar_l/1",
+      "name": "Maxus Interstellar L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_l/g_2023_21846/"
+    },
+    {
+      "id": "maxus/interstellar_r/1",
+      "name": "Maxus Interstellar R, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_r/g_2023_21844/"
+    },
+    {
+      "id": "maxus/interstellar_x/1",
+      "name": "Maxus Interstellar X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_x/g_2024_21848/"
+    },
+    {
+      "id": "maxus/interstellar_x_ev/1",
+      "name": "Maxus Interstellar X EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_x_ev/g_2024_21854/"
+    },
+    {
+      "id": "maxus/mifa_5/1",
+      "name": "Maxus MIFA 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/mifa_5/g_2022_18013/"
+    },
+    {
+      "id": "maxus/mifa_6/1",
+      "name": "Maxus MIFA 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/mifa_6/g_2022_18016/"
+    },
+    {
+      "id": "maxus/mifa_7/1",
+      "name": "Maxus MIFA 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/mifa_7/g_2023_21710/"
+    },
+    {
+      "id": "maxus/mifa_9/1",
+      "name": "Maxus MIFA 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/mifa_9/g_2021_17305/"
+    },
+    {
+      "id": "maxus/t60/1",
+      "name": "Maxus T60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/t60/g_2016_17531/"
+    },
+    {
+      "id": "maxus/t70/1",
+      "name": "Maxus T70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/t70/g_2019_19825/"
+    },
+    {
+      "id": "maxus/t90/1",
+      "name": "Maxus T90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/t90/g_2021_17530/"
+    },
+    {
+      "id": "maxus/territory/1",
+      "name": "Maxus Territory, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/territory/g_2022_17326/"
+    },
+    {
+      "id": "maxus/v70/1",
+      "name": "Maxus V70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maxus/v70/g_2023_18018/"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "manufacturer": "Infiniti",
+  "cars": [
+    {
+      "id": "infiniti/esq/1",
+      "name": "Infiniti ESQ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/esq/g_2014_22279/"
+    },
+    {
+      "id": "infiniti/ex25/1",
+      "name": "Infiniti EX25, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/ex25/g_2011_1449/"
+    },
+    {
+      "id": "infiniti/ex30d/1",
+      "name": "Infiniti EX30d, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/ex30d/g_2010_2283/"
+    },
+    {
+      "id": "infiniti/ex35/1",
+      "name": "Infiniti EX35, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/ex35/g_2007_2282/"
+    },
+    {
+      "id": "infiniti/ex37/1",
+      "name": "Infiniti EX37, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/ex37/g_2007_1296/"
+    },
+    {
+      "id": "infiniti/fx30d/2",
+      "name": "Infiniti FX30d, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/fx30d/g_2010_7932/"
+    },
+    {
+      "id": "infiniti/fx35/1",
+      "name": "Infiniti FX35, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/fx35/g_2002_5157/"
+    },
+    {
+      "id": "infiniti/fx35/2",
+      "name": "Infiniti FX35, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/fx35/g_2008_2281/"
+    },
+    {
+      "id": "infiniti/fx37/2",
+      "name": "Infiniti FX37, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/fx37/g_2008_1304/"
+    },
+    {
+      "id": "infiniti/fx45/1",
+      "name": "Infiniti FX45, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/fx45/g_2002_5776/"
+    },
+    {
+      "id": "infiniti/fx50/2",
+      "name": "Infiniti FX50, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/fx50/g_2008_1305/"
+    },
+    {
+      "id": "infiniti/g20/1",
+      "name": "Infiniti G20, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/g20/g_1990_9806/"
+    },
+    {
+      "id": "infiniti/g20/2",
+      "name": "Infiniti G20, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/g20/g_1998_2270/"
+    },
+    {
+      "id": "infiniti/g25/4",
+      "name": "Infiniti G25, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/g25/g_2010_1297/"
+    },
+    {
+      "id": "infiniti/g35/3",
+      "name": "Infiniti G35, 3 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/g35/g_2002_2278/"
+    },
+    {
+      "id": "infiniti/g35/4",
+      "name": "Infiniti G35, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/g35/g_2006_8123/"
+    },
+    {
+      "id": "infiniti/g37/4",
+      "name": "Infiniti G37, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/g37/g_2008_9001/"
+    },
+    {
+      "id": "infiniti/i30/1",
+      "name": "Infiniti I30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/i30/g_1995_9821/"
+    },
+    {
+      "id": "infiniti/i30/2",
+      "name": "Infiniti I30, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/i30/g_1999_2274/"
+    },
+    {
+      "id": "infiniti/i35/1",
+      "name": "Infiniti I35, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/i35/g_1999_2275/"
+    },
+    {
+      "id": "infiniti/j30/1",
+      "name": "Infiniti J30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/j30/g_1993_2277/"
+    },
+    {
+      "id": "infiniti/jx35/1",
+      "name": "Infiniti JX35, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/jx35/g_2012_1972/"
+    },
+    {
+      "id": "infiniti/m25/4",
+      "name": "Infiniti M25, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m25/g_2010_1301/"
+    },
+    {
+      "id": "infiniti/m30/1",
+      "name": "Infiniti M30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m30/g_1989_21078/"
+    },
+    {
+      "id": "infiniti/m30d/4",
+      "name": "Infiniti M30d, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m30d/g_2010_24152/"
+    },
+    {
+      "id": "infiniti/m35/3",
+      "name": "Infiniti M35, 3 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m35/g_2004_994/"
+    },
+    {
+      "id": "infiniti/m35_hybrid/4",
+      "name": "Infiniti M35h, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m35_hybrid/g_2010_24051/"
+    },
+    {
+      "id": "infiniti/m37/4",
+      "name": "Infiniti M37, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m37/g_2010_1302/"
+    },
+    {
+      "id": "infiniti/m45/2",
+      "name": "Infiniti M45, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m45/g_2002_9833/"
+    },
+    {
+      "id": "infiniti/m45/3",
+      "name": "Infiniti M45, 3 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m45/g_2005_9832/"
+    },
+    {
+      "id": "infiniti/m56/4",
+      "name": "Infiniti M56, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/m56/g_2010_1303/"
+    },
+    {
+      "id": "infiniti/q30/1",
+      "name": "Infiniti Q30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q30/g_2015_2276/"
+    },
+    {
+      "id": "infiniti/q40/1",
+      "name": "Infiniti Q40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q40/g_2014_12062/"
+    },
+    {
+      "id": "infiniti/q45/1",
+      "name": "Infiniti Q45, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q45/g_1989_24181/"
+    },
+    {
+      "id": "infiniti/q45/2",
+      "name": "Infiniti Q45, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q45/g_1996_9843/"
+    },
+    {
+      "id": "infiniti/q45/3",
+      "name": "Infiniti Q45, 3 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q45/g_2001_9846/"
+    },
+    {
+      "id": "infiniti/q50/4",
+      "name": "Infiniti Q50, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q50/g_2014_2017/"
+    },
+    {
+      "id": "infiniti/q60/4",
+      "name": "Infiniti Q60, 4 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q60/g_2014_2220/"
+    },
+    {
+      "id": "infiniti/q60/5",
+      "name": "Infiniti Q60, 5 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q60/g_2016_7642/"
+    },
+    {
+      "id": "infiniti/q70/1",
+      "name": "Infiniti Q70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/q70/g_2013_2222/"
+    },
+    {
+      "id": "infiniti/qx30/1",
+      "name": "Infiniti QX30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx30/g_2015_3892/"
+    },
+    {
+      "id": "infiniti/qx4/1",
+      "name": "Infiniti QX4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx4/g_1996_8167/"
+    },
+    {
+      "id": "infiniti/qx50/1",
+      "name": "Infiniti QX50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx50/g_2013_2042/"
+    },
+    {
+      "id": "infiniti/qx50/2",
+      "name": "Infiniti QX50, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx50/g_2017_7981/"
+    },
+    {
+      "id": "infiniti/qx55/1",
+      "name": "Infiniti QX55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx55/g_2020_12783/"
+    },
+    {
+      "id": "infiniti/qx56/1",
+      "name": "Infiniti QX56, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx56/g_2004_5917/"
+    },
+    {
+      "id": "infiniti/qx56/2",
+      "name": "Infiniti QX56, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx56/g_2010_5911/"
+    },
+    {
+      "id": "infiniti/qx60/1",
+      "name": "Infiniti QX60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx60/g_2013_2152/"
+    },
+    {
+      "id": "infiniti/qx60/2",
+      "name": "Infiniti QX60, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx60/g_2021_16127/"
+    },
+    {
+      "id": "infiniti/qx65/1",
+      "name": "Infiniti QX65, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx65/g_2025_23253/"
+    },
+    {
+      "id": "infiniti/qx70/2",
+      "name": "Infiniti QX70, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx70/g_2013_2058/"
+    },
+    {
+      "id": "infiniti/qx80/1",
+      "name": "Infiniti QX80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx80/g_2013_2069/"
+    },
+    {
+      "id": "infiniti/qx80/2",
+      "name": "Infiniti QX80, 2 поколение",
+      "source": "https://www.drom.ru/catalog/infiniti/qx80/g_2024_20268/"
+    }
+  ]
+}

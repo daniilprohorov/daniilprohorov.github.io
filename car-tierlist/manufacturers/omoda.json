@@ -1,0 +1,30 @@
+{
+  "manufacturer": "OMODA",
+  "cars": [
+    {
+      "id": "omoda/c5/1",
+      "name": "OMODA C5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/omoda/c5/g_2021_16309/"
+    },
+    {
+      "id": "omoda/c5/2",
+      "name": "OMODA C5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/omoda/c5/g_2026_24253/"
+    },
+    {
+      "id": "omoda/c7/1",
+      "name": "OMODA C7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/omoda/c7/g_2025_22422/"
+    },
+    {
+      "id": "omoda/s5/1",
+      "name": "OMODA S5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/omoda/s5/g_2023_17987/"
+    },
+    {
+      "id": "omoda/s5_gt/1",
+      "name": "OMODA S5 GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/omoda/s5_gt/g_2023_19278/"
+    }
+  ]
+}

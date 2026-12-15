@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Rely",
+  "cars": [
+    {
+      "id": "rely/r08/1",
+      "name": "Rely R08, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rely/r08/g_2025_25162/"
+    },
+    {
+      "id": "rely/r08_ev/1",
+      "name": "Rely R08 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rely/r08_ev/g_2026_25163/"
+    },
+    {
+      "id": "rely/r08_pro/1",
+      "name": "Rely R08 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rely/r08_pro/g_2026_25164/"
+    },
+    {
+      "id": "rely/reaolc/1",
+      "name": "Rely Reaolc, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rely/reaolc/g_2025_25165/"
+    }
+  ]
+}

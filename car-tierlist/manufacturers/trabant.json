@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Trabant",
+  "cars": [
+    {
+      "id": "trabant/p601/1",
+      "name": "Trabant P601, 1 поколение",
+      "source": "https://www.drom.ru/catalog/trabant/p601/g_1963_21693/"
+    }
+  ]
+}

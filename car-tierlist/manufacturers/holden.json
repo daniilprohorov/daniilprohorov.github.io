@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Holden",
+  "cars": [
+    {
+      "id": "holden/ute/1",
+      "name": "Holden Ute, 1 поколение",
+      "source": "https://www.drom.ru/catalog/holden/ute/g_1993_20544/"
+    },
+    {
+      "id": "holden/ute/2",
+      "name": "Holden Ute, 2 поколение",
+      "source": "https://www.drom.ru/catalog/holden/ute/g_2007_20493/"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "manufacturer": "Derways",
+  "cars": [
+    {
+      "id": "derways/antelope/1",
+      "name": "Derways Antelope, 1 поколение",
+      "source": "https://www.drom.ru/catalog/derways/antelope/g_2007_24378/"
+    },
+    {
+      "id": "derways/aurora/1",
+      "name": "Derways Aurora, 1 поколение",
+      "source": "https://www.drom.ru/catalog/derways/aurora/g_2006_24070/"
+    },
+    {
+      "id": "derways/cowboy/1",
+      "name": "Derways Cowboy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/derways/cowboy/g_2004_24071/"
+    },
+    {
+      "id": "derways/land_crown/1",
+      "name": "Derways Land Crown, 1 поколение",
+      "source": "https://www.drom.ru/catalog/derways/land_crown/g_2006_12538/"
+    },
+    {
+      "id": "derways/plutus/1",
+      "name": "Derways Plutus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/derways/plutus/g_2007_12416/"
+    },
+    {
+      "id": "derways/saladin/1",
+      "name": "Derways Saladin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/derways/saladin/g_2006_24072/"
+    },
+    {
+      "id": "derways/shuttle/1",
+      "name": "Derways Shuttle, 1 поколение",
+      "source": "https://www.drom.ru/catalog/derways/shuttle/g_2005_12376/"
+    }
+  ]
+}

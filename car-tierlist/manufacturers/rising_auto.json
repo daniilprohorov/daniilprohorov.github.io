@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Rising Auto",
+  "cars": [
+    {
+      "id": "rising_auto/er6/1",
+      "name": "Rising Auto ER6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rising_auto/er6/g_2020_18787/"
+    },
+    {
+      "id": "rising_auto/f7/1",
+      "name": "Rising Auto F7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rising_auto/f7/g_2023_18781/"
+    },
+    {
+      "id": "rising_auto/marvel_r/1",
+      "name": "Rising Auto Marvel R, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rising_auto/marvel_r/g_2020_18786/"
+    },
+    {
+      "id": "rising_auto/r7/1",
+      "name": "Rising Auto R7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rising_auto/r7/g_2022_18767/"
+    }
+  ]
+}

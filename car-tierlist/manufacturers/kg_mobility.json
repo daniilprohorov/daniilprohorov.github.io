@@ -1,0 +1,85 @@
+{
+  "manufacturer": "KGM",
+  "cars": [
+    {
+      "id": "kg_mobility/actyon/3",
+      "name": "KGM Actyon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/actyon/g_2024_23306/"
+    },
+    {
+      "id": "kg_mobility/korando/1",
+      "name": "KGM Korando, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/korando/g_2023_21792/"
+    },
+    {
+      "id": "kg_mobility/musso/1",
+      "name": "KGM Musso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso/g_2023_20142/"
+    },
+    {
+      "id": "kg_mobility/musso/2",
+      "name": "KGM Musso, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso/g_2025_23911/"
+    },
+    {
+      "id": "kg_mobility/musso_ev/1",
+      "name": "KGM Musso EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_ev/g_2025_22122/"
+    },
+    {
+      "id": "kg_mobility/musso_grand/1",
+      "name": "KGM Musso Grand, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_grand/g_2023_20141/"
+    },
+    {
+      "id": "kg_mobility/musso_khan/1",
+      "name": "KGM Musso Khan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_khan/g_2025_22327/"
+    },
+    {
+      "id": "kg_mobility/musso_sports/1",
+      "name": "KGM Musso Sports, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_sports/g_2025_22328/"
+    },
+    {
+      "id": "kg_mobility/rexton/1",
+      "name": "KGM Rexton, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/rexton/g_2023_21795/"
+    },
+    {
+      "id": "kg_mobility/rexton/2",
+      "name": "KGM Rexton, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/rexton/g_2026_25428/"
+    },
+    {
+      "id": "kg_mobility/rexton_sports/2",
+      "name": "KGM Rexton Sports, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/rexton_sports/g_2023_20739/"
+    },
+    {
+      "id": "kg_mobility/rexton_sports_khan/1",
+      "name": "KGM Rexton Sports Khan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/rexton_sports_khan/g_2023_20072/"
+    },
+    {
+      "id": "kg_mobility/tivoli/1",
+      "name": "KGM Tivoli, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/tivoli/g_2023_21793/"
+    },
+    {
+      "id": "kg_mobility/torres/1",
+      "name": "KGM Torres, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/torres/g_2023_21794/"
+    },
+    {
+      "id": "kg_mobility/torres_evx/1",
+      "name": "KGM Torres EVX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/torres_evx/g_2023_20074/"
+    },
+    {
+      "id": "kg_mobility/xlv/1",
+      "name": "KGM XLV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kg_mobility/xlv/g_2023_20158/"
+    }
+  ]
+}

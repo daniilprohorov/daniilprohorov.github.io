@@ -1,0 +1,275 @@
+{
+  "manufacturer": "Лада",
+  "cars": [
+    {
+      "id": "lada/oka/1",
+      "name": "Лада 1111 Ока, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/oka/g_1989_3379/"
+    },
+    {
+      "id": "lada/2101/1",
+      "name": "Лада 2101, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2101/g_1974_19864/"
+    },
+    {
+      "id": "lada/2102/1",
+      "name": "Лада 2102, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2102/g_1971_3378/"
+    },
+    {
+      "id": "lada/2103/1",
+      "name": "Лада 2103, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2103/g_1972_3374/"
+    },
+    {
+      "id": "lada/2104/1",
+      "name": "Лада 2104, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2104/g_1993_24216/"
+    },
+    {
+      "id": "lada/2105/1",
+      "name": "Лада 2105, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2105/g_1979_2607/"
+    },
+    {
+      "id": "lada/2106/1",
+      "name": "Лада 2106, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2106/g_1975_2499/"
+    },
+    {
+      "id": "lada/2107/1",
+      "name": "Лада 2107, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2107/g_1982_1729/"
+    },
+    {
+      "id": "lada/2108/1",
+      "name": "Лада 2108, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2108/g_1984_2608/"
+    },
+    {
+      "id": "lada/2109/1",
+      "name": "Лада 2109, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2109/g_1987_9411/"
+    },
+    {
+      "id": "lada/2110/1",
+      "name": "Лада 2110, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2110/g_1995_1827/"
+    },
+    {
+      "id": "lada/2111/1",
+      "name": "Лада 2111, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2111/g_1997_1832/"
+    },
+    {
+      "id": "lada/2112/1",
+      "name": "Лада 2112, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2112/g_2002_9323/"
+    },
+    {
+      "id": "lada/21099/1",
+      "name": "Лада 21099, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/21099/g_1990_3375/"
+    },
+    {
+      "id": "lada/2113/1",
+      "name": "Лада 2113 Самара, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2113/g_2004_3380/"
+    },
+    {
+      "id": "lada/2114/1",
+      "name": "Лада 2114 Самара, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2114/g_2001_2465/"
+    },
+    {
+      "id": "lada/2115/1",
+      "name": "Лада 2115 Самара, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2115/g_1997_2532/"
+    },
+    {
+      "id": "lada/2120_nadezhda/1",
+      "name": "Лада 2120 Надежда, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2120_nadezhda/g_1998_11134/"
+    },
+    {
+      "id": "lada/2129/1",
+      "name": "Лада 2129, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2129/g_1993_11526/"
+    },
+    {
+      "id": "lada/2121_4x4_niva/1",
+      "name": "Лада 4x4 2121 Нива, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2121_4x4_niva/g_1977_23259/"
+    },
+    {
+      "id": "lada/2131_4x4_niva/1",
+      "name": "Лада 4x4 2131 Нива, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2131_4x4_niva/g_1993_1812/"
+    },
+    {
+      "id": "lada/4x4_bronto/1",
+      "name": "Лада 4x4 Бронто, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/4x4_bronto/g_2009_12452/"
+    },
+    {
+      "id": "lada/4x4_urban/1",
+      "name": "Лада 4x4 Урбан, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/4x4_urban/g_2014_3886/"
+    },
+    {
+      "id": "lada/el_lada/1",
+      "name": "Лада EL LADA, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/el_lada/g_2011_7358/"
+    },
+    {
+      "id": "lada/samara_hatchback/1",
+      "name": "Лада Samara, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/samara_hatchback/g_1990_9322/"
+    },
+    {
+      "id": "lada/azimut/1",
+      "name": "Лада Азимут, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/azimut/g_2025_22999/"
+    },
+    {
+      "id": "lada/aura/1",
+      "name": "Лада Аура, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/aura/g_2023_21187/"
+    },
+    {
+      "id": "lada/vesta/1",
+      "name": "Лада Веста, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/vesta/g_2015_2429/"
+    },
+    {
+      "id": "lada/vesta_cross/1",
+      "name": "Лада Веста Кросс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/vesta_cross/g_2018_8347/"
+    },
+    {
+      "id": "lada/vesta_sport/1",
+      "name": "Лада Веста Спорт, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/vesta_sport/g_2018_8485/"
+    },
+    {
+      "id": "lada/granta/1",
+      "name": "Лада Гранта, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/granta/g_2011_1726/"
+    },
+    {
+      "id": "lada/granta_cross/1",
+      "name": "Лада Гранта Кросс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/granta_cross/g_2025_23025/"
+    },
+    {
+      "id": "lada/granta_sport/1",
+      "name": "Лада Гранта Спорт, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/granta_sport/g_2013_2001/"
+    },
+    {
+      "id": "lada/iskra/1",
+      "name": "Лада Искра, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/iskra/g_2024_20655/"
+    },
+    {
+      "id": "lada/iskra_cross/1",
+      "name": "Лада Искра Кросс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/iskra_cross/g_2025_22142/"
+    },
+    {
+      "id": "lada/kalina/1",
+      "name": "Лада Калина, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/kalina/g_2004_3376/"
+    },
+    {
+      "id": "lada/kalina/2",
+      "name": "Лада Калина, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lada/kalina/g_2013_2093/"
+    },
+    {
+      "id": "lada/kalina_cross/1",
+      "name": "Лада Калина Кросс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/kalina_cross/g_2014_2574/"
+    },
+    {
+      "id": "lada/kalina_sport/1",
+      "name": "Лада Калина Спорт, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/kalina_sport/g_2008_1785/"
+    },
+    {
+      "id": "lada/kalina_sport/2",
+      "name": "Лада Калина Спорт, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lada/kalina_sport/g_2014_2252/"
+    },
+    {
+      "id": "lada/largus/1",
+      "name": "Лада Ларгус, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/largus/g_2017_7520/"
+    },
+    {
+      "id": "lada/largus_cross/1",
+      "name": "Лада Ларгус Кросс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/largus_cross/g_2014_3373/"
+    },
+    {
+      "id": "lada/niva/1",
+      "name": "Лада Нива (2020-21 гг.), 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/niva/g_2020_11759/"
+    },
+    {
+      "id": "lada/niva_bronto/1",
+      "name": "Лада Нива Бронто, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/niva_bronto/g_2021_13835/"
+    },
+    {
+      "id": "lada/niva_legend/1",
+      "name": "Лада Нива Легенд, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/niva_legend/g_2021_12781/"
+    },
+    {
+      "id": "lada/2329_4x4_pickup/1",
+      "name": "Лада Нива Пикап, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/2329_4x4_pickup/g_1995_3382/"
+    },
+    {
+      "id": "lada/niva_sport/1",
+      "name": "Лада Нива Спорт, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/niva_sport/g_2024_22121/"
+    },
+    {
+      "id": "lada/niva_travel/1",
+      "name": "Лада Нива Тревел, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/niva_travel/g_2020_12665/"
+    },
+    {
+      "id": "lada/priora/1",
+      "name": "Лада Приора, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/priora/g_2007_4063/"
+    },
+    {
+      "id": "lada/riva/1",
+      "name": "Лада Рива, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/riva/g_1982_21033/"
+    },
+    {
+      "id": "lada/tarzan/1",
+      "name": "Лада Тарзан, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/tarzan/g_1997_23428/"
+    },
+    {
+      "id": "lada/tarzan/2",
+      "name": "Лада Тарзан, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lada/tarzan/g_1999_23429/"
+    },
+    {
+      "id": "lada/xray/1",
+      "name": "Лада Х-рей, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/xray/g_2015_3557/"
+    },
+    {
+      "id": "lada/xray_cross/1",
+      "name": "Лада Х-рей Кросс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lada/xray_cross/g_2018_9042/"
+    }
+  ]
+}

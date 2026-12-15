@@ -1,0 +1,35 @@
+{
+  "manufacturer": "ТагАЗ",
+  "cars": [
+    {
+      "id": "tagaz/aquila/1",
+      "name": "ТагАЗ Aquila, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tagaz/aquila/g_2013_1979/"
+    },
+    {
+      "id": "tagaz/vega/1",
+      "name": "ТагАЗ Вега, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tagaz/vega/g_2009_2285/"
+    },
+    {
+      "id": "tagaz/road_partner/1",
+      "name": "ТагАЗ Роад Партнер, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tagaz/road_partner/g_2008_2096/"
+    },
+    {
+      "id": "tagaz/c10/1",
+      "name": "ТагАЗ С10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tagaz/c10/g_2011_1920/"
+    },
+    {
+      "id": "tagaz/c190/1",
+      "name": "ТагАЗ С190, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tagaz/c190/g_2011_1924/"
+    },
+    {
+      "id": "tagaz/tager/1",
+      "name": "ТагАЗ Тагер, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tagaz/tager/g_2008_9926/"
+    }
+  ]
+}

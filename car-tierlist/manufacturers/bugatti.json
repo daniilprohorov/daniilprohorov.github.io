@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Bugatti",
+  "cars": [
+    {
+      "id": "bugatti/chiron/1",
+      "name": "Bugatti Chiron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bugatti/chiron/g_2016_7807/"
+    },
+    {
+      "id": "bugatti/tourbillon/1",
+      "name": "Bugatti Tourbillon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bugatti/tourbillon/g_2024_20768/"
+    },
+    {
+      "id": "bugatti/veyron/1",
+      "name": "Bugatti Veyron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bugatti/veyron/g_2005_1866/"
+    }
+  ]
+}

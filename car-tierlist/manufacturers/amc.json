@@ -1,0 +1,15 @@
+{
+  "manufacturer": "AMC",
+  "cars": [
+    {
+      "id": "amc/marlin/1",
+      "name": "AMC Marlin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/amc/marlin/g_1965_22292/"
+    },
+    {
+      "id": "amc/marlin/2",
+      "name": "AMC Marlin, 2 поколение",
+      "source": "https://www.drom.ru/catalog/amc/marlin/g_1966_22293/"
+    }
+  ]
+}

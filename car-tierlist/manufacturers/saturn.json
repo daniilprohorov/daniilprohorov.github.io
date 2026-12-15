@@ -1,0 +1,55 @@
+{
+  "manufacturer": "Saturn",
+  "cars": [
+    {
+      "id": "saturn/astra/1",
+      "name": "Saturn Astra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/astra/g_2006_14453/"
+    },
+    {
+      "id": "saturn/aura/1",
+      "name": "Saturn Aura, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/aura/g_2006_14451/"
+    },
+    {
+      "id": "saturn/ion/1",
+      "name": "Saturn Ion, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/ion/g_2002_14440/"
+    },
+    {
+      "id": "saturn/l-series/1",
+      "name": "Saturn L-Series, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/l-series/g_1999_14478/"
+    },
+    {
+      "id": "saturn/outlook/1",
+      "name": "Saturn Outlook, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/outlook/g_2006_14454/"
+    },
+    {
+      "id": "saturn/relay/1",
+      "name": "Saturn Relay, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/relay/g_2004_14312/"
+    },
+    {
+      "id": "saturn/s-series/1",
+      "name": "Saturn S-Series, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/s-series/g_1990_14457/"
+    },
+    {
+      "id": "saturn/sky/1",
+      "name": "Saturn Sky, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/sky/g_2006_14311/"
+    },
+    {
+      "id": "saturn/vue/1",
+      "name": "Saturn Vue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/vue/g_2001_12386/"
+    },
+    {
+      "id": "saturn/vue/2",
+      "name": "Saturn Vue, 2 поколение",
+      "source": "https://www.drom.ru/catalog/saturn/vue/g_2007_12388/"
+    }
+  ]
+}

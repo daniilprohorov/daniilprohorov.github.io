@@ -1,0 +1,160 @@
+{
+  "manufacturer": "Jaguar",
+  "cars": [
+    {
+      "id": "jaguar/240/1",
+      "name": "Jaguar 240, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/240/g_1967_21041/"
+    },
+    {
+      "id": "jaguar/340/1",
+      "name": "Jaguar 340, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/340/g_1967_21042/"
+    },
+    {
+      "id": "jaguar/e-pace/1",
+      "name": "Jaguar E-Pace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/e-pace/g_2017_7707/"
+    },
+    {
+      "id": "jaguar/f-pace/1",
+      "name": "Jaguar F-Pace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/f-pace/g_2015_3872/"
+    },
+    {
+      "id": "jaguar/f-type/1",
+      "name": "Jaguar F-Type, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/f-type/g_2013_2030/"
+    },
+    {
+      "id": "jaguar/i-pace/1",
+      "name": "Jaguar I-Pace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/i-pace/g_2018_8224/"
+    },
+    {
+      "id": "jaguar/mark_i/1",
+      "name": "Jaguar Mark I, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/mark_i/g_1955_21045/"
+    },
+    {
+      "id": "jaguar/mark_ii/1",
+      "name": "Jaguar Mark II, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/mark_ii/g_1959_21043/"
+    },
+    {
+      "id": "jaguar/mark_ix/1",
+      "name": "Jaguar Mark IX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/mark_ix/g_1959_23503/"
+    },
+    {
+      "id": "jaguar/s-type/0",
+      "name": "Jaguar S-type, 0 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/s-type/g_1963_21046/"
+    },
+    {
+      "id": "jaguar/s-type/1",
+      "name": "Jaguar S-type, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/s-type/g_1999_9004/"
+    },
+    {
+      "id": "jaguar/sovereign/1",
+      "name": "Jaguar Sovereign, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1983_3050/"
+    },
+    {
+      "id": "jaguar/sovereign/2",
+      "name": "Jaguar Sovereign, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1986_3051/"
+    },
+    {
+      "id": "jaguar/sovereign/3",
+      "name": "Jaguar Sovereign, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1994_14996/"
+    },
+    {
+      "id": "jaguar/type_01/1",
+      "name": "Jaguar Type 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/type_01/g_2026_25177/"
+    },
+    {
+      "id": "jaguar/x-type/1",
+      "name": "Jaguar X-Type, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/x-type/g_2001_9003/"
+    },
+    {
+      "id": "jaguar/xe/1",
+      "name": "Jaguar XE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xe/g_2014_3492/"
+    },
+    {
+      "id": "jaguar/xf/1",
+      "name": "Jaguar XF, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xf/g_2007_6828/"
+    },
+    {
+      "id": "jaguar/xf/2",
+      "name": "Jaguar XF, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xf/g_2015_3601/"
+    },
+    {
+      "id": "jaguar/xj/1",
+      "name": "Jaguar XJ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1968_10341/"
+    },
+    {
+      "id": "jaguar/xj/2",
+      "name": "Jaguar XJ, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1973_10342/"
+    },
+    {
+      "id": "jaguar/xj/3",
+      "name": "Jaguar XJ, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1979_10343/"
+    },
+    {
+      "id": "jaguar/xj/4",
+      "name": "Jaguar XJ, 4 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1986_10344/"
+    },
+    {
+      "id": "jaguar/xj/5",
+      "name": "Jaguar XJ, 5 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1994_10346/"
+    },
+    {
+      "id": "jaguar/xj/6",
+      "name": "Jaguar XJ, 6 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1997_10347/"
+    },
+    {
+      "id": "jaguar/xj/7",
+      "name": "Jaguar XJ, 7 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_2003_9012/"
+    },
+    {
+      "id": "jaguar/xj/8",
+      "name": "Jaguar XJ, 8 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_2010_4895/"
+    },
+    {
+      "id": "jaguar/xj220/1",
+      "name": "Jaguar XJ220, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xj220/g_1992_10524/"
+    },
+    {
+      "id": "jaguar/xgs/1",
+      "name": "Jaguar XJS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xgs/g_1975_3046/"
+    },
+    {
+      "id": "jaguar/xk/1",
+      "name": "Jaguar XK, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xk/g_1996_9009/"
+    },
+    {
+      "id": "jaguar/xk/2",
+      "name": "Jaguar XK, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jaguar/xk/g_2005_10550/"
+    }
+  ]
+}

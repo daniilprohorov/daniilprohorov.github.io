@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Huaihai",
+  "cars": [
+    {
+      "id": "huaihai/hoann_ek2/1",
+      "name": "Huaihai Hoann EK2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/huaihai/hoann_ek2/g_2019_21698/"
+    }
+  ]
+}

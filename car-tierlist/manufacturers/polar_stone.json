@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Polar Stone",
+  "cars": [
+    {
+      "id": "polar_stone/01/1",
+      "name": "Polar Stone 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/polar_stone/01/g_2023_19796/"
+    },
+    {
+      "id": "polar_stone/adamas/1",
+      "name": "Polar Stone Adamas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/polar_stone/adamas/g_2025_23861/"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "manufacturer": "EXEED",
+  "cars": [
+    {
+      "id": "cheryexeed/et5/1",
+      "name": "EXEED ET5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/et5/g_2025_24040/"
+    },
+    {
+      "id": "cheryexeed/ex7/1",
+      "name": "EXEED EX7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/ex7/g_2026_24420/"
+    },
+    {
+      "id": "cheryexeed/exlantix_es/1",
+      "name": "EXEED Exlantix ES, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/exlantix_es/g_2025_22510/"
+    },
+    {
+      "id": "cheryexeed/exlantix_et/1",
+      "name": "EXEED Exlantix ET, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/exlantix_et/g_2025_22511/"
+    },
+    {
+      "id": "cheryexeed/lx/1",
+      "name": "EXEED LX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/lx/g_2017_18380/"
+    },
+    {
+      "id": "cheryexeed/rx/1",
+      "name": "EXEED RX (Yaoguang), 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/rx/g_2022_18730/"
+    },
+    {
+      "id": "cheryexeed/sterra_es/1",
+      "name": "EXEED Sterra ES, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/sterra_es/g_2023_19975/"
+    },
+    {
+      "id": "cheryexeed/sterra_et/1",
+      "name": "EXEED Sterra ET, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/sterra_et/g_2023_21296/"
+    },
+    {
+      "id": "cheryexeed/tx/1",
+      "name": "EXEED TX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/tx/g_2018_21822/"
+    },
+    {
+      "id": "cheryexeed/txl/1",
+      "name": "EXEED TXL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/txl/g_2019_12349/"
+    },
+    {
+      "id": "cheryexeed/vx/1",
+      "name": "EXEED VX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cheryexeed/vx/g_2020_13178/"
+    }
+  ]
+}

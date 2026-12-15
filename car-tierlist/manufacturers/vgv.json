@@ -1,0 +1,45 @@
+{
+  "manufacturer": "VGV",
+  "cars": [
+    {
+      "id": "vgv/s6/1",
+      "name": "VGV Bolden S6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/s6/g_2022_18748/"
+    },
+    {
+      "id": "vgv/bolden_s7/1",
+      "name": "VGV Bolden S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/bolden_s7/g_2024_22018/"
+    },
+    {
+      "id": "vgv/s9/1",
+      "name": "VGV Bolden S9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/s9/g_2024_24888/"
+    },
+    {
+      "id": "vgv/u70/1",
+      "name": "VGV U70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/u70/g_2019_22466/"
+    },
+    {
+      "id": "vgv/u70_plus/1",
+      "name": "VGV U70 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/u70_plus/g_2026_25055/"
+    },
+    {
+      "id": "vgv/u70_pro/1",
+      "name": "VGV U70 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/u70_pro/g_2022_20439/"
+    },
+    {
+      "id": "vgv/u75_plus/1",
+      "name": "VGV U75 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/u75_plus/g_2021_20438/"
+    },
+    {
+      "id": "vgv/vx7/1",
+      "name": "VGV VX7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vgv/vx7/g_2022_22885/"
+    }
+  ]
+}

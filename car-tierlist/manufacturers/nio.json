@@ -1,0 +1,75 @@
+{
+  "manufacturer": "Nio",
+  "cars": [
+    {
+      "id": "nio/ec6/1",
+      "name": "Nio EC6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/ec6/g_2019_16050/"
+    },
+    {
+      "id": "nio/ec6/2",
+      "name": "Nio EC6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/nio/ec6/g_2023_20092/"
+    },
+    {
+      "id": "nio/ec7/1",
+      "name": "Nio EC7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/ec7/g_2022_17505/"
+    },
+    {
+      "id": "nio/el7/1",
+      "name": "Nio EL7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/el7/g_2022_17508/"
+    },
+    {
+      "id": "nio/es6/1",
+      "name": "Nio ES6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/es6/g_2018_16051/"
+    },
+    {
+      "id": "nio/es6/2",
+      "name": "Nio ES6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/nio/es6/g_2023_20095/"
+    },
+    {
+      "id": "nio/es7/1",
+      "name": "Nio ES7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/es7/g_2022_16059/"
+    },
+    {
+      "id": "nio/es8/1",
+      "name": "Nio ES8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/es8/g_2017_16052/"
+    },
+    {
+      "id": "nio/es8/2",
+      "name": "Nio ES8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/nio/es8/g_2022_17506/"
+    },
+    {
+      "id": "nio/es8/3",
+      "name": "Nio ES8, 3 поколение",
+      "source": "https://www.drom.ru/catalog/nio/es8/g_2025_23339/"
+    },
+    {
+      "id": "nio/et5/1",
+      "name": "Nio ET5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/et5/g_2021_16060/"
+    },
+    {
+      "id": "nio/et7/1",
+      "name": "Nio ET7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/et7/g_2021_16061/"
+    },
+    {
+      "id": "nio/et9/1",
+      "name": "Nio ET9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/et9/g_2024_20742/"
+    },
+    {
+      "id": "nio/firefly/1",
+      "name": "Nio Firefly, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nio/firefly/g_2024_21852/"
+    }
+  ]
+}

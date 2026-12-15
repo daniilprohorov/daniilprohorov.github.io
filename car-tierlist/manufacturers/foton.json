@@ -1,0 +1,90 @@
+{
+  "manufacturer": "Foton",
+  "cars": [
+    {
+      "id": "foton/cavan_lefu/1",
+      "name": "Foton Cavan Lefu, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/cavan_lefu/g_2025_24927/"
+    },
+    {
+      "id": "foton/conqueror_3/1",
+      "name": "Foton Conqueror 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/conqueror_3/g_2020_19334/"
+    },
+    {
+      "id": "foton/conqueror_5/1",
+      "name": "Foton Conqueror 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/conqueror_5/g_2022_19335/"
+    },
+    {
+      "id": "foton/conqueror_7/1",
+      "name": "Foton Conqueror 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/conqueror_7/g_2022_19336/"
+    },
+    {
+      "id": "foton/conqueror_plus/1",
+      "name": "Foton Conqueror Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/conqueror_plus/g_2022_19337/"
+    },
+    {
+      "id": "foton/mars_7/1",
+      "name": "Foton Mars 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/mars_7/g_2023_19636/"
+    },
+    {
+      "id": "foton/mars_9/1",
+      "name": "Foton Mars 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/mars_9/g_2023_19635/"
+    },
+    {
+      "id": "foton/midi/1",
+      "name": "Foton Midi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/midi/g_2008_22828/"
+    },
+    {
+      "id": "foton/sauvana/1",
+      "name": "Foton Sauvana, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/sauvana/g_2014_7563/"
+    },
+    {
+      "id": "foton/tunland/1",
+      "name": "Foton Tunland, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/tunland/g_2012_7439/"
+    },
+    {
+      "id": "foton/tunland_f9/1",
+      "name": "Foton Tunland F9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/tunland_f9/g_2022_19312/"
+    },
+    {
+      "id": "foton/tunland_g7/1",
+      "name": "Foton Tunland G7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/tunland_g7/g_2023_19373/"
+    },
+    {
+      "id": "foton/tunland_g9/1",
+      "name": "Foton Tunland G9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/tunland_g9/g_2021_19304/"
+    },
+    {
+      "id": "foton/v7/1",
+      "name": "Foton Tunland V7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/v7/g_2024_22063/"
+    },
+    {
+      "id": "foton/v9/1",
+      "name": "Foton Tunland V9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/v9/g_2024_22064/"
+    },
+    {
+      "id": "foton/view/1",
+      "name": "Foton View, 1 поколение",
+      "source": "https://www.drom.ru/catalog/foton/view/g_2014_7438/"
+    },
+    {
+      "id": "foton/view/2",
+      "name": "Foton View, 2 поколение",
+      "source": "https://www.drom.ru/catalog/foton/view/g_2026_25136/"
+    }
+  ]
+}

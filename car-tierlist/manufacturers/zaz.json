@@ -1,0 +1,70 @@
+{
+  "manufacturer": "ЗАЗ",
+  "cars": [
+    {
+      "id": "zaz/969/1",
+      "name": "ЗАЗ 969, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/969/g_1967_25445/"
+    },
+    {
+      "id": "zaz/vida/1",
+      "name": "ЗАЗ Вида, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/vida/g_2012_1896/"
+    },
+    {
+      "id": "zaz/dana/1",
+      "name": "ЗАЗ Дана, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/dana/g_1998_11026/"
+    },
+    {
+      "id": "zaz/zaporozhets/1",
+      "name": "ЗАЗ Запорожец, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1960_11135/"
+    },
+    {
+      "id": "zaz/zaporozhets/2",
+      "name": "ЗАЗ Запорожец, 2 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1966_11136/"
+    },
+    {
+      "id": "zaz/zaporozhets/3",
+      "name": "ЗАЗ Запорожец, 3 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1971_11137/"
+    },
+    {
+      "id": "zaz/lanos/1",
+      "name": "ЗАЗ Ланос, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/lanos/g_2008_3349/"
+    },
+    {
+      "id": "zaz/pick-up/1",
+      "name": "ЗАЗ Пикап, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/pick-up/g_1998_3361/"
+    },
+    {
+      "id": "zaz/sens/1",
+      "name": "ЗАЗ Сенс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/sens/g_2007_3350/"
+    },
+    {
+      "id": "zaz/slavuta/1",
+      "name": "ЗАЗ Славута, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/slavuta/g_1999_3359/"
+    },
+    {
+      "id": "zaz/tavria/1",
+      "name": "ЗАЗ Таврия, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/tavria/g_1987_3354/"
+    },
+    {
+      "id": "zaz/forza/1",
+      "name": "ЗАЗ Форца, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/forza/g_2011_3360/"
+    },
+    {
+      "id": "zaz/chance/1",
+      "name": "ЗАЗ Шанс, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zaz/chance/g_2005_1906/"
+    }
+  ]
+}

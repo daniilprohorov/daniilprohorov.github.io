@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Graham-Paige",
+  "cars": [
+    {
+      "id": "graham_paige/standart_6/1",
+      "name": "Graham-Paige Standart 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/graham_paige/standart_6/g_1930_24881/"
+    }
+  ]
+}

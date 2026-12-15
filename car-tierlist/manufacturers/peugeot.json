@@ -1,0 +1,340 @@
+{
+  "manufacturer": "Peugeot",
+  "cars": [
+    {
+      "id": "peugeot/104/1",
+      "name": "Peugeot 104, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/104/g_1974_15887/"
+    },
+    {
+      "id": "peugeot/106/1",
+      "name": "Peugeot 106, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/106/g_1991_3136/"
+    },
+    {
+      "id": "peugeot/107/1",
+      "name": "Peugeot 107, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/107/g_2005_9163/"
+    },
+    {
+      "id": "peugeot/108/1",
+      "name": "Peugeot 108, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/108/g_2014_9175/"
+    },
+    {
+      "id": "peugeot/1007/1",
+      "name": "Peugeot 1007, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/1007/g_2005_3135/"
+    },
+    {
+      "id": "peugeot/201/1",
+      "name": "Peugeot 201, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/201/g_1929_15930/"
+    },
+    {
+      "id": "peugeot/202/1",
+      "name": "Peugeot 202, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/202/g_1938_15935/"
+    },
+    {
+      "id": "peugeot/203/1",
+      "name": "Peugeot 203, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/203/g_1952_16014/"
+    },
+    {
+      "id": "peugeot/204/1",
+      "name": "Peugeot 204, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/204/g_1966_15875/"
+    },
+    {
+      "id": "peugeot/205/1",
+      "name": "Peugeot 205, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/205/g_1984_22107/"
+    },
+    {
+      "id": "peugeot/206/1",
+      "name": "Peugeot 206, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/206/g_2000_3130/"
+    },
+    {
+      "id": "peugeot/207/1",
+      "name": "Peugeot 207, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/207/g_2007_3112/"
+    },
+    {
+      "id": "peugeot/208/1",
+      "name": "Peugeot 208, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/208/g_2012_9187/"
+    },
+    {
+      "id": "peugeot/208/2",
+      "name": "Peugeot 208, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/208/g_2019_23623/"
+    },
+    {
+      "id": "peugeot/2008/1",
+      "name": "Peugeot 2008, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/2008/g_2013_2124/"
+    },
+    {
+      "id": "peugeot/2008/2",
+      "name": "Peugeot 2008, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/2008/g_2019_12479/"
+    },
+    {
+      "id": "peugeot/207i/1",
+      "name": "Peugeot 207i, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/207i/g_2016_19570/"
+    },
+    {
+      "id": "peugeot/301/0",
+      "name": "Peugeot 301, 0 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/301/g_1932_15902/"
+    },
+    {
+      "id": "peugeot/301/1",
+      "name": "Peugeot 301, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/301/g_2013_1995/"
+    },
+    {
+      "id": "peugeot/304/1",
+      "name": "Peugeot 304, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/304/g_1970_15851/"
+    },
+    {
+      "id": "peugeot/305/1",
+      "name": "Peugeot 305, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/305/g_1977_12019/"
+    },
+    {
+      "id": "peugeot/306/1",
+      "name": "Peugeot 306, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/306/g_1994_9215/"
+    },
+    {
+      "id": "peugeot/307/1",
+      "name": "Peugeot 307, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/307/g_2003_5942/"
+    },
+    {
+      "id": "peugeot/308/1",
+      "name": "Peugeot 308, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/308/g_2009_5144/"
+    },
+    {
+      "id": "peugeot/308/2",
+      "name": "Peugeot 308, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/308/g_2014_2280/"
+    },
+    {
+      "id": "peugeot/308/3",
+      "name": "Peugeot 308, 3 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/308/g_2022_16622/"
+    },
+    {
+      "id": "peugeot/309/1",
+      "name": "Peugeot 309, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/309/g_1985_3138/"
+    },
+    {
+      "id": "peugeot/3008/1",
+      "name": "Peugeot 3008, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2010_4608/"
+    },
+    {
+      "id": "peugeot/3008/2",
+      "name": "Peugeot 3008, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2016_7613/"
+    },
+    {
+      "id": "peugeot/3008/3",
+      "name": "Peugeot 3008, 3 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2025_23729/"
+    },
+    {
+      "id": "peugeot/403/1",
+      "name": "Peugeot 403, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/403/g_1956_15996/"
+    },
+    {
+      "id": "peugeot/404/1",
+      "name": "Peugeot 404, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/404/g_1963_15858/"
+    },
+    {
+      "id": "peugeot/405/1",
+      "name": "Peugeot 405, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/405/g_1987_8496/"
+    },
+    {
+      "id": "peugeot/406/1",
+      "name": "Peugeot 406, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/406/g_1997_9251/"
+    },
+    {
+      "id": "peugeot/407/1",
+      "name": "Peugeot 407, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/407/g_2005_3120/"
+    },
+    {
+      "id": "peugeot/408/1",
+      "name": "Peugeot 408, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/408/g_2012_1689/"
+    },
+    {
+      "id": "peugeot/408/2",
+      "name": "Peugeot 408, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/408/g_2023_24421/"
+    },
+    {
+      "id": "peugeot/408/3",
+      "name": "Peugeot 408, 3 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/408/g_2022_15670/"
+    },
+    {
+      "id": "peugeot/4007/1",
+      "name": "Peugeot 4007, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/4007/g_2007_1672/"
+    },
+    {
+      "id": "peugeot/4008/1",
+      "name": "Peugeot 4008, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/4008/g_2012_1673/"
+    },
+    {
+      "id": "peugeot/4008/2",
+      "name": "Peugeot 4008, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/4008/g_2020_15798/"
+    },
+    {
+      "id": "peugeot/504/1",
+      "name": "Peugeot 504, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/504/g_1969_3124/"
+    },
+    {
+      "id": "peugeot/505/1",
+      "name": "Peugeot 505, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/505/g_1979_13219/"
+    },
+    {
+      "id": "peugeot/508/1",
+      "name": "Peugeot 508, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/508/g_2011_4896/"
+    },
+    {
+      "id": "peugeot/508/2",
+      "name": "Peugeot 508, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/508/g_2018_20321/"
+    },
+    {
+      "id": "peugeot/5008/1",
+      "name": "Peugeot 5008, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2009_9263/"
+    },
+    {
+      "id": "peugeot/5008/2",
+      "name": "Peugeot 5008, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2016_8008/"
+    },
+    {
+      "id": "peugeot/5008/3",
+      "name": "Peugeot 5008, 3 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2026_24429/"
+    },
+    {
+      "id": "peugeot/604/1",
+      "name": "Peugeot 604, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/604/g_1978_15800/"
+    },
+    {
+      "id": "peugeot/605/1",
+      "name": "Peugeot 605, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/605/g_1989_9264/"
+    },
+    {
+      "id": "peugeot/607/1",
+      "name": "Peugeot 607, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/607/g_1999_3128/"
+    },
+    {
+      "id": "peugeot/806/1",
+      "name": "Peugeot 806, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/806/g_1994_3143/"
+    },
+    {
+      "id": "peugeot/807/1",
+      "name": "Peugeot 807, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/807/g_2002_9020/"
+    },
+    {
+      "id": "peugeot/bipper/1",
+      "name": "Peugeot Bipper, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/bipper/g_2008_10921/"
+    },
+    {
+      "id": "peugeot/expert/1",
+      "name": "Peugeot Expert, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/expert/g_1995_9367/"
+    },
+    {
+      "id": "peugeot/expert/2",
+      "name": "Peugeot Expert, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/expert/g_2007_9370/"
+    },
+    {
+      "id": "peugeot/expert/3",
+      "name": "Peugeot Expert, 3 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/expert/g_2016_9799/"
+    },
+    {
+      "id": "peugeot/hoggar/1",
+      "name": "Peugeot Hoggar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/hoggar/g_2010_21918/"
+    },
+    {
+      "id": "peugeot/ion/1",
+      "name": "Peugeot iOn, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/ion/g_2010_9506/"
+    },
+    {
+      "id": "peugeot/partner/1",
+      "name": "Peugeot Partner, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/partner/g_1996_9015/"
+    },
+    {
+      "id": "peugeot/partner/2",
+      "name": "Peugeot Partner, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/partner/g_2015_13060/"
+    },
+    {
+      "id": "peugeot/partner_origin/1",
+      "name": "Peugeot Partner Origin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/partner_origin/g_2008_3134/"
+    },
+    {
+      "id": "peugeot/partner_tepee/1",
+      "name": "Peugeot Partner Tepee, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/partner_tepee/g_2002_6292/"
+    },
+    {
+      "id": "peugeot/partner_tepee/2",
+      "name": "Peugeot Partner Tepee, 2 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/partner_tepee/g_2008_6293/"
+    },
+    {
+      "id": "peugeot/rcz/1",
+      "name": "Peugeot RCZ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/rcz/g_2010_1675/"
+    },
+    {
+      "id": "peugeot/rifter/1",
+      "name": "Peugeot Rifter, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/rifter/g_2018_12724/"
+    },
+    {
+      "id": "peugeot/traveller/1",
+      "name": "Peugeot Traveller, 1 поколение",
+      "source": "https://www.drom.ru/catalog/peugeot/traveller/g_2017_7699/"
+    }
+  ]
+}

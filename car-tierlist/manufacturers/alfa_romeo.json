@@ -1,0 +1,160 @@
+{
+  "manufacturer": "Alfa Romeo",
+  "cars": [
+    {
+      "id": "alfa_romeo/33/1",
+      "name": "Alfa Romeo 33, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/33/g_1983_10490/"
+    },
+    {
+      "id": "alfa_romeo/33/2",
+      "name": "Alfa Romeo 33, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/33/g_1990_10496/"
+    },
+    {
+      "id": "alfa_romeo/33_stradale/1",
+      "name": "Alfa Romeo 33 Stradale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/33_stradale/g_2023_19240/"
+    },
+    {
+      "id": "alfa_romeo/145/1",
+      "name": "Alfa Romeo 145, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/145/g_1994_2881/"
+    },
+    {
+      "id": "alfa_romeo/146/1",
+      "name": "Alfa Romeo 146, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/146/g_1995_2887/"
+    },
+    {
+      "id": "alfa_romeo/147/1",
+      "name": "Alfa Romeo 147, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/147/g_2000_2888/"
+    },
+    {
+      "id": "alfa_romeo/155/1",
+      "name": "Alfa Romeo 155, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/155/g_1992_2889/"
+    },
+    {
+      "id": "alfa_romeo/156/1",
+      "name": "Alfa Romeo 156, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/156/g_1997_2890/"
+    },
+    {
+      "id": "alfa_romeo/159/1",
+      "name": "Alfa Romeo 159, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/159/g_2005_9044/"
+    },
+    {
+      "id": "alfa_romeo/164/1",
+      "name": "Alfa Romeo 164, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/164/g_1987_2892/"
+    },
+    {
+      "id": "alfa_romeo/166/1",
+      "name": "Alfa Romeo 166, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/166/g_1998_9038/"
+    },
+    {
+      "id": "alfa_romeo/4c/1",
+      "name": "Alfa Romeo 4C, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/4c/g_2013_2896/"
+    },
+    {
+      "id": "alfa_romeo/75/1",
+      "name": "Alfa Romeo 75, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/75/g_1985_2897/"
+    },
+    {
+      "id": "alfa_romeo/8c/1",
+      "name": "Alfa Romeo 8C, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/8c/g_2007_10515/"
+    },
+    {
+      "id": "alfa_romeo/90/1",
+      "name": "Alfa Romeo 90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/90/g_1984_24441/"
+    },
+    {
+      "id": "alfa_romeo/brera/1",
+      "name": "Alfa Romeo Brera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/brera/g_2005_3499/"
+    },
+    {
+      "id": "alfa_romeo/giulia/1",
+      "name": "Alfa Romeo Giulia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulia/g_1962_10514/"
+    },
+    {
+      "id": "alfa_romeo/giulia/2",
+      "name": "Alfa Romeo Giulia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulia/g_2017_25378/"
+    },
+    {
+      "id": "alfa_romeo/giulietta/1",
+      "name": "Alfa Romeo Giulietta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_1954_10557/"
+    },
+    {
+      "id": "alfa_romeo/giulietta/2",
+      "name": "Alfa Romeo Giulietta, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_1977_10560/"
+    },
+    {
+      "id": "alfa_romeo/giulietta/3",
+      "name": "Alfa Romeo Giulietta, 3 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_2010_1962/"
+    },
+    {
+      "id": "alfa_romeo/gt/1",
+      "name": "Alfa Romeo GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/gt/g_2003_2901/"
+    },
+    {
+      "id": "alfa_romeo/gtv/1",
+      "name": "Alfa Romeo GTV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/gtv/g_1995_2902/"
+    },
+    {
+      "id": "alfa_romeo/junior/1",
+      "name": "Alfa Romeo Junior, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/junior/g_2025_25237/"
+    },
+    {
+      "id": "alfa_romeo/junior/2",
+      "name": "Alfa Romeo Junior, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/junior/g_2024_21903/"
+    },
+    {
+      "id": "alfa_romeo/milano/1",
+      "name": "Alfa Romeo Milano, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/milano/g_1986_20374/"
+    },
+    {
+      "id": "alfa_romeo/mi-to/1",
+      "name": "Alfa Romeo MiTo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/mi-to/g_2008_1846/"
+    },
+    {
+      "id": "alfa_romeo/spider/2",
+      "name": "Alfa Romeo Spider, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/spider/g_1995_2904/"
+    },
+    {
+      "id": "alfa_romeo/spider/3",
+      "name": "Alfa Romeo Spider, 3 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/spider/g_2005_9040/"
+    },
+    {
+      "id": "alfa_romeo/stelvio/1",
+      "name": "Alfa Romeo Stelvio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/stelvio/g_2016_7357/"
+    },
+    {
+      "id": "alfa_romeo/tonale/1",
+      "name": "Alfa Romeo Tonale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alfa_romeo/tonale/g_2022_18008/"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Stelato",
+  "cars": [
+    {
+      "id": "stelato/g9/1",
+      "name": "Stelato G9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/stelato/g9/g_2026_24667/"
+    },
+    {
+      "id": "stelato/s9/1",
+      "name": "Stelato S9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/stelato/s9/g_2024_21833/"
+    },
+    {
+      "id": "stelato/s9t/1",
+      "name": "Stelato S9T, 1 поколение",
+      "source": "https://www.drom.ru/catalog/stelato/s9t/g_2025_25187/"
+    },
+    {
+      "id": "stelato/v8/1",
+      "name": "Stelato V8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/stelato/v8/g_2026_25183/"
+    }
+  ]
+}

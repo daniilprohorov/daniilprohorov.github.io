@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Radar",
+  "cars": [
+    {
+      "id": "radar/rd6/1",
+      "name": "Radar RD6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/radar/rd6/g_2022_17053/"
+    }
+  ]
+}

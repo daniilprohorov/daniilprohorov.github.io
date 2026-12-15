@@ -1,0 +1,160 @@
+{
+  "manufacturer": "SsangYong",
+  "cars": [
+    {
+      "id": "ssang_yong/actyon/1",
+      "name": "SsangYong Actyon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/actyon/g_2005_1362/"
+    },
+    {
+      "id": "ssang_yong/actyon/2",
+      "name": "SsangYong Actyon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/actyon/g_2010_1385/"
+    },
+    {
+      "id": "ssang_yong/actyon_sports/1",
+      "name": "SsangYong Actyon Sports, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/actyon_sports/g_2006_1367/"
+    },
+    {
+      "id": "ssang_yong/chairman/1",
+      "name": "SsangYong Chairman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/chairman/g_1997_22235/"
+    },
+    {
+      "id": "ssang_yong/chairman/2",
+      "name": "SsangYong Chairman, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/chairman/g_2008_4454/"
+    },
+    {
+      "id": "ssang_yong/kallista/1",
+      "name": "SsangYong Kallista, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/kallista/g_1991_14326/"
+    },
+    {
+      "id": "ssang_yong/korando/1",
+      "name": "SsangYong Korando, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/korando/g_1983_5431/"
+    },
+    {
+      "id": "ssang_yong/korando/2",
+      "name": "SsangYong Korando, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/korando/g_1996_11090/"
+    },
+    {
+      "id": "ssang_yong/korando/3",
+      "name": "SsangYong Korando, 3 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/korando/g_2010_1927/"
+    },
+    {
+      "id": "ssang_yong/korando/4",
+      "name": "SsangYong Korando, 4 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/korando/g_2019_21785/"
+    },
+    {
+      "id": "ssang_yong/korando_family/1",
+      "name": "SsangYong Korando Family, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/korando_family/g_1988_3105/"
+    },
+    {
+      "id": "ssang_yong/korando_sports/1",
+      "name": "SsangYong Korando Sports, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/korando_sports/g_2012_2603/"
+    },
+    {
+      "id": "ssang_yong/korando_turismo/1",
+      "name": "SsangYong Korando Turismo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/korando_turismo/g_2013_3106/"
+    },
+    {
+      "id": "ssang_yong/kyron/1",
+      "name": "SsangYong Kyron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/kyron/g_2006_6726/"
+    },
+    {
+      "id": "ssang_yong/musso/1",
+      "name": "SsangYong Musso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/musso/g_1993_3107/"
+    },
+    {
+      "id": "ssang_yong/musso/2",
+      "name": "SsangYong Musso, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/musso/g_2018_14323/"
+    },
+    {
+      "id": "ssang_yong/musso_sports/1",
+      "name": "SsangYong Musso Sports, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/musso_sports/g_2002_3109/"
+    },
+    {
+      "id": "ssang_yong/nomad/1",
+      "name": "SsangYong Nomad, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/nomad/g_2013_9375/"
+    },
+    {
+      "id": "ssang_yong/rexton/1",
+      "name": "SsangYong Rexton, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rexton/g_2001_6737/"
+    },
+    {
+      "id": "ssang_yong/rexton/2",
+      "name": "SsangYong Rexton, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rexton/g_2006_1371/"
+    },
+    {
+      "id": "ssang_yong/rexton/3",
+      "name": "SsangYong Rexton, 3 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rexton/g_2012_1842/"
+    },
+    {
+      "id": "ssang_yong/rexton/4",
+      "name": "SsangYong Rexton, 4 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rexton/g_2017_7562/"
+    },
+    {
+      "id": "ssang_yong/rexton_sports/1",
+      "name": "SsangYong Rexton Sports, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rexton_sports/g_2018_14321/"
+    },
+    {
+      "id": "ssang_yong/rexton_sports/2",
+      "name": "SsangYong Rexton Sports, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rexton_sports/g_2021_20748/"
+    },
+    {
+      "id": "ssang_yong/rexton_sports_khan/1",
+      "name": "SsangYong Rexton Sports Khan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rexton_sports_khan/g_2019_19558/"
+    },
+    {
+      "id": "ssang_yong/rodius/1",
+      "name": "SsangYong Rodius, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rodius/g_2004_9379/"
+    },
+    {
+      "id": "ssang_yong/rodius/2",
+      "name": "SsangYong Rodius, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/rodius/g_2013_9380/"
+    },
+    {
+      "id": "ssang_yong/stavic/1",
+      "name": "SsangYong Stavic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/stavic/g_2004_14315/"
+    },
+    {
+      "id": "ssang_yong/stavic/2",
+      "name": "SsangYong Stavic, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/stavic/g_2013_2034/"
+    },
+    {
+      "id": "ssang_yong/tivoli/1",
+      "name": "SsangYong Tivoli, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/tivoli/g_2014_3500/"
+    },
+    {
+      "id": "ssang_yong/torres/1",
+      "name": "SsangYong Torres, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ssang_yong/torres/g_2022_16641/"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": "Perodua",
+  "cars": [
+    {
+      "id": "perodua/alza/2",
+      "name": "Perodua Alza, 2 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/alza/g_2022_19521/"
+    },
+    {
+      "id": "perodua/aruz/1",
+      "name": "Perodua Aruz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/aruz/g_2019_19520/"
+    },
+    {
+      "id": "perodua/ativa/1",
+      "name": "Perodua Ativa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/ativa/g_2021_19519/"
+    },
+    {
+      "id": "perodua/axia/1",
+      "name": "Perodua Axia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/axia/g_2019_19537/"
+    },
+    {
+      "id": "perodua/axia/2",
+      "name": "Perodua Axia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/axia/g_2023_19535/"
+    },
+    {
+      "id": "perodua/bezza/1",
+      "name": "Perodua Bezza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/bezza/g_2016_19881/"
+    },
+    {
+      "id": "perodua/myvi/3",
+      "name": "Perodua Myvi, 3 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/myvi/g_2020_19567/"
+    },
+    {
+      "id": "perodua/traz/1",
+      "name": "Perodua Traz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/perodua/traz/g_2025_23826/"
+    }
+  ]
+}

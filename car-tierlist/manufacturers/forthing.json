@@ -1,0 +1,90 @@
+{
+  "manufacturer": "Forthing",
+  "cars": [
+    {
+      "id": "forthing/joyear_s50/1",
+      "name": "Forthing Joyear S50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/joyear_s50/g_2017_17233/"
+    },
+    {
+      "id": "forthing/joyear_x3/1",
+      "name": "Forthing Joyear X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x3/g_2014_17229/"
+    },
+    {
+      "id": "forthing/joyear_x5/1",
+      "name": "Forthing Joyear X5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x5/g_2013_17226/"
+    },
+    {
+      "id": "forthing/joyear_x5/2",
+      "name": "Forthing Joyear X5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x5/g_2016_17227/"
+    },
+    {
+      "id": "forthing/joyear_x6/1",
+      "name": "Forthing Joyear X6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x6/g_2017_17231/"
+    },
+    {
+      "id": "forthing/lingzhi_plus/1",
+      "name": "Forthing Lingzhi Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/lingzhi_plus/g_2020_25140/"
+    },
+    {
+      "id": "forthing/yacht/1",
+      "name": "Forthing M4 Yacht, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/yacht/g_2022_20542/"
+    },
+    {
+      "id": "forthing/forthing_m5/1",
+      "name": "Forthing M5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/forthing_m5/g_2016_17336/"
+    },
+    {
+      "id": "forthing/m7/1",
+      "name": "Forthing M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/m7/g_2020_18130/"
+    },
+    {
+      "id": "forthing/s7/1",
+      "name": "Forthing S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/s7/g_2024_22514/"
+    },
+    {
+      "id": "forthing/forthing_t5/1",
+      "name": "Forthing T5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/forthing_t5/g_2018_17031/"
+    },
+    {
+      "id": "forthing/forthing_t5_evo/1",
+      "name": "Forthing T5 EVO, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/forthing_t5_evo/g_2020_20541/"
+    },
+    {
+      "id": "forthing/thunder/1",
+      "name": "Forthing Thunder, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/thunder/g_2023_22330/"
+    },
+    {
+      "id": "forthing/v6/1",
+      "name": "Forthing V6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/v6/g_2026_25389/"
+    },
+    {
+      "id": "forthing/v6_plus/1",
+      "name": "Forthing V6 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/v6_plus/g_2026_25390/"
+    },
+    {
+      "id": "forthing/v9/1",
+      "name": "Forthing V9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/v9/g_2024_21789/"
+    },
+    {
+      "id": "forthing/xinghai_t5/1",
+      "name": "Forthing Xinghai T5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/forthing/xinghai_t5/g_2026_25388/"
+    }
+  ]
+}

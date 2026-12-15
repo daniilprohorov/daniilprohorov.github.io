@@ -1,0 +1,40 @@
+{
+  "manufacturer": "JMC",
+  "cars": [
+    {
+      "id": "jmc/baodian/1",
+      "name": "JMC Baodian, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmc/baodian/g_2007_21606/"
+    },
+    {
+      "id": "jmc/baodian/2",
+      "name": "JMC Baodian, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jmc/baodian/g_2020_21623/"
+    },
+    {
+      "id": "jmc/dadao/1",
+      "name": "JMC Dadao, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmc/dadao/g_2023_19755/"
+    },
+    {
+      "id": "jmc/vigus/1",
+      "name": "JMC Vigus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmc/vigus/g_2023_19640/"
+    },
+    {
+      "id": "jmc/yuhu_5/1",
+      "name": "JMC Yuhu 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmc/yuhu_5/g_2018_19828/"
+    },
+    {
+      "id": "jmc/yuhu_7/1",
+      "name": "JMC Yuhu 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmc/yuhu_7/g_2021_22804/"
+    },
+    {
+      "id": "jmc/yuhu_9/1",
+      "name": "JMC Yuhu 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmc/yuhu_9/g_2020_19832/"
+    }
+  ]
+}

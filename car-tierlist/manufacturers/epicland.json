@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Epicland",
+  "cars": [
+    {
+      "id": "epicland/x9/1",
+      "name": "Epicland X9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/epicland/x9/g_2026_24953/"
+    }
+  ]
+}

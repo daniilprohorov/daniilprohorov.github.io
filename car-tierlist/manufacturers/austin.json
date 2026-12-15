@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Austin",
+  "cars": [
+    {
+      "id": "austin/7/1",
+      "name": "Austin 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/austin/7/g_1936_24787/"
+    },
+    {
+      "id": "austin/10/1",
+      "name": "Austin 10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/austin/10/g_1933_24788/"
+    },
+    {
+      "id": "austin/18/1",
+      "name": "Austin 18, 1 поколение",
+      "source": "https://www.drom.ru/catalog/austin/18/g_1937_24789/"
+    }
+  ]
+}

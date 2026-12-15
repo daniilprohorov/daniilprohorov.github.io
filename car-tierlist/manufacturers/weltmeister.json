@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Weltmeister",
+  "cars": [
+    {
+      "id": "weltmeister/e5/1",
+      "name": "Weltmeister E5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/weltmeister/e5/g_2021_16063/"
+    },
+    {
+      "id": "weltmeister/ex5/1",
+      "name": "Weltmeister EX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/weltmeister/ex5/g_2018_13064/"
+    },
+    {
+      "id": "weltmeister/ex5-z/1",
+      "name": "Weltmeister EX5-Z, 1 поколение",
+      "source": "https://www.drom.ru/catalog/weltmeister/ex5-z/g_2020_15464/"
+    },
+    {
+      "id": "weltmeister/ex6/1",
+      "name": "Weltmeister EX6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/weltmeister/ex6/g_2019_22430/"
+    },
+    {
+      "id": "weltmeister/w6/1",
+      "name": "Weltmeister W6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/weltmeister/w6/g_2020_15511/"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Senat",
+  "cars": [
+    {
+      "id": "senat/900/1",
+      "name": "Senat 900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/senat/900/g_2026_24497/"
+    }
+  ]
+}

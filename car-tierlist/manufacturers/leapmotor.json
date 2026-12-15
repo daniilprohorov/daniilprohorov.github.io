@@ -1,0 +1,80 @@
+{
+  "manufacturer": "Leapmotor",
+  "cars": [
+    {
+      "id": "leapmotor/a05/1",
+      "name": "Leapmotor A05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/a05/g_2026_24264/"
+    },
+    {
+      "id": "leapmotor/a10/1",
+      "name": "Leapmotor A10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/a10/g_2025_23630/"
+    },
+    {
+      "id": "leapmotor/b01/1",
+      "name": "Leapmotor B01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/b01/g_2025_22397/"
+    },
+    {
+      "id": "leapmotor/b10/1",
+      "name": "Leapmotor B10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/b10/g_2025_22130/"
+    },
+    {
+      "id": "leapmotor/c01/1",
+      "name": "Leapmotor C01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/c01/g_2022_17127/"
+    },
+    {
+      "id": "leapmotor/c10/1",
+      "name": "Leapmotor C10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/c10/g_2023_20104/"
+    },
+    {
+      "id": "leapmotor/c11/1",
+      "name": "Leapmotor C11, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/c11/g_2020_17126/"
+    },
+    {
+      "id": "leapmotor/c16/1",
+      "name": "Leapmotor C16, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/c16/g_2024_20723/"
+    },
+    {
+      "id": "leapmotor/c19/1",
+      "name": "Leapmotor C19, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/c19/g_2026_25420/"
+    },
+    {
+      "id": "leapmotor/d19/1",
+      "name": "Leapmotor D19, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/d19/g_2025_23450/"
+    },
+    {
+      "id": "leapmotor/d99/1",
+      "name": "Leapmotor D99, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/d99/g_2025_23938/"
+    },
+    {
+      "id": "leapmotor/dx/1",
+      "name": "Leapmotor DX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/dx/g_2026_25429/"
+    },
+    {
+      "id": "leapmotor/lafa_5/1",
+      "name": "Leapmotor Lafa 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/lafa_5/g_2025_23349/"
+    },
+    {
+      "id": "leapmotor/s01/1",
+      "name": "Leapmotor S01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/s01/g_2019_17125/"
+    },
+    {
+      "id": "leapmotor/t03/1",
+      "name": "Leapmotor T03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/leapmotor/t03/g_2020_17124/"
+    }
+  ]
+}

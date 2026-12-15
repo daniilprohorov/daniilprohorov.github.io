@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Belgee",
+  "cars": [
+    {
+      "id": "belgee/s50/1",
+      "name": "Belgee S50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/belgee/s50/g_2024_23401/"
+    },
+    {
+      "id": "belgee/x50/1",
+      "name": "Belgee X50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/belgee/x50/g_2023_20796/"
+    },
+    {
+      "id": "belgee/x50_plus/1",
+      "name": "Belgee X50+, 1 поколение",
+      "source": "https://www.drom.ru/catalog/belgee/x50_plus/g_2026_24288/"
+    },
+    {
+      "id": "belgee/x70/1",
+      "name": "Belgee X70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/belgee/x70/g_2024_20797/"
+    },
+    {
+      "id": "belgee/x80/1",
+      "name": "Belgee X80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/belgee/x80/g_2025_23381/"
+    }
+  ]
+}

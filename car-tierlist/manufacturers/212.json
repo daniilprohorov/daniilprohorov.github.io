@@ -1,0 +1,25 @@
+{
+  "manufacturer": "212",
+  "cars": [
+    {
+      "id": "212/explorer_01/1",
+      "name": "212 Explorer 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/212/explorer_01/g_2025_24991/"
+    },
+    {
+      "id": "212/p01/1",
+      "name": "212 P01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/212/p01/g_2025_24990/"
+    },
+    {
+      "id": "212/t01/1",
+      "name": "212 T01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/212/t01/g_2024_24161/"
+    },
+    {
+      "id": "212/t10_mavero/1",
+      "name": "212 T10 Mavero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/212/t10_mavero/g_2026_25282/"
+    }
+  ]
+}

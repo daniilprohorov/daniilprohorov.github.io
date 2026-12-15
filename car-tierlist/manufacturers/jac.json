@@ -1,0 +1,315 @@
+{
+  "manufacturer": "JAC",
+  "cars": [
+    {
+      "id": "jac/binyue/1",
+      "name": "JAC Binyue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/binyue/g_2007_19639/"
+    },
+    {
+      "id": "jac/iev/1",
+      "name": "JAC iEV4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/iev/g_2014_20096/"
+    },
+    {
+      "id": "jac/iev5/1",
+      "name": "JAC iEV5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/iev5/g_2015_18278/"
+    },
+    {
+      "id": "jac/iev6e/1",
+      "name": "JAC iEV6E, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/iev6e/g_2016_19782/"
+    },
+    {
+      "id": "jac/iev6e_sport/1",
+      "name": "JAC iEV6E Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/iev6e_sport/g_2018_18238/"
+    },
+    {
+      "id": "jac/iev6s/1",
+      "name": "JAC iEV6S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/iev6s/g_2016_18236/"
+    },
+    {
+      "id": "jac/iev7l/1",
+      "name": "JAC iEV7L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/iev7l/g_2017_18235/"
+    },
+    {
+      "id": "jac/iev7s/1",
+      "name": "JAC iEV7S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/iev7s/g_2020_11761/"
+    },
+    {
+      "id": "jac/ieva50/1",
+      "name": "JAC iEVA50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/ieva50/g_2018_15869/"
+    },
+    {
+      "id": "jac/ievs4/1",
+      "name": "JAC iEVS4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/ievs4/g_2019_13000/"
+    },
+    {
+      "id": "jac/j2/1",
+      "name": "JAC J2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/j2/g_2014_2584/"
+    },
+    {
+      "id": "jac/j3/1",
+      "name": "JAC J3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/j3/g_2011_3532/"
+    },
+    {
+      "id": "jac/j5/1",
+      "name": "JAC J5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/j5/g_2013_2596/"
+    },
+    {
+      "id": "jac/j6/1",
+      "name": "JAC J6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/j6/g_2013_3239/"
+    },
+    {
+      "id": "jac/j7/1",
+      "name": "JAC J7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/j7/g_2020_11743/"
+    },
+    {
+      "id": "jac/jiayue_a5/1",
+      "name": "JAC Jiayue A5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/jiayue_a5/g_2019_17977/"
+    },
+    {
+      "id": "jac/js2_pro/1",
+      "name": "JAC JS2 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/js2_pro/g_2024_24209/"
+    },
+    {
+      "id": "jac/js3/1",
+      "name": "JAC JS3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/js3/g_2023_19489/"
+    },
+    {
+      "id": "jac/js4/1",
+      "name": "JAC JS4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/js4/g_2022_16089/"
+    },
+    {
+      "id": "jac/js5/1",
+      "name": "JAC JS5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/js5/g_2024_20472/"
+    },
+    {
+      "id": "jac/js6/1",
+      "name": "JAC JS6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/js6/g_2021_16090/"
+    },
+    {
+      "id": "jac/js9/1",
+      "name": "JAC JS9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/js9/g_2025_22426/"
+    },
+    {
+      "id": "jac/m1/1",
+      "name": "JAC M1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/m1/g_2006_18602/"
+    },
+    {
+      "id": "jac/refine/1",
+      "name": "JAC Refine, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine/g_2006_12490/"
+    },
+    {
+      "id": "jac/refine_a60/1",
+      "name": "JAC Refine A60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_a60/g_2015_18684/"
+    },
+    {
+      "id": "jac/refine_l6_max/1",
+      "name": "JAC Refine L6 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_l6_max/g_2020_18691/"
+    },
+    {
+      "id": "jac/refine_m3/1",
+      "name": "JAC Refine M3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_m3/g_2014_18689/"
+    },
+    {
+      "id": "jac/refine_m4/1",
+      "name": "JAC Refine M4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_m4/g_2016_24964/"
+    },
+    {
+      "id": "jac/refine_m5/1",
+      "name": "JAC Refine M5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_m5/g_2011_18692/"
+    },
+    {
+      "id": "jac/refine_m6/1",
+      "name": "JAC Refine M6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_m6/g_2017_18688/"
+    },
+    {
+      "id": "jac/refine_r3/1",
+      "name": "JAC Refine R3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_r3/g_2017_18687/"
+    },
+    {
+      "id": "jac/refine_rf8/1",
+      "name": "JAC Refine RF8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_rf8/g_2023_21465/"
+    },
+    {
+      "id": "jac/refine_s2/1",
+      "name": "JAC Refine S2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_s2/g_2015_18685/"
+    },
+    {
+      "id": "jac/refine_s3/1",
+      "name": "JAC Refine S3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_s3/g_2014_18672/"
+    },
+    {
+      "id": "jac/refine_s4/1",
+      "name": "JAC Refine S4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_s4/g_2018_18283/"
+    },
+    {
+      "id": "jac/refine_s5/1",
+      "name": "JAC Refine S5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_s5/g_2012_18281/"
+    },
+    {
+      "id": "jac/refine_s7/1",
+      "name": "JAC Refine S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/refine_s7/g_2017_18279/"
+    },
+    {
+      "id": "jac/rein/1",
+      "name": "JAC Rein, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/rein/g_2006_2602/"
+    },
+    {
+      "id": "jac/rf8/1",
+      "name": "JAC RF8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/rf8/g_2023_23581/"
+    },
+    {
+      "id": "jac/s1/1",
+      "name": "JAC S1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/s1/g_2018_18603/"
+    },
+    {
+      "id": "jac/s3/1",
+      "name": "JAC S3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/s3/g_2016_8383/"
+    },
+    {
+      "id": "jac/s3_pro/1",
+      "name": "JAC S3 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/s3_pro/g_2022_19787/"
+    },
+    {
+      "id": "jac/s5/1",
+      "name": "JAC S5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/s5/g_2013_2601/"
+    },
+    {
+      "id": "jac/s7/1",
+      "name": "JAC S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/s7/g_2020_12399/"
+    },
+    {
+      "id": "jac/sehol_a5/1",
+      "name": "JAC Sehol A5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_a5/g_2020_19446/"
+    },
+    {
+      "id": "jac/sehol_a5_plus/1",
+      "name": "JAC Sehol A5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_a5_plus/g_2021_17976/"
+    },
+    {
+      "id": "jac/sehol_aipao/1",
+      "name": "JAC Sehol Aipao, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_aipao/g_2022_18200/"
+    },
+    {
+      "id": "jac/sehol_e10x/1",
+      "name": "JAC Sehol E10X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_e10x/g_2020_18201/"
+    },
+    {
+      "id": "jac/sehol_e20x/1",
+      "name": "JAC Sehol E20X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_e20x/g_2018_22870/"
+    },
+    {
+      "id": "jac/sehol_e40x/1",
+      "name": "JAC Sehol E40X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_e40x/g_2021_16861/"
+    },
+    {
+      "id": "jac/sehol_qx/1",
+      "name": "JAC Sehol QX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_qx/g_2021_18202/"
+    },
+    {
+      "id": "jac/sehol_x4/1",
+      "name": "JAC Sehol X4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_x4/g_2020_16862/"
+    },
+    {
+      "id": "jac/sehol_x6/1",
+      "name": "JAC Sehol X6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_x6/g_2022_18219/"
+    },
+    {
+      "id": "jac/sehol_x7/1",
+      "name": "JAC Sehol X7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_x7/g_2020_22333/"
+    },
+    {
+      "id": "jac/sehol_x8/1",
+      "name": "JAC Sehol X8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_x8/g_2020_18220/"
+    },
+    {
+      "id": "jac/sehol_x8_plus/1",
+      "name": "JAC Sehol X8 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/sehol_x8_plus/g_2022_18221/"
+    },
+    {
+      "id": "jac/t40/1",
+      "name": "JAC T40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/t40/g_2017_18228/"
+    },
+    {
+      "id": "jac/t6/1",
+      "name": "JAC T6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/t6/g_2018_9284/"
+    },
+    {
+      "id": "jac/t8/1",
+      "name": "JAC T8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/t8/g_2023_19792/"
+    },
+    {
+      "id": "jac/t8_pro/1",
+      "name": "JAC T8 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/t8_pro/g_2020_18780/"
+    },
+    {
+      "id": "jac/t9/1",
+      "name": "JAC T9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/t9/g_2020_20682/"
+    },
+    {
+      "id": "jac/yttrium_3/1",
+      "name": "JAC Yttrium 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jac/yttrium_3/g_2023_19496/"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "manufacturer": "Landwind",
+  "cars": [
+    {
+      "id": "landwind/cv9/1",
+      "name": "Landwind CV9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/cv9/g_2006_19431/"
+    },
+    {
+      "id": "landwind/forward/1",
+      "name": "Landwind Forward, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/forward/g_2007_19422/"
+    },
+    {
+      "id": "landwind/rongyao/1",
+      "name": "Landwind Rongyao, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/rongyao/g_2019_19429/"
+    },
+    {
+      "id": "landwind/x2/1",
+      "name": "Landwind X2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/x2/g_2017_19423/"
+    },
+    {
+      "id": "landwind/x5/1",
+      "name": "Landwind X5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/x5/g_2012_19424/"
+    },
+    {
+      "id": "landwind/x5_plus/1",
+      "name": "Landwind X5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/x5_plus/g_2016_19425/"
+    },
+    {
+      "id": "landwind/x6/1",
+      "name": "Landwind X6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/x6/g_2003_14282/"
+    },
+    {
+      "id": "landwind/x7/1",
+      "name": "Landwind X7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/x7/g_2014_19426/"
+    },
+    {
+      "id": "landwind/x8/1",
+      "name": "Landwind X8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/x8/g_2009_19432/"
+    },
+    {
+      "id": "landwind/x9/1",
+      "name": "Landwind X9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/x9/g_2005_19428/"
+    },
+    {
+      "id": "landwind/xiaoyao/1",
+      "name": "Landwind Xiaoyao, 1 поколение",
+      "source": "https://www.drom.ru/catalog/landwind/xiaoyao/g_2017_19430/"
+    }
+  ]
+}

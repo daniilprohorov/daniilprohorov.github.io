@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Luxeed",
+  "cars": [
+    {
+      "id": "luxeed/r7/1",
+      "name": "Luxeed R7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/luxeed/r7/g_2024_21057/"
+    },
+    {
+      "id": "luxeed/rx/1",
+      "name": "Luxeed RX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/luxeed/rx/g_2026_24952/"
+    },
+    {
+      "id": "luxeed/s7/1",
+      "name": "Luxeed S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/luxeed/s7/g_2023_21036/"
+    },
+    {
+      "id": "luxeed/v9/1",
+      "name": "Luxeed V9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/luxeed/v9/g_2026_24948/"
+    }
+  ]
+}

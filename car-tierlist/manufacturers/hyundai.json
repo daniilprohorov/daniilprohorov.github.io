@@ -1,0 +1,705 @@
+{
+  "manufacturer": "Hyundai",
+  "cars": [
+    {
+      "id": "hyundai/accent/1",
+      "name": "Hyundai Accent, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_1994_5342/"
+    },
+    {
+      "id": "hyundai/accent/2",
+      "name": "Hyundai Accent, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_1999_5146/"
+    },
+    {
+      "id": "hyundai/accent/3",
+      "name": "Hyundai Accent, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2006_5381/"
+    },
+    {
+      "id": "hyundai/accent/4",
+      "name": "Hyundai Accent, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2010_18914/"
+    },
+    {
+      "id": "hyundai/accent/5",
+      "name": "Hyundai Accent, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2017_16039/"
+    },
+    {
+      "id": "hyundai/accent/6",
+      "name": "Hyundai Accent, 6 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2023_23746/"
+    },
+    {
+      "id": "hyundai/atos/1",
+      "name": "Hyundai Atos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/atos/g_1997_10616/"
+    },
+    {
+      "id": "hyundai/avante/1",
+      "name": "Hyundai Avante, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_1995_10621/"
+    },
+    {
+      "id": "hyundai/avante/2",
+      "name": "Hyundai Avante, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_1998_10625/"
+    },
+    {
+      "id": "hyundai/avante/3",
+      "name": "Hyundai Avante, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2000_5103/"
+    },
+    {
+      "id": "hyundai/avante/4",
+      "name": "Hyundai Avante, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2006_5100/"
+    },
+    {
+      "id": "hyundai/avante/5",
+      "name": "Hyundai Avante, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2010_2769/"
+    },
+    {
+      "id": "hyundai/avante/6",
+      "name": "Hyundai Avante, 6 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2015_2770/"
+    },
+    {
+      "id": "hyundai/avante/7",
+      "name": "Hyundai Avante, 7 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2020_16433/"
+    },
+    {
+      "id": "hyundai/avante/8",
+      "name": "Hyundai Avante, 8 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2026_24715/"
+    },
+    {
+      "id": "hyundai/azera/1",
+      "name": "Hyundai Azera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2005_20780/"
+    },
+    {
+      "id": "hyundai/azera/2",
+      "name": "Hyundai Azera, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2011_20782/"
+    },
+    {
+      "id": "hyundai/azera/3",
+      "name": "Hyundai Azera, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2017_25271/"
+    },
+    {
+      "id": "hyundai/azera/4",
+      "name": "Hyundai Azera, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2022_23756/"
+    },
+    {
+      "id": "hyundai/bayon/1",
+      "name": "Hyundai Bayon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/bayon/g_2021_16742/"
+    },
+    {
+      "id": "hyundai/casper/1",
+      "name": "Hyundai Casper, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/casper/g_2021_16285/"
+    },
+    {
+      "id": "hyundai/celesta/1",
+      "name": "Hyundai Celesta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/celesta/g_2016_19234/"
+    },
+    {
+      "id": "hyundai/centennial/1",
+      "name": "Hyundai Centennial, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/centennial/g_2003_2772/"
+    },
+    {
+      "id": "hyundai/coupe-model/1",
+      "name": "Hyundai Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/coupe-model/g_1996_9311/"
+    },
+    {
+      "id": "hyundai/coupe-model/2",
+      "name": "Hyundai Coupe, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/coupe-model/g_2002_9316/"
+    },
+    {
+      "id": "hyundai/creta/1",
+      "name": "Hyundai Creta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/creta/g_2015_4314/"
+    },
+    {
+      "id": "hyundai/creta/2",
+      "name": "Hyundai Creta, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/creta/g_2020_13608/"
+    },
+    {
+      "id": "hyundai/custin/1",
+      "name": "Hyundai Custin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/custin/g_2021_20412/"
+    },
+    {
+      "id": "hyundai/custo/1",
+      "name": "Hyundai Custo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/custo/g_2021_18819/"
+    },
+    {
+      "id": "hyundai/elantra/1",
+      "name": "Hyundai Elantra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_1990_5700/"
+    },
+    {
+      "id": "hyundai/elantra/2",
+      "name": "Hyundai Elantra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_1995_10642/"
+    },
+    {
+      "id": "hyundai/elantra/3",
+      "name": "Hyundai Elantra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2000_5712/"
+    },
+    {
+      "id": "hyundai/elantra/4",
+      "name": "Hyundai Elantra, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2006_1351/"
+    },
+    {
+      "id": "hyundai/elantra/5",
+      "name": "Hyundai Elantra, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2010_4127/"
+    },
+    {
+      "id": "hyundai/elantra/6",
+      "name": "Hyundai Elantra, 6 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2015_5747/"
+    },
+    {
+      "id": "hyundai/elantra/7",
+      "name": "Hyundai Elantra, 7 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2020_12298/"
+    },
+    {
+      "id": "hyundai/elexio/1",
+      "name": "Hyundai Elexio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/elexio/g_2025_23126/"
+    },
+    {
+      "id": "hyundai/encino/1",
+      "name": "Hyundai Encino, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/encino/g_2017_15781/"
+    },
+    {
+      "id": "hyundai/entourage/1",
+      "name": "Hyundai Entourage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/entourage/g_2006_21257/"
+    },
+    {
+      "id": "hyundai/equus/1",
+      "name": "Hyundai Equus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/equus/g_1999_10619/"
+    },
+    {
+      "id": "hyundai/equus/2",
+      "name": "Hyundai Equus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/equus/g_2010_4850/"
+    },
+    {
+      "id": "hyundai/galloper/1",
+      "name": "Hyundai Galloper, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/galloper/g_1991_10589/"
+    },
+    {
+      "id": "hyundai/galloper/2",
+      "name": "Hyundai Galloper, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/galloper/g_1997_2805/"
+    },
+    {
+      "id": "hyundai/genesis/1",
+      "name": "Hyundai Genesis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/genesis/g_2009_1347/"
+    },
+    {
+      "id": "hyundai/genesis/2",
+      "name": "Hyundai Genesis, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/genesis/g_2014_2214/"
+    },
+    {
+      "id": "hyundai/getz/1",
+      "name": "Hyundai Getz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/getz/g_2002_10051/"
+    },
+    {
+      "id": "hyundai/grace/1",
+      "name": "Hyundai Grace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grace/g_1986_2799/"
+    },
+    {
+      "id": "hyundai/grand_creta/1",
+      "name": "Hyundai Grand Creta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grand_creta/g_2021_23982/"
+    },
+    {
+      "id": "hyundai/grand_santa_fe/1",
+      "name": "Hyundai Grand Santa Fe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grand_santa_fe/g_2013_2119/"
+    },
+    {
+      "id": "hyundai/grandeur/1",
+      "name": "Hyundai Grandeur, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1986_6564/"
+    },
+    {
+      "id": "hyundai/grandeur/2",
+      "name": "Hyundai Grandeur, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1992_6566/"
+    },
+    {
+      "id": "hyundai/grandeur/3",
+      "name": "Hyundai Grandeur, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1998_6596/"
+    },
+    {
+      "id": "hyundai/grandeur/4",
+      "name": "Hyundai Grandeur, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2005_6563/"
+    },
+    {
+      "id": "hyundai/grandeur/5",
+      "name": "Hyundai Grandeur, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2012_1664/"
+    },
+    {
+      "id": "hyundai/grandeur/6",
+      "name": "Hyundai Grandeur, 6 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2016_14295/"
+    },
+    {
+      "id": "hyundai/grandeur/7",
+      "name": "Hyundai Grandeur, 7 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2022_16665/"
+    },
+    {
+      "id": "hyundai/h1/1",
+      "name": "Hyundai H1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/h1/g_1997_8991/"
+    },
+    {
+      "id": "hyundai/h1/2",
+      "name": "Hyundai H1, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/h1/g_2007_1361/"
+    },
+    {
+      "id": "hyundai/h100/1",
+      "name": "Hyundai H100, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/h100/g_1993_10708/"
+    },
+    {
+      "id": "hyundai/i10/1",
+      "name": "Hyundai i10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2007_12430/"
+    },
+    {
+      "id": "hyundai/i10/2",
+      "name": "Hyundai i10, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2013_2797/"
+    },
+    {
+      "id": "hyundai/i10/3",
+      "name": "Hyundai i10, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2019_17457/"
+    },
+    {
+      "id": "hyundai/i20/1",
+      "name": "Hyundai i20, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2008_8356/"
+    },
+    {
+      "id": "hyundai/i20/2",
+      "name": "Hyundai i20, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2015_10658/"
+    },
+    {
+      "id": "hyundai/i20/3",
+      "name": "Hyundai i20, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2020_18506/"
+    },
+    {
+      "id": "hyundai/i20_active/2",
+      "name": "Hyundai i20 Active, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i20_active/g_2016_10661/"
+    },
+    {
+      "id": "hyundai/i30/1",
+      "name": "Hyundai i30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2007_5874/"
+    },
+    {
+      "id": "hyundai/i30/2",
+      "name": "Hyundai i30, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2011_4174/"
+    },
+    {
+      "id": "hyundai/i30/3",
+      "name": "Hyundai i30, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2017_9786/"
+    },
+    {
+      "id": "hyundai/i40/1",
+      "name": "Hyundai i40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/i40/g_2011_4515/"
+    },
+    {
+      "id": "hyundai/inster/1",
+      "name": "Hyundai Inster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/inster/g_2025_23734/"
+    },
+    {
+      "id": "hyundai/ioniq/1",
+      "name": "Hyundai Ioniq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq/g_2016_9511/"
+    },
+    {
+      "id": "hyundai/ioniq_3/1",
+      "name": "Hyundai Ioniq 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_3/g_2026_24419/"
+    },
+    {
+      "id": "hyundai/ioniq_5/1",
+      "name": "Hyundai Ioniq 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_5/g_2021_13909/"
+    },
+    {
+      "id": "hyundai/ioniq_6/1",
+      "name": "Hyundai Ioniq 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_6/g_2022_15821/"
+    },
+    {
+      "id": "hyundai/ioniq_9/1",
+      "name": "Hyundai Ioniq 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_9/g_2024_21663/"
+    },
+    {
+      "id": "hyundai/ix25/1",
+      "name": "Hyundai ix25, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ix25/g_2014_18784/"
+    },
+    {
+      "id": "hyundai/ix25/2",
+      "name": "Hyundai ix25, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ix25/g_2019_18782/"
+    },
+    {
+      "id": "hyundai/ix35/1",
+      "name": "Hyundai ix35, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ix35/g_2009_4165/"
+    },
+    {
+      "id": "hyundai/ix35/2",
+      "name": "Hyundai ix35, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ix35/g_2017_18424/"
+    },
+    {
+      "id": "hyundai/ix55/1",
+      "name": "Hyundai ix55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/ix55/g_2006_1358/"
+    },
+    {
+      "id": "hyundai/kona/1",
+      "name": "Hyundai Kona, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/kona/g_2017_16131/"
+    },
+    {
+      "id": "hyundai/kona/2",
+      "name": "Hyundai Kona, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/kona/g_2022_18760/"
+    },
+    {
+      "id": "hyundai/kona_electric/1",
+      "name": "Hyundai Kona Electric, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/kona_electric/g_2018_11666/"
+    },
+    {
+      "id": "hyundai/kona_electric/2",
+      "name": "Hyundai Kona Electric, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/kona_electric/g_2023_24432/"
+    },
+    {
+      "id": "hyundai/lafesta/1",
+      "name": "Hyundai Lafesta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/lafesta/g_2018_14351/"
+    },
+    {
+      "id": "hyundai/lantra/1",
+      "name": "Hyundai Lantra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/lantra/g_1990_5697/"
+    },
+    {
+      "id": "hyundai/lantra/2",
+      "name": "Hyundai Lantra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/lantra/g_1995_5701/"
+    },
+    {
+      "id": "hyundai/lavita/1",
+      "name": "Hyundai Lavita, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/lavita/g_2001_12351/"
+    },
+    {
+      "id": "hyundai/matrix/1",
+      "name": "Hyundai Matrix, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/matrix/g_2001_6327/"
+    },
+    {
+      "id": "hyundai/maxcruze/1",
+      "name": "Hyundai Maxcruze, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/maxcruze/g_2013_23602/"
+    },
+    {
+      "id": "hyundai/mistra/1",
+      "name": "Hyundai Mistra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/mistra/g_2013_22025/"
+    },
+    {
+      "id": "hyundai/mistra/2",
+      "name": "Hyundai Mistra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/mistra/g_2020_22027/"
+    },
+    {
+      "id": "hyundai/mufasa/1",
+      "name": "Hyundai Mufasa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/mufasa/g_2023_18820/"
+    },
+    {
+      "id": "hyundai/nexo/1",
+      "name": "Hyundai Nexo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/nexo/g_2018_13911/"
+    },
+    {
+      "id": "hyundai/nexo/2",
+      "name": "Hyundai Nexo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/nexo/g_2025_25256/"
+    },
+    {
+      "id": "hyundai/nf/1",
+      "name": "Hyundai NF, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/nf/g_2004_2780/"
+    },
+    {
+      "id": "hyundai/palisade/1",
+      "name": "Hyundai Palisade, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/palisade/g_2018_12343/"
+    },
+    {
+      "id": "hyundai/palisade/2",
+      "name": "Hyundai Palisade, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/palisade/g_2025_23294/"
+    },
+    {
+      "id": "hyundai/presto/1",
+      "name": "Hyundai Presto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/presto/g_1985_16326/"
+    },
+    {
+      "id": "hyundai/s_coupe/1",
+      "name": "Hyundai S Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/s_coupe/g_1989_12323/"
+    },
+    {
+      "id": "hyundai/santa_cruz/1",
+      "name": "Hyundai Santa Cruz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/santa_cruz/g_2021_19233/"
+    },
+    {
+      "id": "hyundai/santa_fe/1",
+      "name": "Hyundai Santa Fe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2000_8988/"
+    },
+    {
+      "id": "hyundai/santa_fe/2",
+      "name": "Hyundai Santa Fe, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2006_5142/"
+    },
+    {
+      "id": "hyundai/santa_fe/3",
+      "name": "Hyundai Santa Fe, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2012_4119/"
+    },
+    {
+      "id": "hyundai/santa_fe/4",
+      "name": "Hyundai Santa Fe, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2018_8532/"
+    },
+    {
+      "id": "hyundai/santa_fe/5",
+      "name": "Hyundai Santa Fe, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2024_23404/"
+    },
+    {
+      "id": "hyundai/santa_fe_classic/1",
+      "name": "Hyundai Santa Fe Classic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe_classic/g_2007_1383/"
+    },
+    {
+      "id": "hyundai/solaris/1",
+      "name": "Hyundai Solaris, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/solaris/g_2010_1353/"
+    },
+    {
+      "id": "hyundai/solaris/2",
+      "name": "Hyundai Solaris, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/solaris/g_2017_7440/"
+    },
+    {
+      "id": "hyundai/sonata/2",
+      "name": "Hyundai Sonata, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1988_7971/"
+    },
+    {
+      "id": "hyundai/sonata/3",
+      "name": "Hyundai Sonata, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1993_5580/"
+    },
+    {
+      "id": "hyundai/sonata/4",
+      "name": "Hyundai Sonata, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1998_9310/"
+    },
+    {
+      "id": "hyundai/sonata/5",
+      "name": "Hyundai Sonata, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2004_5585/"
+    },
+    {
+      "id": "hyundai/sonata/6",
+      "name": "Hyundai Sonata, 6 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2010_1350/"
+    },
+    {
+      "id": "hyundai/sonata/7",
+      "name": "Hyundai Sonata, 7 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2015_22515/"
+    },
+    {
+      "id": "hyundai/sonata/8",
+      "name": "Hyundai Sonata, 8 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2019_9724/"
+    },
+    {
+      "id": "hyundai/starex/1",
+      "name": "Hyundai Starex, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/starex/g_1997_6495/"
+    },
+    {
+      "id": "hyundai/starex/2",
+      "name": "Hyundai Starex, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/starex/g_2007_2803/"
+    },
+    {
+      "id": "hyundai/stargazer/1",
+      "name": "Hyundai Stargazer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/stargazer/g_2022_23757/"
+    },
+    {
+      "id": "hyundai/staria/1",
+      "name": "Hyundai Staria, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/staria/g_2021_14888/"
+    },
+    {
+      "id": "hyundai/terracan/1",
+      "name": "Hyundai Terracan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/terracan/g_2001_1911/"
+    },
+    {
+      "id": "hyundai/tiburon/1",
+      "name": "Hyundai Tiburon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tiburon/g_1996_7385/"
+    },
+    {
+      "id": "hyundai/tiburon/2",
+      "name": "Hyundai Tiburon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tiburon/g_2002_7386/"
+    },
+    {
+      "id": "hyundai/trajet/1",
+      "name": "Hyundai Trajet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/trajet/g_1999_2804/"
+    },
+    {
+      "id": "hyundai/tucson/1",
+      "name": "Hyundai Tucson, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2004_5141/"
+    },
+    {
+      "id": "hyundai/tucson/2",
+      "name": "Hyundai Tucson, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2009_13940/"
+    },
+    {
+      "id": "hyundai/tucson/3",
+      "name": "Hyundai Tucson, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2015_3559/"
+    },
+    {
+      "id": "hyundai/tucson/4",
+      "name": "Hyundai Tucson, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2020_12086/"
+    },
+    {
+      "id": "hyundai/tucson/5",
+      "name": "Hyundai Tucson, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2026_25152/"
+    },
+    {
+      "id": "hyundai/tuscani/1",
+      "name": "Hyundai Tuscani, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/tuscani/g_2002_12382/"
+    },
+    {
+      "id": "hyundai/veloster/1",
+      "name": "Hyundai Veloster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/veloster/g_2012_1665/"
+    },
+    {
+      "id": "hyundai/veloster/2",
+      "name": "Hyundai Veloster, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/veloster/g_2018_8352/"
+    },
+    {
+      "id": "hyundai/venue/1",
+      "name": "Hyundai Venue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/venue/g_2019_15654/"
+    },
+    {
+      "id": "hyundai/veracruz/1",
+      "name": "Hyundai Veracruz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/veracruz/g_2006_12879/"
+    },
+    {
+      "id": "hyundai/verna/1",
+      "name": "Hyundai Verna, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2002_10684/"
+    },
+    {
+      "id": "hyundai/verna/2",
+      "name": "Hyundai Verna, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2005_7817/"
+    },
+    {
+      "id": "hyundai/verna/4",
+      "name": "Hyundai Verna, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2010_7265/"
+    },
+    {
+      "id": "hyundai/verna/5",
+      "name": "Hyundai Verna, 5 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2016_7264/"
+    },
+    {
+      "id": "hyundai/hg/1",
+      "name": "Hyundai XG, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hyundai/hg/g_1998_2787/"
+    }
+  ]
+}

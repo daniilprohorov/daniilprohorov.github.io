@@ -1,0 +1,10 @@
+{
+  "manufacturer": "SKM",
+  "cars": [
+    {
+      "id": "skm/m7/1",
+      "name": "SKM M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skm/m7/g_2026_24377/"
+    }
+  ]
+}

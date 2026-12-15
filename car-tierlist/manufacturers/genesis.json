@@ -1,0 +1,60 @@
+{
+  "manufacturer": "Genesis",
+  "cars": [
+    {
+      "id": "genesis/eq900/1",
+      "name": "Genesis EQ900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/eq900/g_2015_18900/"
+    },
+    {
+      "id": "genesis/g70/1",
+      "name": "Genesis G70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/g70/g_2017_8345/"
+    },
+    {
+      "id": "genesis/g80/1",
+      "name": "Genesis G80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/g80/g_2017_7551/"
+    },
+    {
+      "id": "genesis/g80/2",
+      "name": "Genesis G80, 2 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/g80/g_2020_11218/"
+    },
+    {
+      "id": "genesis/g90/1",
+      "name": "Genesis G90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/g90/g_2016_3968/"
+    },
+    {
+      "id": "genesis/g90/2",
+      "name": "Genesis G90, 2 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/g90/g_2021_24988/"
+    },
+    {
+      "id": "genesis/gv60/1",
+      "name": "Genesis GV60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/gv60/g_2021_18363/"
+    },
+    {
+      "id": "genesis/gv70/1",
+      "name": "Genesis GV70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/gv70/g_2020_13899/"
+    },
+    {
+      "id": "genesis/gv80/1",
+      "name": "Genesis GV80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/gv80/g_2020_10837/"
+    },
+    {
+      "id": "genesis/gv80_coupe/1",
+      "name": "Genesis GV80 Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/gv80_coupe/g_2023_24531/"
+    },
+    {
+      "id": "genesis/gv90/1",
+      "name": "Genesis GV90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/genesis/gv90/g_2026_25000/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Rox",
+  "cars": [
+    {
+      "id": "rox/01/1",
+      "name": "Rox 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rox/01/g_2023_21459/"
+    },
+    {
+      "id": "rox/adamas/1",
+      "name": "Rox Adamas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rox/adamas/g_2025_23860/"
+    }
+  ]
+}

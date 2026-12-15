@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Aro",
+  "cars": [
+    {
+      "id": "aro/24/1",
+      "name": "Aro 24, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aro/24/g_1972_13117/"
+    }
+  ]
+}

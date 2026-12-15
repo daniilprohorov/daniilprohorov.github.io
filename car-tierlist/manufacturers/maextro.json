@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Maextro",
+  "cars": [
+    {
+      "id": "maextro/s800/1",
+      "name": "Maextro S800, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maextro/s800/g_2024_23669/"
+    },
+    {
+      "id": "maextro/v680/1",
+      "name": "Maextro V680, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maextro/v680/g_2026_25189/"
+    },
+    {
+      "id": "maextro/v800/1",
+      "name": "Maextro V800, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maextro/v800/g_2026_25188/"
+    }
+  ]
+}

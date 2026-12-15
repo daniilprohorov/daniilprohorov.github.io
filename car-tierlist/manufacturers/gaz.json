@@ -1,0 +1,155 @@
+{
+  "manufacturer": "ГАЗ",
+  "cars": [
+    {
+      "id": "gaz/12_zim/1",
+      "name": "ГАЗ 12 ЗИМ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/12_zim/g_1950_11650/"
+    },
+    {
+      "id": "gaz/gaz-13_chaika/1",
+      "name": "ГАЗ 13 Чайка, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/gaz-13_chaika/g_1959_11658/"
+    },
+    {
+      "id": "gaz/gaz-14_chaika/1",
+      "name": "ГАЗ 14 Чайка, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/gaz-14_chaika/g_1977_11659/"
+    },
+    {
+      "id": "gaz/18/1",
+      "name": "ГАЗ 18, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/18/g_1958_13983/"
+    },
+    {
+      "id": "gaz/21_volga/1",
+      "name": "ГАЗ 21 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1956_3693/"
+    },
+    {
+      "id": "gaz/21_volga/2",
+      "name": "ГАЗ 21 Волга, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1958_3694/"
+    },
+    {
+      "id": "gaz/21_volga/3",
+      "name": "ГАЗ 21 Волга, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1962_3695/"
+    },
+    {
+      "id": "gaz/22_volga/1",
+      "name": "ГАЗ 22 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/22_volga/g_1962_3696/"
+    },
+    {
+      "id": "gaz/gaz-2330_tigr/1",
+      "name": "ГАЗ 2330 Тигр, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/gaz-2330_tigr/g_2005_11662/"
+    },
+    {
+      "id": "gaz/24_volga/1",
+      "name": "ГАЗ 24 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1967_3698/"
+    },
+    {
+      "id": "gaz/24_volga/2",
+      "name": "ГАЗ 24 Волга, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1977_6623/"
+    },
+    {
+      "id": "gaz/24_volga/3",
+      "name": "ГАЗ 24 Волга, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1985_6625/"
+    },
+    {
+      "id": "gaz/3102_volga/1",
+      "name": "ГАЗ 3102 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/3102_volga/g_1981_3701/"
+    },
+    {
+      "id": "gaz/3102_volga/2",
+      "name": "ГАЗ 3102 Волга, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/3102_volga/g_1992_3702/"
+    },
+    {
+      "id": "gaz/31029_volga/1",
+      "name": "ГАЗ 31029 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/31029_volga/g_1992_3703/"
+    },
+    {
+      "id": "gaz/3105_volga/1",
+      "name": "ГАЗ 3105 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/3105_volga/g_1992_11748/"
+    },
+    {
+      "id": "gaz/3110_volga/1",
+      "name": "ГАЗ 3110 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/3110_volga/g_1997_3706/"
+    },
+    {
+      "id": "gaz/31105_volga/1",
+      "name": "ГАЗ 31105 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/31105_volga/g_2003_1820/"
+    },
+    {
+      "id": "gaz/3111_volga/1",
+      "name": "ГАЗ 3111 Волга, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/3111_volga/g_1999_11664/"
+    },
+    {
+      "id": "gaz/67/1",
+      "name": "ГАЗ 67, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/67/g_1943_11669/"
+    },
+    {
+      "id": "gaz/69/1",
+      "name": "ГАЗ 69, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/69/g_1953_5661/"
+    },
+    {
+      "id": "gaz/avrora/1",
+      "name": "ГАЗ Аврора, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/avrora/g_2025_24093/"
+    },
+    {
+      "id": "gaz/volga_siber/1",
+      "name": "ГАЗ Волга Сайбер, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/volga_siber/g_2008_3707/"
+    },
+    {
+      "id": "gaz/m-72/1",
+      "name": "ГАЗ М-72, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/m-72/g_1955_11672/"
+    },
+    {
+      "id": "gaz/m1/1",
+      "name": "ГАЗ М1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/m1/g_1936_11673/"
+    },
+    {
+      "id": "gaz/pobeda/1",
+      "name": "ГАЗ Победа, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/pobeda/g_1946_11151/"
+    },
+    {
+      "id": "gaz/pobeda/2",
+      "name": "ГАЗ Победа, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/pobeda/g_1949_11159/"
+    },
+    {
+      "id": "gaz/pobeda/3",
+      "name": "ГАЗ Победа, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/pobeda/g_1955_11158/"
+    },
+    {
+      "id": "gaz/sobol_nn/1",
+      "name": "ГАЗ Соболь НН, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/sobol_nn/g_2023_19265/"
+    },
+    {
+      "id": "gaz/trofim/1",
+      "name": "ГАЗ Трофим, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gaz/trofim/g_2004_11016/"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Iran Khodro",
+  "cars": [
+    {
+      "id": "iran_khodro/dena/1",
+      "name": "Iran Khodro Dena, 1 поколение",
+      "source": "https://www.drom.ru/catalog/iran_khodro/dena/g_2011_16832/"
+    },
+    {
+      "id": "iran_khodro/reera/1",
+      "name": "Iran Khodro Reera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/iran_khodro/reera/g_2022_21815/"
+    },
+    {
+      "id": "iran_khodro/runna/1",
+      "name": "Iran Khodro Runna, 1 поколение",
+      "source": "https://www.drom.ru/catalog/iran_khodro/runna/g_2009_16833/"
+    },
+    {
+      "id": "iran_khodro/samand/1",
+      "name": "Iran Khodro Samand, 1 поколение",
+      "source": "https://www.drom.ru/catalog/iran_khodro/samand/g_2003_6179/"
+    },
+    {
+      "id": "iran_khodro/tara/1",
+      "name": "Iran Khodro Tara, 1 поколение",
+      "source": "https://www.drom.ru/catalog/iran_khodro/tara/g_2020_16281/"
+    }
+  ]
+}

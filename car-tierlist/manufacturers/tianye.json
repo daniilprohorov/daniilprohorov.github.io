@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Tianye",
+  "cars": [
+    {
+      "id": "tianye/admiral/1",
+      "name": "Tianye Admiral, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tianye/admiral/g_2001_7506/"
+    }
+  ]
+}

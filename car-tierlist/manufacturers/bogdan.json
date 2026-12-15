@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Богдан",
+  "cars": [
+    {
+      "id": "bogdan/2110/1",
+      "name": "Богдан 2110, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bogdan/2110/g_2009_10856/"
+    },
+    {
+      "id": "bogdan/2111/1",
+      "name": "Богдан 2111, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bogdan/2111/g_2009_10854/"
+    }
+  ]
+}

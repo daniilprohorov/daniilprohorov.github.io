@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Rivian",
+  "cars": [
+    {
+      "id": "rivian/r1s/1",
+      "name": "Rivian R1S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rivian/r1s/g_2018_16897/"
+    },
+    {
+      "id": "rivian/r1t/1",
+      "name": "Rivian R1T, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rivian/r1t/g_2018_14002/"
+    }
+  ]
+}

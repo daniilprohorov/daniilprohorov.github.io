@@ -1,0 +1,35 @@
+{
+  "manufacturer": "TENET",
+  "cars": [
+    {
+      "id": "tenet/a8/1",
+      "name": "TENET A8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet/a8/g_2026_24776/"
+    },
+    {
+      "id": "tenet/t4/1",
+      "name": "TENET T4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet/t4/g_2025_23271/"
+    },
+    {
+      "id": "tenet/t4l/1",
+      "name": "TENET T4L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet/t4l/g_2026_24538/"
+    },
+    {
+      "id": "tenet/t7/1",
+      "name": "TENET T7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet/t7/g_2025_23247/"
+    },
+    {
+      "id": "tenet/t8/1",
+      "name": "TENET T8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet/t8/g_2025_23214/"
+    },
+    {
+      "id": "tenet/t9/1",
+      "name": "TENET T9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet/t9/g_2026_25130/"
+    }
+  ]
+}

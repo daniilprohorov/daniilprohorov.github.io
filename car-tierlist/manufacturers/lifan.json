@@ -1,0 +1,75 @@
+{
+  "manufacturer": "Lifan",
+  "cars": [
+    {
+      "id": "lifan/650_ev/1",
+      "name": "Lifan 650 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/650_ev/g_2016_12047/"
+    },
+    {
+      "id": "lifan/breez/1",
+      "name": "Lifan Breez, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/breez/g_2007_1892/"
+    },
+    {
+      "id": "lifan/cebrium/1",
+      "name": "Lifan Cebrium, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/cebrium/g_2014_2137/"
+    },
+    {
+      "id": "lifan/celliya/1",
+      "name": "Lifan Celliya, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/celliya/g_2014_2218/"
+    },
+    {
+      "id": "lifan/foison/1",
+      "name": "Lifan Foison, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/foison/g_2011_16800/"
+    },
+    {
+      "id": "lifan/murman/1",
+      "name": "Lifan Murman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/murman/g_2014_7704/"
+    },
+    {
+      "id": "lifan/myway/1",
+      "name": "Lifan Myway, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/myway/g_2016_7819/"
+    },
+    {
+      "id": "lifan/smily/1",
+      "name": "Lifan Smily, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/smily/g_2010_4785/"
+    },
+    {
+      "id": "lifan/solano/1",
+      "name": "Lifan Solano, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/solano/g_2010_4363/"
+    },
+    {
+      "id": "lifan/solano/2",
+      "name": "Lifan Solano, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/solano/g_2016_7090/"
+    },
+    {
+      "id": "lifan/x50/1",
+      "name": "Lifan X50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/x50/g_2015_3749/"
+    },
+    {
+      "id": "lifan/x60/1",
+      "name": "Lifan X60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/x60/g_2012_4514/"
+    },
+    {
+      "id": "lifan/x70/1",
+      "name": "Lifan X70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/x70/g_2017_8241/"
+    },
+    {
+      "id": "lifan/x80/1",
+      "name": "Lifan X80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lifan/x80/g_2016_16797/"
+    }
+  ]
+}

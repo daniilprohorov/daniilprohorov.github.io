@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Votour",
+  "cars": [
+    {
+      "id": "votour/v5/1",
+      "name": "Votour V5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/votour/v5/g_2026_25311/"
+    },
+    {
+      "id": "votour/v6/1",
+      "name": "Votour V6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/votour/v6/g_2026_25330/"
+    }
+  ]
+}

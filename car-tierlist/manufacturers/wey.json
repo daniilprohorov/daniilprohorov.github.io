@@ -1,0 +1,90 @@
+{
+  "manufacturer": "WEY",
+  "cars": [
+    {
+      "id": "wey/03/1",
+      "name": "WEY 03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/03/g_2024_19739/"
+    },
+    {
+      "id": "wey/05/1",
+      "name": "WEY 05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/05/g_2023_19740/"
+    },
+    {
+      "id": "wey/07/1",
+      "name": "WEY 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/07/g_2024_21136/"
+    },
+    {
+      "id": "wey/80/1",
+      "name": "WEY 80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/80/g_2024_21279/"
+    },
+    {
+      "id": "wey/coffee_01/1",
+      "name": "WEY Coffee 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/coffee_01/g_2021_19736/"
+    },
+    {
+      "id": "wey/gaoshan/1",
+      "name": "WEY Gaoshan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/gaoshan/g_2023_21278/"
+    },
+    {
+      "id": "wey/lanshan/1",
+      "name": "WEY Lanshan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/lanshan/g_2022_18937/"
+    },
+    {
+      "id": "wey/lanshan/2",
+      "name": "WEY Lanshan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/wey/lanshan/g_2026_25096/"
+    },
+    {
+      "id": "wey/latte/1",
+      "name": "WEY Latte, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/latte/g_2021_18940/"
+    },
+    {
+      "id": "wey/macchiato/1",
+      "name": "WEY Macchiato, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/macchiato/g_2021_18938/"
+    },
+    {
+      "id": "wey/mocha/1",
+      "name": "WEY Mocha, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/mocha/g_2021_18939/"
+    },
+    {
+      "id": "wey/p8/1",
+      "name": "WEY P8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/p8/g_2017_19947/"
+    },
+    {
+      "id": "wey/v8x/1",
+      "name": "WEY V8X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/v8x/g_2026_24369/"
+    },
+    {
+      "id": "wey/v9x/1",
+      "name": "WEY V9X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/v9x/g_2026_24514/"
+    },
+    {
+      "id": "wey/vv5/1",
+      "name": "WEY VV5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/vv5/g_2017_21649/"
+    },
+    {
+      "id": "wey/vv6/1",
+      "name": "WEY VV6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/vv6/g_2018_19291/"
+    },
+    {
+      "id": "wey/vv7/1",
+      "name": "WEY VV7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wey/vv7/g_2017_19048/"
+    }
+  ]
+}

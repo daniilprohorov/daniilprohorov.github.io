@@ -1,0 +1,315 @@
+{
+  "manufacturer": "Changan",
+  "cars": [
+    {
+      "id": "changan/alsvin/3",
+      "name": "Changan Alsvin, 3 поколение",
+      "source": "https://www.drom.ru/catalog/changan/alsvin/g_2018_18379/"
+    },
+    {
+      "id": "changan/alsvin_v7/1",
+      "name": "Changan Alsvin V7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/alsvin_v7/g_2014_22820/"
+    },
+    {
+      "id": "changan/benben/1",
+      "name": "Changan Benben, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/benben/g_2006_17026/"
+    },
+    {
+      "id": "changan/benben/2",
+      "name": "Changan Benben, 2 поколение",
+      "source": "https://www.drom.ru/catalog/changan/benben/g_2013_17024/"
+    },
+    {
+      "id": "changan/kuayue_f3/1",
+      "name": "Changan Crossing Star Kuayue F3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/kuayue_f3/g_2021_24998/"
+    },
+    {
+      "id": "changan/kuayue_v3/1",
+      "name": "Changan Crossing Star Kuayue V3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/kuayue_v3/g_2021_24993/"
+    },
+    {
+      "id": "changan/kuayue_v5/1",
+      "name": "Changan Crossing Star Kuayue V5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/kuayue_v5/g_2021_24995/"
+    },
+    {
+      "id": "changan/kuayue_v7/1",
+      "name": "Changan Crossing Star Kuayue V7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/kuayue_v7/g_2022_24997/"
+    },
+    {
+      "id": "changan/cs15/1",
+      "name": "Changan CS15, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs15/g_2015_12053/"
+    },
+    {
+      "id": "changan/cs35/1",
+      "name": "Changan CS35, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs35/g_2013_2116/"
+    },
+    {
+      "id": "changan/cs35_max/1",
+      "name": "Changan CS35 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs35_max/g_2025_23375/"
+    },
+    {
+      "id": "changan/cs35_plus/1",
+      "name": "Changan CS35 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs35_plus/g_2018_10190/"
+    },
+    {
+      "id": "changan/cs55/1",
+      "name": "Changan CS55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs55/g_2017_10543/"
+    },
+    {
+      "id": "changan/cs55_e_rock/1",
+      "name": "Changan CS55 E-Rock, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs55_e_rock/g_2020_24374/"
+    },
+    {
+      "id": "changan/cs55_plus/1",
+      "name": "Changan CS55 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs55_plus/g_2019_20272/"
+    },
+    {
+      "id": "changan/cs55_plus/2",
+      "name": "Changan CS55 Plus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs55_plus/g_2021_16440/"
+    },
+    {
+      "id": "changan/cs75/1",
+      "name": "Changan CS75, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs75/g_2015_3612/"
+    },
+    {
+      "id": "changan/cs75_plus/1",
+      "name": "Changan CS75 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2019_15978/"
+    },
+    {
+      "id": "changan/cs75_plus/2",
+      "name": "Changan CS75 Plus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2022_15980/"
+    },
+    {
+      "id": "changan/cs75_plus/3",
+      "name": "Changan CS75 Plus, 3 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2024_23092/"
+    },
+    {
+      "id": "changan/cs75_pro/1",
+      "name": "Changan CS75 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs75_pro/g_2025_23533/"
+    },
+    {
+      "id": "changan/cs85_coupe/1",
+      "name": "Changan CS85 Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs85_coupe/g_2018_16940/"
+    },
+    {
+      "id": "changan/cs95/1",
+      "name": "Changan CS95, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs95/g_2016_16936/"
+    },
+    {
+      "id": "changan/cs95/2",
+      "name": "Changan CS95, 2 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs95/g_2023_19504/"
+    },
+    {
+      "id": "changan/cs95_plus/1",
+      "name": "Changan CS95 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cs95_plus/g_2023_17921/"
+    },
+    {
+      "id": "changan/cx20/1",
+      "name": "Changan CX20, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/cx20/g_2010_22821/"
+    },
+    {
+      "id": "changan/eado/1",
+      "name": "Changan Eado, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/eado/g_2013_2117/"
+    },
+    {
+      "id": "changan/eado/2",
+      "name": "Changan Eado, 2 поколение",
+      "source": "https://www.drom.ru/catalog/changan/eado/g_2018_17103/"
+    },
+    {
+      "id": "changan/eado/3",
+      "name": "Changan Eado, 3 поколение",
+      "source": "https://www.drom.ru/catalog/changan/eado/g_2024_21506/"
+    },
+    {
+      "id": "changan/eado_dt/1",
+      "name": "Changan Eado DT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/eado_dt/g_2018_17098/"
+    },
+    {
+      "id": "changan/eado_plus/1",
+      "name": "Changan Eado Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/eado_plus/g_2019_18457/"
+    },
+    {
+      "id": "changan/eado_xt/1",
+      "name": "Changan Eado XT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/eado_xt/g_2013_17095/"
+    },
+    {
+      "id": "changan/eado_xt/2",
+      "name": "Changan Eado XT, 2 поколение",
+      "source": "https://www.drom.ru/catalog/changan/eado_xt/g_2018_17097/"
+    },
+    {
+      "id": "changan/hunter/1",
+      "name": "Changan Hunter, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/hunter/g_2023_20585/"
+    },
+    {
+      "id": "changan/hunter_plus/1",
+      "name": "Changan Hunter Plus (Lantop), 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/hunter_plus/g_2022_18661/"
+    },
+    {
+      "id": "changan/kaicene_f70/1",
+      "name": "Changan Kaicene F70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/kaicene_f70/g_2019_21539/"
+    },
+    {
+      "id": "changan/kaicene_m60/1",
+      "name": "Changan Kaicene Ruixing M60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/kaicene_m60/g_2019_20206/"
+    },
+    {
+      "id": "changan/kaicene_star_5/1",
+      "name": "Changan Kaicene Star 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/kaicene_star_5/g_2012_19900/"
+    },
+    {
+      "id": "changan/lamore/1",
+      "name": "Changan Lamore, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/lamore/g_2023_18776/"
+    },
+    {
+      "id": "changan/linmax/1",
+      "name": "Changan Linmax, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/linmax/g_2017_16929/"
+    },
+    {
+      "id": "changan/lumin/1",
+      "name": "Changan Lumin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/lumin/g_2022_20486/"
+    },
+    {
+      "id": "changan/qiyuan_a05/1",
+      "name": "Changan Qiyuan Nevo A05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_a05/g_2023_19546/"
+    },
+    {
+      "id": "changan/qiyuan_a05l/1",
+      "name": "Changan Qiyuan Nevo A05L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_a05l/g_2026_25421/"
+    },
+    {
+      "id": "changan/qiyuan_a06/1",
+      "name": "Changan Qiyuan Nevo A06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_a06/g_2025_23171/"
+    },
+    {
+      "id": "changan/qiyuan_a07/1",
+      "name": "Changan Qiyuan Nevo A07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_a07/g_2023_19547/"
+    },
+    {
+      "id": "changan/qiyuan_e07/1",
+      "name": "Changan Qiyuan Nevo E07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_e07/g_2024_21426/"
+    },
+    {
+      "id": "changan/qiyuan_hunter_k50/1",
+      "name": "Changan Qiyuan Nevo Hunter K50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_hunter_k50/g_2025_23170/"
+    },
+    {
+      "id": "changan/qiyuan_q05/1",
+      "name": "Changan Qiyuan Nevo Q05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q05/g_2023_19548/"
+    },
+    {
+      "id": "changan/qiyuan_q05/2",
+      "name": "Changan Qiyuan Nevo Q05, 2 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q05/g_2025_23262/"
+    },
+    {
+      "id": "changan/qiyuan_q06/1",
+      "name": "Changan Qiyuan Nevo Q06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q06/g_2026_24367/"
+    },
+    {
+      "id": "changan/qiyuan_q07/1",
+      "name": "Changan Qiyuan Nevo Q07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q07/g_2024_21930/"
+    },
+    {
+      "id": "changan/raeton/1",
+      "name": "Changan Raeton, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/raeton/g_2013_2118/"
+    },
+    {
+      "id": "changan/raeton_cc/1",
+      "name": "Changan Raeton CC, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/raeton_cc/g_2017_2968/"
+    },
+    {
+      "id": "changan/raeton_plus/1",
+      "name": "Changan Raeton Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/raeton_plus/g_2022_18775/"
+    },
+    {
+      "id": "changan/uni-k/1",
+      "name": "Changan UNI-K, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/uni-k/g_2020_14556/"
+    },
+    {
+      "id": "changan/uni-s/1",
+      "name": "Changan UNI-S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/uni-s/g_2024_21161/"
+    },
+    {
+      "id": "changan/uni-t/1",
+      "name": "Changan UNI-T, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/uni-t/g_2023_18637/"
+    },
+    {
+      "id": "changan/uni-v/1",
+      "name": "Changan UNI-V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/uni-v/g_2021_16611/"
+    },
+    {
+      "id": "changan/uni-z/1",
+      "name": "Changan UNI-Z, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/uni-z/g_2024_25238/"
+    },
+    {
+      "id": "changan/x5_plus/1",
+      "name": "Changan X5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/x5_plus/g_2024_20735/"
+    },
+    {
+      "id": "changan/x7_plus/1",
+      "name": "Changan X7 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/x7_plus/g_2024_20740/"
+    },
+    {
+      "id": "changan/yida/1",
+      "name": "Changan Yida, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changan/yida/g_2023_19411/"
+    }
+  ]
+}

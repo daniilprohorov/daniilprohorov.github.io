@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Aiways",
+  "cars": [
+    {
+      "id": "aiways/u5/1",
+      "name": "Aiways U5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aiways/u5/g_2019_19905/"
+    },
+    {
+      "id": "aiways/u6/1",
+      "name": "Aiways U6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aiways/u6/g_2021_19906/"
+    }
+  ]
+}

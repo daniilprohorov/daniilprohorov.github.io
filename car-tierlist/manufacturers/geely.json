@@ -1,0 +1,435 @@
+{
+  "manufacturer": "Geely",
+  "cars": [
+    {
+      "id": "geely/atlas/1",
+      "name": "Geely Atlas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/atlas/g_2016_8216/"
+    },
+    {
+      "id": "geely/atlas/2",
+      "name": "Geely Atlas (Boyue L), 2 поколение",
+      "source": "https://www.drom.ru/catalog/geely/atlas/g_2023_19839/"
+    },
+    {
+      "id": "geely/atlas/3",
+      "name": "Geely Atlas (Boyue L), 3 поколение",
+      "source": "https://www.drom.ru/catalog/geely/atlas/g_2025_23697/"
+    },
+    {
+      "id": "geely/atlas_pro/1",
+      "name": "Geely Atlas Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/atlas_pro/g_2019_14890/"
+    },
+    {
+      "id": "geely/azkarra/1",
+      "name": "Geely Azkarra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/azkarra/g_2020_19936/"
+    },
+    {
+      "id": "geely/binrui/1",
+      "name": "Geely Binrui, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/binrui/g_2018_18948/"
+    },
+    {
+      "id": "geely/binrui_cool/1",
+      "name": "Geely Binrui Cool, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/binrui_cool/g_2022_18947/"
+    },
+    {
+      "id": "geely/borui/1",
+      "name": "Geely Borui, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/borui/g_2014_18952/"
+    },
+    {
+      "id": "geely/borui_ge/1",
+      "name": "Geely Borui GE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/borui_ge/g_2018_18950/"
+    },
+    {
+      "id": "geely/boyue/1",
+      "name": "Geely Boyue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/boyue/g_2016_18580/"
+    },
+    {
+      "id": "geely/boyue/2",
+      "name": "Geely Boyue, 2 поколение",
+      "source": "https://www.drom.ru/catalog/geely/boyue/g_2025_23696/"
+    },
+    {
+      "id": "geely/boyue_pro/1",
+      "name": "Geely Boyue Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/boyue_pro/g_2019_18582/"
+    },
+    {
+      "id": "geely/boyue_x/1",
+      "name": "Geely Boyue X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/boyue_x/g_2021_19595/"
+    },
+    {
+      "id": "geely/cityray/1",
+      "name": "Geely Cityray (Boyue Cool), 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/cityray/g_2024_21119/"
+    },
+    {
+      "id": "geely/ck/1",
+      "name": "Geely CK Otaka, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/ck/g_2007_2344/"
+    },
+    {
+      "id": "geely/sx11/1",
+      "name": "Geely Coolray (Binyue, Binyue Cool, Binyue L), 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/sx11/g_2018_11050/"
+    },
+    {
+      "id": "geely/sx11/2",
+      "name": "Geely Coolray (Binyue, Binyue Cool, Binyue L), 2 поколение",
+      "source": "https://www.drom.ru/catalog/geely/sx11/g_2024_24486/"
+    },
+    {
+      "id": "geely/cowboy/1",
+      "name": "Geely Cowboy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/cowboy/g_2024_21678/"
+    },
+    {
+      "id": "geely/emgrand_iv/4",
+      "name": "Geely Emgrand, 4 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_iv/g_2021_19511/"
+    },
+    {
+      "id": "geely/emgrand_iv/5",
+      "name": "Geely Emgrand, 5 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_iv/g_2025_23569/"
+    },
+    {
+      "id": "geely/emgrand/1",
+      "name": "Geely Emgrand EC7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand/g_2009_1872/"
+    },
+    {
+      "id": "geely/emgrand_ec8/1",
+      "name": "Geely Emgrand EC8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_ec8/g_2010_3463/"
+    },
+    {
+      "id": "geely/emgrand_ev/1",
+      "name": "Geely Emgrand EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_ev/g_2021_24939/"
+    },
+    {
+      "id": "geely/emgrand_gl/1",
+      "name": "Geely Emgrand GL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_gl/g_2016_18961/"
+    },
+    {
+      "id": "geely/emgrand_gt/1",
+      "name": "Geely Emgrand GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_gt/g_2015_7444/"
+    },
+    {
+      "id": "geely/emgrand_l/1",
+      "name": "Geely Emgrand L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_l/g_2021_18965/"
+    },
+    {
+      "id": "geely/emgrand_s/1",
+      "name": "Geely Emgrand S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/emgrand_s/g_2021_18943/"
+    },
+    {
+      "id": "geely/ex7/1",
+      "name": "Geely Emgrand X7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/ex7/g_2013_2109/"
+    },
+    {
+      "id": "geely/ex5/1",
+      "name": "Geely EX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/ex5/g_2024_21990/"
+    },
+    {
+      "id": "geely/ex5_em-i/1",
+      "name": "Geely EX5 Hybrid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/ex5_em-i/g_2025_23720/"
+    },
+    {
+      "id": "geely/farizon_fx/1",
+      "name": "Geely Farizon FX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/farizon_fx/g_2020_18942/"
+    },
+    {
+      "id": "geely/farizon_star_v/1",
+      "name": "Geely Farizon Star V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/farizon_star_v/g_2022_24931/"
+    },
+    {
+      "id": "geely/farizon_star_v/2",
+      "name": "Geely Farizon Star V, 2 поколение",
+      "source": "https://www.drom.ru/catalog/geely/farizon_star_v/g_2025_24933/"
+    },
+    {
+      "id": "geely/galaxy_a7/1",
+      "name": "Geely Galaxy A7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_a7/g_2025_23287/"
+    },
+    {
+      "id": "geely/galaxy_cruiser/1",
+      "name": "Geely Galaxy Cruiser 700, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_cruiser/g_2026_24697/"
+    },
+    {
+      "id": "geely/galaxy_e5/1",
+      "name": "Geely Galaxy E5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_e5/g_2024_21729/"
+    },
+    {
+      "id": "geely/galaxy_e8/1",
+      "name": "Geely Galaxy E8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_e8/g_2024_22798/"
+    },
+    {
+      "id": "geely/galaxy_l380/1",
+      "name": "Geely Galaxy L380, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_l380/g_2024_23519/"
+    },
+    {
+      "id": "geely/galaxy_l6/1",
+      "name": "Geely Galaxy L6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_l6/g_2023_21277/"
+    },
+    {
+      "id": "geely/galaxy_l7/1",
+      "name": "Geely Galaxy L7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_l7/g_2023_18667/"
+    },
+    {
+      "id": "geely/galaxy_m7/1",
+      "name": "Geely Galaxy M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_m7/g_2026_24615/"
+    },
+    {
+      "id": "geely/galaxy_m8/1",
+      "name": "Geely Galaxy M8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_m8/g_2026_25402/"
+    },
+    {
+      "id": "geely/galaxy_m9/1",
+      "name": "Geely Galaxy M9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_m9/g_2024_23318/"
+    },
+    {
+      "id": "geely/galaxy_star_6/1",
+      "name": "Geely Galaxy Starshine 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_star_6/g_2025_23289/"
+    },
+    {
+      "id": "geely/galaxy_star_7/1",
+      "name": "Geely Galaxy Starshine 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_star_7/g_2026_24744/"
+    },
+    {
+      "id": "geely/galaxy_starshine_8/1",
+      "name": "Geely Galaxy Starshine 8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_starshine_8/g_2025_23502/"
+    },
+    {
+      "id": "geely/galaxy_starship_7/1",
+      "name": "Geely Galaxy Starship 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_starship_7/g_2024_21666/"
+    },
+    {
+      "id": "geely/galaxy_tt/1",
+      "name": "Geely Galaxy TT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_tt/g_2026_24683/"
+    },
+    {
+      "id": "geely/galaxy_v900/1",
+      "name": "Geely Galaxy V900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/galaxy_v900/g_2026_25303/"
+    },
+    {
+      "id": "geely/gc6/1",
+      "name": "Geely GC6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/gc6/g_2014_2219/"
+    },
+    {
+      "id": "geely/xingyuan/1",
+      "name": "Geely Geome Xingyuan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/xingyuan/g_2024_22000/"
+    },
+    {
+      "id": "geely/ge11/1",
+      "name": "Geely Geometry A, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/ge11/g_2019_9662/"
+    },
+    {
+      "id": "geely/ge11_pro/1",
+      "name": "Geely Geometry A Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/ge11_pro/g_2021_18941/"
+    },
+    {
+      "id": "geely/geometry_c/1",
+      "name": "Geely Geometry C, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/geometry_c/g_2019_16239/"
+    },
+    {
+      "id": "geely/geometry_e/1",
+      "name": "Geely Geometry E, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/geometry_e/g_2022_18930/"
+    },
+    {
+      "id": "geely/geometry_g6/1",
+      "name": "Geely Geometry G6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/geometry_g6/g_2022_19709/"
+    },
+    {
+      "id": "geely/geometry_m6/1",
+      "name": "Geely Geometry M6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/geometry_m6/g_2022_19703/"
+    },
+    {
+      "id": "geely/geometry_panda_mini/1",
+      "name": "Geely Geometry Panda Mini, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/geometry_panda_mini/g_2022_19708/"
+    },
+    {
+      "id": "geely/gs/2",
+      "name": "Geely GS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/geely/gs/g_2016_10311/"
+    },
+    {
+      "id": "geely/haoyue_pro/1",
+      "name": "Geely Haoyue Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/haoyue_pro/g_2024_23712/"
+    },
+    {
+      "id": "geely/icon/1",
+      "name": "Geely ICON, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/icon/g_2020_18245/"
+    },
+    {
+      "id": "geely/jiaji/1",
+      "name": "Geely Jiaji, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/jiaji/g_2017_17055/"
+    },
+    {
+      "id": "geely/ji_yue_01/1",
+      "name": "Geely Jiyue Robo 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/ji_yue_01/g_2023_19761/"
+    },
+    {
+      "id": "geely/jiyue_robo_07/1",
+      "name": "Geely Jiyue Robo 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/jiyue_robo_07/g_2023_21708/"
+    },
+    {
+      "id": "geely/lc_cross/1",
+      "name": "Geely LC Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/lc_cross/g_2011_13999/"
+    },
+    {
+      "id": "geely/mk/1",
+      "name": "Geely MK, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/mk/g_2008_5879/"
+    },
+    {
+      "id": "geely/mk_cross/1",
+      "name": "Geely MK Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/mk_cross/g_2011_1875/"
+    },
+    {
+      "id": "geely/monjaro/1",
+      "name": "Geely Monjaro (Xingyue L), 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/monjaro/g_2022_14967/"
+    },
+    {
+      "id": "geely/okavango/1",
+      "name": "Geely Okavango (Haoyue, Haoyue L), 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/okavango/g_2020_23208/"
+    },
+    {
+      "id": "geely/okavango/2",
+      "name": "Geely Okavango (Haoyue, Haoyue L), 2 поколение",
+      "source": "https://www.drom.ru/catalog/geely/okavango/g_2022_23206/"
+    },
+    {
+      "id": "geely/preface/1",
+      "name": "Geely Preface (Xingrui), 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/preface/g_2020_17733/"
+    },
+    {
+      "id": "geely/sc7/1",
+      "name": "Geely SC7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/sc7/g_2010_20586/"
+    },
+    {
+      "id": "geely/sl/1",
+      "name": "Geely SL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/sl/g_2011_13906/"
+    },
+    {
+      "id": "geely/tugella/1",
+      "name": "Geely Tugella (Xingyue, Xingyue S), 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/tugella/g_2019_11883/"
+    },
+    {
+      "id": "geely/tx4/1",
+      "name": "Geely TX4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/tx4/g_2009_22835/"
+    },
+    {
+      "id": "geely/vision/1",
+      "name": "Geely Vision FC, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision/g_2006_19665/"
+    },
+    {
+      "id": "geely/vision/2",
+      "name": "Geely Vision FC, 2 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision/g_2014_18970/"
+    },
+    {
+      "id": "geely/vision/3",
+      "name": "Geely Vision FC, 3 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision/g_2017_18972/"
+    },
+    {
+      "id": "geely/vision_s1/1",
+      "name": "Geely Vision S1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision_s1/g_2017_18931/"
+    },
+    {
+      "id": "geely/vision_x1/1",
+      "name": "Geely Vision X1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision_x1/g_2017_18926/"
+    },
+    {
+      "id": "geely/vision_x3/1",
+      "name": "Geely Vision X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision_x3/g_2017_18496/"
+    },
+    {
+      "id": "geely/vision_x3_pro/1",
+      "name": "Geely Vision X3 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision_x3_pro/g_2021_18495/"
+    },
+    {
+      "id": "geely/vision_x6/1",
+      "name": "Geely Vision X6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision_x6/g_2016_18925/"
+    },
+    {
+      "id": "geely/vision_x6_pro/1",
+      "name": "Geely Vision X6 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/vision_x6_pro/g_2021_18921/"
+    },
+    {
+      "id": "geely/xingrui_l_plus/1",
+      "name": "Geely Xingrui L+, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/xingrui_l_plus/g_2026_24946/"
+    },
+    {
+      "id": "geely/xingyue_l_plus/1",
+      "name": "Geely Xingyue L Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/geely/xingyue_l_plus/g_2026_25308/"
+    }
+  ]
+}

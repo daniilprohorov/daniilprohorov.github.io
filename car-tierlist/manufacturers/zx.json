@@ -1,0 +1,30 @@
+{
+  "manufacturer": "ZX",
+  "cars": [
+    {
+      "id": "zx/chanling/1",
+      "name": "ZX Chanling, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zx/chanling/g_2011_20713/"
+    },
+    {
+      "id": "zx/weishi_1949/1",
+      "name": "ZX Grand Lion Weishi 1949, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zx/weishi_1949/g_2021_19563/"
+    },
+    {
+      "id": "zx/grandtiger/1",
+      "name": "ZX GrandTiger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zx/grandtiger/g_2006_12417/"
+    },
+    {
+      "id": "zx/landmark/1",
+      "name": "ZX Landmark, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zx/landmark/g_2005_12359/"
+    },
+    {
+      "id": "zx/terralord/1",
+      "name": "ZX Terralord, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zx/terralord/g_2020_22882/"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Vortex",
+  "cars": [
+    {
+      "id": "vortex/corda/1",
+      "name": "Vortex Corda, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vortex/corda/g_2010_2012/"
+    },
+    {
+      "id": "vortex/estina/1",
+      "name": "Vortex Estina, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vortex/estina/g_2008_2011/"
+    },
+    {
+      "id": "vortex/tingo/1",
+      "name": "Vortex Tingo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vortex/tingo/g_2010_4641/"
+    }
+  ]
+}

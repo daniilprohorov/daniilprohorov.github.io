@@ -1,0 +1,20 @@
+{
+  "manufacturer": "HiPhi",
+  "cars": [
+    {
+      "id": "hiphi/x/1",
+      "name": "HiPhi X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hiphi/x/g_2020_15848/"
+    },
+    {
+      "id": "hiphi/y/1",
+      "name": "HiPhi Y, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hiphi/y/g_2023_18815/"
+    },
+    {
+      "id": "hiphi/z/1",
+      "name": "HiPhi Z, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hiphi/z/g_2022_16176/"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Voyah",
+  "cars": [
+    {
+      "id": "voyah/courage/1",
+      "name": "Voyah Courage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/courage/g_2024_21763/"
+    },
+    {
+      "id": "voyah/dreamer/1",
+      "name": "Voyah Dream, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/dreamer/g_2021_16035/"
+    },
+    {
+      "id": "voyah/dreamer_9/1",
+      "name": "Voyah Dream 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/dreamer_9/g_2026_25072/"
+    },
+    {
+      "id": "voyah/dream_plus/1",
+      "name": "Voyah Dream Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/dream_plus/g_2024_23553/"
+    },
+    {
+      "id": "voyah/free/1",
+      "name": "Voyah Free, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/free/g_2020_16923/"
+    },
+    {
+      "id": "voyah/free_plus/1",
+      "name": "Voyah Free Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/free_plus/g_2025_23209/"
+    },
+    {
+      "id": "voyah/passion_ev/1",
+      "name": "Voyah Passion EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/passion_ev/g_2023_23963/"
+    },
+    {
+      "id": "voyah/passion/1",
+      "name": "Voyah Passion EVR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/passion/g_2023_18210/"
+    },
+    {
+      "id": "voyah/passion_l/1",
+      "name": "Voyah Passion L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/passion_l/g_2025_23965/"
+    },
+    {
+      "id": "voyah/passion_s/1",
+      "name": "Voyah Passion S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/passion_s/g_2026_24913/"
+    },
+    {
+      "id": "voyah/taishan_l9/1",
+      "name": "Voyah Taishan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/taishan_l9/g_2025_23550/"
+    },
+    {
+      "id": "voyah/taishan_x8/1",
+      "name": "Voyah Taishan X8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/voyah/taishan_x8/g_2026_24706/"
+    }
+  ]
+}

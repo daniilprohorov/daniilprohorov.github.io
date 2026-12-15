@@ -1,0 +1,15 @@
+{
+  "manufacturer": "TATA",
+  "cars": [
+    {
+      "id": "tata/telcoline/1",
+      "name": "TATA Telcoline, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tata/telcoline/g_2002_15608/"
+    },
+    {
+      "id": "tata/xenon/1",
+      "name": "TATA Xenon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tata/xenon/g_2006_13843/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Dadi",
+  "cars": [
+    {
+      "id": "dadi/city_leading/1",
+      "name": "Dadi City Leading, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dadi/city_leading/g_2004_24350/"
+    },
+    {
+      "id": "dadi/smoothing/1",
+      "name": "Dadi Smoothing, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dadi/smoothing/g_2006_13002/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manufacturer": "ЗиС",
+  "cars": [
+    {
+      "id": "zis/101/1",
+      "name": "ЗиС 101, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zis/101/g_1937_22304/"
+    },
+    {
+      "id": "zis/110/1",
+      "name": "ЗиС 110, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zis/110/g_1949_17417/"
+    }
+  ]
+}

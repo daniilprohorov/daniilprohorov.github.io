@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Polestar",
+  "cars": [
+    {
+      "id": "polestar/1/1",
+      "name": "Polestar 1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/polestar/1/g_2017_18838/"
+    },
+    {
+      "id": "polestar/2/1",
+      "name": "Polestar 2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/polestar/2/g_2019_18839/"
+    },
+    {
+      "id": "polestar/3/1",
+      "name": "Polestar 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/polestar/3/g_2022_18837/"
+    },
+    {
+      "id": "polestar/4/1",
+      "name": "Polestar 4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/polestar/4/g_2023_18843/"
+    }
+  ]
+}

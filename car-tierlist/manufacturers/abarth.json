@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Abarth",
+  "cars": [
+    {
+      "id": "abarth/124_spider/1",
+      "name": "Abarth 124 Spider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/abarth/124_spider/g_2016_24299/"
+    },
+    {
+      "id": "abarth/500/1",
+      "name": "Abarth 500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/abarth/500/g_2010_21196/"
+    },
+    {
+      "id": "abarth/595/1",
+      "name": "Abarth 595, 1 поколение",
+      "source": "https://www.drom.ru/catalog/abarth/595/g_2011_21225/"
+    },
+    {
+      "id": "abarth/695/1",
+      "name": "Abarth 695, 1 поколение",
+      "source": "https://www.drom.ru/catalog/abarth/695/g_2014_21227/"
+    },
+    {
+      "id": "abarth/punto/1",
+      "name": "Abarth Punto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/abarth/punto/g_2008_25123/"
+    }
+  ]
+}

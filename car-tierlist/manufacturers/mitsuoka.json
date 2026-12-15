@@ -1,0 +1,165 @@
+{
+  "manufacturer": "Mitsuoka",
+  "cars": [
+    {
+      "id": "mitsuoka/buddy/1",
+      "name": "Mitsuoka Buddy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/buddy/g_2020_12512/"
+    },
+    {
+      "id": "mitsuoka/galue/1",
+      "name": "Mitsuoka Galue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_1996_830/"
+    },
+    {
+      "id": "mitsuoka/galue/2",
+      "name": "Mitsuoka Galue, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_1999_833/"
+    },
+    {
+      "id": "mitsuoka/galue/3",
+      "name": "Mitsuoka Galue, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2005_897/"
+    },
+    {
+      "id": "mitsuoka/galue/4",
+      "name": "Mitsuoka Galue, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2010_1355/"
+    },
+    {
+      "id": "mitsuoka/galue/5",
+      "name": "Mitsuoka Galue, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2015_3843/"
+    },
+    {
+      "id": "mitsuoka/galue_classic/3",
+      "name": "Mitsuoka Galue Classic, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue_classic/g_2010_1249/"
+    },
+    {
+      "id": "mitsuoka/galue-iii/3",
+      "name": "Mitsuoka Galue Convertible, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue-iii/g_2007_1215/"
+    },
+    {
+      "id": "mitsuoka/galue204/3",
+      "name": "Mitsuoka Galue204, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue204/g_2008_1181/"
+    },
+    {
+      "id": "mitsuoka/himiko/1",
+      "name": "Mitsuoka Himiko, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/himiko/g_2008_1206/"
+    },
+    {
+      "id": "mitsuoka/himiko/2",
+      "name": "Mitsuoka Himiko, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/himiko/g_2018_8208/"
+    },
+    {
+      "id": "mitsuoka/la1/1",
+      "name": "Mitsuoka LA1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/la1/g_2026_25124/"
+    },
+    {
+      "id": "mitsuoka/le-seyde/2",
+      "name": "Mitsuoka Le-Seyde, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/le-seyde/g_2000_8030/"
+    },
+    {
+      "id": "mitsuoka/like/1",
+      "name": "Mitsuoka Like, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/like/g_2010_1328/"
+    },
+    {
+      "id": "mitsuoka/m55/1",
+      "name": "Mitsuoka M55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/m55/g_2023_21659/"
+    },
+    {
+      "id": "mitsuoka/micro_car/1",
+      "name": "Mitsuoka Micro Car, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/micro_car/g_1998_837/"
+    },
+    {
+      "id": "mitsuoka/nouera/1",
+      "name": "Mitsuoka Nouera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/nouera/g_2003_835/"
+    },
+    {
+      "id": "mitsuoka/nouera/2",
+      "name": "Mitsuoka Nouera, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/nouera/g_2008_1207/"
+    },
+    {
+      "id": "mitsuoka/orochi/1",
+      "name": "Mitsuoka Orochi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/orochi/g_2006_1114/"
+    },
+    {
+      "id": "mitsuoka/ray/1",
+      "name": "Mitsuoka Ray, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/ray/g_1996_842/"
+    },
+    {
+      "id": "mitsuoka/ray/2",
+      "name": "Mitsuoka Ray, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/ray/g_1999_844/"
+    },
+    {
+      "id": "mitsuoka/ray/3",
+      "name": "Mitsuoka Ray, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/ray/g_2002_843/"
+    },
+    {
+      "id": "mitsuoka/rock_star/1",
+      "name": "Mitsuoka Rock Star, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/rock_star/g_2018_9304/"
+    },
+    {
+      "id": "mitsuoka/ryoga/1",
+      "name": "Mitsuoka Ryoga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/ryoga/g_1998_839/"
+    },
+    {
+      "id": "mitsuoka/ryoga/2",
+      "name": "Mitsuoka Ryoga, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/ryoga/g_2001_840/"
+    },
+    {
+      "id": "mitsuoka/ryugi/1",
+      "name": "Mitsuoka Ryugi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/ryugi/g_2014_2234/"
+    },
+    {
+      "id": "mitsuoka/viewt/1",
+      "name": "Mitsuoka Viewt, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_1995_836/"
+    },
+    {
+      "id": "mitsuoka/viewt/2",
+      "name": "Mitsuoka Viewt, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2005_898/"
+    },
+    {
+      "id": "mitsuoka/viewt/3",
+      "name": "Mitsuoka Viewt, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2012_1653/"
+    },
+    {
+      "id": "mitsuoka/viewt/4",
+      "name": "Mitsuoka Viewt, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2023_17362/"
+    },
+    {
+      "id": "mitsuoka/yuga/1",
+      "name": "Mitsuoka Yuga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/yuga/g_2000_838/"
+    },
+    {
+      "id": "mitsuoka/zero_1/1",
+      "name": "Mitsuoka Zero 1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsuoka/zero_1/g_1996_834/"
+    }
+  ]
+}

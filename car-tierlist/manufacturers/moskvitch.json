@@ -1,0 +1,115 @@
+{
+  "manufacturer": "Москвич",
+  "cars": [
+    {
+      "id": "moskvitch/3/1",
+      "name": "Москвич 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/3/g_2022_16758/"
+    },
+    {
+      "id": "moskvitch/3e/1",
+      "name": "Москвич 3е, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/3e/g_2022_16759/"
+    },
+    {
+      "id": "moskvitch/5/1",
+      "name": "Москвич 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/5/g_2023_24563/"
+    },
+    {
+      "id": "moskvitch/6/1",
+      "name": "Москвич 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/6/g_2023_17974/"
+    },
+    {
+      "id": "moskvitch/8/1",
+      "name": "Москвич 8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/8/g_2024_20372/"
+    },
+    {
+      "id": "moskvitch/400/1",
+      "name": "Москвич 400, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/400/g_1949_12181/"
+    },
+    {
+      "id": "moskvitch/401/1",
+      "name": "Москвич 401, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/401/g_1954_12182/"
+    },
+    {
+      "id": "moskvitch/402/1",
+      "name": "Москвич 402, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/402/g_1956_12165/"
+    },
+    {
+      "id": "moskvitch/403/1",
+      "name": "Москвич 403, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/403/g_1962_12153/"
+    },
+    {
+      "id": "moskvitch/407/1",
+      "name": "Москвич 407, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/407/g_1958_12156/"
+    },
+    {
+      "id": "moskvitch/408/1",
+      "name": "Москвич 408, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/408/g_1964_12184/"
+    },
+    {
+      "id": "moskvitch/410/1",
+      "name": "Москвич 410, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/410/g_1957_12174/"
+    },
+    {
+      "id": "moskvitch/411/1",
+      "name": "Москвич 411, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/411/g_1958_19156/"
+    },
+    {
+      "id": "moskvitch/412/1",
+      "name": "Москвич 412, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/412/g_1967_8226/"
+    },
+    {
+      "id": "moskvitch/426/1",
+      "name": "Москвич 426, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/426/g_1967_12186/"
+    },
+    {
+      "id": "moskvitch/2137/1",
+      "name": "Москвич 2137, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/2137/g_1976_12198/"
+    },
+    {
+      "id": "moskvitch/2138/1",
+      "name": "Москвич 2138, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/2138/g_1976_12190/"
+    },
+    {
+      "id": "moskvitch/2140/1",
+      "name": "Москвич 2140, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/2140/g_1976_8239/"
+    },
+    {
+      "id": "moskvitch/2141/1",
+      "name": "Москвич 2141, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/2141/g_1985_8238/"
+    },
+    {
+      "id": "moskvitch/2335/1",
+      "name": "Москвич 2335, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/2335/g_1991_10831/"
+    },
+    {
+      "id": "moskvitch/m70/1",
+      "name": "Москвич M70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/m70/g_2025_23808/"
+    },
+    {
+      "id": "moskvitch/m90/1",
+      "name": "Москвич M90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/moskvitch/m90/g_2025_23809/"
+    }
+  ]
+}

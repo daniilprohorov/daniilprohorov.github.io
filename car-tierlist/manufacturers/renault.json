@@ -1,0 +1,505 @@
+{
+  "manufacturer": "Renault",
+  "cars": [
+    {
+      "id": "renault/4/1",
+      "name": "Renault 4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/4/g_1961_20840/"
+    },
+    {
+      "id": "renault/4_e_tech/1",
+      "name": "Renault 4 E-Tech, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/4_e_tech/g_2024_24634/"
+    },
+    {
+      "id": "renault/11/1",
+      "name": "Renault 11, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/11/g_1983_10027/"
+    },
+    {
+      "id": "renault/14/1",
+      "name": "Renault 14, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/14/g_1976_19254/"
+    },
+    {
+      "id": "renault/18/1",
+      "name": "Renault 18, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/18/g_1977_24300/"
+    },
+    {
+      "id": "renault/19/1",
+      "name": "Renault 19, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/19/g_1990_10049/"
+    },
+    {
+      "id": "renault/21/1",
+      "name": "Renault 21, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/21/g_1986_10061/"
+    },
+    {
+      "id": "renault/25/1",
+      "name": "Renault 25, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/25/g_1984_10081/"
+    },
+    {
+      "id": "renault/5_e_tech/1",
+      "name": "Renault 5 E-Tech, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/5_e_tech/g_2024_21790/"
+    },
+    {
+      "id": "renault/alaskan/1",
+      "name": "Renault Alaskan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/alaskan/g_2016_20013/"
+    },
+    {
+      "id": "renault/arkana/1",
+      "name": "Renault Arkana, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/arkana/g_2018_9403/"
+    },
+    {
+      "id": "renault/austral/1",
+      "name": "Renault Austral, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/austral/g_2022_15381/"
+    },
+    {
+      "id": "renault/avantime/1",
+      "name": "Renault Avantime, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/avantime/g_2001_2443/"
+    },
+    {
+      "id": "renault/captur/1",
+      "name": "Renault Captur, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/captur/g_2013_21969/"
+    },
+    {
+      "id": "renault/captur/2",
+      "name": "Renault Captur, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/captur/g_2021_21748/"
+    },
+    {
+      "id": "renault/city_k-ze/1",
+      "name": "Renault City K-ZE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/city_k-ze/g_2019_13425/"
+    },
+    {
+      "id": "renault/clio/1",
+      "name": "Renault Clio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/clio/g_1990_10140/"
+    },
+    {
+      "id": "renault/clio/2",
+      "name": "Renault Clio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/clio/g_1999_13319/"
+    },
+    {
+      "id": "renault/clio/3",
+      "name": "Renault Clio, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2005_1478/"
+    },
+    {
+      "id": "renault/clio/4",
+      "name": "Renault Clio, 4 поколение",
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2012_2150/"
+    },
+    {
+      "id": "renault/clio/5",
+      "name": "Renault Clio, 5 поколение",
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2019_22963/"
+    },
+    {
+      "id": "renault/clio/6",
+      "name": "Renault Clio, 6 поколение",
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2025_23344/"
+    },
+    {
+      "id": "renault/dokker/1",
+      "name": "Renault Dokker, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/dokker/g_2012_7713/"
+    },
+    {
+      "id": "renault/dokker_stepway/1",
+      "name": "Renault Dokker Stepway, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/dokker_stepway/g_2018_9837/"
+    },
+    {
+      "id": "renault/duster/1",
+      "name": "Renault Duster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/duster/g_2010_1532/"
+    },
+    {
+      "id": "renault/duster/2",
+      "name": "Renault Duster, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/duster/g_2020_12623/"
+    },
+    {
+      "id": "renault/duster/3",
+      "name": "Renault Duster, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/duster/g_2023_22388/"
+    },
+    {
+      "id": "renault/espace/1",
+      "name": "Renault Espace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/espace/g_1984_9949/"
+    },
+    {
+      "id": "renault/espace/2",
+      "name": "Renault Espace, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/espace/g_1991_9953/"
+    },
+    {
+      "id": "renault/espace/3",
+      "name": "Renault Espace, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/espace/g_1996_9954/"
+    },
+    {
+      "id": "renault/espace/4",
+      "name": "Renault Espace, 4 поколение",
+      "source": "https://www.drom.ru/catalog/renault/espace/g_2002_1255/"
+    },
+    {
+      "id": "renault/espace/5",
+      "name": "Renault Espace, 5 поколение",
+      "source": "https://www.drom.ru/catalog/renault/espace/g_2014_3808/"
+    },
+    {
+      "id": "renault/espace/6",
+      "name": "Renault Espace, 6 поколение",
+      "source": "https://www.drom.ru/catalog/renault/espace/g_2023_21835/"
+    },
+    {
+      "id": "renault/estafette/1",
+      "name": "Renault Estafette, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/estafette/g_1959_11644/"
+    },
+    {
+      "id": "renault/estafette/2",
+      "name": "Renault Estafette, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/estafette/g_1962_11646/"
+    },
+    {
+      "id": "renault/estafette/3",
+      "name": "Renault Estafette, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/estafette/g_1968_11648/"
+    },
+    {
+      "id": "renault/express/1",
+      "name": "Renault Express, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/express/g_1985_11044/"
+    },
+    {
+      "id": "renault/express/2",
+      "name": "Renault Express, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/express/g_2020_20432/"
+    },
+    {
+      "id": "renault/filante/1",
+      "name": "Renault Filante, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/filante/g_2026_24004/"
+    },
+    {
+      "id": "renault/fluence/1",
+      "name": "Renault Fluence, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/fluence/g_2009_1253/"
+    },
+    {
+      "id": "renault/fluence_ze/1",
+      "name": "Renault Fluence Z.E., 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/fluence_ze/g_2009_9501/"
+    },
+    {
+      "id": "renault/grand_koleos/1",
+      "name": "Renault Grand Koleos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/grand_koleos/g_2024_22477/"
+    },
+    {
+      "id": "renault/grand_scenic/1",
+      "name": "Renault Grand Scenic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2004_7222/"
+    },
+    {
+      "id": "renault/grand_scenic/2",
+      "name": "Renault Grand Scenic, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2009_2445/"
+    },
+    {
+      "id": "renault/grand_scenic/3",
+      "name": "Renault Grand Scenic, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2016_12570/"
+    },
+    {
+      "id": "renault/kadjar/1",
+      "name": "Renault Kadjar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/kadjar/g_2015_3566/"
+    },
+    {
+      "id": "renault/kangoo/1",
+      "name": "Renault Kangoo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/kangoo/g_1997_6228/"
+    },
+    {
+      "id": "renault/kangoo/2",
+      "name": "Renault Kangoo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/kangoo/g_2008_4067/"
+    },
+    {
+      "id": "renault/kangoo_ze/1",
+      "name": "Renault Kangoo Z.E., 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/kangoo_ze/g_2013_7000/"
+    },
+    {
+      "id": "renault/kaptur/1",
+      "name": "Renault Kaptur, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/kaptur/g_2016_4738/"
+    },
+    {
+      "id": "renault/koleos/1",
+      "name": "Renault Koleos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/koleos/g_2007_1231/"
+    },
+    {
+      "id": "renault/koleos/2",
+      "name": "Renault Koleos, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/koleos/g_2016_7648/"
+    },
+    {
+      "id": "renault/kwid/1",
+      "name": "Renault KWID, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/kwid/g_2015_3935/"
+    },
+    {
+      "id": "renault/laguna/1",
+      "name": "Renault Laguna, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/laguna/g_1993_7887/"
+    },
+    {
+      "id": "renault/laguna/2",
+      "name": "Renault Laguna, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/laguna/g_2001_6030/"
+    },
+    {
+      "id": "renault/laguna/3",
+      "name": "Renault Laguna, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/laguna/g_2008_1241/"
+    },
+    {
+      "id": "renault/latitude/1",
+      "name": "Renault Latitude, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/latitude/g_2010_1307/"
+    },
+    {
+      "id": "renault/lodgy/1",
+      "name": "Renault Lodgy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/lodgy/g_2013_3958/"
+    },
+    {
+      "id": "renault/logan/1",
+      "name": "Renault Logan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/logan/g_2004_4041/"
+    },
+    {
+      "id": "renault/logan/2",
+      "name": "Renault Logan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/logan/g_2014_2191/"
+    },
+    {
+      "id": "renault/logan_stepway/1",
+      "name": "Renault Logan Stepway, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/logan_stepway/g_2018_9007/"
+    },
+    {
+      "id": "renault/lutecia/4",
+      "name": "Renault Lutecia, 4 поколение",
+      "source": "https://www.drom.ru/catalog/renault/lutecia/g_2013_25166/"
+    },
+    {
+      "id": "renault/lutecia/5",
+      "name": "Renault Lutecia, 5 поколение",
+      "source": "https://www.drom.ru/catalog/renault/lutecia/g_2020_22139/"
+    },
+    {
+      "id": "renault/megane/1",
+      "name": "Renault Megane, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/megane/g_1995_7867/"
+    },
+    {
+      "id": "renault/megane/2",
+      "name": "Renault Megane, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2002_1233/"
+    },
+    {
+      "id": "renault/megane/3",
+      "name": "Renault Megane, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2008_1235/"
+    },
+    {
+      "id": "renault/megane/4",
+      "name": "Renault Megane, 4 поколение",
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2017_23713/"
+    },
+    {
+      "id": "renault/megane/5",
+      "name": "Renault Megane, 5 поколение",
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2021_21873/"
+    },
+    {
+      "id": "renault/modus/1",
+      "name": "Renault Modus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/modus/g_2004_9127/"
+    },
+    {
+      "id": "renault/qm6/1",
+      "name": "Renault QM6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/qm6/g_2024_23725/"
+    },
+    {
+      "id": "renault/r5/1",
+      "name": "Renault R5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/r5/g_1972_10086/"
+    },
+    {
+      "id": "renault/r5/2",
+      "name": "Renault R5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/r5/g_1984_2671/"
+    },
+    {
+      "id": "renault/r9/1",
+      "name": "Renault R9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/r9/g_1981_2673/"
+    },
+    {
+      "id": "renault/rafale/1",
+      "name": "Renault Rafale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/rafale/g_2024_23922/"
+    },
+    {
+      "id": "renault/safrane/1",
+      "name": "Renault Safrane, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/safrane/g_1992_10207/"
+    },
+    {
+      "id": "renault/safrane/2",
+      "name": "Renault Safrane, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/safrane/g_2008_21840/"
+    },
+    {
+      "id": "renault/sandero/1",
+      "name": "Renault Sandero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/sandero/g_2009_1230/"
+    },
+    {
+      "id": "renault/sandero/2",
+      "name": "Renault Sandero, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/sandero/g_2012_2258/"
+    },
+    {
+      "id": "renault/sandero_stepway/1",
+      "name": "Renault Sandero Stepway, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/sandero_stepway/g_2010_1636/"
+    },
+    {
+      "id": "renault/sandero_stepway/2",
+      "name": "Renault Sandero Stepway, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/sandero_stepway/g_2014_3392/"
+    },
+    {
+      "id": "renault/scenic/1",
+      "name": "Renault Scenic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_1996_10229/"
+    },
+    {
+      "id": "renault/scenic/2",
+      "name": "Renault Scenic, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2003_3953/"
+    },
+    {
+      "id": "renault/scenic/3",
+      "name": "Renault Scenic, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2009_1239/"
+    },
+    {
+      "id": "renault/scenic/4",
+      "name": "Renault Scenic, 4 поколение",
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2016_13404/"
+    },
+    {
+      "id": "renault/scenic/5",
+      "name": "Renault Scenic, 5 поколение",
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2022_24446/"
+    },
+    {
+      "id": "renault/scenic_rx4/1",
+      "name": "Renault Scenic RX4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/scenic_rx4/g_2000_17086/"
+    },
+    {
+      "id": "renault/sport_spider/1",
+      "name": "Renault Sport Spider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/sport_spider/g_1995_2450/"
+    },
+    {
+      "id": "renault/symbioz/1",
+      "name": "Renault Symbioz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/symbioz/g_2024_24989/"
+    },
+    {
+      "id": "renault/symbol/1",
+      "name": "Renault Symbol, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/symbol/g_1999_10242/"
+    },
+    {
+      "id": "renault/symbol/2",
+      "name": "Renault Symbol, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/symbol/g_2008_1237/"
+    },
+    {
+      "id": "renault/talisman/1",
+      "name": "Renault Talisman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/talisman/g_2015_3756/"
+    },
+    {
+      "id": "renault/trafic/2",
+      "name": "Renault Trafic, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/trafic/g_2001_9368/"
+    },
+    {
+      "id": "renault/trafic/3",
+      "name": "Renault Trafic, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/trafic/g_2014_12995/"
+    },
+    {
+      "id": "renault/twingo/1",
+      "name": "Renault Twingo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/twingo/g_1992_10115/"
+    },
+    {
+      "id": "renault/twingo/2",
+      "name": "Renault Twingo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault/twingo/g_2007_10118/"
+    },
+    {
+      "id": "renault/twingo/3",
+      "name": "Renault Twingo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault/twingo/g_2014_2452/"
+    },
+    {
+      "id": "renault/twizy/1",
+      "name": "Renault Twizy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/twizy/g_2012_7021/"
+    },
+    {
+      "id": "renault/vel_satis/1",
+      "name": "Renault Vel Satis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/vel_satis/g_2001_9125/"
+    },
+    {
+      "id": "renault/wind/1",
+      "name": "Renault Wind, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/wind/g_2010_2454/"
+    },
+    {
+      "id": "renault/zoe/1",
+      "name": "Renault ZOE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault/zoe/g_2012_9505/"
+    }
+  ]
+}

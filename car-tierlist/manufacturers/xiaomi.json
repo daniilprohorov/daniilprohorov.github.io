@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Xiaomi",
+  "cars": [
+    {
+      "id": "xiaomi/su7/1",
+      "name": "Xiaomi SU7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xiaomi/su7/g_2023_19854/"
+    },
+    {
+      "id": "xiaomi/yu7/1",
+      "name": "Xiaomi YU7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xiaomi/yu7/g_2024_21749/"
+    }
+  ]
+}

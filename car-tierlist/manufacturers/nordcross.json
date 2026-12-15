@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Nordcross",
+  "cars": [
+    {
+      "id": "nordcross/001/1",
+      "name": "Nordcross 001, 1 поколение",
+      "source": "https://www.drom.ru/catalog/nordcross/001/g_2025_23506/"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "manufacturer": "Isuzu",
+  "cars": [
+    {
+      "id": "isuzu/117/1",
+      "name": "Isuzu 117 Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/117/g_1968_17045/"
+    },
+    {
+      "id": "isuzu/amigo/1",
+      "name": "Isuzu Amigo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/amigo/g_1989_19255/"
+    },
+    {
+      "id": "isuzu/amigo/2",
+      "name": "Isuzu Amigo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/amigo/g_1997_19256/"
+    },
+    {
+      "id": "isuzu/aska/1",
+      "name": "Isuzu Aska, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1983_17823/"
+    },
+    {
+      "id": "isuzu/aska/2",
+      "name": "Isuzu Aska, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1990_156/"
+    },
+    {
+      "id": "isuzu/aska/3",
+      "name": "Isuzu Aska, 3 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1994_154/"
+    },
+    {
+      "id": "isuzu/aska/4",
+      "name": "Isuzu Aska, 4 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1997_155/"
+    },
+    {
+      "id": "isuzu/axiom/1",
+      "name": "Isuzu Axiom, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/axiom/g_2001_9903/"
+    },
+    {
+      "id": "isuzu/bighorn/1",
+      "name": "Isuzu Bighorn, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/bighorn/g_1981_17825/"
+    },
+    {
+      "id": "isuzu/bighorn/2",
+      "name": "Isuzu Bighorn, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/bighorn/g_1991_9994/"
+    },
+    {
+      "id": "isuzu/como/1",
+      "name": "Isuzu Como, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/como/g_2001_24344/"
+    },
+    {
+      "id": "isuzu/como/2",
+      "name": "Isuzu Como, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/como/g_2012_24348/"
+    },
+    {
+      "id": "isuzu/d-max/1",
+      "name": "Isuzu D-MAX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2002_9740/"
+    },
+    {
+      "id": "isuzu/d-max/2",
+      "name": "Isuzu D-MAX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2012_6985/"
+    },
+    {
+      "id": "isuzu/d-max/3",
+      "name": "Isuzu D-MAX, 3 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2020_12664/"
+    },
+    {
+      "id": "isuzu/fargo/1",
+      "name": "Isuzu Fargo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/fargo/g_1980_17827/"
+    },
+    {
+      "id": "isuzu/fargo/2",
+      "name": "Isuzu Fargo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/fargo/g_1995_173/"
+    },
+    {
+      "id": "isuzu/fargo_filly/1",
+      "name": "Isuzu Fargo Filly, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/fargo_filly/g_1997_174/"
+    },
+    {
+      "id": "isuzu/faster/1",
+      "name": "Isuzu Faster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1972_13321/"
+    },
+    {
+      "id": "isuzu/faster/2",
+      "name": "Isuzu Faster, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1980_13322/"
+    },
+    {
+      "id": "isuzu/faster/3",
+      "name": "Isuzu Faster, 3 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1988_13323/"
+    },
+    {
+      "id": "isuzu/filly/1",
+      "name": "Isuzu Filly, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/filly/g_1999_176/"
+    },
+    {
+      "id": "isuzu/florian/1",
+      "name": "Isuzu Florian, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/florian/g_1967_17820/"
+    },
+    {
+      "id": "isuzu/gemini/1",
+      "name": "Isuzu Gemini, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1974_13360/"
+    },
+    {
+      "id": "isuzu/gemini/2",
+      "name": "Isuzu Gemini, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1985_12595/"
+    },
+    {
+      "id": "isuzu/gemini/3",
+      "name": "Isuzu Gemini, 3 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1990_161/"
+    },
+    {
+      "id": "isuzu/gemini/4",
+      "name": "Isuzu Gemini, 4 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1993_159/"
+    },
+    {
+      "id": "isuzu/gemini/5",
+      "name": "Isuzu Gemini, 5 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1997_160/"
+    },
+    {
+      "id": "isuzu/i-mark/1",
+      "name": "Isuzu I-Mark, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/i-mark/g_1981_17954/"
+    },
+    {
+      "id": "isuzu/lingtuo/2",
+      "name": "Isuzu Lingtuo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/lingtuo/g_2018_18551/"
+    },
+    {
+      "id": "isuzu/lingtuo/3",
+      "name": "Isuzu Lingtuo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/lingtuo/g_2023_21732/"
+    },
+    {
+      "id": "isuzu/midi/1",
+      "name": "Isuzu Midi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/midi/g_1986_11078/"
+    },
+    {
+      "id": "isuzu/mu/1",
+      "name": "Isuzu MU, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/mu/g_1989_10017/"
+    },
+    {
+      "id": "isuzu/mu/2",
+      "name": "Isuzu MU, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/mu/g_1998_10018/"
+    },
+    {
+      "id": "isuzu/mu-x/2",
+      "name": "Isuzu MU-X, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/mu-x/g_2017_21597/"
+    },
+    {
+      "id": "isuzu/mu-x/3",
+      "name": "Isuzu MU-X, 3 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/mu-x/g_2021_13998/"
+    },
+    {
+      "id": "isuzu/pa_nero/1",
+      "name": "Isuzu Pa Nero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/pa_nero/g_1991_153/"
+    },
+    {
+      "id": "isuzu/piazza/1",
+      "name": "Isuzu Piazza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/piazza/g_1981_168/"
+    },
+    {
+      "id": "isuzu/piazza/2",
+      "name": "Isuzu Piazza, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/piazza/g_1991_169/"
+    },
+    {
+      "id": "isuzu/piazza_nero/1",
+      "name": "Isuzu Piazza Nero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/piazza_nero/g_1988_170/"
+    },
+    {
+      "id": "isuzu/piazza_nero/2",
+      "name": "Isuzu Piazza Nero, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/piazza_nero/g_1991_171/"
+    },
+    {
+      "id": "isuzu/ruimai/1",
+      "name": "Isuzu RE-MAX Ruimai, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/ruimai/g_2015_22444/"
+    },
+    {
+      "id": "isuzu/rodeo/1",
+      "name": "Isuzu Rodeo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/rodeo/g_1988_20395/"
+    },
+    {
+      "id": "isuzu/rodeo/2",
+      "name": "Isuzu Rodeo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/rodeo/g_1997_12560/"
+    },
+    {
+      "id": "isuzu/t30_explorer/1",
+      "name": "Isuzu T30 Explorer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/t30_explorer/g_2023_21709/"
+    },
+    {
+      "id": "isuzu/trooper/1",
+      "name": "Isuzu Trooper, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/trooper/g_1983_11324/"
+    },
+    {
+      "id": "isuzu/trooper/2",
+      "name": "Isuzu Trooper, 2 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/trooper/g_1992_11230/"
+    },
+    {
+      "id": "isuzu/vehicross/1",
+      "name": "Isuzu VehiCross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/vehicross/g_1997_163/"
+    },
+    {
+      "id": "isuzu/wizard/1",
+      "name": "Isuzu Wizard, 1 поколение",
+      "source": "https://www.drom.ru/catalog/isuzu/wizard/g_1998_157/"
+    }
+  ]
+}

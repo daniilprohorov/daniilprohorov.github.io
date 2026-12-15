@@ -1,0 +1,130 @@
+{
+  "manufacturer": "Jetour",
+  "cars": [
+    {
+      "id": "jetour/dasheng/1",
+      "name": "Jetour Dashing, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/dasheng/g_2022_18612/"
+    },
+    {
+      "id": "jetour/f700/1",
+      "name": "Jetour F700, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/f700/g_2025_21962/"
+    },
+    {
+      "id": "jetour/g700/1",
+      "name": "Jetour G700, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/g700/g_2025_21960/"
+    },
+    {
+      "id": "jetour/g900/1",
+      "name": "Jetour G900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/g900/g_2025_21961/"
+    },
+    {
+      "id": "jetour/l6/1",
+      "name": "Jetour L6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/l6/g_2023_21656/"
+    },
+    {
+      "id": "jetour/l7/1",
+      "name": "Jetour L7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/l7/g_2024_21657/"
+    },
+    {
+      "id": "jetour/l9/1",
+      "name": "Jetour L9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/l9/g_2023_21655/"
+    },
+    {
+      "id": "jetour/t1/1",
+      "name": "Jetour T1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/t1/g_2025_23345/"
+    },
+    {
+      "id": "jetour/t2/1",
+      "name": "Jetour T2 (Traveller), 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/t2/g_2024_19959/"
+    },
+    {
+      "id": "jetour/traveler_cdm/1",
+      "name": "Jetour Traveler C-DM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/traveler_cdm/g_2024_25154/"
+    },
+    {
+      "id": "jetour/x50/1",
+      "name": "Jetour X50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x50/g_2024_21065/"
+    },
+    {
+      "id": "jetour/x70/1",
+      "name": "Jetour X70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70/g_2018_17004/"
+    },
+    {
+      "id": "jetour/x70_coupe/1",
+      "name": "Jetour X70 Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70_coupe/g_2019_17010/"
+    },
+    {
+      "id": "jetour/x70_plus/1",
+      "name": "Jetour X70 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70_plus/g_2023_19367/"
+    },
+    {
+      "id": "jetour/x70_plus/2",
+      "name": "Jetour X70 Plus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70_plus/g_2024_22694/"
+    },
+    {
+      "id": "jetour/x70_pro/1",
+      "name": "Jetour X70 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70_pro/g_2023_22802/"
+    },
+    {
+      "id": "jetour/x70l/1",
+      "name": "Jetour X70L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70l/g_2025_23748/"
+    },
+    {
+      "id": "jetour/x70m/1",
+      "name": "Jetour X70M, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70m/g_2019_21781/"
+    },
+    {
+      "id": "jetour/x70s/1",
+      "name": "Jetour X70S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x70s/g_2018_21782/"
+    },
+    {
+      "id": "jetour/x90/1",
+      "name": "Jetour X90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x90/g_2019_17001/"
+    },
+    {
+      "id": "jetour/x90/2",
+      "name": "Jetour X90, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x90/g_2022_22696/"
+    },
+    {
+      "id": "jetour/x90_plus/1",
+      "name": "Jetour X90 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x90_plus/g_2021_18613/"
+    },
+    {
+      "id": "jetour/x90_pro/1",
+      "name": "Jetour X90 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x90_pro/g_2024_21777/"
+    },
+    {
+      "id": "jetour/x95/1",
+      "name": "Jetour X95, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x95/g_2019_17000/"
+    },
+    {
+      "id": "jetour/x95/2",
+      "name": "Jetour X95, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jetour/x95/g_2024_22698/"
+    }
+  ]
+}

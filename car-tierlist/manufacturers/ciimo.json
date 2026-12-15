@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Ciimo",
+  "cars": [
+    {
+      "id": "ciimo/mn-v/1",
+      "name": "Ciimo M-NV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ciimo/mn-v/g_2020_19727/"
+    }
+  ]
+}

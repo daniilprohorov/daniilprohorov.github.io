@@ -1,0 +1,240 @@
+{
+  "manufacturer": "Skoda",
+  "cars": [
+    {
+      "id": "skoda/100/1",
+      "name": "Skoda 100, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/100/g_1970_15362/"
+    },
+    {
+      "id": "skoda/1000-1100_mb/1",
+      "name": "Skoda 1000/1100 MB, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/1000-1100_mb/g_1963_15367/"
+    },
+    {
+      "id": "skoda/105-120-125/1",
+      "name": "Skoda 105/120/125, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/105-120-125/g_1976_15396/"
+    },
+    {
+      "id": "skoda/1101-1102/1",
+      "name": "Skoda 1101/1102, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/1101-1102/g_1946_15376/"
+    },
+    {
+      "id": "skoda/1201/1",
+      "name": "Skoda 1201, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/1201/g_1956_15406/"
+    },
+    {
+      "id": "skoda/1202/1",
+      "name": "Skoda 1202, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/1202/g_1963_15481/"
+    },
+    {
+      "id": "skoda/1203/1",
+      "name": "Skoda 1203, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/1203/g_1968_15499/"
+    },
+    {
+      "id": "skoda/440-445-450/1",
+      "name": "Skoda 440/445/450, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/440-445-450/g_1955_15382/"
+    },
+    {
+      "id": "skoda/citigo/1",
+      "name": "Skoda Citigo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/citigo/g_2011_2372/"
+    },
+    {
+      "id": "skoda/elroq/1",
+      "name": "Skoda Elroq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/elroq/g_2024_21377/"
+    },
+    {
+      "id": "skoda/enyaq_iv/1",
+      "name": "Skoda Enyaq iV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/enyaq_iv/g_2020_11997/"
+    },
+    {
+      "id": "skoda/enyaq_iv_coupe/1",
+      "name": "Skoda Enyaq iV Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/enyaq_iv_coupe/g_2022_15048/"
+    },
+    {
+      "id": "skoda/epiq/1",
+      "name": "Skoda Epiq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/epiq/g_2026_24552/"
+    },
+    {
+      "id": "skoda/fabia/1",
+      "name": "Skoda Fabia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2000_2371/"
+    },
+    {
+      "id": "skoda/fabia/2",
+      "name": "Skoda Fabia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2007_5429/"
+    },
+    {
+      "id": "skoda/fabia/3",
+      "name": "Skoda Fabia, 3 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2014_3540/"
+    },
+    {
+      "id": "skoda/fabia/4",
+      "name": "Skoda Fabia, 4 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2021_15342/"
+    },
+    {
+      "id": "skoda/favorit/1",
+      "name": "Skoda Favorit, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/favorit/g_1990_10861/"
+    },
+    {
+      "id": "skoda/felicia/0",
+      "name": "Skoda Felicia, 0 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/felicia/g_1959_15354/"
+    },
+    {
+      "id": "skoda/felicia/1",
+      "name": "Skoda Felicia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/felicia/g_1997_2379/"
+    },
+    {
+      "id": "skoda/forman/1",
+      "name": "Skoda Forman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/forman/g_1990_2381/"
+    },
+    {
+      "id": "skoda/garde/1",
+      "name": "Skoda Garde, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/garde/g_1981_15343/"
+    },
+    {
+      "id": "skoda/kamiq/1",
+      "name": "Skoda Kamiq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/kamiq/g_2018_15344/"
+    },
+    {
+      "id": "skoda/karoq/1",
+      "name": "Skoda Karoq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/karoq/g_2017_10604/"
+    },
+    {
+      "id": "skoda/kodiaq/1",
+      "name": "Skoda Kodiaq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/kodiaq/g_2016_6968/"
+    },
+    {
+      "id": "skoda/kodiaq/2",
+      "name": "Skoda Kodiaq, 2 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/kodiaq/g_2023_19517/"
+    },
+    {
+      "id": "skoda/kodiaq_gt/1",
+      "name": "Skoda Kodiaq GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/kodiaq_gt/g_2018_20445/"
+    },
+    {
+      "id": "skoda/kushaq/1",
+      "name": "Skoda Kushaq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/kushaq/g_2021_24139/"
+    },
+    {
+      "id": "skoda/octavia/0",
+      "name": "Skoda Octavia, 0 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_1959_15349/"
+    },
+    {
+      "id": "skoda/octavia/1",
+      "name": "Skoda Octavia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_1996_5511/"
+    },
+    {
+      "id": "skoda/octavia/2",
+      "name": "Skoda Octavia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2004_5213/"
+    },
+    {
+      "id": "skoda/octavia/3",
+      "name": "Skoda Octavia, 3 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2012_2028/"
+    },
+    {
+      "id": "skoda/octavia/4",
+      "name": "Skoda Octavia, 4 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2019_10519/"
+    },
+    {
+      "id": "skoda/peaq/1",
+      "name": "Skoda Peaq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/peaq/g_2026_24708/"
+    },
+    {
+      "id": "skoda/popular/1",
+      "name": "Skoda Popular, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/popular/g_1934_15516/"
+    },
+    {
+      "id": "skoda/popular/2",
+      "name": "Skoda Popular, 2 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/popular/g_1939_15512/"
+    },
+    {
+      "id": "skoda/rapid/0",
+      "name": "Skoda Rapid, 0 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/rapid/g_1984_15359/"
+    },
+    {
+      "id": "skoda/rapid/1",
+      "name": "Skoda Rapid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/rapid/g_2012_2188/"
+    },
+    {
+      "id": "skoda/rapid/2",
+      "name": "Skoda Rapid, 2 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/rapid/g_2019_10605/"
+    },
+    {
+      "id": "skoda/roomster/1",
+      "name": "Skoda Roomster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/roomster/g_2006_6960/"
+    },
+    {
+      "id": "skoda/scala/1",
+      "name": "Skoda Scala, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/scala/g_2018_10247/"
+    },
+    {
+      "id": "skoda/superb/0",
+      "name": "Skoda Superb, 0 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_1934_15401/"
+    },
+    {
+      "id": "skoda/superb/1",
+      "name": "Skoda Superb, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2001_6729/"
+    },
+    {
+      "id": "skoda/superb/2",
+      "name": "Skoda Superb, 2 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2008_1520/"
+    },
+    {
+      "id": "skoda/superb/3",
+      "name": "Skoda Superb, 3 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2015_3580/"
+    },
+    {
+      "id": "skoda/superb/4",
+      "name": "Skoda Superb, 4 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2023_19544/"
+    },
+    {
+      "id": "skoda/yeti/1",
+      "name": "Skoda Yeti, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skoda/yeti/g_2009_4019/"
+    }
+  ]
+}

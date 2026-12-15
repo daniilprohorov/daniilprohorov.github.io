@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Willys",
+  "cars": [
+    {
+      "id": "willys/knight_model_20/1",
+      "name": "Willys Knight Model 20, 1 поколение",
+      "source": "https://www.drom.ru/catalog/willys/knight_model_20/g_1919_25272/"
+    },
+    {
+      "id": "willys/mb/1",
+      "name": "Willys MB, 1 поколение",
+      "source": "https://www.drom.ru/catalog/willys/mb/g_1941_22996/"
+    }
+  ]
+}

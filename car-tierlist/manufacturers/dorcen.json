@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Dorcen",
+  "cars": [
+    {
+      "id": "dorcen/g60s/1",
+      "name": "Dorcen G60s, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dorcen/g60s/g_2019_21334/"
+    }
+  ]
+}

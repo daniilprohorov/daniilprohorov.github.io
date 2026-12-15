@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Dayun",
+  "cars": [
+    {
+      "id": "dayun/pick-up/1",
+      "name": "Dayun Pickup, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dayun/pick-up/g_2020_22862/"
+    },
+    {
+      "id": "dayun/yuanzhi_m1/1",
+      "name": "Dayun Yuanzhi M1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dayun/yuanzhi_m1/g_2021_18181/"
+    },
+    {
+      "id": "dayun/yuehu/1",
+      "name": "Dayun Yuehu, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dayun/yuehu/g_2020_18731/"
+    }
+  ]
+}

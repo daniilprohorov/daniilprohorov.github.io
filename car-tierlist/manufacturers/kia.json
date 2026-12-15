@@ -1,0 +1,605 @@
+{
+  "manufacturer": "Kia",
+  "cars": [
+    {
+      "id": "kia/avella/1",
+      "name": "Kia Avella, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/avella/g_1995_2809/"
+    },
+    {
+      "id": "kia/besta/1",
+      "name": "Kia Besta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/besta/g_1985_10918/"
+    },
+    {
+      "id": "kia/bongo/3",
+      "name": "Kia Bongo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/bongo/g_2004_2856/"
+    },
+    {
+      "id": "kia/borrego/1",
+      "name": "Kia Borrego, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/borrego/g_2007_24747/"
+    },
+    {
+      "id": "kia/cadenza/1",
+      "name": "Kia Cadenza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cadenza/g_2009_17538/"
+    },
+    {
+      "id": "kia/cadenza/2",
+      "name": "Kia Cadenza, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cadenza/g_2016_19107/"
+    },
+    {
+      "id": "kia/capital/1",
+      "name": "Kia Capital, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/capital/g_1989_15591/"
+    },
+    {
+      "id": "kia/carens/1",
+      "name": "Kia Carens, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carens/g_1999_12132/"
+    },
+    {
+      "id": "kia/carens/2",
+      "name": "Kia Carens, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carens/g_2006_1434/"
+    },
+    {
+      "id": "kia/carens/3",
+      "name": "Kia Carens, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carens/g_2013_25473/"
+    },
+    {
+      "id": "kia/carens/4",
+      "name": "Kia Carens, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carens/g_2022_25306/"
+    },
+    {
+      "id": "kia/carnival/1",
+      "name": "Kia Carnival, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carnival/g_1998_9883/"
+    },
+    {
+      "id": "kia/carnival/2",
+      "name": "Kia Carnival, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carnival/g_2005_9939/"
+    },
+    {
+      "id": "kia/carnival/3",
+      "name": "Kia Carnival, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carnival/g_2014_2842/"
+    },
+    {
+      "id": "kia/carnival/4",
+      "name": "Kia Carnival, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/carnival/g_2020_12633/"
+    },
+    {
+      "id": "kia/cerato/1",
+      "name": "Kia Cerato, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cerato/g_2004_5187/"
+    },
+    {
+      "id": "kia/cerato/2",
+      "name": "Kia Cerato, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cerato/g_2008_1431/"
+    },
+    {
+      "id": "kia/cerato/3",
+      "name": "Kia Cerato, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cerato/g_2013_1993/"
+    },
+    {
+      "id": "kia/cerato/4",
+      "name": "Kia Cerato, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cerato/g_2018_8408/"
+    },
+    {
+      "id": "kia/cerato_koup/1",
+      "name": "Kia Cerato Koup, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cerato_koup/g_2008_1432/"
+    },
+    {
+      "id": "kia/cerato_koup/2",
+      "name": "Kia Cerato Koup, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/cerato_koup/g_2013_2088/"
+    },
+    {
+      "id": "kia/clarus/1",
+      "name": "Kia Clarus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/clarus/g_1996_9892/"
+    },
+    {
+      "id": "kia/credos/1",
+      "name": "Kia Credos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/credos/g_1995_25291/"
+    },
+    {
+      "id": "kia/ev3/1",
+      "name": "Kia EV3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/ev3/g_2024_21888/"
+    },
+    {
+      "id": "kia/ev4/1",
+      "name": "Kia EV4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/ev4/g_2025_22127/"
+    },
+    {
+      "id": "kia/ev5/1",
+      "name": "Kia EV5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/ev5/g_2023_19191/"
+    },
+    {
+      "id": "kia/ev6/1",
+      "name": "Kia EV6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/ev6/g_2021_14557/"
+    },
+    {
+      "id": "kia/ev9/1",
+      "name": "Kia EV9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/ev9/g_2023_17920/"
+    },
+    {
+      "id": "kia/forte/1",
+      "name": "Kia Forte, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/forte/g_2008_23647/"
+    },
+    {
+      "id": "kia/forte/2",
+      "name": "Kia Forte, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/forte/g_2013_7220/"
+    },
+    {
+      "id": "kia/forte/3",
+      "name": "Kia Forte, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/forte/g_2018_17765/"
+    },
+    {
+      "id": "kia/k2/1",
+      "name": "Kia K2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k2/g_2011_19110/"
+    },
+    {
+      "id": "kia/k2/2",
+      "name": "Kia K2, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k2/g_2016_19113/"
+    },
+    {
+      "id": "kia/k3/1",
+      "name": "Kia K3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k3/g_2013_2819/"
+    },
+    {
+      "id": "kia/k3/2",
+      "name": "Kia K3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k3/g_2018_17089/"
+    },
+    {
+      "id": "kia/k3/3",
+      "name": "Kia K3, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k3/g_2012_15771/"
+    },
+    {
+      "id": "kia/k3/4",
+      "name": "Kia K3, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k3/g_2019_15773/"
+    },
+    {
+      "id": "kia/k4/1",
+      "name": "Kia K4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k4/g_2014_19123/"
+    },
+    {
+      "id": "kia/k4/2",
+      "name": "Kia K4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k4/g_2024_22408/"
+    },
+    {
+      "id": "kia/k5/1",
+      "name": "Kia K5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k5/g_2010_6508/"
+    },
+    {
+      "id": "kia/k5/2",
+      "name": "Kia K5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k5/g_2015_6510/"
+    },
+    {
+      "id": "kia/k5/3",
+      "name": "Kia K5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k5/g_2019_11642/"
+    },
+    {
+      "id": "kia/k7/1",
+      "name": "Kia K7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k7/g_2009_16587/"
+    },
+    {
+      "id": "kia/k7/2",
+      "name": "Kia K7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k7/g_2016_16588/"
+    },
+    {
+      "id": "kia/k8/1",
+      "name": "Kia K8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k8/g_2021_20060/"
+    },
+    {
+      "id": "kia/k9/1",
+      "name": "Kia K9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k9/g_2012_2822/"
+    },
+    {
+      "id": "kia/k9/2",
+      "name": "Kia K9, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k9/g_2018_17343/"
+    },
+    {
+      "id": "kia/k900/1",
+      "name": "Kia K900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k900/g_2013_10797/"
+    },
+    {
+      "id": "kia/k900/2",
+      "name": "Kia K900, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/k900/g_2018_9471/"
+    },
+    {
+      "id": "kia/kx_cross/1",
+      "name": "Kia KX Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/kx_cross/g_2017_19116/"
+    },
+    {
+      "id": "kia/kx1/1",
+      "name": "Kia KX1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/kx1/g_2018_19067/"
+    },
+    {
+      "id": "kia/kx3/1",
+      "name": "Kia KX3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/kx3/g_2015_15782/"
+    },
+    {
+      "id": "kia/kx3/2",
+      "name": "Kia KX3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/kx3/g_2019_15784/"
+    },
+    {
+      "id": "kia/kx5/1",
+      "name": "Kia KX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/kx5/g_2015_19139/"
+    },
+    {
+      "id": "kia/kx7/1",
+      "name": "Kia KX7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/kx7/g_2016_19142/"
+    },
+    {
+      "id": "kia/lotze/1",
+      "name": "Kia Lotze, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/lotze/g_2005_25289/"
+    },
+    {
+      "id": "kia/magentis/1",
+      "name": "Kia Magentis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/magentis/g_2000_6519/"
+    },
+    {
+      "id": "kia/magentis/2",
+      "name": "Kia Magentis, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/magentis/g_2006_6517/"
+    },
+    {
+      "id": "kia/mohave/1",
+      "name": "Kia Mohave, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/mohave/g_2007_1437/"
+    },
+    {
+      "id": "kia/morning/1",
+      "name": "Kia Morning, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/morning/g_2004_20777/"
+    },
+    {
+      "id": "kia/morning/2",
+      "name": "Kia Morning, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/morning/g_2011_2837/"
+    },
+    {
+      "id": "kia/morning/3",
+      "name": "Kia Morning, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/morning/g_2017_17116/"
+    },
+    {
+      "id": "kia/niro/1",
+      "name": "Kia Niro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/niro/g_2016_23949/"
+    },
+    {
+      "id": "kia/niro/2",
+      "name": "Kia Niro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/niro/g_2021_23954/"
+    },
+    {
+      "id": "kia/opirus/1",
+      "name": "Kia Opirus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/opirus/g_2003_17027/"
+    },
+    {
+      "id": "kia/optima/1",
+      "name": "Kia Optima, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/optima/g_2000_6337/"
+    },
+    {
+      "id": "kia/optima/2",
+      "name": "Kia Optima, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/optima/g_2005_6339/"
+    },
+    {
+      "id": "kia/optima/3",
+      "name": "Kia Optima, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/optima/g_2010_4537/"
+    },
+    {
+      "id": "kia/optima/4",
+      "name": "Kia Optima, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/optima/g_2016_4039/"
+    },
+    {
+      "id": "kia/pegas/1",
+      "name": "Kia Pegas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/pegas/g_2017_18619/"
+    },
+    {
+      "id": "kia/picanto/1",
+      "name": "Kia Picanto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/picanto/g_2003_6268/"
+    },
+    {
+      "id": "kia/picanto/2",
+      "name": "Kia Picanto, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/picanto/g_2011_9851/"
+    },
+    {
+      "id": "kia/picanto/3",
+      "name": "Kia Picanto, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/picanto/g_2017_7636/"
+    },
+    {
+      "id": "kia/pregio/1",
+      "name": "Kia Pregio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/pregio/g_1995_10785/"
+    },
+    {
+      "id": "kia/pride/1",
+      "name": "Kia Pride, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/pride/g_1990_23223/"
+    },
+    {
+      "id": "kia/pride/2",
+      "name": "Kia Pride, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/pride/g_2005_12362/"
+    },
+    {
+      "id": "kia/pride/3",
+      "name": "Kia Pride, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/pride/g_2011_2828/"
+    },
+    {
+      "id": "kia/pv5/1",
+      "name": "Kia PV5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/pv5/g_2026_25433/"
+    },
+    {
+      "id": "kia/quoris/1",
+      "name": "Kia Quoris, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/quoris/g_2012_4898/"
+    },
+    {
+      "id": "kia/ray/1",
+      "name": "Kia Ray, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/ray/g_2011_2838/"
+    },
+    {
+      "id": "kia/retona/1",
+      "name": "Kia Retona, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/retona/g_1998_19211/"
+    },
+    {
+      "id": "kia/rio/1",
+      "name": "Kia Rio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/rio/g_2000_8390/"
+    },
+    {
+      "id": "kia/rio/2",
+      "name": "Kia Rio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/rio/g_2005_6678/"
+    },
+    {
+      "id": "kia/rio/3",
+      "name": "Kia Rio, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/rio/g_2011_4100/"
+    },
+    {
+      "id": "kia/rio/4",
+      "name": "Kia Rio, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/rio/g_2016_7311/"
+    },
+    {
+      "id": "kia/rio_x-line/1",
+      "name": "Kia Rio X (X-Line), 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/rio_x-line/g_2017_7903/"
+    },
+    {
+      "id": "kia/rondo/1",
+      "name": "Kia Rondo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/rondo/g_2006_19212/"
+    },
+    {
+      "id": "kia/sedona/1",
+      "name": "Kia Sedona, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sedona/g_2001_17997/"
+    },
+    {
+      "id": "kia/sedona/2",
+      "name": "Kia Sedona, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sedona/g_2005_17995/"
+    },
+    {
+      "id": "kia/sedona/3",
+      "name": "Kia Sedona, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sedona/g_2013_2847/"
+    },
+    {
+      "id": "kia/seltos/1",
+      "name": "Kia Seltos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/seltos/g_2019_10600/"
+    },
+    {
+      "id": "kia/seltos/2",
+      "name": "Kia Seltos, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/seltos/g_2026_25179/"
+    },
+    {
+      "id": "kia/sephia/1",
+      "name": "Kia Sephia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sephia/g_1992_10597/"
+    },
+    {
+      "id": "kia/sephia/2",
+      "name": "Kia Sephia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sephia/g_1998_10810/"
+    },
+    {
+      "id": "kia/shuma/1",
+      "name": "Kia Shuma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/shuma/g_1997_7964/"
+    },
+    {
+      "id": "kia/shuma/2",
+      "name": "Kia Shuma, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/shuma/g_2001_2839/"
+    },
+    {
+      "id": "kia/soluto/1",
+      "name": "Kia Soluto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/soluto/g_2019_23726/"
+    },
+    {
+      "id": "kia/sonet/1",
+      "name": "Kia Sonet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sonet/g_2020_20320/"
+    },
+    {
+      "id": "kia/sorento/1",
+      "name": "Kia Sorento, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sorento/g_2002_5155/"
+    },
+    {
+      "id": "kia/sorento/2",
+      "name": "Kia Sorento, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sorento/g_2009_4124/"
+    },
+    {
+      "id": "kia/sorento/3",
+      "name": "Kia Sorento, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sorento/g_2014_3750/"
+    },
+    {
+      "id": "kia/sorento/4",
+      "name": "Kia Sorento, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sorento/g_2020_11890/"
+    },
+    {
+      "id": "kia/soul/1",
+      "name": "Kia Soul, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/soul/g_2008_4475/"
+    },
+    {
+      "id": "kia/soul/2",
+      "name": "Kia Soul, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/soul/g_2014_2194/"
+    },
+    {
+      "id": "kia/soul/3",
+      "name": "Kia Soul, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/soul/g_2018_9405/"
+    },
+    {
+      "id": "kia/spectra/1",
+      "name": "Kia Spectra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/spectra/g_2000_6743/"
+    },
+    {
+      "id": "kia/spectra/2",
+      "name": "Kia Spectra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/spectra/g_2004_6556/"
+    },
+    {
+      "id": "kia/sportage/1",
+      "name": "Kia Sportage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sportage/g_1993_7837/"
+    },
+    {
+      "id": "kia/sportage/2",
+      "name": "Kia Sportage, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sportage/g_2006_5200/"
+    },
+    {
+      "id": "kia/sportage/3",
+      "name": "Kia Sportage, 3 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sportage/g_2010_4112/"
+    },
+    {
+      "id": "kia/sportage/4",
+      "name": "Kia Sportage, 4 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sportage/g_2016_3817/"
+    },
+    {
+      "id": "kia/sportage/5",
+      "name": "Kia Sportage, 5 поколение",
+      "source": "https://www.drom.ru/catalog/kia/sportage/g_2021_13525/"
+    },
+    {
+      "id": "kia/stinger/1",
+      "name": "Kia Stinger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/stinger/g_2017_7931/"
+    },
+    {
+      "id": "kia/stonic/1",
+      "name": "Kia Stonic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/stonic/g_2017_16187/"
+    },
+    {
+      "id": "kia/tasman/1",
+      "name": "Kia Tasman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/tasman/g_2024_23593/"
+    },
+    {
+      "id": "kia/telluride/1",
+      "name": "Kia Telluride, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/telluride/g_2019_9413/"
+    },
+    {
+      "id": "kia/telluride/2",
+      "name": "Kia Telluride, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kia/telluride/g_2025_23613/"
+    },
+    {
+      "id": "kia/venga/1",
+      "name": "Kia Venga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/venga/g_2010_4639/"
+    },
+    {
+      "id": "kia/x-trek/1",
+      "name": "Kia X-Trek, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/x-trek/g_2003_2852/"
+    },
+    {
+      "id": "kia/xceed/1",
+      "name": "Kia Xceed, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kia/xceed/g_2019_10695/"
+    }
+  ]
+}

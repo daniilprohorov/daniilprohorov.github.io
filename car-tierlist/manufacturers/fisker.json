@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Fisker",
+  "cars": [
+    {
+      "id": "fisker/karma/1",
+      "name": "Fisker Karma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fisker/karma/g_2011_16987/"
+    },
+    {
+      "id": "fisker/ocean/1",
+      "name": "Fisker Ocean, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fisker/ocean/g_2022_19185/"
+    }
+  ]
+}

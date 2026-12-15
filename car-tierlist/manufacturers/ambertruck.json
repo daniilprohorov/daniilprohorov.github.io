@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Ambertruck",
+  "cars": [
+    {
+      "id": "ambertruck/work/1",
+      "name": "Ambertruck Work, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ambertruck/work/g_2024_20154/"
+    }
+  ]
+}

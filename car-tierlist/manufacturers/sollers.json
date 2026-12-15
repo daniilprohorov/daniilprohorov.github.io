@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Sollers",
+  "cars": [
+    {
+      "id": "sollers/s9/1",
+      "name": "Sollers S9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sollers/s9/g_2026_24986/"
+    },
+    {
+      "id": "sollers/sf1/1",
+      "name": "Sollers SF1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sollers/sf1/g_2025_24290/"
+    },
+    {
+      "id": "sollers/sp7/1",
+      "name": "Sollers SP7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sollers/sp7/g_2025_23094/"
+    },
+    {
+      "id": "sollers/st6/1",
+      "name": "Sollers ST6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sollers/st6/g_2023_19572/"
+    },
+    {
+      "id": "sollers/st8/1",
+      "name": "Sollers ST8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sollers/st8/g_2024_21875/"
+    },
+    {
+      "id": "sollers/st9/1",
+      "name": "Sollers ST9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sollers/st9/g_2025_23097/"
+    }
+  ]
+}

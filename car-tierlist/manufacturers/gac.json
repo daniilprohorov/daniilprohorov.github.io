@@ -1,0 +1,345 @@
+{
+  "manufacturer": "GAC",
+  "cars": [
+    {
+      "id": "gac/aion_hyper_gt/1",
+      "name": "GAC Aion Hyptec GT (Hyper GT), 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_gt/g_2022_20003/"
+    },
+    {
+      "id": "gac/aion_hyper_hl/1",
+      "name": "GAC Aion Hyptec HL (Hyper HL), 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_hl/g_2024_21671/"
+    },
+    {
+      "id": "gac/aion_hyper_ht/1",
+      "name": "GAC Aion Hyptec HT (Hyper HT), 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_ht/g_2023_24780/"
+    },
+    {
+      "id": "gac/aion_hyper_ssr/1",
+      "name": "GAC Aion Hyptec SSR (Hyper SSR), 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_ssr/g_2022_20005/"
+    },
+    {
+      "id": "gac/aion_i60/1",
+      "name": "GAC Aion i60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_i60/g_2025_24761/"
+    },
+    {
+      "id": "gac/aion_lx/1",
+      "name": "GAC Aion LX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_lx/g_2019_14635/"
+    },
+    {
+      "id": "gac/aion_lx_plus/1",
+      "name": "GAC Aion LX Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_lx_plus/g_2022_17241/"
+    },
+    {
+      "id": "gac/aion_n60/1",
+      "name": "GAC Aion N60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_n60/g_2026_24764/"
+    },
+    {
+      "id": "gac/aion_s/1",
+      "name": "GAC Aion S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_s/g_2018_15416/"
+    },
+    {
+      "id": "gac/aion_s_plus/1",
+      "name": "GAC Aion S Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_s_plus/g_2021_17237/"
+    },
+    {
+      "id": "gac/aion_ut/1",
+      "name": "GAC Aion UT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_ut/g_2024_21672/"
+    },
+    {
+      "id": "gac/aion_v/1",
+      "name": "GAC Aion V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_v/g_2020_15765/"
+    },
+    {
+      "id": "gac/aion_v/2",
+      "name": "GAC Aion V, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_v/g_2024_24352/"
+    },
+    {
+      "id": "gac/aion_v_plus/1",
+      "name": "GAC Aion V Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_v_plus/g_2021_18397/"
+    },
+    {
+      "id": "gac/aion_y/1",
+      "name": "GAC Aion Y, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_y/g_2021_19574/"
+    },
+    {
+      "id": "gac/aion_y_plus/1",
+      "name": "GAC Aion Y Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/aion_y_plus/g_2022_19575/"
+    },
+    {
+      "id": "gac/ea6/1",
+      "name": "GAC EA6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/ea6/g_2021_17257/"
+    },
+    {
+      "id": "gac/empow/1",
+      "name": "GAC Empow, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/empow/g_2025_22264/"
+    },
+    {
+      "id": "gac/gn8/1",
+      "name": "GAC GN8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/gn8/g_2020_11290/"
+    },
+    {
+      "id": "gac/trumpchi_gs3/1",
+      "name": "GAC GS3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3/g_2017_17392/"
+    },
+    {
+      "id": "gac/trumpchi_gs3/2",
+      "name": "GAC GS3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3/g_2023_20648/"
+    },
+    {
+      "id": "gac/gs4/1",
+      "name": "GAC GS4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/gs4/g_2024_22266/"
+    },
+    {
+      "id": "gac/gs5/1",
+      "name": "GAC GS5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/gs5/g_2018_11836/"
+    },
+    {
+      "id": "gac/gs8/1",
+      "name": "GAC GS8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/gs8/g_2016_10354/"
+    },
+    {
+      "id": "gac/gs8/2",
+      "name": "GAC GS8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/gs8/g_2023_18871/"
+    },
+    {
+      "id": "gac/ia5/1",
+      "name": "GAC iA5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/ia5/g_2019_17255/"
+    },
+    {
+      "id": "gac/trumpchi_m8/1",
+      "name": "GAC M8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m8/g_2020_17261/"
+    },
+    {
+      "id": "gac/trumpchi_m8/2",
+      "name": "GAC M8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m8/g_2023_20183/"
+    },
+    {
+      "id": "gac/s7/1",
+      "name": "GAC S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/s7/g_2026_24059/"
+    },
+    {
+      "id": "gac/s9/1",
+      "name": "GAC S9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/s9/g_2026_24537/"
+    },
+    {
+      "id": "gac/trumpchi/1",
+      "name": "GAC Trumpchi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi/g_2011_17260/"
+    },
+    {
+      "id": "gac/trumpchi_e8/1",
+      "name": "GAC Trumpchi E8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_e8/g_2023_19847/"
+    },
+    {
+      "id": "gac/trumpchi_e9/1",
+      "name": "GAC Trumpchi E9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_e9/g_2023_19846/"
+    },
+    {
+      "id": "gac/trumpchi_emkoo/1",
+      "name": "GAC Trumpchi Emkoo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_emkoo/g_2022_19415/"
+    },
+    {
+      "id": "gac/trumpchi_empow/1",
+      "name": "GAC Trumpchi Empow, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_empow/g_2021_17432/"
+    },
+    {
+      "id": "gac/trumpchi_es9_phev/1",
+      "name": "GAC Trumpchi ES9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_es9_phev/g_2023_19848/"
+    },
+    {
+      "id": "gac/trumpchi_ga3/1",
+      "name": "GAC Trumpchi GA3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga3/g_2013_17462/"
+    },
+    {
+      "id": "gac/trumpchi_ga3s/1",
+      "name": "GAC Trumpchi GA3S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga3s/g_2014_17461/"
+    },
+    {
+      "id": "gac/trumpchi_ga4/1",
+      "name": "GAC Trumpchi GA4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga4/g_2018_17463/"
+    },
+    {
+      "id": "gac/trumpchi_ga4_plus/1",
+      "name": "GAC Trumpchi GA4 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga4_plus/g_2021_17464/"
+    },
+    {
+      "id": "gac/trumpchi_ga5/1",
+      "name": "GAC Trumpchi GA5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga5/g_2012_17448/"
+    },
+    {
+      "id": "gac/trumpchi_ga6/1",
+      "name": "GAC Trumpchi GA6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga6/g_2014_17451/"
+    },
+    {
+      "id": "gac/trumpchi_ga6/2",
+      "name": "GAC Trumpchi GA6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga6/g_2019_17450/"
+    },
+    {
+      "id": "gac/trumpchi_ga8/1",
+      "name": "GAC Trumpchi GA8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga8/g_2016_17433/"
+    },
+    {
+      "id": "gac/trumpchi_ge3/1",
+      "name": "GAC Trumpchi GE3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ge3/g_2017_17315/"
+    },
+    {
+      "id": "gac/trumpchi_gm6/1",
+      "name": "GAC Trumpchi GM6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gm6/g_2018_17314/"
+    },
+    {
+      "id": "gac/trumpchi_gm8/1",
+      "name": "GAC Trumpchi GM8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gm8/g_2017_19597/"
+    },
+    {
+      "id": "gac/trumpchi_gs3_power/1",
+      "name": "GAC Trumpchi GS3 Power, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3_power/g_2020_17393/"
+    },
+    {
+      "id": "gac/trumpchi_gs4/1",
+      "name": "GAC Trumpchi GS4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2015_17293/"
+    },
+    {
+      "id": "gac/trumpchi_gs4/2",
+      "name": "GAC Trumpchi GS4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2019_17297/"
+    },
+    {
+      "id": "gac/trumpchi_gs4/5",
+      "name": "GAC Trumpchi GS4, 5 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2026_25449/"
+    },
+    {
+      "id": "gac/trumpchi_gs4_coupe/1",
+      "name": "GAC Trumpchi GS4 Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_coupe/g_2019_17299/"
+    },
+    {
+      "id": "gac/trumpchi_gs4_max/1",
+      "name": "GAC Trumpchi GS4 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_max/g_2024_22101/"
+    },
+    {
+      "id": "gac/trumpchi_gs4_plus/1",
+      "name": "GAC Trumpchi GS4 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_plus/g_2021_17296/"
+    },
+    {
+      "id": "gac/trumpchi_gs5/1",
+      "name": "GAC Trumpchi GS5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5/g_2011_17290/"
+    },
+    {
+      "id": "gac/trumpchi_gs5/2",
+      "name": "GAC Trumpchi GS5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5/g_2018_17291/"
+    },
+    {
+      "id": "gac/trumpchi_gs5_super/1",
+      "name": "GAC Trumpchi GS5 Super, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5_super/g_2014_17292/"
+    },
+    {
+      "id": "gac/trumpchi_gs7/1",
+      "name": "GAC Trumpchi GS7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs7/g_2017_17288/"
+    },
+    {
+      "id": "gac/trumpchi_gs8/1",
+      "name": "GAC Trumpchi GS8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8/g_2016_18422/"
+    },
+    {
+      "id": "gac/trumpchi_gs8/2",
+      "name": "GAC Trumpchi GS8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8/g_2021_17316/"
+    },
+    {
+      "id": "gac/trumpchi_gs8s/1",
+      "name": "GAC Trumpchi GS8S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8s/g_2020_18420/"
+    },
+    {
+      "id": "gac/trumpchi_m6/1",
+      "name": "GAC Trumpchi M6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6/g_2020_17283/"
+    },
+    {
+      "id": "gac/trumpchi_m6_max/1",
+      "name": "GAC Trumpchi M6 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6_max/g_2024_24773/"
+    },
+    {
+      "id": "gac/trumpchi_m6_pro/1",
+      "name": "GAC Trumpchi M6 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6_pro/g_2021_17262/"
+    },
+    {
+      "id": "gac/trumpchi_s7/1",
+      "name": "GAC Trumpchi S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_s7/g_2025_22149/"
+    },
+    {
+      "id": "gac/trumpchi_s9/1",
+      "name": "GAC Trumpchi S9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_s9/g_2025_23531/"
+    },
+    {
+      "id": "gac/trumpchi_yue7/1",
+      "name": "GAC Trumpchi Yue 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_yue7/g_2026_25489/"
+    },
+    {
+      "id": "gac/way/1",
+      "name": "GAC Way, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gac/way/g_2016_10919/"
+    }
+  ]
+}

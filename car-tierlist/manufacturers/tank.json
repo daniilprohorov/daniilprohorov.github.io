@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Tank",
+  "cars": [
+    {
+      "id": "tank/300/1",
+      "name": "Tank 300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tank/300/g_2023_17346/"
+    },
+    {
+      "id": "tank/400/1",
+      "name": "Tank 400, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tank/400/g_2023_21993/"
+    },
+    {
+      "id": "tank/500/1",
+      "name": "Tank 500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tank/500/g_2021_17697/"
+    },
+    {
+      "id": "tank/700/1",
+      "name": "Tank 700, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tank/700/g_2024_21258/"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Tesla",
+  "cars": [
+    {
+      "id": "tesla/cybertruck/1",
+      "name": "Tesla Cybertruck, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tesla/cybertruck/g_2019_10580/"
+    },
+    {
+      "id": "tesla/model_3/1",
+      "name": "Tesla Model 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tesla/model_3/g_2019_16034/"
+    },
+    {
+      "id": "tesla/model_s/1",
+      "name": "Tesla Model S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tesla/model_s/g_2014_16030/"
+    },
+    {
+      "id": "tesla/model_x/1",
+      "name": "Tesla Model X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tesla/model_x/g_2016_16029/"
+    },
+    {
+      "id": "tesla/model_y/1",
+      "name": "Tesla Model Y, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tesla/model_y/g_2022_16028/"
+    },
+    {
+      "id": "tesla/roadster/1",
+      "name": "Tesla Roadster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tesla/roadster/g_2006_9493/"
+    }
+  ]
+}

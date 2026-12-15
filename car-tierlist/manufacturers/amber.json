@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Амберавто",
+  "cars": [
+    {
+      "id": "amber/a3/1",
+      "name": "Амберавто A3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/amber/a3/g_2025_23891/"
+    },
+    {
+      "id": "amber/a5/1",
+      "name": "Амберавто A5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/amber/a5/g_2024_20153/"
+    }
+  ]
+}

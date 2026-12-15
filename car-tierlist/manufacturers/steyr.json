@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Steyr",
+  "cars": [
+    {
+      "id": "steyr/55/0",
+      "name": "Steyr 55, 0 поколение",
+      "source": "https://www.drom.ru/catalog/steyr/55/g_1938_24766/"
+    }
+  ]
+}

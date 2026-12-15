@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Borgward",
+  "cars": [
+    {
+      "id": "borgward/bx3/1",
+      "name": "Borgward BX3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/borgward/bx3/g_2019_19793/"
+    },
+    {
+      "id": "borgward/bx5/1",
+      "name": "Borgward BX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/borgward/bx5/g_2017_19795/"
+    },
+    {
+      "id": "borgward/bx6/1",
+      "name": "Borgward BX6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/borgward/bx6/g_2018_19794/"
+    },
+    {
+      "id": "borgward/bx7/1",
+      "name": "Borgward BX7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/borgward/bx7/g_2015_19731/"
+    }
+  ]
+}

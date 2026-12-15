@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Micro",
+  "cars": [
+    {
+      "id": "micro/microlino/1",
+      "name": "Micro Microlino, 1 поколение",
+      "source": "https://www.drom.ru/catalog/micro/microlino/g_2022_24778/"
+    }
+  ]
+}

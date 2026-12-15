@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Hanteng",
+  "cars": [
+    {
+      "id": "hanteng/x7/1",
+      "name": "Hanteng X7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hanteng/x7/g_2016_22795/"
+    }
+  ]
+}

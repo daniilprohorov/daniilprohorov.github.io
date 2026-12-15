@@ -1,0 +1,1140 @@
+{
+  "manufacturer": "Honda",
+  "cars": [
+    {
+      "id": "honda/145/1",
+      "name": "Honda 145, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/145/g_1972_3901/"
+    },
+    {
+      "id": "honda/1300/1",
+      "name": "Honda 1300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/1300/g_1970_3900/"
+    },
+    {
+      "id": "honda/accord/1",
+      "name": "Honda Accord, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1977_7661/"
+    },
+    {
+      "id": "honda/accord/2",
+      "name": "Honda Accord, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1981_7657/"
+    },
+    {
+      "id": "honda/accord/3",
+      "name": "Honda Accord, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1985_7655/"
+    },
+    {
+      "id": "honda/accord/4",
+      "name": "Honda Accord, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1990_67/"
+    },
+    {
+      "id": "honda/accord/5",
+      "name": "Honda Accord, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1994_68/"
+    },
+    {
+      "id": "honda/accord/6",
+      "name": "Honda Accord, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1998_9081/"
+    },
+    {
+      "id": "honda/accord/7",
+      "name": "Honda Accord, 7 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2002_5047/"
+    },
+    {
+      "id": "honda/accord/8",
+      "name": "Honda Accord, 8 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2008_5052/"
+    },
+    {
+      "id": "honda/accord/9",
+      "name": "Honda Accord, 9 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2012_1992/"
+    },
+    {
+      "id": "honda/accord/10",
+      "name": "Honda Accord, 10 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2019_10988/"
+    },
+    {
+      "id": "honda/accord/11",
+      "name": "Honda Accord, 11 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2023_19346/"
+    },
+    {
+      "id": "honda/accord_inspire/1",
+      "name": "Honda Accord Inspire, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/accord_inspire/g_1989_72/"
+    },
+    {
+      "id": "honda/acty/1",
+      "name": "Honda Acty, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/acty/g_1977_15915/"
+    },
+    {
+      "id": "honda/acty/2",
+      "name": "Honda Acty, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/acty/g_1988_15435/"
+    },
+    {
+      "id": "honda/acty/3",
+      "name": "Honda Acty, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/acty/g_1999_1121/"
+    },
+    {
+      "id": "honda/airwave/1",
+      "name": "Honda Airwave, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/airwave/g_2005_850/"
+    },
+    {
+      "id": "honda/ascot/1",
+      "name": "Honda Ascot, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ascot/g_1989_73/"
+    },
+    {
+      "id": "honda/ascot/2",
+      "name": "Honda Ascot, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ascot/g_1993_74/"
+    },
+    {
+      "id": "honda/ascot_innova/1",
+      "name": "Honda Ascot Innova, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ascot_innova/g_1992_75/"
+    },
+    {
+      "id": "honda/avancier/1",
+      "name": "Honda Avancier, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/avancier/g_1999_76/"
+    },
+    {
+      "id": "honda/avancier/2",
+      "name": "Honda Avancier, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/avancier/g_2016_16663/"
+    },
+    {
+      "id": "honda/avancier/3",
+      "name": "Honda Avancier, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/avancier/g_2026_25372/"
+    },
+    {
+      "id": "honda/ballade/1",
+      "name": "Honda Ballade, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ballade/g_1980_10649/"
+    },
+    {
+      "id": "honda/ballade/2",
+      "name": "Honda Ballade, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ballade/g_1983_7650/"
+    },
+    {
+      "id": "honda/beat/1",
+      "name": "Honda Beat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/beat/g_1991_132/"
+    },
+    {
+      "id": "honda/breeze/1",
+      "name": "Honda Breeze, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/breeze/g_2019_17357/"
+    },
+    {
+      "id": "honda/breeze/2",
+      "name": "Honda Breeze, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/breeze/g_2022_17356/"
+    },
+    {
+      "id": "honda/capa/1",
+      "name": "Honda Capa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/capa/g_1998_95/"
+    },
+    {
+      "id": "honda/city/1",
+      "name": "Honda City, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/city/g_1984_7070/"
+    },
+    {
+      "id": "honda/city/2",
+      "name": "Honda City, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/city/g_1986_7071/"
+    },
+    {
+      "id": "honda/city/3",
+      "name": "Honda City, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/city/g_1996_6467/"
+    },
+    {
+      "id": "honda/city/4",
+      "name": "Honda City, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/city/g_2002_6469/"
+    },
+    {
+      "id": "honda/city/5",
+      "name": "Honda City, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/city/g_2008_7072/"
+    },
+    {
+      "id": "honda/city/6",
+      "name": "Honda City, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/city/g_2013_7073/"
+    },
+    {
+      "id": "honda/city/7",
+      "name": "Honda City, 7 поколение",
+      "source": "https://www.drom.ru/catalog/honda/city/g_2019_25015/"
+    },
+    {
+      "id": "honda/civic/1",
+      "name": "Honda Civic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1972_15538/"
+    },
+    {
+      "id": "honda/civic/2",
+      "name": "Honda Civic, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1980_7675/"
+    },
+    {
+      "id": "honda/civic/3",
+      "name": "Honda Civic, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1983_7667/"
+    },
+    {
+      "id": "honda/civic/4",
+      "name": "Honda Civic, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1987_108/"
+    },
+    {
+      "id": "honda/civic/5",
+      "name": "Honda Civic, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1991_5526/"
+    },
+    {
+      "id": "honda/civic/6",
+      "name": "Honda Civic, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1996_15883/"
+    },
+    {
+      "id": "honda/civic/7",
+      "name": "Honda Civic, 7 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2000_8409/"
+    },
+    {
+      "id": "honda/civic/8",
+      "name": "Honda Civic, 8 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2005_980/"
+    },
+    {
+      "id": "honda/civic/9",
+      "name": "Honda Civic, 9 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2012_23329/"
+    },
+    {
+      "id": "honda/civic/10",
+      "name": "Honda Civic, 10 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2017_7719/"
+    },
+    {
+      "id": "honda/civic/11",
+      "name": "Honda Civic, 11 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2021_13881/"
+    },
+    {
+      "id": "honda/civic_ferio/1",
+      "name": "Honda Civic Ferio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_ferio/g_1991_113/"
+    },
+    {
+      "id": "honda/civic_ferio/2",
+      "name": "Honda Civic Ferio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_ferio/g_1995_114/"
+    },
+    {
+      "id": "honda/civic_ferio/3",
+      "name": "Honda Civic Ferio, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_ferio/g_2000_115/"
+    },
+    {
+      "id": "honda/civic_shuttle/1",
+      "name": "Honda Civic Shuttle, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_shuttle/g_1983_7166/"
+    },
+    {
+      "id": "honda/civic_shuttle/2",
+      "name": "Honda Civic Shuttle, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_shuttle/g_1987_112/"
+    },
+    {
+      "id": "honda/civic_type_r/1",
+      "name": "Honda Civic Type R, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_1997_7210/"
+    },
+    {
+      "id": "honda/civic_type_r/2",
+      "name": "Honda Civic Type R, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2001_9089/"
+    },
+    {
+      "id": "honda/civic_type_r/3",
+      "name": "Honda Civic Type R, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2006_9093/"
+    },
+    {
+      "id": "honda/civic_type_r/4",
+      "name": "Honda Civic Type R, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2015_3871/"
+    },
+    {
+      "id": "honda/civic_type_r/5",
+      "name": "Honda Civic Type R, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2017_7720/"
+    },
+    {
+      "id": "honda/civic_type_r/6",
+      "name": "Honda Civic Type R, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2022_15861/"
+    },
+    {
+      "id": "honda/fcx_clarity/2",
+      "name": "Honda Clarity, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fcx_clarity/g_2015_4200/"
+    },
+    {
+      "id": "honda/concerto/1",
+      "name": "Honda Concerto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/concerto/g_1988_101/"
+    },
+    {
+      "id": "honda/cr-v/1",
+      "name": "Honda CR-V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_1995_8447/"
+    },
+    {
+      "id": "honda/cr-v/2",
+      "name": "Honda CR-V, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2001_970/"
+    },
+    {
+      "id": "honda/cr-v/3",
+      "name": "Honda CR-V, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2007_1004/"
+    },
+    {
+      "id": "honda/cr-v/4",
+      "name": "Honda CR-V, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2012_1794/"
+    },
+    {
+      "id": "honda/cr-v/5",
+      "name": "Honda CR-V, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2016_7608/"
+    },
+    {
+      "id": "honda/cr-v/6",
+      "name": "Honda CR-V, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2024_20155/"
+    },
+    {
+      "id": "honda/cr-x/2",
+      "name": "Honda CR-X, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-x/g_1987_52/"
+    },
+    {
+      "id": "honda/cr-x_delsol/1",
+      "name": "Honda CR-X del Sol, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-x_delsol/g_1992_53/"
+    },
+    {
+      "id": "honda/cr-z/1",
+      "name": "Honda CR-Z, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/cr-z/g_2010_1245/"
+    },
+    {
+      "id": "honda/crider/1",
+      "name": "Honda Crider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/crider/g_2013_17390/"
+    },
+    {
+      "id": "honda/crider/2",
+      "name": "Honda Crider, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/crider/g_2018_17376/"
+    },
+    {
+      "id": "honda/crossroad/1",
+      "name": "Honda Crossroad, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/crossroad/g_1993_9972/"
+    },
+    {
+      "id": "honda/crossroad/2",
+      "name": "Honda Crossroad, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/crossroad/g_2007_1122/"
+    },
+    {
+      "id": "honda/crosstour/1",
+      "name": "Honda Crosstour, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/crosstour/g_2009_1414/"
+    },
+    {
+      "id": "honda/domani/1",
+      "name": "Honda Domani, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/domani/g_1992_128/"
+    },
+    {
+      "id": "honda/domani/2",
+      "name": "Honda Domani, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/domani/g_1997_129/"
+    },
+    {
+      "id": "honda/e/1",
+      "name": "Honda e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/e/g_2020_11963/"
+    },
+    {
+      "id": "honda/e-np1/1",
+      "name": "Honda e:NP1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/e-np1/g_2022_15788/"
+    },
+    {
+      "id": "honda/e-np2/1",
+      "name": "Honda e:NP2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/e-np2/g_2023_20932/"
+    },
+    {
+      "id": "honda/e-ns1/1",
+      "name": "Honda e:NS1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/e-ns1/g_2022_15787/"
+    },
+    {
+      "id": "honda/e-ns2/1",
+      "name": "Honda e:NS2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/e-ns2/g_2023_20933/"
+    },
+    {
+      "id": "honda/e_ny1/1",
+      "name": "Honda e:NY1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/e_ny1/g_2022_23243/"
+    },
+    {
+      "id": "honda/edix/1",
+      "name": "Honda Edix, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/edix/g_2004_88/"
+    },
+    {
+      "id": "honda/element/1",
+      "name": "Honda Element, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/element/g_2003_90/"
+    },
+    {
+      "id": "honda/elysion/1",
+      "name": "Honda Elysion, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/elysion/g_2004_89/"
+    },
+    {
+      "id": "honda/elysion/2",
+      "name": "Honda Elysion, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/elysion/g_2015_20626/"
+    },
+    {
+      "id": "honda/envix/1",
+      "name": "Honda Envix, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/envix/g_2019_19759/"
+    },
+    {
+      "id": "honda/ve-1/1",
+      "name": "Honda Everus VE-1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ve-1/g_2018_18908/"
+    },
+    {
+      "id": "honda/fit/1",
+      "name": "Honda Fit, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fit/g_2001_134/"
+    },
+    {
+      "id": "honda/fit/2",
+      "name": "Honda Fit, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fit/g_2007_1029/"
+    },
+    {
+      "id": "honda/fit/3",
+      "name": "Honda Fit, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fit/g_2013_2045/"
+    },
+    {
+      "id": "honda/fit/4",
+      "name": "Honda Fit, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fit/g_2019_10462/"
+    },
+    {
+      "id": "honda/fit_aria/1",
+      "name": "Honda Fit Aria, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fit_aria/g_2002_135/"
+    },
+    {
+      "id": "honda/fit_shuttle/1",
+      "name": "Honda Fit Shuttle, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fit_shuttle/g_2011_1395/"
+    },
+    {
+      "id": "honda/fr-v/1",
+      "name": "Honda FR-V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/fr-v/g_2005_975/"
+    },
+    {
+      "id": "honda/freed/1",
+      "name": "Honda Freed, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/freed/g_2008_1039/"
+    },
+    {
+      "id": "honda/freed/2",
+      "name": "Honda Freed, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/freed/g_2016_7093/"
+    },
+    {
+      "id": "honda/freed/3",
+      "name": "Honda Freed, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/freed/g_2024_20521/"
+    },
+    {
+      "id": "honda/freed_spike/1",
+      "name": "Honda Freed Spike, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/freed_spike/g_2010_1278/"
+    },
+    {
+      "id": "honda/freed_plus/2",
+      "name": "Honda Freed+, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/freed_plus/g_2016_7095/"
+    },
+    {
+      "id": "honda/grace/1",
+      "name": "Honda Grace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/grace/g_2014_3505/"
+    },
+    {
+      "id": "honda/horizon/1",
+      "name": "Honda Horizon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/horizon/g_1994_139/"
+    },
+    {
+      "id": "honda/hr-v/1",
+      "name": "Honda HR-V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/hr-v/g_1999_8805/"
+    },
+    {
+      "id": "honda/hr-v/2",
+      "name": "Honda HR-V, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/hr-v/g_2014_24978/"
+    },
+    {
+      "id": "honda/hr-v/3",
+      "name": "Honda HR-V, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/hr-v/g_2021_15977/"
+    },
+    {
+      "id": "honda/hr-v/4",
+      "name": "Honda HR-V, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/hr-v/g_2023_20924/"
+    },
+    {
+      "id": "honda/insight/1",
+      "name": "Honda Insight, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/insight/g_1999_77/"
+    },
+    {
+      "id": "honda/insight/2",
+      "name": "Honda Insight, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/insight/g_2009_1030/"
+    },
+    {
+      "id": "honda/insight/3",
+      "name": "Honda Insight, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/insight/g_2018_8995/"
+    },
+    {
+      "id": "honda/insight/4",
+      "name": "Honda Insight, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/insight/g_2026_24233/"
+    },
+    {
+      "id": "honda/inspire/1",
+      "name": "Honda Inspire, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_1992_78/"
+    },
+    {
+      "id": "honda/inspire/2",
+      "name": "Honda Inspire, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_1995_79/"
+    },
+    {
+      "id": "honda/inspire/3",
+      "name": "Honda Inspire, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_1998_80/"
+    },
+    {
+      "id": "honda/inspire/4",
+      "name": "Honda Inspire, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2003_81/"
+    },
+    {
+      "id": "honda/inspire/5",
+      "name": "Honda Inspire, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2007_1173/"
+    },
+    {
+      "id": "honda/inspire/6",
+      "name": "Honda Inspire, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2018_19405/"
+    },
+    {
+      "id": "honda/inspire/7",
+      "name": "Honda Inspire, 7 поколение",
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2023_19407/"
+    },
+    {
+      "id": "honda/integra/1",
+      "name": "Honda Integra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/integra/g_1985_6387/"
+    },
+    {
+      "id": "honda/integra/2",
+      "name": "Honda Integra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/integra/g_1989_85/"
+    },
+    {
+      "id": "honda/integra/3",
+      "name": "Honda Integra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/integra/g_1993_86/"
+    },
+    {
+      "id": "honda/integra/4",
+      "name": "Honda Integra, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/integra/g_2001_84/"
+    },
+    {
+      "id": "honda/integra/5",
+      "name": "Honda Integra, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/integra/g_2021_20612/"
+    },
+    {
+      "id": "honda/integra_sj/1",
+      "name": "Honda Integra SJ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/integra_sj/g_1996_87/"
+    },
+    {
+      "id": "honda/jade/1",
+      "name": "Honda Jade, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/jade/g_2015_3555/"
+    },
+    {
+      "id": "honda/jazz/0",
+      "name": "Honda Jazz, 0 поколение",
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_1993_116/"
+    },
+    {
+      "id": "honda/jazz/1",
+      "name": "Honda Jazz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_2002_6087/"
+    },
+    {
+      "id": "honda/jazz/2",
+      "name": "Honda Jazz, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_2009_6929/"
+    },
+    {
+      "id": "honda/jazz/3",
+      "name": "Honda Jazz, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_2015_6095/"
+    },
+    {
+      "id": "honda/jazz/4",
+      "name": "Honda Jazz, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_2019_12754/"
+    },
+    {
+      "id": "honda/lagreat/1",
+      "name": "Honda Lagreat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/lagreat/g_1999_15718/"
+    },
+    {
+      "id": "honda/legend/1",
+      "name": "Honda Legend, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/legend/g_1987_6698/"
+    },
+    {
+      "id": "honda/legend/2",
+      "name": "Honda Legend, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/legend/g_1991_150/"
+    },
+    {
+      "id": "honda/legend/3",
+      "name": "Honda Legend, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/legend/g_1996_149/"
+    },
+    {
+      "id": "honda/legend/4",
+      "name": "Honda Legend, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/legend/g_2004_973/"
+    },
+    {
+      "id": "honda/legend/5",
+      "name": "Honda Legend, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/legend/g_2015_3326/"
+    },
+    {
+      "id": "honda/life/1",
+      "name": "Honda Life, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/life/g_1971_15489/"
+    },
+    {
+      "id": "honda/life/2",
+      "name": "Honda Life, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/life/g_1997_142/"
+    },
+    {
+      "id": "honda/life/3",
+      "name": "Honda Life, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/life/g_1998_143/"
+    },
+    {
+      "id": "honda/life/4",
+      "name": "Honda Life, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/life/g_2003_144/"
+    },
+    {
+      "id": "honda/life/5",
+      "name": "Honda Life, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/life/g_2008_1106/"
+    },
+    {
+      "id": "honda/life/6",
+      "name": "Honda Life, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/life/g_2020_20624/"
+    },
+    {
+      "id": "honda/life_dunk/3",
+      "name": "Honda Life Dunk, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/life_dunk/g_2000_145/"
+    },
+    {
+      "id": "honda/logo/1",
+      "name": "Honda Logo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/logo/g_1996_10066/"
+    },
+    {
+      "id": "honda/mn-v/1",
+      "name": "Honda M-NV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/mn-v/g_2019_15203/"
+    },
+    {
+      "id": "honda/mdx/1",
+      "name": "Honda MDX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/mdx/g_2003_55/"
+    },
+    {
+      "id": "honda/mobilio/1",
+      "name": "Honda Mobilio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/mobilio/g_2001_140/"
+    },
+    {
+      "id": "honda/mobilio/2",
+      "name": "Honda Mobilio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/mobilio/g_2013_7024/"
+    },
+    {
+      "id": "honda/mobilio_spike/1",
+      "name": "Honda Mobilio Spike, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/mobilio_spike/g_2002_141/"
+    },
+    {
+      "id": "honda/n-box/1",
+      "name": "Honda N-BOX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-box/g_2011_1525/"
+    },
+    {
+      "id": "honda/n-box/2",
+      "name": "Honda N-BOX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-box/g_2017_7714/"
+    },
+    {
+      "id": "honda/n-box/3",
+      "name": "Honda N-BOX, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-box/g_2023_18956/"
+    },
+    {
+      "id": "honda/n_box_slash/1",
+      "name": "Honda N-BOX Slash, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n_box_slash/g_2014_3508/"
+    },
+    {
+      "id": "honda/n-box_plus/1",
+      "name": "Honda N-BOX+, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-box_plus/g_2012_1712/"
+    },
+    {
+      "id": "honda/n-one/1",
+      "name": "Honda N-ONE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-one/g_2012_1940/"
+    },
+    {
+      "id": "honda/n-one/2",
+      "name": "Honda N-ONE, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-one/g_2020_12069/"
+    },
+    {
+      "id": "honda/n-van/1",
+      "name": "Honda N-VAN, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-van/g_2018_8392/"
+    },
+    {
+      "id": "honda/n-wgn/1",
+      "name": "Honda N-WGN, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-wgn/g_2013_2072/"
+    },
+    {
+      "id": "honda/n-wgn/2",
+      "name": "Honda N-WGN, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/n-wgn/g_2019_10121/"
+    },
+    {
+      "id": "honda/nsx/1",
+      "name": "Honda NSX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/nsx/g_1990_56/"
+    },
+    {
+      "id": "honda/nsx/2",
+      "name": "Honda NSX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/nsx/g_2017_6956/"
+    },
+    {
+      "id": "honda/odyssey/1",
+      "name": "Honda Odyssey, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_1994_91/"
+    },
+    {
+      "id": "honda/odyssey/2",
+      "name": "Honda Odyssey, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_1999_92/"
+    },
+    {
+      "id": "honda/odyssey/3",
+      "name": "Honda Odyssey, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2003_93/"
+    },
+    {
+      "id": "honda/odyssey/4",
+      "name": "Honda Odyssey, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2008_1162/"
+    },
+    {
+      "id": "honda/odyssey/5",
+      "name": "Honda Odyssey, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2013_2070/"
+    },
+    {
+      "id": "honda/orthia/1",
+      "name": "Honda Orthia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/orthia/g_1996_94/"
+    },
+    {
+      "id": "honda/p7/1",
+      "name": "Honda P7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/p7/g_2024_22438/"
+    },
+    {
+      "id": "honda/partner/1",
+      "name": "Honda Partner, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/partner/g_1996_3558/"
+    },
+    {
+      "id": "honda/partner/2",
+      "name": "Honda Partner, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/partner/g_2006_1081/"
+    },
+    {
+      "id": "honda/passport/1",
+      "name": "Honda Passport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/passport/g_1993_12721/"
+    },
+    {
+      "id": "honda/passport/2",
+      "name": "Honda Passport, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/passport/g_1997_12722/"
+    },
+    {
+      "id": "honda/passport/3",
+      "name": "Honda Passport, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/passport/g_2018_12723/"
+    },
+    {
+      "id": "honda/passport/4",
+      "name": "Honda Passport, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/passport/g_2024_21635/"
+    },
+    {
+      "id": "honda/pilot/1",
+      "name": "Honda Pilot, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2002_6497/"
+    },
+    {
+      "id": "honda/pilot/2",
+      "name": "Honda Pilot, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2008_6930/"
+    },
+    {
+      "id": "honda/pilot/3",
+      "name": "Honda Pilot, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2016_4745/"
+    },
+    {
+      "id": "honda/pilot/4",
+      "name": "Honda Pilot, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2022_16660/"
+    },
+    {
+      "id": "honda/prelude/1",
+      "name": "Honda Prelude, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1978_7665/"
+    },
+    {
+      "id": "honda/prelude/2",
+      "name": "Honda Prelude, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1982_7664/"
+    },
+    {
+      "id": "honda/prelude/3",
+      "name": "Honda Prelude, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1987_136/"
+    },
+    {
+      "id": "honda/prelude/4",
+      "name": "Honda Prelude, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1991_137/"
+    },
+    {
+      "id": "honda/prelude/5",
+      "name": "Honda Prelude, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1996_9082/"
+    },
+    {
+      "id": "honda/prelude/6",
+      "name": "Honda Prelude, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_2025_23246/"
+    },
+    {
+      "id": "honda/prologue/1",
+      "name": "Honda Prologue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/prologue/g_2024_20580/"
+    },
+    {
+      "id": "honda/quint/1",
+      "name": "Honda Quint, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/quint/g_1980_20478/"
+    },
+    {
+      "id": "honda/rafaga/1",
+      "name": "Honda Rafaga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/rafaga/g_1993_147/"
+    },
+    {
+      "id": "honda/ridgeline/1",
+      "name": "Honda Ridgeline, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ridgeline/g_2005_3469/"
+    },
+    {
+      "id": "honda/ridgeline/2",
+      "name": "Honda Ridgeline, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ridgeline/g_2015_13625/"
+    },
+    {
+      "id": "honda/s-mx/1",
+      "name": "Honda S-MX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/s-mx/g_1996_57/"
+    },
+    {
+      "id": "honda/s2000/1",
+      "name": "Honda S2000, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/s2000/g_1999_9083/"
+    },
+    {
+      "id": "honda/s660/1",
+      "name": "Honda S660, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/s660/g_2015_3596/"
+    },
+    {
+      "id": "honda/s7/1",
+      "name": "Honda S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/s7/g_2024_22439/"
+    },
+    {
+      "id": "honda/saber/1",
+      "name": "Honda Saber, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/saber/g_1995_122/"
+    },
+    {
+      "id": "honda/saber/2",
+      "name": "Honda Saber, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/saber/g_1998_123/"
+    },
+    {
+      "id": "honda/shuttle/1",
+      "name": "Honda Shuttle, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/shuttle/g_1995_3283/"
+    },
+    {
+      "id": "honda/shuttle/2",
+      "name": "Honda Shuttle, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/shuttle/g_2015_3671/"
+    },
+    {
+      "id": "honda/stepwgn/1",
+      "name": "Honda Stepwgn, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_1996_117/"
+    },
+    {
+      "id": "honda/stepwgn/2",
+      "name": "Honda Stepwgn, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2001_118/"
+    },
+    {
+      "id": "honda/stepwgn/3",
+      "name": "Honda Stepwgn, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2005_851/"
+    },
+    {
+      "id": "honda/stepwgn/4",
+      "name": "Honda Stepwgn, 4 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2009_1163/"
+    },
+    {
+      "id": "honda/stepwgn/5",
+      "name": "Honda Stepwgn, 5 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2015_3618/"
+    },
+    {
+      "id": "honda/stepwgn/6",
+      "name": "Honda Stepwgn, 6 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2022_14842/"
+    },
+    {
+      "id": "honda/stream/1",
+      "name": "Honda Stream, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stream/g_2000_7870/"
+    },
+    {
+      "id": "honda/stream/2",
+      "name": "Honda Stream, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/stream/g_2006_1161/"
+    },
+    {
+      "id": "honda/street/1",
+      "name": "Honda Street, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/street/g_1981_15918/"
+    },
+    {
+      "id": "honda/street/2",
+      "name": "Honda Street, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/street/g_1988_15921/"
+    },
+    {
+      "id": "honda/super_one/1",
+      "name": "Honda Super-ONE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/super_one/g_2026_24151/"
+    },
+    {
+      "id": "honda/today/1",
+      "name": "Honda Today, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/today/g_1985_8881/"
+    },
+    {
+      "id": "honda/today/2",
+      "name": "Honda Today, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/today/g_1993_125/"
+    },
+    {
+      "id": "honda/torneo/1",
+      "name": "Honda Torneo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/torneo/g_1997_127/"
+    },
+    {
+      "id": "honda/ur-v/1",
+      "name": "Honda UR-V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/ur-v/g_2017_18764/"
+    },
+    {
+      "id": "honda/vamos/2",
+      "name": "Honda Vamos, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/vamos/g_1999_130/"
+    },
+    {
+      "id": "honda/vamos_hobio/1",
+      "name": "Honda Vamos Hobio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/vamos_hobio/g_2003_131/"
+    },
+    {
+      "id": "honda/vezel/1",
+      "name": "Honda Vezel, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/vezel/g_2013_2100/"
+    },
+    {
+      "id": "honda/vezel/2",
+      "name": "Honda Vezel, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/vezel/g_2021_12968/"
+    },
+    {
+      "id": "honda/vigor/1",
+      "name": "Honda Vigor, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/vigor/g_1981_7197/"
+    },
+    {
+      "id": "honda/vigor/2",
+      "name": "Honda Vigor, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/vigor/g_1985_7199/"
+    },
+    {
+      "id": "honda/vigor/3",
+      "name": "Honda Vigor, 3 поколение",
+      "source": "https://www.drom.ru/catalog/honda/vigor/g_1989_133/"
+    },
+    {
+      "id": "honda/wr-v/2",
+      "name": "Honda WR-V, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/wr-v/g_2023_19609/"
+    },
+    {
+      "id": "honda/x-nv/1",
+      "name": "Honda X-NV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/x-nv/g_2019_15474/"
+    },
+    {
+      "id": "honda/xr-v/1",
+      "name": "Honda XR-V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/xr-v/g_2014_17403/"
+    },
+    {
+      "id": "honda/xr-v/2",
+      "name": "Honda XR-V, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/xr-v/g_2022_17404/"
+    },
+    {
+      "id": "honda/z/1",
+      "name": "Honda Z, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/z/g_1970_11318/"
+    },
+    {
+      "id": "honda/z/2",
+      "name": "Honda Z, 2 поколение",
+      "source": "https://www.drom.ru/catalog/honda/z/g_1998_59/"
+    },
+    {
+      "id": "honda/zest/1",
+      "name": "Honda Zest, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/zest/g_2006_1078/"
+    },
+    {
+      "id": "honda/zr-v/1",
+      "name": "Honda ZR-V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/honda/zr-v/g_2022_15803/"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "manufacturer": "IM Motors",
+  "cars": [
+    {
+      "id": "im_motors/l7/1",
+      "name": "IM Motors L7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/im_motors/l7/g_2022_18822/"
+    },
+    {
+      "id": "im_motors/ls6/1",
+      "name": "IM Motors LS6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/im_motors/ls6/g_2023_22959/"
+    },
+    {
+      "id": "im_motors/ls7/1",
+      "name": "IM Motors LS7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/im_motors/ls7/g_2023_18821/"
+    },
+    {
+      "id": "im_motors/ls8/1",
+      "name": "IM Motors LS8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/im_motors/ls8/g_2026_24050/"
+    },
+    {
+      "id": "im_motors/ls9/1",
+      "name": "IM Motors LS9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/im_motors/ls9/g_2025_24049/"
+    }
+  ]
+}

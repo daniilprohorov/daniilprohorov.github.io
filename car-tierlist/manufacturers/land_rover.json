@@ -1,0 +1,115 @@
+{
+  "manufacturer": "Land Rover",
+  "cars": [
+    {
+      "id": "land_rover/defender/1",
+      "name": "Land Rover Defender, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/defender/g_2001_24258/"
+    },
+    {
+      "id": "land_rover/defender/2",
+      "name": "Land Rover Defender, 2 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/defender/g_2019_10327/"
+    },
+    {
+      "id": "land_rover/discovery/1",
+      "name": "Land Rover Discovery, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_1989_10240/"
+    },
+    {
+      "id": "land_rover/discovery/2",
+      "name": "Land Rover Discovery, 2 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_1998_8999/"
+    },
+    {
+      "id": "land_rover/discovery/3",
+      "name": "Land Rover Discovery, 3 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2004_5648/"
+    },
+    {
+      "id": "land_rover/discovery/4",
+      "name": "Land Rover Discovery, 4 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2009_4077/"
+    },
+    {
+      "id": "land_rover/discovery/5",
+      "name": "Land Rover Discovery, 5 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2016_7213/"
+    },
+    {
+      "id": "land_rover/discovery_sport/1",
+      "name": "Land Rover Discovery Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/discovery_sport/g_2014_2386/"
+    },
+    {
+      "id": "land_rover/freelander/1",
+      "name": "Land Rover Freelander, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/freelander/g_1997_7228/"
+    },
+    {
+      "id": "land_rover/freelander/2",
+      "name": "Land Rover Freelander, 2 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/freelander/g_2006_5599/"
+    },
+    {
+      "id": "land_rover/range_rover/1",
+      "name": "Land Rover Range Rover, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_1970_10241/"
+    },
+    {
+      "id": "land_rover/range_rover/2",
+      "name": "Land Rover Range Rover, 2 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_1994_8998/"
+    },
+    {
+      "id": "land_rover/range_rover/3",
+      "name": "Land Rover Range Rover, 3 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2002_5654/"
+    },
+    {
+      "id": "land_rover/range_rover/4",
+      "name": "Land Rover Range Rover, 4 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2012_1880/"
+    },
+    {
+      "id": "land_rover/range_rover/5",
+      "name": "Land Rover Range Rover, 5 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2021_14316/"
+    },
+    {
+      "id": "land_rover/range_rover_evoque/1",
+      "name": "Land Rover Range Rover Evoque, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_evoque/g_2011_9927/"
+    },
+    {
+      "id": "land_rover/range_rover_evoque/2",
+      "name": "Land Rover Range Rover Evoque, 2 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_evoque/g_2018_9274/"
+    },
+    {
+      "id": "land_rover/range_rover_sport/1",
+      "name": "Land Rover Range Rover Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2005_5523/"
+    },
+    {
+      "id": "land_rover/range_rover_sport/2",
+      "name": "Land Rover Range Rover Sport, 2 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2013_2023/"
+    },
+    {
+      "id": "land_rover/range_rover_sport/3",
+      "name": "Land Rover Range Rover Sport, 3 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2022_18993/"
+    },
+    {
+      "id": "land_rover/range_rover_velar/1",
+      "name": "Land Rover Range Rover Velar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_velar/g_2017_7498/"
+    },
+    {
+      "id": "land_rover/series_3/1",
+      "name": "Land Rover Series III, 1 поколение",
+      "source": "https://www.drom.ru/catalog/land_rover/series_3/g_1971_12099/"
+    }
+  ]
+}

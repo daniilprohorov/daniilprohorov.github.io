@@ -1,0 +1,365 @@
+{
+  "manufacturer": "Citroen",
+  "cars": [
+    {
+      "id": "citroen/2cv/1",
+      "name": "Citroen 2CV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/2cv/g_1949_2688/"
+    },
+    {
+      "id": "citroen/ami/1",
+      "name": "Citroen Ami, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ami/g_2020_21329/"
+    },
+    {
+      "id": "citroen/berlingo/1",
+      "name": "Citroen Berlingo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_1996_9298/"
+    },
+    {
+      "id": "citroen/berlingo/2",
+      "name": "Citroen Berlingo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_2008_1547/"
+    },
+    {
+      "id": "citroen/berlingo/3",
+      "name": "Citroen Berlingo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/berlingo/g_2019_22336/"
+    },
+    {
+      "id": "citroen/bx/1",
+      "name": "Citroen BX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/bx/g_1985_2675/"
+    },
+    {
+      "id": "citroen/c-crosser/1",
+      "name": "Citroen C-Crosser, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c-crosser/g_2007_1543/"
+    },
+    {
+      "id": "citroen/c-elysee/1",
+      "name": "Citroen C-Elysee, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c-elysee/g_2012_1958/"
+    },
+    {
+      "id": "citroen/c-zero/1",
+      "name": "Citroen C-Zero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c-zero/g_2010_9507/"
+    },
+    {
+      "id": "citroen/c1/1",
+      "name": "Citroen C1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c1/g_2005_11231/"
+    },
+    {
+      "id": "citroen/c1/2",
+      "name": "Citroen C1, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c1/g_2014_11355/"
+    },
+    {
+      "id": "citroen/c15/1",
+      "name": "Citroen C15, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c15/g_1984_2681/"
+    },
+    {
+      "id": "citroen/c2/1",
+      "name": "Citroen C2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c2/g_2003_2694/"
+    },
+    {
+      "id": "citroen/c25/1",
+      "name": "Citroen C25, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c25/g_1982_11399/"
+    },
+    {
+      "id": "citroen/c3/1",
+      "name": "Citroen C3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2003_2695/"
+    },
+    {
+      "id": "citroen/c3/2",
+      "name": "Citroen C3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2009_1538/"
+    },
+    {
+      "id": "citroen/c3/3",
+      "name": "Citroen C3, 3 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2017_24173/"
+    },
+    {
+      "id": "citroen/c3/4",
+      "name": "Citroen C3, 4 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3/g_2025_24172/"
+    },
+    {
+      "id": "citroen/c3_aircross/1",
+      "name": "Citroen C3 Aircross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3_aircross/g_2017_8214/"
+    },
+    {
+      "id": "citroen/c3_aircross/2",
+      "name": "Citroen C3 Aircross, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3_aircross/g_2026_24885/"
+    },
+    {
+      "id": "citroen/c3_picasso/1",
+      "name": "Citroen C3 Picasso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3_picasso/g_2009_4020/"
+    },
+    {
+      "id": "citroen/c3-xr/1",
+      "name": "Citroen C3-XR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3-xr/g_2014_23365/"
+    },
+    {
+      "id": "citroen/c3l/1",
+      "name": "Citroen C3L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c3l/g_2020_23380/"
+    },
+    {
+      "id": "citroen/c4/1",
+      "name": "Citroen C4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4/g_2004_2676/"
+    },
+    {
+      "id": "citroen/c4/2",
+      "name": "Citroen C4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4/g_2013_1996/"
+    },
+    {
+      "id": "citroen/c4/3",
+      "name": "Citroen C4, 3 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4/g_2021_23534/"
+    },
+    {
+      "id": "citroen/c4_aircross/1",
+      "name": "Citroen C4 Aircross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4_aircross/g_2012_1822/"
+    },
+    {
+      "id": "citroen/c4_aircross/2",
+      "name": "Citroen C4 Aircross, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4_aircross/g_2018_23438/"
+    },
+    {
+      "id": "citroen/c4_cactus/1",
+      "name": "Citroen C4 Cactus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4_cactus/g_2014_3567/"
+    },
+    {
+      "id": "citroen/c4_picasso/1",
+      "name": "Citroen C4 Picasso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4_picasso/g_2007_1545/"
+    },
+    {
+      "id": "citroen/c4_picasso/2",
+      "name": "Citroen C4 Picasso, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4_picasso/g_2014_2144/"
+    },
+    {
+      "id": "citroen/c4_spacetourer/1",
+      "name": "Citroen C4 Spacetourer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4_spacetourer/g_2018_9280/"
+    },
+    {
+      "id": "citroen/c4_x/3",
+      "name": "Citroen C4 X, 3 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c4_x/g_2022_21317/"
+    },
+    {
+      "id": "citroen/c5/1",
+      "name": "Citroen C5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c5/g_2001_6531/"
+    },
+    {
+      "id": "citroen/c5/2",
+      "name": "Citroen C5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c5/g_2008_1540/"
+    },
+    {
+      "id": "citroen/c5_aircross/1",
+      "name": "Citroen C5 Aircross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c5_aircross/g_2017_9401/"
+    },
+    {
+      "id": "citroen/c5_aircross/2",
+      "name": "Citroen C5 Aircross, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c5_aircross/g_2026_24886/"
+    },
+    {
+      "id": "citroen/c5_x/1",
+      "name": "Citroen C5 X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c5_x/g_2021_21024/"
+    },
+    {
+      "id": "citroen/c6/1",
+      "name": "Citroen C6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c6/g_2005_1542/"
+    },
+    {
+      "id": "citroen/c6/2",
+      "name": "Citroen C6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c6/g_2016_23431/"
+    },
+    {
+      "id": "citroen/c8/1",
+      "name": "Citroen C8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/c8/g_2002_9301/"
+    },
+    {
+      "id": "citroen/ds8/1",
+      "name": "Citroen DS N°8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds8/g_2026_25255/"
+    },
+    {
+      "id": "citroen/ds3/1",
+      "name": "Citroen DS3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds3/g_2009_1548/"
+    },
+    {
+      "id": "citroen/ds3_crossback/1",
+      "name": "Citroen DS3 Crossback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds3_crossback/g_2019_23960/"
+    },
+    {
+      "id": "citroen/ds4/1",
+      "name": "Citroen DS4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds4/g_2012_1631/"
+    },
+    {
+      "id": "citroen/ds4/2",
+      "name": "Citroen DS4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds4/g_2022_19663/"
+    },
+    {
+      "id": "citroen/ds4_cross/1",
+      "name": "Citroen DS4 Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds4_cross/g_2021_19662/"
+    },
+    {
+      "id": "citroen/ds5/1",
+      "name": "Citroen DS5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds5/g_2012_1821/"
+    },
+    {
+      "id": "citroen/ds7/1",
+      "name": "Citroen DS7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds7/g_2017_8625/"
+    },
+    {
+      "id": "citroen/ds7/2",
+      "name": "Citroen DS7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds7/g_2026_24268/"
+    },
+    {
+      "id": "citroen/ds9/1",
+      "name": "Citroen DS9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/ds9/g_2020_24370/"
+    },
+    {
+      "id": "citroen/e-mehari/1",
+      "name": "Citroen E-Mehari, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/e-mehari/g_2016_11591/"
+    },
+    {
+      "id": "citroen/evasion/1",
+      "name": "Citroen Evasion, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/evasion/g_1994_11423/"
+    },
+    {
+      "id": "citroen/grand_c4_picasso/1",
+      "name": "Citroen Grand C4 Picasso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/grand_c4_picasso/g_2007_1546/"
+    },
+    {
+      "id": "citroen/grand_c4_picasso/2",
+      "name": "Citroen Grand C4 Picasso, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/grand_c4_picasso/g_2014_2145/"
+    },
+    {
+      "id": "citroen/grand_c4_spacetourer/1",
+      "name": "Citroen Grand C4 Spacetourer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/grand_c4_spacetourer/g_2018_9281/"
+    },
+    {
+      "id": "citroen/gs/1",
+      "name": "Citroen GS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/gs/g_1971_12255/"
+    },
+    {
+      "id": "citroen/jumper/1",
+      "name": "Citroen Jumper, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/jumper/g_1994_11141/"
+    },
+    {
+      "id": "citroen/jumper/2",
+      "name": "Citroen Jumper, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/jumper/g_2006_2701/"
+    },
+    {
+      "id": "citroen/jumpy/1",
+      "name": "Citroen Jumpy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/jumpy/g_1995_11451/"
+    },
+    {
+      "id": "citroen/jumpy/2",
+      "name": "Citroen Jumpy, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/jumpy/g_2007_11462/"
+    },
+    {
+      "id": "citroen/jumpy/3",
+      "name": "Citroen Jumpy, 3 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/jumpy/g_2016_9173/"
+    },
+    {
+      "id": "citroen/nemo/1",
+      "name": "Citroen Nemo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/nemo/g_2007_2708/"
+    },
+    {
+      "id": "citroen/saxo/1",
+      "name": "Citroen Saxo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/saxo/g_1996_9588/"
+    },
+    {
+      "id": "citroen/spacetourer/1",
+      "name": "Citroen Spacetourer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/spacetourer/g_2016_7702/"
+    },
+    {
+      "id": "citroen/visa/1",
+      "name": "Citroen Visa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/visa/g_1978_12248/"
+    },
+    {
+      "id": "citroen/xantia/1",
+      "name": "Citroen Xantia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/xantia/g_1992_9292/"
+    },
+    {
+      "id": "citroen/xm/1",
+      "name": "Citroen XM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/xm/g_1989_11496/"
+    },
+    {
+      "id": "citroen/xm/2",
+      "name": "Citroen XM, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/xm/g_1994_2679/"
+    },
+    {
+      "id": "citroen/xsara/2",
+      "name": "Citroen Xsara, 2 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/xsara/g_1998_9291/"
+    },
+    {
+      "id": "citroen/xsara_picasso/1",
+      "name": "Citroen Xsara Picasso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/xsara_picasso/g_1999_9285/"
+    },
+    {
+      "id": "citroen/zx/1",
+      "name": "Citroen ZX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/citroen/zx/g_1993_2685/"
+    }
+  ]
+}

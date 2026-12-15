@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Seres",
+  "cars": [
+    {
+      "id": "seres/m5/1",
+      "name": "Seres M5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seres/m5/g_2021_20572/"
+    },
+    {
+      "id": "seres/m7/1",
+      "name": "Seres M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seres/m7/g_2022_20573/"
+    },
+    {
+      "id": "seres/m9/1",
+      "name": "Seres M9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seres/m9/g_2026_20980/"
+    },
+    {
+      "id": "seres/sf5/1",
+      "name": "Seres SF5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seres/sf5/g_2019_17043/"
+    }
+  ]
+}

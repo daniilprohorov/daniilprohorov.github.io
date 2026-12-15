@@ -1,0 +1,160 @@
+{
+  "manufacturer": "Rolls-Royce",
+  "cars": [
+    {
+      "id": "rolls-royce/20-25/1",
+      "name": "Rolls-Royce 20/25, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/20-25/g_1929_11858/"
+    },
+    {
+      "id": "rolls-royce/corniche/1",
+      "name": "Rolls-Royce Corniche, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/corniche/g_1971_11815/"
+    },
+    {
+      "id": "rolls-royce/corniche/2",
+      "name": "Rolls-Royce Corniche, 2 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/corniche/g_2000_3192/"
+    },
+    {
+      "id": "rolls-royce/cullinan/1",
+      "name": "Rolls-Royce Cullinan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/cullinan/g_2018_8378/"
+    },
+    {
+      "id": "rolls-royce/dawn/1",
+      "name": "Rolls-Royce Dawn, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/dawn/g_2015_7623/"
+    },
+    {
+      "id": "rolls-royce/flying_spur/1",
+      "name": "Rolls-Royce Flying Spur, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/flying_spur/g_1994_3185/"
+    },
+    {
+      "id": "rolls-royce/ghost/1",
+      "name": "Rolls-Royce Ghost, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/ghost/g_2009_9272/"
+    },
+    {
+      "id": "rolls-royce/ghost/2",
+      "name": "Rolls-Royce Ghost, 2 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/ghost/g_2020_12000/"
+    },
+    {
+      "id": "rolls-royce/park_ward/1",
+      "name": "Rolls-Royce Park Ward, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/park_ward/g_2000_3187/"
+    },
+    {
+      "id": "rolls-royce/phantom/1",
+      "name": "Rolls-Royce Phantom, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1925_11832/"
+    },
+    {
+      "id": "rolls-royce/phantom/2",
+      "name": "Rolls-Royce Phantom, 2 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1929_11833/"
+    },
+    {
+      "id": "rolls-royce/phantom/3",
+      "name": "Rolls-Royce Phantom, 3 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1936_11834/"
+    },
+    {
+      "id": "rolls-royce/phantom/4",
+      "name": "Rolls-Royce Phantom, 4 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1950_11835/"
+    },
+    {
+      "id": "rolls-royce/phantom/5",
+      "name": "Rolls-Royce Phantom, 5 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1959_11854/"
+    },
+    {
+      "id": "rolls-royce/phantom/6",
+      "name": "Rolls-Royce Phantom, 6 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1968_11855/"
+    },
+    {
+      "id": "rolls-royce/phantom/7",
+      "name": "Rolls-Royce Phantom, 7 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_2003_9271/"
+    },
+    {
+      "id": "rolls-royce/phantom/8",
+      "name": "Rolls-Royce Phantom, 8 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_2017_7716/"
+    },
+    {
+      "id": "rolls-royce/silver_cloud/1",
+      "name": "Rolls-Royce Silver Cloud, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1955_11864/"
+    },
+    {
+      "id": "rolls-royce/silver_cloud/2",
+      "name": "Rolls-Royce Silver Cloud, 2 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1959_11865/"
+    },
+    {
+      "id": "rolls-royce/silver_cloud/3",
+      "name": "Rolls-Royce Silver Cloud, 3 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1962_11866/"
+    },
+    {
+      "id": "rolls-royce/silver_seraph/1",
+      "name": "Rolls-Royce Silver Seraph, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_seraph/g_1998_3188/"
+    },
+    {
+      "id": "rolls-royce/silver_spirit/1",
+      "name": "Rolls-Royce Silver Spirit, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1980_11822/"
+    },
+    {
+      "id": "rolls-royce/silver_spirit/2",
+      "name": "Rolls-Royce Silver Spirit, 2 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1989_11823/"
+    },
+    {
+      "id": "rolls-royce/silver_spirit/3",
+      "name": "Rolls-Royce Silver Spirit, 3 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1993_3189/"
+    },
+    {
+      "id": "rolls-royce/silver_spirit/4",
+      "name": "Rolls-Royce Silver Spirit, 4 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1995_11824/"
+    },
+    {
+      "id": "rolls-royce/silver_spur/1",
+      "name": "Rolls-Royce Silver Spur, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1980_12713/"
+    },
+    {
+      "id": "rolls-royce/silver_spur/2",
+      "name": "Rolls-Royce Silver Spur, 2 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1990_12714/"
+    },
+    {
+      "id": "rolls-royce/silver_spur/3",
+      "name": "Rolls-Royce Silver Spur, 3 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1993_12715/"
+    },
+    {
+      "id": "rolls-royce/silver_spur/4",
+      "name": "Rolls-Royce Silver Spur, 4 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1995_3190/"
+    },
+    {
+      "id": "rolls-royce/spectre/1",
+      "name": "Rolls-Royce Spectre, 1 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/spectre/g_2022_19804/"
+    },
+    {
+      "id": "rolls-royce/wraith/2",
+      "name": "Rolls-Royce Wraith, 2 поколение",
+      "source": "https://www.drom.ru/catalog/rolls-royce/wraith/g_2013_3191/"
+    }
+  ]
+}

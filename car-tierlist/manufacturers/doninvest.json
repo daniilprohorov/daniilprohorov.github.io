@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Донинвест",
+  "cars": [
+    {
+      "id": "doninvest/assol/1",
+      "name": "Донинвест Ассоль, 1 поколение",
+      "source": "https://www.drom.ru/catalog/doninvest/assol/g_1998_15619/"
+    },
+    {
+      "id": "doninvest/kondor/1",
+      "name": "Донинвест Кондор, 1 поколение",
+      "source": "https://www.drom.ru/catalog/doninvest/kondor/g_1998_13121/"
+    },
+    {
+      "id": "doninvest/orion/1",
+      "name": "Донинвест Орион, 1 поколение",
+      "source": "https://www.drom.ru/catalog/doninvest/orion/g_1998_21194/"
+    },
+    {
+      "id": "doninvest/orion_m/1",
+      "name": "Донинвест Орион-М, 1 поколение",
+      "source": "https://www.drom.ru/catalog/doninvest/orion_m/g_1999_23941/"
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "manufacturer": "Daihatsu",
+  "cars": [
+    {
+      "id": "daihatsu/altis/1",
+      "name": "Daihatsu Altis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2000_4611/"
+    },
+    {
+      "id": "daihatsu/altis/2",
+      "name": "Daihatsu Altis, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2001_10/"
+    },
+    {
+      "id": "daihatsu/altis/3",
+      "name": "Daihatsu Altis, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2006_1076/"
+    },
+    {
+      "id": "daihatsu/altis/4",
+      "name": "Daihatsu Altis, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2012_1642/"
+    },
+    {
+      "id": "daihatsu/altis/5",
+      "name": "Daihatsu Altis, 5 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2017_7705/"
+    },
+    {
+      "id": "daihatsu/applause/1",
+      "name": "Daihatsu Applause, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/applause/g_1989_9/"
+    },
+    {
+      "id": "daihatsu/atrai/1",
+      "name": "Daihatsu Atrai, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1981_17768/"
+    },
+    {
+      "id": "daihatsu/atrai/2",
+      "name": "Daihatsu Atrai, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1986_17769/"
+    },
+    {
+      "id": "daihatsu/atrai/3",
+      "name": "Daihatsu Atrai, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1994_5/"
+    },
+    {
+      "id": "daihatsu/atrai/4",
+      "name": "Daihatsu Atrai, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1999_17770/"
+    },
+    {
+      "id": "daihatsu/atrai/5",
+      "name": "Daihatsu Atrai, 5 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_2005_845/"
+    },
+    {
+      "id": "daihatsu/atrai/6",
+      "name": "Daihatsu Atrai, 6 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_2021_14690/"
+    },
+    {
+      "id": "daihatsu/atrai7/1",
+      "name": "Daihatsu Atrai7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai7/g_2000_7/"
+    },
+    {
+      "id": "daihatsu/be-go/1",
+      "name": "Daihatsu Be-Go, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/be-go/g_2006_1073/"
+    },
+    {
+      "id": "daihatsu/boon/1",
+      "name": "Daihatsu Boon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2004_33/"
+    },
+    {
+      "id": "daihatsu/boon/2",
+      "name": "Daihatsu Boon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2010_1248/"
+    },
+    {
+      "id": "daihatsu/boon/3",
+      "name": "Daihatsu Boon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2016_4673/"
+    },
+    {
+      "id": "daihatsu/boon_luminas/1",
+      "name": "Daihatsu Boon Luminas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/boon_luminas/g_2008_1204/"
+    },
+    {
+      "id": "daihatsu/cast/1",
+      "name": "Daihatsu Cast, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/cast/g_2015_3842/"
+    },
+    {
+      "id": "daihatsu/charade/1",
+      "name": "Daihatsu Charade, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1978_17778/"
+    },
+    {
+      "id": "daihatsu/charade/2",
+      "name": "Daihatsu Charade, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1983_17786/"
+    },
+    {
+      "id": "daihatsu/charade/3",
+      "name": "Daihatsu Charade, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1987_15/"
+    },
+    {
+      "id": "daihatsu/charade/4",
+      "name": "Daihatsu Charade, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1993_16/"
+    },
+    {
+      "id": "daihatsu/charade/7",
+      "name": "Daihatsu Charade, 7 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_2011_7271/"
+    },
+    {
+      "id": "daihatsu/charade_social/3",
+      "name": "Daihatsu Charade Social, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charade_social/g_1989_17/"
+    },
+    {
+      "id": "daihatsu/charade_social/4",
+      "name": "Daihatsu Charade Social, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charade_social/g_1994_18/"
+    },
+    {
+      "id": "daihatsu/charmant/1",
+      "name": "Daihatsu Charmant, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charmant/g_1974_17788/"
+    },
+    {
+      "id": "daihatsu/charmant/2",
+      "name": "Daihatsu Charmant, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/charmant/g_1981_17787/"
+    },
+    {
+      "id": "daihatsu/coo/1",
+      "name": "Daihatsu Coo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/coo/g_2006_1087/"
+    },
+    {
+      "id": "daihatsu/copen/1",
+      "name": "Daihatsu Copen, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/copen/g_2002_14/"
+    },
+    {
+      "id": "daihatsu/copen/2",
+      "name": "Daihatsu Copen, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/copen/g_2018_9360/"
+    },
+    {
+      "id": "daihatsu/cuore/5",
+      "name": "Daihatsu Cuore, 5 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_1999_13045/"
+    },
+    {
+      "id": "daihatsu/cuore/6",
+      "name": "Daihatsu Cuore, 6 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_2003_13036/"
+    },
+    {
+      "id": "daihatsu/cuore/7",
+      "name": "Daihatsu Cuore, 7 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_2007_13018/"
+    },
+    {
+      "id": "daihatsu/delta/1",
+      "name": "Daihatsu Delta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1976_17793/"
+    },
+    {
+      "id": "daihatsu/delta/2",
+      "name": "Daihatsu Delta, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1982_17794/"
+    },
+    {
+      "id": "daihatsu/delta/3",
+      "name": "Daihatsu Delta, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1996_25/"
+    },
+    {
+      "id": "daihatsu/esse/1",
+      "name": "Daihatsu Esse, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/esse/g_2005_1115/"
+    },
+    {
+      "id": "daihatsu/feroza/1",
+      "name": "Daihatsu Feroza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/feroza/g_1990_25173/"
+    },
+    {
+      "id": "daihatsu/gran_max/1",
+      "name": "Daihatsu Gran Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/gran_max/g_2007_11390/"
+    },
+    {
+      "id": "daihatsu/hijet/1",
+      "name": "Daihatsu Hijet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1961_17802/"
+    },
+    {
+      "id": "daihatsu/hijet/2",
+      "name": "Daihatsu Hijet, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1965_17801/"
+    },
+    {
+      "id": "daihatsu/hijet/3",
+      "name": "Daihatsu Hijet, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1968_17800/"
+    },
+    {
+      "id": "daihatsu/hijet/4",
+      "name": "Daihatsu Hijet, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1972_17799/"
+    },
+    {
+      "id": "daihatsu/hijet/5",
+      "name": "Daihatsu Hijet, 5 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1977_17798/"
+    },
+    {
+      "id": "daihatsu/hijet/6",
+      "name": "Daihatsu Hijet, 6 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1981_17797/"
+    },
+    {
+      "id": "daihatsu/hijet/7",
+      "name": "Daihatsu Hijet, 7 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1986_17796/"
+    },
+    {
+      "id": "daihatsu/hijet/8",
+      "name": "Daihatsu Hijet, 8 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1994_7046/"
+    },
+    {
+      "id": "daihatsu/hijet/9",
+      "name": "Daihatsu Hijet, 9 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1999_30/"
+    },
+    {
+      "id": "daihatsu/hijet/10",
+      "name": "Daihatsu Hijet, 10 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_2004_6987/"
+    },
+    {
+      "id": "daihatsu/hijet/11",
+      "name": "Daihatsu Hijet, 11 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_2021_14691/"
+    },
+    {
+      "id": "daihatsu/caddie/1",
+      "name": "Daihatsu Hijet Caddie, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/caddie/g_2016_9254/"
+    },
+    {
+      "id": "daihatsu/leeza/1",
+      "name": "Daihatsu Leeza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/leeza/g_1991_48/"
+    },
+    {
+      "id": "daihatsu/materia/1",
+      "name": "Daihatsu Materia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/materia/g_2007_12582/"
+    },
+    {
+      "id": "daihatsu/max/1",
+      "name": "Daihatsu Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/max/g_2001_1/"
+    },
+    {
+      "id": "daihatsu/mebius/1",
+      "name": "Daihatsu Mebius, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mebius/g_2013_1994/"
+    },
+    {
+      "id": "daihatsu/midget_ii/2",
+      "name": "Daihatsu Midget II, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/midget_ii/g_1996_34/"
+    },
+    {
+      "id": "daihatsu/mira/1",
+      "name": "Daihatsu Mira, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1980_17812/"
+    },
+    {
+      "id": "daihatsu/mira/2",
+      "name": "Daihatsu Mira, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1985_17810/"
+    },
+    {
+      "id": "daihatsu/mira/3",
+      "name": "Daihatsu Mira, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1990_10293/"
+    },
+    {
+      "id": "daihatsu/mira/4",
+      "name": "Daihatsu Mira, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1994_10291/"
+    },
+    {
+      "id": "daihatsu/mira/5",
+      "name": "Daihatsu Mira, 5 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1998_10281/"
+    },
+    {
+      "id": "daihatsu/mira/6",
+      "name": "Daihatsu Mira, 6 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_2002_10279/"
+    },
+    {
+      "id": "daihatsu/mira/7",
+      "name": "Daihatsu Mira, 7 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_2007_10277/"
+    },
+    {
+      "id": "daihatsu/mira_avy/1",
+      "name": "Daihatsu Mira Avy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_avy/g_2002_1402/"
+    },
+    {
+      "id": "daihatsu/mira_cocoa/1",
+      "name": "Daihatsu Mira Cocoa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_cocoa/g_2009_1205/"
+    },
+    {
+      "id": "daihatsu/mira_e-s/1",
+      "name": "Daihatsu Mira e:S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_e-s/g_2011_1450/"
+    },
+    {
+      "id": "daihatsu/mira_e-s/2",
+      "name": "Daihatsu Mira e:S, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_e-s/g_2017_7611/"
+    },
+    {
+      "id": "daihatsu/mira_gino/1",
+      "name": "Daihatsu Mira Gino, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino/g_2000_10295/"
+    },
+    {
+      "id": "daihatsu/mira_gino/2",
+      "name": "Daihatsu Mira Gino, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino/g_2004_1102/"
+    },
+    {
+      "id": "daihatsu/mira_gino_1000/1",
+      "name": "Daihatsu Mira Gino 1000, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino_1000/g_2002_40/"
+    },
+    {
+      "id": "daihatsu/mira_moderno/1",
+      "name": "Daihatsu Mira Moderno, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_moderno/g_1993_10296/"
+    },
+    {
+      "id": "daihatsu/mira_moderno/2",
+      "name": "Daihatsu Mira Moderno, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_moderno/g_1995_10297/"
+    },
+    {
+      "id": "daihatsu/mira_tocot/1",
+      "name": "Daihatsu Mira Tocot, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_tocot/g_2018_8429/"
+    },
+    {
+      "id": "daihatsu/move/1",
+      "name": "Daihatsu Move, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_1995_41/"
+    },
+    {
+      "id": "daihatsu/move/2",
+      "name": "Daihatsu Move, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_1998_42/"
+    },
+    {
+      "id": "daihatsu/move/3",
+      "name": "Daihatsu Move, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2002_43/"
+    },
+    {
+      "id": "daihatsu/move/4",
+      "name": "Daihatsu Move, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2006_1108/"
+    },
+    {
+      "id": "daihatsu/move/5",
+      "name": "Daihatsu Move, 5 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2010_1376/"
+    },
+    {
+      "id": "daihatsu/move/6",
+      "name": "Daihatsu Move, 6 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2014_3523/"
+    },
+    {
+      "id": "daihatsu/move/7",
+      "name": "Daihatsu Move, 7 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2025_22490/"
+    },
+    {
+      "id": "daihatsu/move_canbus/1",
+      "name": "Daihatsu Move Canbus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move_canbus/g_2016_7014/"
+    },
+    {
+      "id": "daihatsu/move_canbus/2",
+      "name": "Daihatsu Move Canbus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move_canbus/g_2022_15750/"
+    },
+    {
+      "id": "daihatsu/move_conte/1",
+      "name": "Daihatsu Move Conte, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move_conte/g_2008_1216/"
+    },
+    {
+      "id": "daihatsu/move_latte/1",
+      "name": "Daihatsu Move Latte, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/move_latte/g_2004_44/"
+    },
+    {
+      "id": "daihatsu/naked/1",
+      "name": "Daihatsu Naked, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/naked/g_1999_26/"
+    },
+    {
+      "id": "daihatsu/opti/1",
+      "name": "Daihatsu Opti, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/opti/g_1992_11/"
+    },
+    {
+      "id": "daihatsu/opti/2",
+      "name": "Daihatsu Opti, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/opti/g_1998_12/"
+    },
+    {
+      "id": "daihatsu/pyzar/1",
+      "name": "Daihatsu Pyzar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/pyzar/g_1996_32/"
+    },
+    {
+      "id": "daihatsu/rocky/1",
+      "name": "Daihatsu Rocky, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/rocky/g_1990_49/"
+    },
+    {
+      "id": "daihatsu/rocky/2",
+      "name": "Daihatsu Rocky, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/rocky/g_2019_10502/"
+    },
+    {
+      "id": "daihatsu/rugger/1",
+      "name": "Daihatsu Rugger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/rugger/g_1984_17815/"
+    },
+    {
+      "id": "daihatsu/sirion/1",
+      "name": "Daihatsu Sirion, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/sirion/g_1998_5974/"
+    },
+    {
+      "id": "daihatsu/sirion/2",
+      "name": "Daihatsu Sirion, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/sirion/g_2004_23281/"
+    },
+    {
+      "id": "daihatsu/sonica/1",
+      "name": "Daihatsu Sonica, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/sonica/g_2006_1091/"
+    },
+    {
+      "id": "daihatsu/storia/1",
+      "name": "Daihatsu Storia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/storia/g_1998_19/"
+    },
+    {
+      "id": "daihatsu/taft/1",
+      "name": "Daihatsu Taft, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/taft/g_1974_17816/"
+    },
+    {
+      "id": "daihatsu/taft/2",
+      "name": "Daihatsu Taft, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/taft/g_2020_11652/"
+    },
+    {
+      "id": "daihatsu/tanto/1",
+      "name": "Daihatsu Tanto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2003_20/"
+    },
+    {
+      "id": "daihatsu/tanto/2",
+      "name": "Daihatsu Tanto, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2007_1052/"
+    },
+    {
+      "id": "daihatsu/tanto/3",
+      "name": "Daihatsu Tanto, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2013_2055/"
+    },
+    {
+      "id": "daihatsu/tanto/4",
+      "name": "Daihatsu Tanto, 4 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2019_10060/"
+    },
+    {
+      "id": "daihatsu/tanto_exe/1",
+      "name": "Daihatsu Tanto Exe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto_exe/g_2009_1211/"
+    },
+    {
+      "id": "daihatsu/terios/1",
+      "name": "Daihatsu Terios, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/terios/g_1997_21/"
+    },
+    {
+      "id": "daihatsu/terios/2",
+      "name": "Daihatsu Terios, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/terios/g_2006_5961/"
+    },
+    {
+      "id": "daihatsu/terios_kid/1",
+      "name": "Daihatsu Terios Kid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/terios_kid/g_1998_22/"
+    },
+    {
+      "id": "daihatsu/terios_lucia/1",
+      "name": "Daihatsu Terios Lucia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/terios_lucia/g_2002_23/"
+    },
+    {
+      "id": "daihatsu/thor/1",
+      "name": "Daihatsu Thor, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/thor/g_2016_7334/"
+    },
+    {
+      "id": "daihatsu/wake/1",
+      "name": "Daihatsu Wake, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/wake/g_2014_3327/"
+    },
+    {
+      "id": "daihatsu/xenia/1",
+      "name": "Daihatsu Xenia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2004_23930/"
+    },
+    {
+      "id": "daihatsu/xenia/2",
+      "name": "Daihatsu Xenia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2011_23926/"
+    },
+    {
+      "id": "daihatsu/xenia/3",
+      "name": "Daihatsu Xenia, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2021_23928/"
+    },
+    {
+      "id": "daihatsu/yrv/1",
+      "name": "Daihatsu YRV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daihatsu/yrv/g_2000_2/"
+    }
+  ]
+}

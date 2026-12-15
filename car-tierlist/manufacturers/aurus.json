@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Aurus",
+  "cars": [
+    {
+      "id": "aurus/arsenal/1",
+      "name": "Aurus Арсенал, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aurus/arsenal/g_2018_13984/"
+    },
+    {
+      "id": "aurus/komendant/1",
+      "name": "Aurus Комендант, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aurus/komendant/g_2022_16358/"
+    },
+    {
+      "id": "aurus/senat/1",
+      "name": "Aurus Сенат, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aurus/senat/g_2019_9814/"
+    }
+  ]
+}

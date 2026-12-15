@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Renault Samsung",
+  "cars": [
+    {
+      "id": "renault_samsung/qm3/1",
+      "name": "Renault Samsung QM3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/qm3/g_2013_15736/"
+    },
+    {
+      "id": "renault_samsung/qm5/1",
+      "name": "Renault Samsung QM5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/qm5/g_2007_15732/"
+    },
+    {
+      "id": "renault_samsung/qm6/1",
+      "name": "Renault Samsung QM6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/qm6/g_2016_13607/"
+    },
+    {
+      "id": "renault_samsung/sm3/1",
+      "name": "Renault Samsung SM3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm3/g_2002_15742/"
+    },
+    {
+      "id": "renault_samsung/sm3/2",
+      "name": "Renault Samsung SM3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm3/g_2009_15746/"
+    },
+    {
+      "id": "renault_samsung/sm3_ze/1",
+      "name": "Renault Samsung SM3 Z.E., 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm3_ze/g_2011_10915/"
+    },
+    {
+      "id": "renault_samsung/sm5/1",
+      "name": "Renault Samsung SM5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_1998_15752/"
+    },
+    {
+      "id": "renault_samsung/sm5/2",
+      "name": "Renault Samsung SM5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_2005_15754/"
+    },
+    {
+      "id": "renault_samsung/sm5/3",
+      "name": "Renault Samsung SM5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_2010_15756/"
+    },
+    {
+      "id": "renault_samsung/sm6/1",
+      "name": "Renault Samsung SM6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm6/g_2016_15796/"
+    },
+    {
+      "id": "renault_samsung/sm7/1",
+      "name": "Renault Samsung SM7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm7/g_2004_15725/"
+    },
+    {
+      "id": "renault_samsung/sm7/2",
+      "name": "Renault Samsung SM7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm7/g_2011_15727/"
+    },
+    {
+      "id": "renault_samsung/xm3/1",
+      "name": "Renault Samsung XM3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/renault_samsung/xm3/g_2019_15793/"
+    }
+  ]
+}

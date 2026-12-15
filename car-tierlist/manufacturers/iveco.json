@@ -1,0 +1,10 @@
+{
+  "manufacturer": "IVECO",
+  "cars": [
+    {
+      "id": "iveco/massif/1",
+      "name": "IVECO Massif, 1 поколение",
+      "source": "https://www.drom.ru/catalog/iveco/massif/g_2007_13884/"
+    }
+  ]
+}

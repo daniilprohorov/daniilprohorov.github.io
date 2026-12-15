@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Hudson",
+  "cars": [
+    {
+      "id": "hudson/super_six/1",
+      "name": "Hudson Super Six, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hudson/super_six/g_1916_25278/"
+    },
+    {
+      "id": "hudson/super_six/2",
+      "name": "Hudson Super Six, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hudson/super_six/g_1927_25279/"
+    },
+    {
+      "id": "hudson/super_six/3",
+      "name": "Hudson Super Six, 3 поколение",
+      "source": "https://www.drom.ru/catalog/hudson/super_six/g_1933_25281/"
+    },
+    {
+      "id": "hudson/super_six/4",
+      "name": "Hudson Super Six, 4 поколение",
+      "source": "https://www.drom.ru/catalog/hudson/super_six/g_1939_25284/"
+    },
+    {
+      "id": "hudson/terraplane/1",
+      "name": "Hudson Terraplane, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hudson/terraplane/g_1932_24880/"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Lancia",
+  "cars": [
+    {
+      "id": "lancia/dedra/1",
+      "name": "Lancia Dedra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lancia/dedra/g_1989_20965/"
+    },
+    {
+      "id": "lancia/delta/1",
+      "name": "Lancia Delta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lancia/delta/g_1979_20972/"
+    },
+    {
+      "id": "lancia/delta/2",
+      "name": "Lancia Delta, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lancia/delta/g_1995_20976/"
+    },
+    {
+      "id": "lancia/delta/3",
+      "name": "Lancia Delta, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lancia/delta/g_2008_20981/"
+    },
+    {
+      "id": "lancia/thema/1",
+      "name": "Lancia Thema, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lancia/thema/g_1987_12264/"
+    },
+    {
+      "id": "lancia/thema/2",
+      "name": "Lancia Thema, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lancia/thema/g_2011_21254/"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "manufacturer": "MINI",
+  "cars": [
+    {
+      "id": "mini/aceman/1",
+      "name": "MINI Aceman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/aceman/g_2024_24490/"
+    },
+    {
+      "id": "mini/cabrio/1",
+      "name": "MINI Cabrio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2004_9228/"
+    },
+    {
+      "id": "mini/cabrio/2",
+      "name": "MINI Cabrio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2009_18635/"
+    },
+    {
+      "id": "mini/cabrio/3",
+      "name": "MINI Cabrio, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2015_3904/"
+    },
+    {
+      "id": "mini/cabrio/4",
+      "name": "MINI Cabrio, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2025_24793/"
+    },
+    {
+      "id": "mini/classic/1",
+      "name": "MINI Classic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1959_16177/"
+    },
+    {
+      "id": "mini/classic/2",
+      "name": "MINI Classic, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1967_16178/"
+    },
+    {
+      "id": "mini/classic/3",
+      "name": "MINI Classic, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1969_16179/"
+    },
+    {
+      "id": "mini/classic/4",
+      "name": "MINI Classic, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1976_16180/"
+    },
+    {
+      "id": "mini/classic/5",
+      "name": "MINI Classic, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1985_16181/"
+    },
+    {
+      "id": "mini/classic/6",
+      "name": "MINI Classic, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1991_16182/"
+    },
+    {
+      "id": "mini/classic/7",
+      "name": "MINI Classic, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1996_16183/"
+    },
+    {
+      "id": "mini/clubman/1",
+      "name": "MINI Clubman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/clubman/g_2008_14627/"
+    },
+    {
+      "id": "mini/clubman/2",
+      "name": "MINI Clubman, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mini/clubman/g_2014_3728/"
+    },
+    {
+      "id": "mini/countryman/1",
+      "name": "MINI Countryman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/countryman/g_2010_6959/"
+    },
+    {
+      "id": "mini/countryman/2",
+      "name": "MINI Countryman, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mini/countryman/g_2016_7491/"
+    },
+    {
+      "id": "mini/countryman/3",
+      "name": "MINI Countryman, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mini/countryman/g_2023_22472/"
+    },
+    {
+      "id": "mini/coupe-model/1",
+      "name": "MINI Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/coupe-model/g_2011_1735/"
+    },
+    {
+      "id": "mini/crossover/1",
+      "name": "MINI Crossover, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/crossover/g_2011_15639/"
+    },
+    {
+      "id": "mini/crossover/2",
+      "name": "MINI Crossover, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mini/crossover/g_2017_15641/"
+    },
+    {
+      "id": "mini/hatch/1",
+      "name": "MINI Hatch, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2001_9229/"
+    },
+    {
+      "id": "mini/hatch/2",
+      "name": "MINI Hatch, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2006_1719/"
+    },
+    {
+      "id": "mini/hatch/3",
+      "name": "MINI Hatch, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2013_12804/"
+    },
+    {
+      "id": "mini/hatch/4",
+      "name": "MINI Hatch, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2024_22476/"
+    },
+    {
+      "id": "mini/paceman/1",
+      "name": "MINI Paceman, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/paceman/g_2012_1738/"
+    },
+    {
+      "id": "mini/roadster/1",
+      "name": "MINI Roadster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mini/roadster/g_2011_1737/"
+    }
+  ]
+}

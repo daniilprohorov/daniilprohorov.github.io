@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Denza",
+  "cars": [
+    {
+      "id": "denza/500/1",
+      "name": "Denza 500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/500/g_2018_17988/"
+    },
+    {
+      "id": "denza/d9/1",
+      "name": "Denza D9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/d9/g_2022_17990/"
+    },
+    {
+      "id": "denza/ev/1",
+      "name": "Denza EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/ev/g_2014_17989/"
+    },
+    {
+      "id": "denza/n7/1",
+      "name": "Denza N7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/n7/g_2023_17991/"
+    },
+    {
+      "id": "denza/n8/1",
+      "name": "Denza N8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/n8/g_2023_17992/"
+    },
+    {
+      "id": "denza/n8/2",
+      "name": "Denza N8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/denza/n8/g_2026_24801/"
+    },
+    {
+      "id": "denza/n8l/1",
+      "name": "Denza N8L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/n8l/g_2025_22904/"
+    },
+    {
+      "id": "denza/n9/1",
+      "name": "Denza N9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/n9/g_2024_21632/"
+    },
+    {
+      "id": "denza/x/1",
+      "name": "Denza X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/x/g_2019_15817/"
+    },
+    {
+      "id": "denza/z/1",
+      "name": "Denza Z, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/z/g_2026_24800/"
+    },
+    {
+      "id": "denza/z9/1",
+      "name": "Denza Z9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/z9/g_2024_21634/"
+    },
+    {
+      "id": "denza/z9_gt/1",
+      "name": "Denza Z9 GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/z9_gt/g_2024_21312/"
+    },
+    {
+      "id": "denza/z9s/1",
+      "name": "Denza Z9S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/denza/z9s/g_2026_24857/"
+    }
+  ]
+}

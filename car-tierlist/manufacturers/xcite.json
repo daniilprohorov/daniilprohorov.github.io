@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Xcite",
+  "cars": [
+    {
+      "id": "xcite/x-cross_7/1",
+      "name": "Xcite X-Cross 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xcite/x-cross_7/g_2024_20245/"
+    },
+    {
+      "id": "xcite/x-cross_8/1",
+      "name": "Xcite X-Cross 8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xcite/x-cross_8/g_2024_21508/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Pagani",
+  "cars": [
+    {
+      "id": "pagani/huayra/1",
+      "name": "Pagani Huayra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pagani/huayra/g_2012_7306/"
+    },
+    {
+      "id": "pagani/zonda/1",
+      "name": "Pagani Zonda, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pagani/zonda/g_1999_7350/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Jidu",
+  "cars": [
+    {
+      "id": "jidu/01/1",
+      "name": "Jidu 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jidu/01/g_2023_21703/"
+    },
+    {
+      "id": "jidu/07/1",
+      "name": "Jidu 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jidu/07/g_2023_25231/"
+    }
+  ]
+}

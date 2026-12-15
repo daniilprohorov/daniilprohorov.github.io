@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Li",
+  "cars": [
+    {
+      "id": "li/i6/1",
+      "name": "Li i6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/i6/g_2025_23711/"
+    },
+    {
+      "id": "li/i8/1",
+      "name": "Li i8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/i8/g_2025_23202/"
+    },
+    {
+      "id": "li/i9/1",
+      "name": "Li i9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/i9/g_2026_25134/"
+    },
+    {
+      "id": "li/l6/1",
+      "name": "Li L6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/l6/g_2025_22508/"
+    },
+    {
+      "id": "li/l6/2",
+      "name": "Li L6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/li/l6/g_2026_25456/"
+    },
+    {
+      "id": "li/l7/1",
+      "name": "Li L7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/l7/g_2025_22509/"
+    },
+    {
+      "id": "li/l8/1",
+      "name": "Li L8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/l8/g_2022_16712/"
+    },
+    {
+      "id": "li/l8/2",
+      "name": "Li L8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/li/l8/g_2026_24769/"
+    },
+    {
+      "id": "li/l9/1",
+      "name": "Li L9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/l9/g_2022_16636/"
+    },
+    {
+      "id": "li/l9/2",
+      "name": "Li L9, 2 поколение",
+      "source": "https://www.drom.ru/catalog/li/l9/g_2026_25460/"
+    },
+    {
+      "id": "li/mega/1",
+      "name": "Li Mega, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/mega/g_2023_20178/"
+    },
+    {
+      "id": "li/one/1",
+      "name": "Li ONE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/li/one/g_2019_13850/"
+    }
+  ]
+}

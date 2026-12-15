@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Smart",
+  "cars": [
+    {
+      "id": "smart/1/1",
+      "name": "Smart #1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/1/g_2022_15390/"
+    },
+    {
+      "id": "smart/3/1",
+      "name": "Smart #3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/3/g_2023_19457/"
+    },
+    {
+      "id": "smart/5/1",
+      "name": "Smart #5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/5/g_2024_23015/"
+    },
+    {
+      "id": "smart/6/1",
+      "name": "Smart #6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/6/g_2026_24601/"
+    },
+    {
+      "id": "smart/city/1",
+      "name": "Smart City, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/city/g_1998_2334/"
+    },
+    {
+      "id": "smart/rossblade/1",
+      "name": "Smart Crossblade, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/rossblade/g_2002_2333/"
+    },
+    {
+      "id": "smart/forfour/1",
+      "name": "Smart Forfour, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/forfour/g_2004_19974/"
+    },
+    {
+      "id": "smart/forfour/2",
+      "name": "Smart Forfour, 2 поколение",
+      "source": "https://www.drom.ru/catalog/smart/forfour/g_2014_2332/"
+    },
+    {
+      "id": "smart/fortwo/1",
+      "name": "Smart Fortwo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/fortwo/g_2004_17254/"
+    },
+    {
+      "id": "smart/fortwo/2",
+      "name": "Smart Fortwo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/smart/fortwo/g_2007_17252/"
+    },
+    {
+      "id": "smart/fortwo/3",
+      "name": "Smart Fortwo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/smart/fortwo/g_2015_5033/"
+    },
+    {
+      "id": "smart/roadster/1",
+      "name": "Smart Roadster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/smart/roadster/g_2003_2336/"
+    }
+  ]
+}

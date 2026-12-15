@@ -1,0 +1,30 @@
+{
+  "manufacturer": "iCAR",
+  "cars": [
+    {
+      "id": "icar/03/1",
+      "name": "iCAR 03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/icar/03/g_2023_20270/"
+    },
+    {
+      "id": "icar/03t/1",
+      "name": "iCAR 03T, 1 поколение",
+      "source": "https://www.drom.ru/catalog/icar/03t/g_2024_21878/"
+    },
+    {
+      "id": "icar/v23/1",
+      "name": "iCAR V23, 1 поколение",
+      "source": "https://www.drom.ru/catalog/icar/v23/g_2024_21879/"
+    },
+    {
+      "id": "icar/v25/1",
+      "name": "iCAR V25, 1 поколение",
+      "source": "https://www.drom.ru/catalog/icar/v25/g_2026_25288/"
+    },
+    {
+      "id": "icar/v27/1",
+      "name": "iCAR V27, 1 поколение",
+      "source": "https://www.drom.ru/catalog/icar/v27/g_2025_23658/"
+    }
+  ]
+}

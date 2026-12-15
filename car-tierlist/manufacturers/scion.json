@@ -1,0 +1,55 @@
+{
+  "manufacturer": "Scion",
+  "cars": [
+    {
+      "id": "scion/fr-s/1",
+      "name": "Scion FR-S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/fr-s/g_2012_14411/"
+    },
+    {
+      "id": "scion/ia/1",
+      "name": "Scion iA, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/ia/g_2015_14435/"
+    },
+    {
+      "id": "scion/im/1",
+      "name": "Scion iM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/im/g_2015_14434/"
+    },
+    {
+      "id": "scion/iq/1",
+      "name": "Scion iQ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/iq/g_2010_14433/"
+    },
+    {
+      "id": "scion/tc/1",
+      "name": "Scion tC, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/tc/g_2004_6158/"
+    },
+    {
+      "id": "scion/tc/2",
+      "name": "Scion tC, 2 поколение",
+      "source": "https://www.drom.ru/catalog/scion/tc/g_2010_8904/"
+    },
+    {
+      "id": "scion/xa/1",
+      "name": "Scion xA, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/xa/g_2004_6154/"
+    },
+    {
+      "id": "scion/xb/1",
+      "name": "Scion xB, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/xb/g_2003_6159/"
+    },
+    {
+      "id": "scion/xb/2",
+      "name": "Scion xB, 2 поколение",
+      "source": "https://www.drom.ru/catalog/scion/xb/g_2007_6160/"
+    },
+    {
+      "id": "scion/xd/1",
+      "name": "Scion xD, 1 поколение",
+      "source": "https://www.drom.ru/catalog/scion/xd/g_2007_9593/"
+    }
+  ]
+}

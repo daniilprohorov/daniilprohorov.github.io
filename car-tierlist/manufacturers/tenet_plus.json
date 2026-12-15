@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Tenet Plus",
+  "cars": [
+    {
+      "id": "tenet_plus/l4/1",
+      "name": "Tenet Plus L4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet_plus/l4/g_2026_24710/"
+    },
+    {
+      "id": "tenet_plus/l6/1",
+      "name": "Tenet Plus L6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tenet_plus/l6/g_2026_24712/"
+    }
+  ]
+}

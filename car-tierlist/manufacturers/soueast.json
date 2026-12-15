@@ -1,0 +1,85 @@
+{
+  "manufacturer": "Soueast",
+  "cars": [
+    {
+      "id": "soueast/a5/1",
+      "name": "Soueast A5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/a5/g_2018_18554/"
+    },
+    {
+      "id": "soueast/dx3/1",
+      "name": "Soueast DX3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/dx3/g_2016_18607/"
+    },
+    {
+      "id": "soueast/dx5/1",
+      "name": "Soueast DX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/dx5/g_2019_18555/"
+    },
+    {
+      "id": "soueast/dx7/1",
+      "name": "Soueast DX7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/dx7/g_2014_18604/"
+    },
+    {
+      "id": "soueast/dx7_prime/1",
+      "name": "Soueast DX7 Prime, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/dx7_prime/g_2018_18605/"
+    },
+    {
+      "id": "soueast/dx7_xingyue/1",
+      "name": "Soueast DX7 XingYue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/dx7_xingyue/g_2020_18606/"
+    },
+    {
+      "id": "soueast/dx8/1",
+      "name": "Soueast DX8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/dx8/g_2022_22861/"
+    },
+    {
+      "id": "soueast/dx8s/1",
+      "name": "Soueast DX8S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/dx8s/g_2022_18552/"
+    },
+    {
+      "id": "soueast/lioncel/1",
+      "name": "Soueast Lioncel, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/lioncel/g_2005_12952/"
+    },
+    {
+      "id": "soueast/s06/1",
+      "name": "Soueast S06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/s06/g_2024_22015/"
+    },
+    {
+      "id": "soueast/s07/1",
+      "name": "Soueast S07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/s07/g_2024_21702/"
+    },
+    {
+      "id": "soueast/s09/1",
+      "name": "Soueast S09, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/s09/g_2024_21701/"
+    },
+    {
+      "id": "soueast/soveran/1",
+      "name": "Soueast Soveran, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/soveran/g_2004_22827/"
+    },
+    {
+      "id": "soueast/v3/1",
+      "name": "Soueast V3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/v3/g_2008_23165/"
+    },
+    {
+      "id": "soueast/v5/1",
+      "name": "Soueast V5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/v5/g_2012_22824/"
+    },
+    {
+      "id": "soueast/v6/1",
+      "name": "Soueast V6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/soueast/v6/g_2013_22826/"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "manufacturer": "AC",
+  "cars": [
+    {
+      "id": "ac/cobra/1",
+      "name": "AC Cobra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1962_18246/"
+    },
+    {
+      "id": "ac/cobra/2",
+      "name": "AC Cobra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1963_18247/"
+    },
+    {
+      "id": "ac/cobra/3",
+      "name": "AC Cobra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1965_18248/"
+    },
+    {
+      "id": "ac/cobra/4",
+      "name": "AC Cobra, 4 поколение",
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1967_18249/"
+    },
+    {
+      "id": "ac/cobra/5",
+      "name": "AC Cobra, 5 поколение",
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_2001_18250/"
+    },
+    {
+      "id": "ac/cobra/6",
+      "name": "AC Cobra, 6 поколение",
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_2009_18251/"
+    },
+    {
+      "id": "ac/cobra/7",
+      "name": "AC Cobra, 7 поколение",
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_2023_18252/"
+    }
+  ]
+}

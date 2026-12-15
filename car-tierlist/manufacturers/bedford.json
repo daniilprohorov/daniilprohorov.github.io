@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Bedford",
+  "cars": [
+    {
+      "id": "bedford/cf/1",
+      "name": "Bedford CF, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bedford/cf/g_1969_11384/"
+    },
+    {
+      "id": "bedford/cf/2",
+      "name": "Bedford CF, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bedford/cf/g_1984_11386/"
+    }
+  ]
+}

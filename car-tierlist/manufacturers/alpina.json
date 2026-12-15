@@ -1,0 +1,170 @@
+{
+  "manufacturer": "Alpina",
+  "cars": [
+    {
+      "id": "alpina/b10/1",
+      "name": "Alpina B10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b10/g_1985_13422/"
+    },
+    {
+      "id": "alpina/b10/2",
+      "name": "Alpina B10, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b10/g_1988_13413/"
+    },
+    {
+      "id": "alpina/b10/3",
+      "name": "Alpina B10, 3 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b10/g_1997_2398/"
+    },
+    {
+      "id": "alpina/b11/1",
+      "name": "Alpina B11, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b11/g_1987_2402/"
+    },
+    {
+      "id": "alpina/b12/1",
+      "name": "Alpina B12, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b12/g_1988_13426/"
+    },
+    {
+      "id": "alpina/b12/2",
+      "name": "Alpina B12, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b12/g_1990_2401/"
+    },
+    {
+      "id": "alpina/b12/3",
+      "name": "Alpina B12, 3 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b12/g_1995_13482/"
+    },
+    {
+      "id": "alpina/b3/2",
+      "name": "Alpina B3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b3/g_2010_1851/"
+    },
+    {
+      "id": "alpina/b3/3",
+      "name": "Alpina B3, 3 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b3/g_2012_2198/"
+    },
+    {
+      "id": "alpina/b3/4",
+      "name": "Alpina B3, 4 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b3/g_2019_22589/"
+    },
+    {
+      "id": "alpina/b4/1",
+      "name": "Alpina B4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b4/g_2012_2200/"
+    },
+    {
+      "id": "alpina/b5/1",
+      "name": "Alpina B5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b5/g_2005_13393/"
+    },
+    {
+      "id": "alpina/b5/2",
+      "name": "Alpina B5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b5/g_2010_2205/"
+    },
+    {
+      "id": "alpina/b5/3",
+      "name": "Alpina B5, 3 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b5/g_2017_19860/"
+    },
+    {
+      "id": "alpina/b6/1",
+      "name": "Alpina B6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b6/g_2011_2209/"
+    },
+    {
+      "id": "alpina/b7/1",
+      "name": "Alpina B7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b7/g_1978_13398/"
+    },
+    {
+      "id": "alpina/b7/2",
+      "name": "Alpina B7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b7/g_1984_2729/"
+    },
+    {
+      "id": "alpina/b7/3",
+      "name": "Alpina B7, 3 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b7/g_2009_2207/"
+    },
+    {
+      "id": "alpina/b8/1",
+      "name": "Alpina B8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b8/g_1995_13512/"
+    },
+    {
+      "id": "alpina/b9/1",
+      "name": "Alpina B9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/b9/g_1982_13411/"
+    },
+    {
+      "id": "alpina/c1/1",
+      "name": "Alpina C1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/c1/g_1980_2413/"
+    },
+    {
+      "id": "alpina/c1/2",
+      "name": "Alpina C1, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/c1/g_1983_13513/"
+    },
+    {
+      "id": "alpina/c2/1",
+      "name": "Alpina C2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/c2/g_1986_2412/"
+    },
+    {
+      "id": "alpina/d10/1",
+      "name": "Alpina D10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/d10/g_2000_2407/"
+    },
+    {
+      "id": "alpina/d3/1",
+      "name": "Alpina D3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/d3/g_2008_13519/"
+    },
+    {
+      "id": "alpina/d3/2",
+      "name": "Alpina D3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/d3/g_2013_2409/"
+    },
+    {
+      "id": "alpina/d4/1",
+      "name": "Alpina D4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/d4/g_2014_3544/"
+    },
+    {
+      "id": "alpina/d5/1",
+      "name": "Alpina D5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/d5/g_2012_2203/"
+    },
+    {
+      "id": "alpina/roadster/1",
+      "name": "Alpina Roadster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/roadster/g_2002_2399/"
+    },
+    {
+      "id": "alpina/xb7/1",
+      "name": "Alpina XB7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/xb7/g_2020_18284/"
+    },
+    {
+      "id": "alpina/xd3/1",
+      "name": "Alpina XD3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/xd3/g_2013_20467/"
+    },
+    {
+      "id": "alpina/xd3/2",
+      "name": "Alpina XD3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/xd3/g_2018_20469/"
+    },
+    {
+      "id": "alpina/xd4/1",
+      "name": "Alpina XD4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/alpina/xd4/g_2018_11675/"
+    }
+  ]
+}

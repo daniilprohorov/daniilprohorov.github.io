@@ -1,0 +1,55 @@
+{
+  "manufacturer": "Brilliance",
+  "cars": [
+    {
+      "id": "brilliance/h230/1",
+      "name": "Brilliance H230, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/h230/g_2015_3719/"
+    },
+    {
+      "id": "brilliance/h3/1",
+      "name": "Brilliance H3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/h3/g_2016_24620/"
+    },
+    {
+      "id": "brilliance/h530/1",
+      "name": "Brilliance H530, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/h530/g_2014_2972/"
+    },
+    {
+      "id": "brilliance/m1/1",
+      "name": "Brilliance M1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/m1/g_2006_2966/"
+    },
+    {
+      "id": "brilliance/m2/1",
+      "name": "Brilliance M2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/m2/g_2007_2967/"
+    },
+    {
+      "id": "brilliance/m3/1",
+      "name": "Brilliance M3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/m3/g_2007_2969/"
+    },
+    {
+      "id": "brilliance/v3/1",
+      "name": "Brilliance V3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/v3/g_2015_8401/"
+    },
+    {
+      "id": "brilliance/v5/1",
+      "name": "Brilliance V5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/v5/g_2011_2136/"
+    },
+    {
+      "id": "brilliance/v6/1",
+      "name": "Brilliance V6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/v6/g_2017_24619/"
+    },
+    {
+      "id": "brilliance/v7/1",
+      "name": "Brilliance V7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/brilliance/v7/g_2017_24618/"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "manufacturer": "Jeep",
+  "cars": [
+    {
+      "id": "jeep/avenger/1",
+      "name": "Jeep Avenger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/avenger/g_2022_16744/"
+    },
+    {
+      "id": "jeep/cherokee/1",
+      "name": "Jeep Cherokee, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_1973_10356/"
+    },
+    {
+      "id": "jeep/cherokee/2",
+      "name": "Jeep Cherokee, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_1983_9378/"
+    },
+    {
+      "id": "jeep/cherokee/3",
+      "name": "Jeep Cherokee, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2001_9085/"
+    },
+    {
+      "id": "jeep/cherokee/4",
+      "name": "Jeep Cherokee, 4 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2007_1703/"
+    },
+    {
+      "id": "jeep/cherokee/5",
+      "name": "Jeep Cherokee, 5 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2014_2213/"
+    },
+    {
+      "id": "jeep/cherokee/6",
+      "name": "Jeep Cherokee, 6 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2025_23270/"
+    },
+    {
+      "id": "jeep/commander/1",
+      "name": "Jeep Commander, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/commander/g_2005_9099/"
+    },
+    {
+      "id": "jeep/commander/2",
+      "name": "Jeep Commander, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/commander/g_2018_16745/"
+    },
+    {
+      "id": "jeep/compass/1",
+      "name": "Jeep Compass, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/compass/g_2006_9100/"
+    },
+    {
+      "id": "jeep/compass/2",
+      "name": "Jeep Compass, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/compass/g_2016_8117/"
+    },
+    {
+      "id": "jeep/compass/3",
+      "name": "Jeep Compass, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/compass/g_2025_22485/"
+    },
+    {
+      "id": "jeep/gladiator/1",
+      "name": "Jeep Gladiator, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/gladiator/g_1962_16743/"
+    },
+    {
+      "id": "jeep/gladiator/2",
+      "name": "Jeep Gladiator, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/gladiator/g_2018_14156/"
+    },
+    {
+      "id": "jeep/grand_cherokee/1",
+      "name": "Jeep Grand Cherokee, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_1992_11435/"
+    },
+    {
+      "id": "jeep/grand_cherokee/2",
+      "name": "Jeep Grand Cherokee, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_1998_8358/"
+    },
+    {
+      "id": "jeep/grand_cherokee/3",
+      "name": "Jeep Grand Cherokee, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2004_6005/"
+    },
+    {
+      "id": "jeep/grand_cherokee/4",
+      "name": "Jeep Grand Cherokee, 4 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2010_4073/"
+    },
+    {
+      "id": "jeep/grand_cherokee/5",
+      "name": "Jeep Grand Cherokee, 5 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2021_14130/"
+    },
+    {
+      "id": "jeep/grand_commander/1",
+      "name": "Jeep Grand Commander, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_commander/g_2018_16746/"
+    },
+    {
+      "id": "jeep/grand_wagoneer/1",
+      "name": "Jeep Grand Wagoneer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_1983_16795/"
+    },
+    {
+      "id": "jeep/grand_wagoneer/2",
+      "name": "Jeep Grand Wagoneer, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_1992_16796/"
+    },
+    {
+      "id": "jeep/grand_wagoneer/3",
+      "name": "Jeep Grand Wagoneer, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_2021_16459/"
+    },
+    {
+      "id": "jeep/liberty/1",
+      "name": "Jeep Liberty, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/liberty/g_2006_1705/"
+    },
+    {
+      "id": "jeep/liberty/2",
+      "name": "Jeep Liberty, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/liberty/g_2007_10682/"
+    },
+    {
+      "id": "jeep/patriot/1",
+      "name": "Jeep Patriot, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/patriot/g_2006_10669/"
+    },
+    {
+      "id": "jeep/renegade/1",
+      "name": "Jeep Renegade, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/renegade/g_2014_2395/"
+    },
+    {
+      "id": "jeep/wagoneer/1",
+      "name": "Jeep Wagoneer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/wagoneer/g_1962_16754/"
+    },
+    {
+      "id": "jeep/wagoneer/2",
+      "name": "Jeep Wagoneer, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/wagoneer/g_1983_16750/"
+    },
+    {
+      "id": "jeep/wagoneer/3",
+      "name": "Jeep Wagoneer, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/wagoneer/g_2021_16458/"
+    },
+    {
+      "id": "jeep/wrangler/1",
+      "name": "Jeep Wrangler, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_1986_10378/"
+    },
+    {
+      "id": "jeep/wrangler/2",
+      "name": "Jeep Wrangler, 2 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_1996_9097/"
+    },
+    {
+      "id": "jeep/wrangler/3",
+      "name": "Jeep Wrangler, 3 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_2006_9096/"
+    },
+    {
+      "id": "jeep/wrangler/4",
+      "name": "Jeep Wrangler, 4 поколение",
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_2017_7978/"
+    }
+  ]
+}

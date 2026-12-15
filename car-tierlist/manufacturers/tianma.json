@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Tianma",
+  "cars": [
+    {
+      "id": "tianma/century/1",
+      "name": "Tianma Century, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tianma/century/g_2005_12562/"
+    }
+  ]
+}

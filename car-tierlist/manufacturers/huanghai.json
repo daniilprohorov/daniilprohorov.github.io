@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Huanghai",
+  "cars": [
+    {
+      "id": "huanghai/antelope/1",
+      "name": "Huanghai Antelope, 1 поколение",
+      "source": "https://www.drom.ru/catalog/huanghai/antelope/g_2006_24045/"
+    },
+    {
+      "id": "huanghai/landscape_f1/1",
+      "name": "Huanghai Landscape F1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/huanghai/landscape_f1/g_2008_22833/"
+    },
+    {
+      "id": "huanghai/n2/1",
+      "name": "Huanghai N2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/huanghai/n2/g_2024_24758/"
+    },
+    {
+      "id": "huanghai/n3/1",
+      "name": "Huanghai N3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/huanghai/n3/g_2017_22794/"
+    },
+    {
+      "id": "huanghai/n7/1",
+      "name": "Huanghai N7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/huanghai/n7/g_2019_23153/"
+    },
+    {
+      "id": "huanghai/plutus/2",
+      "name": "Huanghai Plutus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/huanghai/plutus/g_2011_22832/"
+    }
+  ]
+}

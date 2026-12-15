@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Qoros",
+  "cars": [
+    {
+      "id": "qoros/3/1",
+      "name": "Qoros 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/qoros/3/g_2013_22829/"
+    },
+    {
+      "id": "qoros/5/1",
+      "name": "Qoros 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/qoros/5/g_2015_22830/"
+    }
+  ]
+}

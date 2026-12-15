@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Plymouth",
+  "cars": [
+    {
+      "id": "plymouth/barracuda/3",
+      "name": "Plymouth Barracuda, 3 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/barracuda/g_1970_23354/"
+    },
+    {
+      "id": "plymouth/breeze/1",
+      "name": "Plymouth Breeze, 1 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/breeze/g_1995_18990/"
+    },
+    {
+      "id": "plymouth/colt_vista/1",
+      "name": "Plymouth Colt Vista, 1 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/colt_vista/g_1983_25184/"
+    },
+    {
+      "id": "plymouth/colt_vista/2",
+      "name": "Plymouth Colt Vista, 2 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/colt_vista/g_1991_25186/"
+    },
+    {
+      "id": "plymouth/fury/6",
+      "name": "Plymouth Fury, 6 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/fury/g_1973_23675/"
+    },
+    {
+      "id": "plymouth/laser/1",
+      "name": "Plymouth Laser, 1 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/laser/g_1989_16903/"
+    },
+    {
+      "id": "plymouth/neon/1",
+      "name": "Plymouth Neon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/neon/g_1993_10419/"
+    },
+    {
+      "id": "plymouth/neon/2",
+      "name": "Plymouth Neon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/neon/g_1999_10420/"
+    },
+    {
+      "id": "plymouth/prowler/1",
+      "name": "Plymouth Prowler, 1 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/prowler/g_1996_18989/"
+    },
+    {
+      "id": "plymouth/voyager/1",
+      "name": "Plymouth Voyager, 1 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1984_10407/"
+    },
+    {
+      "id": "plymouth/voyager/2",
+      "name": "Plymouth Voyager, 2 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1990_10409/"
+    },
+    {
+      "id": "plymouth/voyager/3",
+      "name": "Plymouth Voyager, 3 поколение",
+      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1995_10410/"
+    }
+  ]
+}

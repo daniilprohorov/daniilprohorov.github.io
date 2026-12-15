@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Oting",
+  "cars": [
+    {
+      "id": "oting/paladin/1",
+      "name": "Oting Paladin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/oting/paladin/g_2023_20269/"
+    },
+    {
+      "id": "oting/palasso/1",
+      "name": "Oting Palasso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/oting/palasso/g_2024_21343/"
+    }
+  ]
+}

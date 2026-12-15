@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Ineos",
+  "cars": [
+    {
+      "id": "ineos/grenadier/1",
+      "name": "Ineos Grenadier, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ineos/grenadier/g_2020_22249/"
+    }
+  ]
+}

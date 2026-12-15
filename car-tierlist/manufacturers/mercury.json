@@ -1,0 +1,180 @@
+{
+  "manufacturer": "Mercury",
+  "cars": [
+    {
+      "id": "mercury/cougar/1",
+      "name": "Mercury Cougar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1966_17058/"
+    },
+    {
+      "id": "mercury/cougar/2",
+      "name": "Mercury Cougar, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1970_17063/"
+    },
+    {
+      "id": "mercury/cougar/3",
+      "name": "Mercury Cougar, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1973_17065/"
+    },
+    {
+      "id": "mercury/cougar/4",
+      "name": "Mercury Cougar, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1976_17066/"
+    },
+    {
+      "id": "mercury/cougar/5",
+      "name": "Mercury Cougar, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1979_17069/"
+    },
+    {
+      "id": "mercury/cougar/6",
+      "name": "Mercury Cougar, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1983_14088/"
+    },
+    {
+      "id": "mercury/cougar/7",
+      "name": "Mercury Cougar, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1988_14089/"
+    },
+    {
+      "id": "mercury/cougar/8",
+      "name": "Mercury Cougar, 8 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1998_12577/"
+    },
+    {
+      "id": "mercury/grand_marquis/1",
+      "name": "Mercury Grand Marquis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1979_11349/"
+    },
+    {
+      "id": "mercury/grand_marquis/2",
+      "name": "Mercury Grand Marquis, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1990_11350/"
+    },
+    {
+      "id": "mercury/grand_marquis/3",
+      "name": "Mercury Grand Marquis, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1997_11352/"
+    },
+    {
+      "id": "mercury/grand_marquis/4",
+      "name": "Mercury Grand Marquis, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_2002_11353/"
+    },
+    {
+      "id": "mercury/mariner/1",
+      "name": "Mercury Mariner, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/mariner/g_2004_13328/"
+    },
+    {
+      "id": "mercury/mariner/2",
+      "name": "Mercury Mariner, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/mariner/g_2006_16749/"
+    },
+    {
+      "id": "mercury/milan/1",
+      "name": "Mercury Milan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/milan/g_2005_16760/"
+    },
+    {
+      "id": "mercury/montego/1",
+      "name": "Mercury Montego, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/montego/g_1967_16766/"
+    },
+    {
+      "id": "mercury/montego/2",
+      "name": "Mercury Montego, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/montego/g_1971_16774/"
+    },
+    {
+      "id": "mercury/montego/3",
+      "name": "Mercury Montego, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/montego/g_2004_16779/"
+    },
+    {
+      "id": "mercury/monterey/1",
+      "name": "Mercury Monterey, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1949_22577/"
+    },
+    {
+      "id": "mercury/monterey/2",
+      "name": "Mercury Monterey, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1951_22578/"
+    },
+    {
+      "id": "mercury/monterey/3",
+      "name": "Mercury Monterey, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1954_22889/"
+    },
+    {
+      "id": "mercury/monterey/4",
+      "name": "Mercury Monterey, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1956_22917/"
+    },
+    {
+      "id": "mercury/monterey/5",
+      "name": "Mercury Monterey, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1958_22938/"
+    },
+    {
+      "id": "mercury/monterey/6",
+      "name": "Mercury Monterey, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1960_22953/"
+    },
+    {
+      "id": "mercury/monterey/7",
+      "name": "Mercury Monterey, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1964_22969/"
+    },
+    {
+      "id": "mercury/mountaineer/1",
+      "name": "Mercury Mountaineer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_1996_17148/"
+    },
+    {
+      "id": "mercury/mountaineer/2",
+      "name": "Mercury Mountaineer, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_2001_17150/"
+    },
+    {
+      "id": "mercury/mountaineer/3",
+      "name": "Mercury Mountaineer, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_2005_17151/"
+    },
+    {
+      "id": "mercury/sable/1",
+      "name": "Mercury Sable, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1986_20600/"
+    },
+    {
+      "id": "mercury/sable/2",
+      "name": "Mercury Sable, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1991_20604/"
+    },
+    {
+      "id": "mercury/sable/3",
+      "name": "Mercury Sable, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1995_20606/"
+    },
+    {
+      "id": "mercury/sable/4",
+      "name": "Mercury Sable, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1999_20608/"
+    },
+    {
+      "id": "mercury/sable/5",
+      "name": "Mercury Sable, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_2007_20610/"
+    },
+    {
+      "id": "mercury/topaz/1",
+      "name": "Mercury Topaz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/topaz/g_1983_17143/"
+    },
+    {
+      "id": "mercury/topaz/2",
+      "name": "Mercury Topaz, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercury/topaz/g_1987_17147/"
+    }
+  ]
+}

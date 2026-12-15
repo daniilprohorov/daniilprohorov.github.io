@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Volga",
+  "cars": [
+    {
+      "id": "volga-mark/c50/1",
+      "name": "Volga C50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volga-mark/c50/g_2026_24343/"
+    },
+    {
+      "id": "volga-mark/k40/1",
+      "name": "Volga K40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volga-mark/k40/g_2026_24360/"
+    },
+    {
+      "id": "volga-mark/k50/1",
+      "name": "Volga K50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volga-mark/k50/g_2026_24274/"
+    }
+  ]
+}

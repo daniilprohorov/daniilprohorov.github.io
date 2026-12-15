@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Jetta",
+  "cars": [
+    {
+      "id": "jetta/m6/1",
+      "name": "Jetta M6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetta/m6/g_2026_24950/"
+    },
+    {
+      "id": "jetta/va3/1",
+      "name": "Jetta VA3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetta/va3/g_2019_17131/"
+    },
+    {
+      "id": "jetta/va7/1",
+      "name": "Jetta VA7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetta/va7/g_2024_23624/"
+    },
+    {
+      "id": "jetta/vs5/1",
+      "name": "Jetta VS5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetta/vs5/g_2019_17123/"
+    },
+    {
+      "id": "jetta/vs7/1",
+      "name": "Jetta VS7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetta/vs7/g_2019_17128/"
+    },
+    {
+      "id": "jetta/vs8/1",
+      "name": "Jetta VS8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jetta/vs8/g_2025_23562/"
+    }
+  ]
+}

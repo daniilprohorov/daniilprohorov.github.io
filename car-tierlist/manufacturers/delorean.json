@@ -1,0 +1,10 @@
+{
+  "manufacturer": "DeLorean",
+  "cars": [
+    {
+      "id": "delorean/dmc-12/1",
+      "name": "DeLorean DMC-12, 1 поколение",
+      "source": "https://www.drom.ru/catalog/delorean/dmc-12/g_1981_17152/"
+    }
+  ]
+}

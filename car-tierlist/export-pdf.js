@@ -1,6 +1,7 @@
 import './vendor/jspdf.umd.min.js';
 
 async function loadPhoto(src) {
+  if (!src) return null;
   const photo = new Image();
   photo.crossOrigin = 'anonymous';
   photo.src = src;
@@ -53,7 +54,7 @@ export async function saveTierlistPdf(tiers) {
   async function drawCars(cars) {
     // Load only one row of photos at a time, including on large exports.
     const photos = await Promise.all(cars.map(({ car }) => loadPhoto(car.image)));
-    cars.forEach(({ car: { name, source }, tier }, index) => {
+    cars.forEach(({ car: { name, source, image }, tier }, index) => {
       const x = margin + index * (cardWidth + gap);
       const photo = photos[index];
       ctx.fillStyle = '#f1f4f8';
@@ -71,13 +72,13 @@ export async function saveTierlistPdf(tiers) {
         const width = photo.naturalWidth * scale;
         const height = photo.naturalHeight * scale;
         ctx.drawImage(photo, x + (cardWidth - width) / 2, y + 2 + (photoHeight - height) / 2, width, height);
-        pdf.link(x / 5, y / 5, cardWidth / 5, (cardHeight - 3) / 5, { url: source });
-      } else {
+      } else if (image) {
         missingPhotos++;
         ctx.fillStyle = '#526179';
         ctx.font = '12px system-ui, sans-serif';
         ctx.fillText('Photo unavailable', x + 30, y + 23);
       }
+      pdf.link(x / 5, y / 5, cardWidth / 5, (cardHeight - 3) / 5, { url: source });
       ctx.fillStyle = '#17243b';
       ctx.font = 'bold 14px system-ui, sans-serif';
       ctx.fillText(name, x + 9, y + 47, cardWidth - 18);

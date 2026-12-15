@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Huazi",
+  "cars": [
+    {
+      "id": "huazi/omega/1",
+      "name": "Huazi Omega, 1 поколение",
+      "source": "https://www.drom.ru/catalog/huazi/omega/g_2023_22796/"
+    }
+  ]
+}

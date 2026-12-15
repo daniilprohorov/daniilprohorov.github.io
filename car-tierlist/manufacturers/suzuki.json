@@ -1,0 +1,730 @@
+{
+  "manufacturer": "Suzuki",
+  "cars": [
+    {
+      "id": "suzuki/across/1",
+      "name": "Suzuki Across, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/across/g_2020_18309/"
+    },
+    {
+      "id": "suzuki/across/2",
+      "name": "Suzuki Across, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/across/g_2026_24116/"
+    },
+    {
+      "id": "suzuki/aerio/1",
+      "name": "Suzuki Aerio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/aerio/g_2001_581/"
+    },
+    {
+      "id": "suzuki/alivio/1",
+      "name": "Suzuki Alivio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alivio/g_2014_24734/"
+    },
+    {
+      "id": "suzuki/alto/1",
+      "name": "Suzuki Alto, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1979_18157/"
+    },
+    {
+      "id": "suzuki/alto/2",
+      "name": "Suzuki Alto, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1984_18153/"
+    },
+    {
+      "id": "suzuki/alto/3",
+      "name": "Suzuki Alto, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1988_562/"
+    },
+    {
+      "id": "suzuki/alto/4",
+      "name": "Suzuki Alto, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1994_563/"
+    },
+    {
+      "id": "suzuki/alto/5",
+      "name": "Suzuki Alto, 5 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1998_10084/"
+    },
+    {
+      "id": "suzuki/alto/6",
+      "name": "Suzuki Alto, 6 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2004_874/"
+    },
+    {
+      "id": "suzuki/alto/7",
+      "name": "Suzuki Alto, 7 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2009_1148/"
+    },
+    {
+      "id": "suzuki/alto/8",
+      "name": "Suzuki Alto, 8 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2014_3533/"
+    },
+    {
+      "id": "suzuki/alto/9",
+      "name": "Suzuki Alto, 9 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2021_14608/"
+    },
+    {
+      "id": "suzuki/alto_lapin/1",
+      "name": "Suzuki Alto Lapin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2002_1084/"
+    },
+    {
+      "id": "suzuki/alto_lapin/2",
+      "name": "Suzuki Alto Lapin, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2008_1149/"
+    },
+    {
+      "id": "suzuki/alto_lapin/3",
+      "name": "Suzuki Alto Lapin, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2015_3713/"
+    },
+    {
+      "id": "suzuki/baleno/1",
+      "name": "Suzuki Baleno, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_1995_2315/"
+    },
+    {
+      "id": "suzuki/baleno/2",
+      "name": "Suzuki Baleno, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_2016_4163/"
+    },
+    {
+      "id": "suzuki/baleno/3",
+      "name": "Suzuki Baleno, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_2022_17527/"
+    },
+    {
+      "id": "suzuki/cappuccino/1",
+      "name": "Suzuki Cappuccino, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cappuccino/g_1991_582/"
+    },
+    {
+      "id": "suzuki/cara/1",
+      "name": "Suzuki Cara, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cara/g_1993_587/"
+    },
+    {
+      "id": "suzuki/carry_van/1",
+      "name": "Suzuki Carry Van, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1964_18301/"
+    },
+    {
+      "id": "suzuki/carry_van/2",
+      "name": "Suzuki Carry Van, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1966_18300/"
+    },
+    {
+      "id": "suzuki/carry_van/3",
+      "name": "Suzuki Carry Van, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1968_18299/"
+    },
+    {
+      "id": "suzuki/carry_van/4",
+      "name": "Suzuki Carry Van, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1969_18298/"
+    },
+    {
+      "id": "suzuki/carry_van/5",
+      "name": "Suzuki Carry Van, 5 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1972_18297/"
+    },
+    {
+      "id": "suzuki/carry_van/6",
+      "name": "Suzuki Carry Van, 6 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1976_18296/"
+    },
+    {
+      "id": "suzuki/carry_van/7",
+      "name": "Suzuki Carry Van, 7 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1979_18295/"
+    },
+    {
+      "id": "suzuki/carry_van/9",
+      "name": "Suzuki Carry Van, 9 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1991_10795/"
+    },
+    {
+      "id": "suzuki/celerio/2",
+      "name": "Suzuki Celerio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/celerio/g_2014_2318/"
+    },
+    {
+      "id": "suzuki/celerio/3",
+      "name": "Suzuki Celerio, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/celerio/g_2021_24529/"
+    },
+    {
+      "id": "suzuki/cervo/1",
+      "name": "Suzuki Cervo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1977_18304/"
+    },
+    {
+      "id": "suzuki/cervo/2",
+      "name": "Suzuki Cervo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1982_18302/"
+    },
+    {
+      "id": "suzuki/cervo/3",
+      "name": "Suzuki Cervo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1988_603/"
+    },
+    {
+      "id": "suzuki/cervo/4",
+      "name": "Suzuki Cervo, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1990_604/"
+    },
+    {
+      "id": "suzuki/cervo/5",
+      "name": "Suzuki Cervo, 5 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_2006_1113/"
+    },
+    {
+      "id": "suzuki/ciaz/1",
+      "name": "Suzuki Ciaz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/ciaz/g_2015_24582/"
+    },
+    {
+      "id": "suzuki/cultus/1",
+      "name": "Suzuki Cultus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1983_18305/"
+    },
+    {
+      "id": "suzuki/cultus/2",
+      "name": "Suzuki Cultus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1989_585/"
+    },
+    {
+      "id": "suzuki/cultus/3",
+      "name": "Suzuki Cultus, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1995_586/"
+    },
+    {
+      "id": "suzuki/e_every/7",
+      "name": "Suzuki e Every, 7 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/e_every/g_2026_24495/"
+    },
+    {
+      "id": "suzuki/e_sky/1",
+      "name": "Suzuki e Sky, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/e_sky/g_2026_25010/"
+    },
+    {
+      "id": "suzuki/e_vitara/1",
+      "name": "Suzuki e Vitara, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/e_vitara/g_2025_23116/"
+    },
+    {
+      "id": "suzuki/eeco/1",
+      "name": "Suzuki Eeco, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/eeco/g_2010_18205/"
+    },
+    {
+      "id": "suzuki/equator/1",
+      "name": "Suzuki Equator, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/equator/g_2008_2321/"
+    },
+    {
+      "id": "suzuki/ertiga/1",
+      "name": "Suzuki Ertiga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/ertiga/g_2012_15330/"
+    },
+    {
+      "id": "suzuki/ertiga/2",
+      "name": "Suzuki Ertiga, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/ertiga/g_2018_15327/"
+    },
+    {
+      "id": "suzuki/escudo/1",
+      "name": "Suzuki Escudo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_1988_9976/"
+    },
+    {
+      "id": "suzuki/escudo/2",
+      "name": "Suzuki Escudo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_1997_10011/"
+    },
+    {
+      "id": "suzuki/escudo/3",
+      "name": "Suzuki Escudo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_2006_10013/"
+    },
+    {
+      "id": "suzuki/escudo/4",
+      "name": "Suzuki Escudo, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_2015_3855/"
+    },
+    {
+      "id": "suzuki/esteem/1",
+      "name": "Suzuki Esteem, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/esteem/g_1995_24622/"
+    },
+    {
+      "id": "suzuki/every/1",
+      "name": "Suzuki Every, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_1982_18310/"
+    },
+    {
+      "id": "suzuki/every/2",
+      "name": "Suzuki Every, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_1985_576/"
+    },
+    {
+      "id": "suzuki/every/3",
+      "name": "Suzuki Every, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_1991_577/"
+    },
+    {
+      "id": "suzuki/every/4",
+      "name": "Suzuki Every, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_2001_575/"
+    },
+    {
+      "id": "suzuki/every/5",
+      "name": "Suzuki Every, 5 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_2005_878/"
+    },
+    {
+      "id": "suzuki/every/6",
+      "name": "Suzuki Every, 6 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_2015_3561/"
+    },
+    {
+      "id": "suzuki/forenza/1",
+      "name": "Suzuki Forenza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/forenza/g_2003_18629/"
+    },
+    {
+      "id": "suzuki/fronte/1",
+      "name": "Suzuki Fronte, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1962_18322/"
+    },
+    {
+      "id": "suzuki/fronte/2",
+      "name": "Suzuki Fronte, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1967_18321/"
+    },
+    {
+      "id": "suzuki/fronte/3",
+      "name": "Suzuki Fronte, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1971_18320/"
+    },
+    {
+      "id": "suzuki/fronte/4",
+      "name": "Suzuki Fronte, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1973_18315/"
+    },
+    {
+      "id": "suzuki/fronte/5",
+      "name": "Suzuki Fronte, 5 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1979_18313/"
+    },
+    {
+      "id": "suzuki/fronte/6",
+      "name": "Suzuki Fronte, 6 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1984_18311/"
+    },
+    {
+      "id": "suzuki/fronte/7",
+      "name": "Suzuki Fronte, 7 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1988_2325/"
+    },
+    {
+      "id": "suzuki/fronx/1",
+      "name": "Suzuki Fronx, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/fronx/g_2024_20810/"
+    },
+    {
+      "id": "suzuki/grand_escudo/1",
+      "name": "Suzuki Grand Escudo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/grand_escudo/g_2000_591/"
+    },
+    {
+      "id": "suzuki/grand_vitara/1",
+      "name": "Suzuki Grand Vitara, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_1997_5770/"
+    },
+    {
+      "id": "suzuki/grand_vitara/2",
+      "name": "Suzuki Grand Vitara, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_2005_950/"
+    },
+    {
+      "id": "suzuki/grand_vitara/3",
+      "name": "Suzuki Grand Vitara, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_2022_18556/"
+    },
+    {
+      "id": "suzuki/grand_vitara_xl-7/1",
+      "name": "Suzuki Grand Vitara XL-7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara_xl-7/g_2000_9065/"
+    },
+    {
+      "id": "suzuki/hustler/1",
+      "name": "Suzuki Hustler, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/hustler/g_2014_2103/"
+    },
+    {
+      "id": "suzuki/hustler/2",
+      "name": "Suzuki Hustler, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/hustler/g_2019_10655/"
+    },
+    {
+      "id": "suzuki/ignis/1",
+      "name": "Suzuki Ignis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/ignis/g_2000_12838/"
+    },
+    {
+      "id": "suzuki/ignis/2",
+      "name": "Suzuki Ignis, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/ignis/g_2015_3978/"
+    },
+    {
+      "id": "suzuki/ignis/3",
+      "name": "Suzuki Ignis, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/ignis/g_2026_25403/"
+    },
+    {
+      "id": "suzuki/jimny/1",
+      "name": "Suzuki Jimny, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1970_18331/"
+    },
+    {
+      "id": "suzuki/jimny/2",
+      "name": "Suzuki Jimny, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1982_882/"
+    },
+    {
+      "id": "suzuki/jimny/3",
+      "name": "Suzuki Jimny, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1998_8800/"
+    },
+    {
+      "id": "suzuki/jimny/4",
+      "name": "Suzuki Jimny, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_2018_9408/"
+    },
+    {
+      "id": "suzuki/jimny_sierra/2",
+      "name": "Suzuki Jimny Sierra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_1993_3604/"
+    },
+    {
+      "id": "suzuki/jimny_sierra/3",
+      "name": "Suzuki Jimny Sierra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_2002_600/"
+    },
+    {
+      "id": "suzuki/jimny_sierra/4",
+      "name": "Suzuki Jimny Sierra, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_2018_8407/"
+    },
+    {
+      "id": "suzuki/jimny_wide/3",
+      "name": "Suzuki Jimny Wide, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_wide/g_1998_601/"
+    },
+    {
+      "id": "suzuki/kei/1",
+      "name": "Suzuki Kei, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/kei/g_1998_4888/"
+    },
+    {
+      "id": "suzuki/kizashi/1",
+      "name": "Suzuki Kizashi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/kizashi/g_2010_1294/"
+    },
+    {
+      "id": "suzuki/landy/1",
+      "name": "Suzuki Landy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2007_1140/"
+    },
+    {
+      "id": "suzuki/landy/2",
+      "name": "Suzuki Landy, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2010_1379/"
+    },
+    {
+      "id": "suzuki/landy/3",
+      "name": "Suzuki Landy, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2016_7410/"
+    },
+    {
+      "id": "suzuki/landy/4",
+      "name": "Suzuki Landy, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2022_15910/"
+    },
+    {
+      "id": "suzuki/liana/1",
+      "name": "Suzuki Liana, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/liana/g_2001_9068/"
+    },
+    {
+      "id": "suzuki/mighty_boy/1",
+      "name": "Suzuki Mighty Boy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/mighty_boy/g_1983_15222/"
+    },
+    {
+      "id": "suzuki/mr_wagon/1",
+      "name": "Suzuki MR Wagon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2001_560/"
+    },
+    {
+      "id": "suzuki/mr_wagon/2",
+      "name": "Suzuki MR Wagon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2006_1070/"
+    },
+    {
+      "id": "suzuki/mr_wagon/3",
+      "name": "Suzuki MR Wagon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2011_1384/"
+    },
+    {
+      "id": "suzuki/palette/1",
+      "name": "Suzuki Palette, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/palette/g_2008_1175/"
+    },
+    {
+      "id": "suzuki/reno/1",
+      "name": "Suzuki Reno, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/reno/g_2004_15628/"
+    },
+    {
+      "id": "suzuki/s-cross/1",
+      "name": "Suzuki S-Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/s-cross/g_2021_19745/"
+    },
+    {
+      "id": "suzuki/s-presso/1",
+      "name": "Suzuki S-Presso, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/s-presso/g_2019_18650/"
+    },
+    {
+      "id": "suzuki/samurai/1",
+      "name": "Suzuki Samurai, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/samurai/g_1988_24012/"
+    },
+    {
+      "id": "suzuki/sidekick/1",
+      "name": "Suzuki Sidekick, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/sidekick/g_1988_22538/"
+    },
+    {
+      "id": "suzuki/solio/1",
+      "name": "Suzuki Solio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2005_884/"
+    },
+    {
+      "id": "suzuki/solio/2",
+      "name": "Suzuki Solio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2010_1381/"
+    },
+    {
+      "id": "suzuki/solio/3",
+      "name": "Suzuki Solio, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2015_3804/"
+    },
+    {
+      "id": "suzuki/solio/4",
+      "name": "Suzuki Solio, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2020_12511/"
+    },
+    {
+      "id": "suzuki/spacia/1",
+      "name": "Suzuki Spacia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2013_1974/"
+    },
+    {
+      "id": "suzuki/spacia/2",
+      "name": "Suzuki Spacia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2017_7957/"
+    },
+    {
+      "id": "suzuki/spacia/3",
+      "name": "Suzuki Spacia, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2023_19569/"
+    },
+    {
+      "id": "suzuki/splash/1",
+      "name": "Suzuki Splash, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/splash/g_2007_1418/"
+    },
+    {
+      "id": "suzuki/swace/1",
+      "name": "Suzuki Swace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swace/g_2020_23060/"
+    },
+    {
+      "id": "suzuki/swift/1",
+      "name": "Suzuki Swift, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2000_602/"
+    },
+    {
+      "id": "suzuki/swift/2",
+      "name": "Suzuki Swift, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_1989_8730/"
+    },
+    {
+      "id": "suzuki/swift/3",
+      "name": "Suzuki Swift, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2003_948/"
+    },
+    {
+      "id": "suzuki/swift/4",
+      "name": "Suzuki Swift, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2010_1458/"
+    },
+    {
+      "id": "suzuki/swift/5",
+      "name": "Suzuki Swift, 5 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2016_7417/"
+    },
+    {
+      "id": "suzuki/swift/6",
+      "name": "Suzuki Swift, 6 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2023_19737/"
+    },
+    {
+      "id": "suzuki/swift_plus/1",
+      "name": "Suzuki Swift+, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/swift_plus/g_2002_14161/"
+    },
+    {
+      "id": "suzuki/sx4/1",
+      "name": "Suzuki SX4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/sx4/g_2007_1283/"
+    },
+    {
+      "id": "suzuki/sx4/2",
+      "name": "Suzuki SX4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/sx4/g_2013_2064/"
+    },
+    {
+      "id": "suzuki/twin/1",
+      "name": "Suzuki Twin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/twin/g_2003_605/"
+    },
+    {
+      "id": "suzuki/verona/1",
+      "name": "Suzuki Verona, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/verona/g_2004_2327/"
+    },
+    {
+      "id": "suzuki/vitara/1",
+      "name": "Suzuki Vitara, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_1988_8830/"
+    },
+    {
+      "id": "suzuki/vitara/2",
+      "name": "Suzuki Vitara, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_1999_2328/"
+    },
+    {
+      "id": "suzuki/vitara/4",
+      "name": "Suzuki Vitara, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_2014_2760/"
+    },
+    {
+      "id": "suzuki/wagon_r/1",
+      "name": "Suzuki Wagon R, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_1993_606/"
+    },
+    {
+      "id": "suzuki/wagon_r/2",
+      "name": "Suzuki Wagon R, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_1998_607/"
+    },
+    {
+      "id": "suzuki/wagon_r/3",
+      "name": "Suzuki Wagon R, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2003_608/"
+    },
+    {
+      "id": "suzuki/wagon_r/4",
+      "name": "Suzuki Wagon R, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2008_1051/"
+    },
+    {
+      "id": "suzuki/wagon_r/5",
+      "name": "Suzuki Wagon R, 5 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2012_1800/"
+    },
+    {
+      "id": "suzuki/wagon_r/6",
+      "name": "Suzuki Wagon R, 6 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2017_7433/"
+    },
+    {
+      "id": "suzuki/wagon_r_plus/1",
+      "name": "Suzuki Wagon R Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_plus/g_1997_22246/"
+    },
+    {
+      "id": "suzuki/wagon_r_plus/2",
+      "name": "Suzuki Wagon R Plus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_plus/g_2000_13281/"
+    },
+    {
+      "id": "suzuki/wagon_r_smile/1",
+      "name": "Suzuki Wagon R Smile, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_smile/g_2021_13924/"
+    },
+    {
+      "id": "suzuki/wagon_r_solio/2",
+      "name": "Suzuki Wagon R Solio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_solio/g_2000_609/"
+    },
+    {
+      "id": "suzuki/wagon_r_wide/1",
+      "name": "Suzuki Wagon R Wide, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_wide/g_1997_611/"
+    },
+    {
+      "id": "suzuki/works/1",
+      "name": "Suzuki Works, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1987_24660/"
+    },
+    {
+      "id": "suzuki/works/2",
+      "name": "Suzuki Works, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1988_567/"
+    },
+    {
+      "id": "suzuki/works/3",
+      "name": "Suzuki Works, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1994_568/"
+    },
+    {
+      "id": "suzuki/works/4",
+      "name": "Suzuki Works, 4 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1998_10083/"
+    },
+    {
+      "id": "suzuki/x-90/1",
+      "name": "Suzuki X-90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/x-90/g_1994_561/"
+    },
+    {
+      "id": "suzuki/xbee/1",
+      "name": "Suzuki Xbee, 1 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/xbee/g_2017_7958/"
+    },
+    {
+      "id": "suzuki/xbee/2",
+      "name": "Suzuki Xbee, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/xbee/g_2025_23420/"
+    },
+    {
+      "id": "suzuki/xl7/2",
+      "name": "Suzuki XL7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/xl7/g_2006_2304/"
+    },
+    {
+      "id": "suzuki/xl7/3",
+      "name": "Suzuki XL7, 3 поколение",
+      "source": "https://www.drom.ru/catalog/suzuki/xl7/g_2020_24630/"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "manufacturer": "Wuling",
+  "cars": [
+    {
+      "id": "wuling/astra/1",
+      "name": "Wuling Asta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/astra/g_2021_22874/"
+    },
+    {
+      "id": "wuling/bingo/1",
+      "name": "Wuling Bingo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/bingo/g_2023_18387/"
+    },
+    {
+      "id": "wuling/fighting/1",
+      "name": "Wuling Fighting, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/fighting/g_2021_18393/"
+    },
+    {
+      "id": "wuling/hongguang/1",
+      "name": "Wuling Hongguang, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang/g_2010_18293/"
+    },
+    {
+      "id": "wuling/hongguang/3",
+      "name": "Wuling Hongguang, 3 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang/g_2024_24911/"
+    },
+    {
+      "id": "wuling/mini_ev/1",
+      "name": "Wuling Hongguang Mini EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/mini_ev/g_2022_18292/"
+    },
+    {
+      "id": "wuling/hongguang_plus/1",
+      "name": "Wuling Hongguang Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_plus/g_2019_18352/"
+    },
+    {
+      "id": "wuling/hongguang_s/1",
+      "name": "Wuling Hongguang S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_s/g_2013_18346/"
+    },
+    {
+      "id": "wuling/hongguang_s/2",
+      "name": "Wuling Hongguang S, 2 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_s/g_2018_19531/"
+    },
+    {
+      "id": "wuling/hongguang_s_classic/1",
+      "name": "Wuling Hongguang S Classic, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_s_classic/g_2018_19534/"
+    },
+    {
+      "id": "wuling/hongguang_s1/1",
+      "name": "Wuling Hongguang S1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_s1/g_2015_18350/"
+    },
+    {
+      "id": "wuling/hongguang_s3/1",
+      "name": "Wuling Hongguang S3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_s3/g_2017_18351/"
+    },
+    {
+      "id": "wuling/hongguang_v/1",
+      "name": "Wuling Hongguang V, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_v/g_2015_18347/"
+    },
+    {
+      "id": "wuling/hongguang_v/2",
+      "name": "Wuling Hongguang V, 2 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_v/g_2019_18348/"
+    },
+    {
+      "id": "wuling/jiachen/1",
+      "name": "Wuling Jiachen, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/jiachen/g_2022_18390/"
+    },
+    {
+      "id": "wuling/rongguang/1",
+      "name": "Wuling Rongguang, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/rongguang/g_2008_18402/"
+    },
+    {
+      "id": "wuling/rongguang_s/1",
+      "name": "Wuling Rongguang S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/rongguang_s/g_2013_18404/"
+    },
+    {
+      "id": "wuling/starlight/1",
+      "name": "Wuling Starlight, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/starlight/g_2023_20428/"
+    },
+    {
+      "id": "wuling/starlight_560/1",
+      "name": "Wuling Starlight 560, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/starlight_560/g_2025_25129/"
+    },
+    {
+      "id": "wuling/starlight_730/1",
+      "name": "Wuling Starlight 730, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/starlight_730/g_2025_24898/"
+    },
+    {
+      "id": "wuling/sunshine/2",
+      "name": "Wuling Sunshine, 2 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/sunshine/g_2013_19409/"
+    },
+    {
+      "id": "wuling/sunshine/3",
+      "name": "Wuling Sunshine, 3 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/sunshine/g_2024_24917/"
+    },
+    {
+      "id": "wuling/victory/1",
+      "name": "Wuling Victory, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/victory/g_2020_18391/"
+    },
+    {
+      "id": "wuling/xingchen/1",
+      "name": "Wuling Xingchen, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/xingchen/g_2021_24293/"
+    },
+    {
+      "id": "wuling/xingchi/1",
+      "name": "Wuling Xingchi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/xingchi/g_2021_18401/"
+    },
+    {
+      "id": "wuling/yangguang/1",
+      "name": "Wuling Yangguang, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/yangguang/g_2024_24919/"
+    },
+    {
+      "id": "wuling/yangguang_pro/1",
+      "name": "Wuling Yangguang Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/yangguang_pro/g_2026_24918/"
+    },
+    {
+      "id": "wuling/zhengcheng/1",
+      "name": "Wuling Zhengcheng, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/zhengcheng/g_2014_18392/"
+    },
+    {
+      "id": "wuling/zhengcheng/2",
+      "name": "Wuling Zhengcheng, 2 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/zhengcheng/g_2021_19757/"
+    },
+    {
+      "id": "wuling/zhiguang_ev/1",
+      "name": "Wuling Zhiguang EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/wuling/zhiguang_ev/g_2024_22148/"
+    }
+  ]
+}

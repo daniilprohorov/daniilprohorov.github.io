@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Skywell",
+  "cars": [
+    {
+      "id": "skywell/et5/1",
+      "name": "Skywell ET5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skywell/et5/g_2020_15363/"
+    },
+    {
+      "id": "skywell/ht-i/1",
+      "name": "Skywell HT-i, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skywell/ht-i/g_2023_18294/"
+    },
+    {
+      "id": "skywell/skyworth_ev6/1",
+      "name": "Skywell Skyworth EV6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/skywell/skyworth_ev6/g_2021_23026/"
+    }
+  ]
+}

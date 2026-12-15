@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Kawei",
+  "cars": [
+    {
+      "id": "kawei/k1/1",
+      "name": "Kawei K1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kawei/k1/g_2014_22809/"
+    },
+    {
+      "id": "kawei/k150/1",
+      "name": "Kawei K150, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kawei/k150/g_2016_22836/"
+    }
+  ]
+}

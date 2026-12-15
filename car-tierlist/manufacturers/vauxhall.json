@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Vauxhall",
+  "cars": [
+    {
+      "id": "vauxhall/viva/1",
+      "name": "Vauxhall Viva, 1 поколение",
+      "source": "https://www.drom.ru/catalog/vauxhall/viva/g_1963_22254/"
+    },
+    {
+      "id": "vauxhall/viva/2",
+      "name": "Vauxhall Viva, 2 поколение",
+      "source": "https://www.drom.ru/catalog/vauxhall/viva/g_1966_22255/"
+    },
+    {
+      "id": "vauxhall/viva/3",
+      "name": "Vauxhall Viva, 3 поколение",
+      "source": "https://www.drom.ru/catalog/vauxhall/viva/g_1970_22256/"
+    },
+    {
+      "id": "vauxhall/viva/4",
+      "name": "Vauxhall Viva, 4 поколение",
+      "source": "https://www.drom.ru/catalog/vauxhall/viva/g_2015_22258/"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "manufacturer": "Bentley",
+  "cars": [
+    {
+      "id": "bentley/arnage/1",
+      "name": "Bentley Arnage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/arnage/g_2002_16357/"
+    },
+    {
+      "id": "bentley/arnage/2",
+      "name": "Bentley Arnage, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/arnage/g_2004_2620/"
+    },
+    {
+      "id": "bentley/azure/1",
+      "name": "Bentley Azure, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/azure/g_1994_2621/"
+    },
+    {
+      "id": "bentley/azure/2",
+      "name": "Bentley Azure, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/azure/g_2006_16360/"
+    },
+    {
+      "id": "bentley/bentayga/1",
+      "name": "Bentley Bentayga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/bentayga/g_2016_4283/"
+    },
+    {
+      "id": "bentley/brooklands/1",
+      "name": "Bentley Brooklands, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/brooklands/g_1992_16363/"
+    },
+    {
+      "id": "bentley/brooklands/2",
+      "name": "Bentley Brooklands, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/brooklands/g_2007_16365/"
+    },
+    {
+      "id": "bentley/continental/1",
+      "name": "Bentley Continental, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/continental/g_1984_2623/"
+    },
+    {
+      "id": "bentley/continental_gt/1",
+      "name": "Bentley Continental GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2002_15461/"
+    },
+    {
+      "id": "bentley/continental_gt/2",
+      "name": "Bentley Continental GT, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2012_1869/"
+    },
+    {
+      "id": "bentley/continental_gt/3",
+      "name": "Bentley Continental GT, 3 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2017_7811/"
+    },
+    {
+      "id": "bentley/continental_gt/4",
+      "name": "Bentley Continental GT, 4 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2024_21964/"
+    },
+    {
+      "id": "bentley/eight/1",
+      "name": "Bentley Eight, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/eight/g_1984_16371/"
+    },
+    {
+      "id": "bentley/flying_spur/1",
+      "name": "Bentley Flying Spur, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2005_1868/"
+    },
+    {
+      "id": "bentley/flying_spur/2",
+      "name": "Bentley Flying Spur, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2013_3457/"
+    },
+    {
+      "id": "bentley/flying_spur/3",
+      "name": "Bentley Flying Spur, 3 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2019_9930/"
+    },
+    {
+      "id": "bentley/mulsanne/1",
+      "name": "Bentley Mulsanne, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/mulsanne/g_1980_16393/"
+    },
+    {
+      "id": "bentley/mulsanne/2",
+      "name": "Bentley Mulsanne, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/mulsanne/g_2010_1860/"
+    },
+    {
+      "id": "bentley/r-type/1",
+      "name": "Bentley R-Type, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/r-type/g_1952_16869/"
+    },
+    {
+      "id": "bentley/s/1",
+      "name": "Bentley S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/s/g_1955_16880/"
+    },
+    {
+      "id": "bentley/s/2",
+      "name": "Bentley S, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/s/g_1959_16910/"
+    },
+    {
+      "id": "bentley/s/3",
+      "name": "Bentley S, 3 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/s/g_1962_16913/"
+    },
+    {
+      "id": "bentley/t-series/1",
+      "name": "Bentley T-Series, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/t-series/g_1966_16855/"
+    },
+    {
+      "id": "bentley/t-series/2",
+      "name": "Bentley T-Series, 2 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/t-series/g_1977_16859/"
+    },
+    {
+      "id": "bentley/turbo_r/1",
+      "name": "Bentley Turbo R, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bentley/turbo_r/g_1985_2622/"
+    }
+  ]
+}

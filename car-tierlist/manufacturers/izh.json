@@ -1,0 +1,40 @@
+{
+  "manufacturer": "ИЖ",
+  "cars": [
+    {
+      "id": "izh/2125/1",
+      "name": "ИЖ 2125 Комби, 1 поколение",
+      "source": "https://www.drom.ru/catalog/izh/2125/g_1973_15287/"
+    },
+    {
+      "id": "izh/2126_oda/1",
+      "name": "ИЖ 2126 Ода, 1 поколение",
+      "source": "https://www.drom.ru/catalog/izh/2126_oda/g_1990_8273/"
+    },
+    {
+      "id": "izh/2126_oda/2",
+      "name": "ИЖ 2126 Ода, 2 поколение",
+      "source": "https://www.drom.ru/catalog/izh/2126_oda/g_1999_8096/"
+    },
+    {
+      "id": "izh/21261_oda_wagon/1",
+      "name": "ИЖ 21261 Фабула, 1 поколение",
+      "source": "https://www.drom.ru/catalog/izh/21261_oda_wagon/g_2002_9326/"
+    },
+    {
+      "id": "izh/2715/1",
+      "name": "ИЖ 2715, 1 поколение",
+      "source": "https://www.drom.ru/catalog/izh/2715/g_1972_10725/"
+    },
+    {
+      "id": "izh/2715/2",
+      "name": "ИЖ 2715, 2 поколение",
+      "source": "https://www.drom.ru/catalog/izh/2715/g_1982_7505/"
+    },
+    {
+      "id": "izh/2717/1",
+      "name": "ИЖ 2717, 1 поколение",
+      "source": "https://www.drom.ru/catalog/izh/2717/g_1997_7504/"
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "manufacturer": "BYD",
+  "cars": [
+    {
+      "id": "byd/atto_3/1",
+      "name": "BYD Atto 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/atto_3/g_2022_24914/"
+    },
+    {
+      "id": "byd/d1/1",
+      "name": "BYD D1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/d1/g_2020_22852/"
+    },
+    {
+      "id": "byd/dahan/1",
+      "name": "BYD Dahan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/dahan/g_2026_24669/"
+    },
+    {
+      "id": "byd/datang/1",
+      "name": "BYD Datang, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/datang/g_2026_24118/"
+    },
+    {
+      "id": "byd/destroyer_05/1",
+      "name": "BYD Destroyer 05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/destroyer_05/g_2021_16850/"
+    },
+    {
+      "id": "byd/dolphin/1",
+      "name": "BYD Dolphin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/dolphin/g_2022_24910/"
+    },
+    {
+      "id": "byd/e1/1",
+      "name": "BYD e1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/e1/g_2019_16849/"
+    },
+    {
+      "id": "byd/e2/1",
+      "name": "BYD e2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/e2/g_2019_16867/"
+    },
+    {
+      "id": "byd/e3/1",
+      "name": "BYD e3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/e3/g_2019_18170/"
+    },
+    {
+      "id": "byd/e5/1",
+      "name": "BYD e5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/e5/g_2015_16542/"
+    },
+    {
+      "id": "byd/e6/1",
+      "name": "BYD e6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/e6/g_2009_22754/"
+    },
+    {
+      "id": "byd/e7/1",
+      "name": "BYD e7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/e7/g_2025_21948/"
+    },
+    {
+      "id": "byd/e9/1",
+      "name": "BYD e9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/e9/g_2022_22851/"
+    },
+    {
+      "id": "byd/f0/1",
+      "name": "BYD F0, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/f0/g_2007_2955/"
+    },
+    {
+      "id": "byd/f3/1",
+      "name": "BYD F3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/f3/g_2005_1863/"
+    },
+    {
+      "id": "byd/f5/1",
+      "name": "BYD F5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/f5/g_2014_2570/"
+    },
+    {
+      "id": "byd/f6/1",
+      "name": "BYD F6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/f6/g_2007_2956/"
+    },
+    {
+      "id": "byd/f7/1",
+      "name": "BYD F7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/f7/g_2013_2957/"
+    },
+    {
+      "id": "byd/fangchengbao_formula_s/1",
+      "name": "BYD FangChengBao Formula S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_formula_s/g_2026_24671/"
+    },
+    {
+      "id": "byd/fangchengbao_formula_s_gt/1",
+      "name": "BYD FangChengBao Formula S GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_formula_s_gt/g_2026_24672/"
+    },
+    {
+      "id": "byd/fangchengbao_formula_sl/1",
+      "name": "BYD FangChengBao Formula SL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_formula_sl/g_2026_24670/"
+    },
+    {
+      "id": "byd/fangchengbao_leopard_5/1",
+      "name": "BYD FangChengBao Leopard 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_leopard_5/g_2023_19785/"
+    },
+    {
+      "id": "byd/fangchengbao_leopard_8/1",
+      "name": "BYD FangChengBao Leopard 8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_leopard_8/g_2024_20425/"
+    },
+    {
+      "id": "byd/fangchengbao_shark/1",
+      "name": "BYD FangChengBao Shark, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_shark/g_2026_25027/"
+    },
+    {
+      "id": "byd/fangchengbao_titanium_3/1",
+      "name": "BYD FangChengBao Titanium 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_3/g_2024_21880/"
+    },
+    {
+      "id": "byd/fangchengbao_titanium_7/1",
+      "name": "BYD FangChengBao Titanium 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_7/g_2025_23008/"
+    },
+    {
+      "id": "byd/fangchengbao_titanium_9/1",
+      "name": "BYD FangChengBao Titanium 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_9/g_2026_25028/"
+    },
+    {
+      "id": "byd/flyer/1",
+      "name": "BYD Flyer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/flyer/g_2005_2959/"
+    },
+    {
+      "id": "byd/frigate_07/1",
+      "name": "BYD Frigate 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/frigate_07/g_2022_16874/"
+    },
+    {
+      "id": "byd/g3/1",
+      "name": "BYD G3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/g3/g_2009_2960/"
+    },
+    {
+      "id": "byd/g6/1",
+      "name": "BYD G6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/g6/g_2010_2961/"
+    },
+    {
+      "id": "byd/han/1",
+      "name": "BYD Han, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/han/g_2020_15018/"
+    },
+    {
+      "id": "byd/han/2",
+      "name": "BYD Han, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/han/g_2026_25214/"
+    },
+    {
+      "id": "byd/han_l/1",
+      "name": "BYD Han L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/han_l/g_2025_21932/"
+    },
+    {
+      "id": "byd/l3/1",
+      "name": "BYD L3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/l3/g_2010_22815/"
+    },
+    {
+      "id": "byd/linghui_e5/1",
+      "name": "BYD Linghui e5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/linghui_e5/g_2026_24178/"
+    },
+    {
+      "id": "byd/linghui_e7/1",
+      "name": "BYD Linghui e7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/linghui_e7/g_2026_24177/"
+    },
+    {
+      "id": "byd/linghui_e9/1",
+      "name": "BYD Linghui e9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/linghui_e9/g_2026_24176/"
+    },
+    {
+      "id": "byd/linghui_m9/1",
+      "name": "BYD Linghui M9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/linghui_m9/g_2026_24179/"
+    },
+    {
+      "id": "byd/m6/1",
+      "name": "BYD M6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/m6/g_2010_2962/"
+    },
+    {
+      "id": "byd/qin/1",
+      "name": "BYD Qin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/qin/g_2013_2963/"
+    },
+    {
+      "id": "byd/qin_l/1",
+      "name": "BYD Qin L DM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/qin_l/g_2024_21639/"
+    },
+    {
+      "id": "byd/qin_l_ev/1",
+      "name": "BYD Qin L EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/qin_l_ev/g_2025_23096/"
+    },
+    {
+      "id": "byd/qin_max/1",
+      "name": "BYD Qin Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/qin_max/g_2025_23765/"
+    },
+    {
+      "id": "byd/qin_plus/1",
+      "name": "BYD Qin Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/qin_plus/g_2020_16872/"
+    },
+    {
+      "id": "byd/qin_plus/2",
+      "name": "BYD Qin Plus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/qin_plus/g_2026_24802/"
+    },
+    {
+      "id": "byd/qin_pro/1",
+      "name": "BYD Qin Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/qin_pro/g_2018_15823/"
+    },
+    {
+      "id": "byd/racco/1",
+      "name": "BYD Racco, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/racco/g_2025_24892/"
+    },
+    {
+      "id": "byd/s6/1",
+      "name": "BYD S6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/s6/g_2014_2563/"
+    },
+    {
+      "id": "byd/s7/1",
+      "name": "BYD S7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/s7/g_2014_2965/"
+    },
+    {
+      "id": "byd/sea-lion-05/1",
+      "name": "BYD Sea Lion 05 DM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-05/g_2024_21198/"
+    },
+    {
+      "id": "byd/sea-lion-05/2",
+      "name": "BYD Sea Lion 05 DM, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-05/g_2026_23980/"
+    },
+    {
+      "id": "byd/sea-lion-05-ev/1",
+      "name": "BYD Sea Lion 05 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-05-ev/g_2025_22274/"
+    },
+    {
+      "id": "byd/sea-lion-06/1",
+      "name": "BYD Sea Lion 06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-06/g_2025_22398/"
+    },
+    {
+      "id": "byd/sea_lion_07_dm/1",
+      "name": "BYD Sea Lion 07 DM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/sea_lion_07_dm/g_2025_22353/"
+    },
+    {
+      "id": "byd/sea_lion_07/1",
+      "name": "BYD Sea Lion 07 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/sea_lion_07/g_2025_25057/"
+    },
+    {
+      "id": "byd/sea_lion_08/1",
+      "name": "BYD Sea Lion 08, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/sea_lion_08/g_2026_24428/"
+    },
+    {
+      "id": "byd/seagull/1",
+      "name": "BYD Seagull, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seagull/g_2023_18198/"
+    },
+    {
+      "id": "byd/seagull/2",
+      "name": "BYD Seagull, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seagull/g_2026_24803/"
+    },
+    {
+      "id": "byd/seal/1",
+      "name": "BYD Seal, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal/g_2022_24896/"
+    },
+    {
+      "id": "byd/seal_5/1",
+      "name": "BYD Seal 05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal_5/g_2025_22010/"
+    },
+    {
+      "id": "byd/seal_06/1",
+      "name": "BYD Seal 06 DM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal_06/g_2024_21423/"
+    },
+    {
+      "id": "byd/seal_06_ev/1",
+      "name": "BYD Seal 06 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal_06_ev/g_2025_22478/"
+    },
+    {
+      "id": "byd/seal_06_gt/1",
+      "name": "BYD Seal 06 GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal_06_gt/g_2024_21422/"
+    },
+    {
+      "id": "byd/seal_07/1",
+      "name": "BYD Seal 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal_07/g_2023_21424/"
+    },
+    {
+      "id": "byd/seal_07/2",
+      "name": "BYD Seal 07, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal_07/g_2026_25137/"
+    },
+    {
+      "id": "byd/seal_08/1",
+      "name": "BYD Seal 08, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/seal_08/g_2026_24262/"
+    },
+    {
+      "id": "byd/shark/1",
+      "name": "BYD Shark, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/shark/g_2024_20554/"
+    },
+    {
+      "id": "byd/song/1",
+      "name": "BYD Song, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song/g_2015_13086/"
+    },
+    {
+      "id": "byd/song_l_dm/1",
+      "name": "BYD Song L DM, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song_l_dm/g_2024_21640/"
+    },
+    {
+      "id": "byd/song_l/1",
+      "name": "BYD Song L EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song_l/g_2023_20078/"
+    },
+    {
+      "id": "byd/song_max/1",
+      "name": "BYD Song Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song_max/g_2017_16857/"
+    },
+    {
+      "id": "byd/song_plus/1",
+      "name": "BYD Song Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song_plus/g_2020_16682/"
+    },
+    {
+      "id": "byd/song_pro/1",
+      "name": "BYD Song Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song_pro/g_2019_16852/"
+    },
+    {
+      "id": "byd/song_pro/2",
+      "name": "BYD Song Pro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song_pro/g_2024_21199/"
+    },
+    {
+      "id": "byd/song_ultra/1",
+      "name": "BYD Song Ultra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/song_ultra/g_2026_23967/"
+    },
+    {
+      "id": "byd/tang/2",
+      "name": "BYD Tang, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/tang/g_2018_16868/"
+    },
+    {
+      "id": "byd/tang/3",
+      "name": "BYD Tang, 3 поколение",
+      "source": "https://www.drom.ru/catalog/byd/tang/g_2026_24843/"
+    },
+    {
+      "id": "byd/tang_l/1",
+      "name": "BYD Tang L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/tang_l/g_2025_21931/"
+    },
+    {
+      "id": "byd/xia/1",
+      "name": "BYD Xia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/xia/g_2024_21658/"
+    },
+    {
+      "id": "byd/yangwang_dingyao/1",
+      "name": "BYD Yangwang Dingyao, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yangwang_dingyao/g_2026_25313/"
+    },
+    {
+      "id": "byd/yangwang_u7/1",
+      "name": "BYD Yangwang U7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yangwang_u7/g_2024_21673/"
+    },
+    {
+      "id": "byd/yangwang_u8/1",
+      "name": "BYD Yangwang U8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yangwang_u8/g_2023_18770/"
+    },
+    {
+      "id": "byd/yangwang_u9/1",
+      "name": "BYD Yangwang U9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yangwang_u9/g_2023_20079/"
+    },
+    {
+      "id": "byd/yuan/1",
+      "name": "BYD Yuan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yuan/g_2016_15021/"
+    },
+    {
+      "id": "byd/yuan_plus/1",
+      "name": "BYD Yuan Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yuan_plus/g_2021_15020/"
+    },
+    {
+      "id": "byd/yuan_plus/2",
+      "name": "BYD Yuan Plus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yuan_plus/g_2026_24263/"
+    },
+    {
+      "id": "byd/yuan_pro/1",
+      "name": "BYD Yuan Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yuan_pro/g_2021_15022/"
+    },
+    {
+      "id": "byd/yuan_up/1",
+      "name": "BYD Yuan Up, 1 поколение",
+      "source": "https://www.drom.ru/catalog/byd/yuan_up/g_2024_20166/"
+    }
+  ]
+}

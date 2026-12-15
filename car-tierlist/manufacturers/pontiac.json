@@ -1,0 +1,280 @@
+{
+  "manufacturer": "Pontiac",
+  "cars": [
+    {
+      "id": "pontiac/6000/1",
+      "name": "Pontiac 6000, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/6000/g_1982_3152/"
+    },
+    {
+      "id": "pontiac/aztek/1",
+      "name": "Pontiac Aztek, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/aztek/g_2000_15049/"
+    },
+    {
+      "id": "pontiac/bonneville/1",
+      "name": "Pontiac Bonneville, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1957_21264/"
+    },
+    {
+      "id": "pontiac/bonneville/2",
+      "name": "Pontiac Bonneville, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1957_21266/"
+    },
+    {
+      "id": "pontiac/bonneville/3",
+      "name": "Pontiac Bonneville, 3 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1958_21269/"
+    },
+    {
+      "id": "pontiac/bonneville/4",
+      "name": "Pontiac Bonneville, 4 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1960_21281/"
+    },
+    {
+      "id": "pontiac/bonneville/5",
+      "name": "Pontiac Bonneville, 5 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1964_21358/"
+    },
+    {
+      "id": "pontiac/bonneville/6",
+      "name": "Pontiac Bonneville, 6 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1970_21410/"
+    },
+    {
+      "id": "pontiac/bonneville/7",
+      "name": "Pontiac Bonneville, 7 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1976_21430/"
+    },
+    {
+      "id": "pontiac/bonneville/8",
+      "name": "Pontiac Bonneville, 8 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1981_21450/"
+    },
+    {
+      "id": "pontiac/bonneville/9",
+      "name": "Pontiac Bonneville, 9 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1986_21460/"
+    },
+    {
+      "id": "pontiac/bonneville/10",
+      "name": "Pontiac Bonneville, 10 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1991_10401/"
+    },
+    {
+      "id": "pontiac/bonneville/11",
+      "name": "Pontiac Bonneville, 11 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1999_3154/"
+    },
+    {
+      "id": "pontiac/fiero/1",
+      "name": "Pontiac Fiero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/fiero/g_1983_3164/"
+    },
+    {
+      "id": "pontiac/firebird/1",
+      "name": "Pontiac Firebird, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1967_15268/"
+    },
+    {
+      "id": "pontiac/firebird/2",
+      "name": "Pontiac Firebird, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1969_15281/"
+    },
+    {
+      "id": "pontiac/firebird/3",
+      "name": "Pontiac Firebird, 3 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1982_15289/"
+    },
+    {
+      "id": "pontiac/firebird/4",
+      "name": "Pontiac Firebird, 4 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1992_3165/"
+    },
+    {
+      "id": "pontiac/g6/1",
+      "name": "Pontiac G6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/g6/g_2005_3156/"
+    },
+    {
+      "id": "pontiac/grand_am/1",
+      "name": "Pontiac Grand Am, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1972_14982/"
+    },
+    {
+      "id": "pontiac/grand_am/2",
+      "name": "Pontiac Grand Am, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1977_14992/"
+    },
+    {
+      "id": "pontiac/grand_am/3",
+      "name": "Pontiac Grand Am, 3 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1984_12233/"
+    },
+    {
+      "id": "pontiac/grand_am/4",
+      "name": "Pontiac Grand Am, 4 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1991_12227/"
+    },
+    {
+      "id": "pontiac/grand_am/5",
+      "name": "Pontiac Grand Am, 5 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1998_3159/"
+    },
+    {
+      "id": "pontiac/grand_prix/1",
+      "name": "Pontiac Grand Prix, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1961_15323/"
+    },
+    {
+      "id": "pontiac/grand_prix/2",
+      "name": "Pontiac Grand Prix, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1964_15334/"
+    },
+    {
+      "id": "pontiac/grand_prix/3",
+      "name": "Pontiac Grand Prix, 3 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1968_20578/"
+    },
+    {
+      "id": "pontiac/grand_prix/4",
+      "name": "Pontiac Grand Prix, 4 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1972_20629/"
+    },
+    {
+      "id": "pontiac/grand_prix/5",
+      "name": "Pontiac Grand Prix, 5 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1977_20631/"
+    },
+    {
+      "id": "pontiac/grand_prix/6",
+      "name": "Pontiac Grand Prix, 6 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1987_20658/"
+    },
+    {
+      "id": "pontiac/grand_prix/7",
+      "name": "Pontiac Grand Prix, 7 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1996_20663/"
+    },
+    {
+      "id": "pontiac/grand_prix/8",
+      "name": "Pontiac Grand Prix, 8 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_2004_3160/"
+    },
+    {
+      "id": "pontiac/gto/1",
+      "name": "Pontiac GTO, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1963_15120/"
+    },
+    {
+      "id": "pontiac/gto/2",
+      "name": "Pontiac GTO, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1967_15149/"
+    },
+    {
+      "id": "pontiac/gto/3",
+      "name": "Pontiac GTO, 3 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1972_15158/"
+    },
+    {
+      "id": "pontiac/gto/4",
+      "name": "Pontiac GTO, 4 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1973_15159/"
+    },
+    {
+      "id": "pontiac/gto/5",
+      "name": "Pontiac GTO, 5 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_2003_15161/"
+    },
+    {
+      "id": "pontiac/lemans/1",
+      "name": "Pontiac Lemans, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1961_20333/"
+    },
+    {
+      "id": "pontiac/lemans/2",
+      "name": "Pontiac Lemans, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1963_20337/"
+    },
+    {
+      "id": "pontiac/lemans/3",
+      "name": "Pontiac Lemans, 3 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1967_20378/"
+    },
+    {
+      "id": "pontiac/lemans/4",
+      "name": "Pontiac Lemans, 4 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1972_20532/"
+    },
+    {
+      "id": "pontiac/lemans/5",
+      "name": "Pontiac Lemans, 5 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1977_20548/"
+    },
+    {
+      "id": "pontiac/lemans/6",
+      "name": "Pontiac Lemans, 6 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1986_3172/"
+    },
+    {
+      "id": "pontiac/montana/1",
+      "name": "Pontiac Montana, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/montana/g_1997_18988/"
+    },
+    {
+      "id": "pontiac/montana/2",
+      "name": "Pontiac Montana, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/montana/g_2004_3173/"
+    },
+    {
+      "id": "pontiac/solstice/1",
+      "name": "Pontiac Solstice, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/solstice/g_2008_15114/"
+    },
+    {
+      "id": "pontiac/sunbird/1",
+      "name": "Pontiac Sunbird, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/sunbird/g_1975_14935/"
+    },
+    {
+      "id": "pontiac/sunbird/2",
+      "name": "Pontiac Sunbird, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/sunbird/g_1983_14932/"
+    },
+    {
+      "id": "pontiac/sunfire/1",
+      "name": "Pontiac Sunfire, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/sunfire/g_1994_3162/"
+    },
+    {
+      "id": "pontiac/torrent/1",
+      "name": "Pontiac Torrent, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/torrent/g_2005_3175/"
+    },
+    {
+      "id": "pontiac/trans_sport/1",
+      "name": "Pontiac Trans Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/trans_sport/g_1989_10392/"
+    },
+    {
+      "id": "pontiac/trans_sport/2",
+      "name": "Pontiac Trans Sport, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/trans_sport/g_1996_3174/"
+    },
+    {
+      "id": "pontiac/vibe/1",
+      "name": "Pontiac Vibe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/vibe/g_2002_6047/"
+    },
+    {
+      "id": "pontiac/vibe/2",
+      "name": "Pontiac Vibe, 2 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/vibe/g_2008_1903/"
+    },
+    {
+      "id": "pontiac/wave/1",
+      "name": "Pontiac Wave, 1 поколение",
+      "source": "https://www.drom.ru/catalog/pontiac/wave/g_2004_15554/"
+    }
+  ]
+}

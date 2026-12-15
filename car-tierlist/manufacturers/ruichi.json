@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Ruichi",
+  "cars": [
+    {
+      "id": "ruichi/ec75/1",
+      "name": "Ruichi EC75, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ruichi/ec75/g_2023_25318/"
+    }
+  ]
+}

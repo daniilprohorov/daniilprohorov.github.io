@@ -1,0 +1,45 @@
+{
+  "manufacturer": "Packard",
+  "cars": [
+    {
+      "id": "packard/200/1",
+      "name": "Packard 200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/packard/200/g_1950_22313/"
+    },
+    {
+      "id": "packard/caribbean/1",
+      "name": "Packard Caribbean, 1 поколение",
+      "source": "https://www.drom.ru/catalog/packard/caribbean/g_1953_22314/"
+    },
+    {
+      "id": "packard/caribbean/2",
+      "name": "Packard Caribbean, 2 поколение",
+      "source": "https://www.drom.ru/catalog/packard/caribbean/g_1955_22316/"
+    },
+    {
+      "id": "packard/clipper/1",
+      "name": "Packard Clipper, 1 поколение",
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1945_22317/"
+    },
+    {
+      "id": "packard/clipper/2",
+      "name": "Packard Clipper, 2 поколение",
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1952_22319/"
+    },
+    {
+      "id": "packard/clipper/3",
+      "name": "Packard Clipper, 3 поколение",
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1954_22321/"
+    },
+    {
+      "id": "packard/clipper/4",
+      "name": "Packard Clipper, 4 поколение",
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1957_22323/"
+    },
+    {
+      "id": "packard/hawk/1",
+      "name": "Packard Hawk, 1 поколение",
+      "source": "https://www.drom.ru/catalog/packard/hawk/g_1957_22311/"
+    }
+  ]
+}

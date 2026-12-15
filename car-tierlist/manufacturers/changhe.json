@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Changhe",
+  "cars": [
+    {
+      "id": "changhe/ideal/1",
+      "name": "Changhe Ideal, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changhe/ideal/g_2003_13782/"
+    }
+  ]
+}

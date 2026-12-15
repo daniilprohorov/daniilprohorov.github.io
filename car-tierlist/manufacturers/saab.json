@@ -1,0 +1,100 @@
+{
+  "manufacturer": "Saab",
+  "cars": [
+    {
+      "id": "saab/9-2x/1",
+      "name": "Saab 9-2X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9-2x/g_2004_15146/"
+    },
+    {
+      "id": "saab/9-3/1",
+      "name": "Saab 9-3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9-3/g_1998_12919/"
+    },
+    {
+      "id": "saab/9-3/2",
+      "name": "Saab 9-3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9-3/g_2003_9767/"
+    },
+    {
+      "id": "saab/9-4x/1",
+      "name": "Saab 9-4X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9-4x/g_2010_15170/"
+    },
+    {
+      "id": "saab/9-5/1",
+      "name": "Saab 9-5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9-5/g_1997_12121/"
+    },
+    {
+      "id": "saab/9-5/2",
+      "name": "Saab 9-5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9-5/g_2009_15169/"
+    },
+    {
+      "id": "saab/9-7x/1",
+      "name": "Saab 9-7X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9-7x/g_2004_15171/"
+    },
+    {
+      "id": "saab/90/1",
+      "name": "Saab 90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/90/g_1984_15172/"
+    },
+    {
+      "id": "saab/92/1",
+      "name": "Saab 92, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/92/g_1949_15255/"
+    },
+    {
+      "id": "saab/93/1",
+      "name": "Saab 93, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/93/g_1955_15256/"
+    },
+    {
+      "id": "saab/95/1",
+      "name": "Saab 95, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/95/g_1959_15261/"
+    },
+    {
+      "id": "saab/96/1",
+      "name": "Saab 96, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/96/g_1960_15264/"
+    },
+    {
+      "id": "saab/99/1",
+      "name": "Saab 99, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/99/g_1967_15174/"
+    },
+    {
+      "id": "saab/900/1",
+      "name": "Saab 900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/900/g_1985_24412/"
+    },
+    {
+      "id": "saab/900/2",
+      "name": "Saab 900, 2 поколение",
+      "source": "https://www.drom.ru/catalog/saab/900/g_1993_12319/"
+    },
+    {
+      "id": "saab/9000/1",
+      "name": "Saab 9000, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/9000/g_1984_12199/"
+    },
+    {
+      "id": "saab/sonett/1",
+      "name": "Saab Sonett, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saab/sonett/g_1955_15278/"
+    },
+    {
+      "id": "saab/sonett/2",
+      "name": "Saab Sonett, 2 поколение",
+      "source": "https://www.drom.ru/catalog/saab/sonett/g_1966_15276/"
+    },
+    {
+      "id": "saab/sonett/3",
+      "name": "Saab Sonett, 3 поколение",
+      "source": "https://www.drom.ru/catalog/saab/sonett/g_1970_15275/"
+    }
+  ]
+}

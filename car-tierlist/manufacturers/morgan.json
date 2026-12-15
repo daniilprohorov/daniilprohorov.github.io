@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Morgan",
+  "cars": [
+    {
+      "id": "morgan/plus_4/1",
+      "name": "Morgan Plus 4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/morgan/plus_4/g_1950_22519/"
+    },
+    {
+      "id": "morgan/plus_4/2",
+      "name": "Morgan Plus 4, 2 поколение",
+      "source": "https://www.drom.ru/catalog/morgan/plus_4/g_1985_22520/"
+    },
+    {
+      "id": "morgan/plus_4/3",
+      "name": "Morgan Plus 4, 3 поколение",
+      "source": "https://www.drom.ru/catalog/morgan/plus_4/g_2004_22521/"
+    },
+    {
+      "id": "morgan/super_3/1",
+      "name": "Morgan Super 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/morgan/super_3/g_2022_25380/"
+    }
+  ]
+}

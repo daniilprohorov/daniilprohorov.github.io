@@ -1,0 +1,140 @@
+{
+  "manufacturer": "Aston Martin",
+  "cars": [
+    {
+      "id": "aston_martin/ar1/1",
+      "name": "Aston Martin AR1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/ar1/g_2003_2974/"
+    },
+    {
+      "id": "aston_martin/cygnet/1",
+      "name": "Aston Martin Cygnet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/cygnet/g_2011_2975/"
+    },
+    {
+      "id": "aston_martin/db11/1",
+      "name": "Aston Martin DB11, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/db11/g_2016_5050/"
+    },
+    {
+      "id": "aston_martin/db12/1",
+      "name": "Aston Martin DB12, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/db12/g_2023_23197/"
+    },
+    {
+      "id": "aston_martin/db5/1",
+      "name": "Aston Martin DB5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/db5/g_1963_11771/"
+    },
+    {
+      "id": "aston_martin/db7/1",
+      "name": "Aston Martin DB7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/db7/g_1994_2976/"
+    },
+    {
+      "id": "aston_martin/db9/1",
+      "name": "Aston Martin DB9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/db9/g_2003_11709/"
+    },
+    {
+      "id": "aston_martin/dbs/1",
+      "name": "Aston Martin DBS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_1967_11712/"
+    },
+    {
+      "id": "aston_martin/dbs/2",
+      "name": "Aston Martin DBS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_2007_1856/"
+    },
+    {
+      "id": "aston_martin/dbs/3",
+      "name": "Aston Martin DBS, 3 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_2018_11713/"
+    },
+    {
+      "id": "aston_martin/dbx/1",
+      "name": "Aston Martin DBX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/dbx/g_2019_10576/"
+    },
+    {
+      "id": "aston_martin/lagonda/1",
+      "name": "Aston Martin Lagonda, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/lagonda/g_1976_11714/"
+    },
+    {
+      "id": "aston_martin/lagonda_taraf/1",
+      "name": "Aston Martin Lagonda Taraf, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/lagonda_taraf/g_2014_25332/"
+    },
+    {
+      "id": "aston_martin/one-77/1",
+      "name": "Aston Martin One-77, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/one-77/g_2009_2977/"
+    },
+    {
+      "id": "aston_martin/rapide/1",
+      "name": "Aston Martin Rapide, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/rapide/g_2010_1854/"
+    },
+    {
+      "id": "aston_martin/tickford_capri/1",
+      "name": "Aston Martin Tickford Capri, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/tickford_capri/g_1985_11870/"
+    },
+    {
+      "id": "aston_martin/valen/1",
+      "name": "Aston Martin Valen, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/valen/g_2026_25033/"
+    },
+    {
+      "id": "aston_martin/vanquish/2",
+      "name": "Aston Martin Vanquish, 2 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/vanquish/g_2012_1857/"
+    },
+    {
+      "id": "aston_martin/vanquish/3",
+      "name": "Aston Martin Vanquish, 3 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/vanquish/g_2024_22277/"
+    },
+    {
+      "id": "aston_martin/vantage/1",
+      "name": "Aston Martin Vantage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_1977_11803/"
+    },
+    {
+      "id": "aston_martin/vantage/2",
+      "name": "Aston Martin Vantage, 2 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_1993_11805/"
+    },
+    {
+      "id": "aston_martin/vantage/3",
+      "name": "Aston Martin Vantage, 3 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_2005_1853/"
+    },
+    {
+      "id": "aston_martin/vantage/4",
+      "name": "Aston Martin Vantage, 4 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_2017_7966/"
+    },
+    {
+      "id": "aston_martin/virage/1",
+      "name": "Aston Martin Virage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/virage/g_1988_11782/"
+    },
+    {
+      "id": "aston_martin/virage/2",
+      "name": "Aston Martin Virage, 2 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/virage/g_2011_1861/"
+    },
+    {
+      "id": "aston_martin/zagato/1",
+      "name": "Aston Martin Zagato, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/zagato/g_1986_11732/"
+    },
+    {
+      "id": "aston_martin/zagato/2",
+      "name": "Aston Martin Zagato, 2 поколение",
+      "source": "https://www.drom.ru/catalog/aston_martin/zagato/g_2011_3347/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Marussia",
+  "cars": [
+    {
+      "id": "marussia/b1/1",
+      "name": "Marussia B1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/marussia/b1/g_2010_1934/"
+    },
+    {
+      "id": "marussia/b2/1",
+      "name": "Marussia B2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/marussia/b2/g_2010_1935/"
+    }
+  ]
+}

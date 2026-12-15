@@ -1,0 +1,250 @@
+{
+  "manufacturer": "Volvo",
+  "cars": [
+    {
+      "id": "volvo/260/1",
+      "name": "Volvo 260, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/260/g_1974_20651/"
+    },
+    {
+      "id": "volvo/340/1",
+      "name": "Volvo 340, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/340/g_1982_16536/"
+    },
+    {
+      "id": "volvo/343/1",
+      "name": "Volvo 343, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/343/g_1976_16103/"
+    },
+    {
+      "id": "volvo/345/1",
+      "name": "Volvo 345, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/345/g_1979_16104/"
+    },
+    {
+      "id": "volvo/360/1",
+      "name": "Volvo 360, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/360/g_1982_20990/"
+    },
+    {
+      "id": "volvo/440/1",
+      "name": "Volvo 440, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/440/g_1988_12256/"
+    },
+    {
+      "id": "volvo/460/1",
+      "name": "Volvo 460, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/460/g_1988_3216/"
+    },
+    {
+      "id": "volvo/480/1",
+      "name": "Volvo 480, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/480/g_1986_16481/"
+    },
+    {
+      "id": "volvo/850/1",
+      "name": "Volvo 850, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/850/g_1991_3224/"
+    },
+    {
+      "id": "volvo/960/1",
+      "name": "Volvo 960, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/960/g_1990_12282/"
+    },
+    {
+      "id": "volvo/c30/1",
+      "name": "Volvo C30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/c30/g_2006_6615/"
+    },
+    {
+      "id": "volvo/c40/1",
+      "name": "Volvo C40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/c40/g_2021_24081/"
+    },
+    {
+      "id": "volvo/c70/1",
+      "name": "Volvo C70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/c70/g_1996_3342/"
+    },
+    {
+      "id": "volvo/c70/2",
+      "name": "Volvo C70, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/c70/g_2005_24002/"
+    },
+    {
+      "id": "volvo/ec40/1",
+      "name": "Volvo EC40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/ec40/g_2024_25450/"
+    },
+    {
+      "id": "volvo/em90/1",
+      "name": "Volvo EM90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/em90/g_2023_19811/"
+    },
+    {
+      "id": "volvo/es90/1",
+      "name": "Volvo ES90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/es90/g_2026_25259/"
+    },
+    {
+      "id": "volvo/ex30/1",
+      "name": "Volvo EX30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/ex30/g_2023_23997/"
+    },
+    {
+      "id": "volvo/ex40/1",
+      "name": "Volvo EX40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/ex40/g_2024_23996/"
+    },
+    {
+      "id": "volvo/ex60/1",
+      "name": "Volvo EX60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/ex60/g_2026_24041/"
+    },
+    {
+      "id": "volvo/ex90/1",
+      "name": "Volvo EX90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/ex90/g_2026_25260/"
+    },
+    {
+      "id": "volvo/s40/1",
+      "name": "Volvo S40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s40/g_1995_6180/"
+    },
+    {
+      "id": "volvo/s40/2",
+      "name": "Volvo S40, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s40/g_2003_6186/"
+    },
+    {
+      "id": "volvo/s60/1",
+      "name": "Volvo S60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s60/g_2000_6150/"
+    },
+    {
+      "id": "volvo/s60/2",
+      "name": "Volvo S60, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s60/g_2010_4544/"
+    },
+    {
+      "id": "volvo/s60/3",
+      "name": "Volvo S60, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s60/g_2018_8416/"
+    },
+    {
+      "id": "volvo/s70/1",
+      "name": "Volvo S70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s70/g_1996_3234/"
+    },
+    {
+      "id": "volvo/s80/1",
+      "name": "Volvo S80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s80/g_1998_6055/"
+    },
+    {
+      "id": "volvo/s80/2",
+      "name": "Volvo S80, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s80/g_2006_6071/"
+    },
+    {
+      "id": "volvo/s90/1",
+      "name": "Volvo S90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s90/g_2016_23016/"
+    },
+    {
+      "id": "volvo/s90/2",
+      "name": "Volvo S90, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/s90/g_2016_5072/"
+    },
+    {
+      "id": "volvo/v40/1",
+      "name": "Volvo V40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v40/g_1997_16656/"
+    },
+    {
+      "id": "volvo/v40/2",
+      "name": "Volvo V40, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v40/g_2012_1982/"
+    },
+    {
+      "id": "volvo/v50/1",
+      "name": "Volvo V50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v50/g_2003_9275/"
+    },
+    {
+      "id": "volvo/v60/1",
+      "name": "Volvo V60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v60/g_2010_1553/"
+    },
+    {
+      "id": "volvo/v60/2",
+      "name": "Volvo V60, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v60/g_2018_8209/"
+    },
+    {
+      "id": "volvo/v70/1",
+      "name": "Volvo V70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v70/g_1996_13140/"
+    },
+    {
+      "id": "volvo/v70/2",
+      "name": "Volvo V70, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v70/g_2000_9276/"
+    },
+    {
+      "id": "volvo/v70/3",
+      "name": "Volvo V70, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v70/g_2007_12413/"
+    },
+    {
+      "id": "volvo/v90/1",
+      "name": "Volvo V90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v90/g_1996_3341/"
+    },
+    {
+      "id": "volvo/v90/2",
+      "name": "Volvo V90, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/v90/g_2016_7094/"
+    },
+    {
+      "id": "volvo/xc40/1",
+      "name": "Volvo XC40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc40/g_2017_7858/"
+    },
+    {
+      "id": "volvo/xc60/1",
+      "name": "Volvo XC60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc60/g_2008_4602/"
+    },
+    {
+      "id": "volvo/xc60/2",
+      "name": "Volvo XC60, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc60/g_2017_7513/"
+    },
+    {
+      "id": "volvo/xc70/2",
+      "name": "Volvo XC70, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2002_6310/"
+    },
+    {
+      "id": "volvo/xc70/3",
+      "name": "Volvo XC70, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2007_6319/"
+    },
+    {
+      "id": "volvo/xc70/4",
+      "name": "Volvo XC70, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2025_24078/"
+    },
+    {
+      "id": "volvo/xc90/1",
+      "name": "Volvo XC90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc90/g_2002_5201/"
+    },
+    {
+      "id": "volvo/xc90/2",
+      "name": "Volvo XC90, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volvo/xc90/g_2014_2612/"
+    }
+  ]
+}

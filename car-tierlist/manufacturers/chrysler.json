@@ -1,0 +1,415 @@
+{
+  "manufacturer": "Chrysler",
+  "cars": [
+    {
+      "id": "chrysler/180/1",
+      "name": "Chrysler 180, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/180/g_1970_13972/"
+    },
+    {
+      "id": "chrysler/200/1",
+      "name": "Chrysler 200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/200/g_2011_3004/"
+    },
+    {
+      "id": "chrysler/200/2",
+      "name": "Chrysler 200, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/200/g_2014_3003/"
+    },
+    {
+      "id": "chrysler/300/1",
+      "name": "Chrysler 300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300/g_1961_14063/"
+    },
+    {
+      "id": "chrysler/300/2",
+      "name": "Chrysler 300, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300/g_1964_14070/"
+    },
+    {
+      "id": "chrysler/300/3",
+      "name": "Chrysler 300, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300/g_1968_14083/"
+    },
+    {
+      "id": "chrysler/300_letter_series/1",
+      "name": "Chrysler 300 Letter Series, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1955_14100/"
+    },
+    {
+      "id": "chrysler/300_letter_series/2",
+      "name": "Chrysler 300 Letter Series, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1956_14102/"
+    },
+    {
+      "id": "chrysler/300_letter_series/3",
+      "name": "Chrysler 300 Letter Series, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1959_14113/"
+    },
+    {
+      "id": "chrysler/300_letter_series/4",
+      "name": "Chrysler 300 Letter Series, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1962_14122/"
+    },
+    {
+      "id": "chrysler/300_letter_series/5",
+      "name": "Chrysler 300 Letter Series, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1964_14125/"
+    },
+    {
+      "id": "chrysler/300c/1",
+      "name": "Chrysler 300C, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300c/g_2004_8244/"
+    },
+    {
+      "id": "chrysler/300c/2",
+      "name": "Chrysler 300C, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300c/g_2012_1718/"
+    },
+    {
+      "id": "chrysler/300m/1",
+      "name": "Chrysler 300M, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/300m/g_1998_9023/"
+    },
+    {
+      "id": "chrysler/aspen/1",
+      "name": "Chrysler Aspen, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/aspen/g_2006_18875/"
+    },
+    {
+      "id": "chrysler/cirrus/1",
+      "name": "Chrysler Cirrus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/cirrus/g_1995_3009/"
+    },
+    {
+      "id": "chrysler/concorde/1",
+      "name": "Chrysler Concorde, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/concorde/g_1992_3006/"
+    },
+    {
+      "id": "chrysler/concorde/2",
+      "name": "Chrysler Concorde, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/concorde/g_1998_5906/"
+    },
+    {
+      "id": "chrysler/cordoba/1",
+      "name": "Chrysler Cordoba, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/cordoba/g_1975_12674/"
+    },
+    {
+      "id": "chrysler/cordoba/2",
+      "name": "Chrysler Cordoba, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/cordoba/g_1980_12675/"
+    },
+    {
+      "id": "chrysler/crossfire/1",
+      "name": "Chrysler Crossfire, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/crossfire/g_2003_3008/"
+    },
+    {
+      "id": "chrysler/fifth_avenue/1",
+      "name": "Chrysler Fifth Avenue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/fifth_avenue/g_1982_13986/"
+    },
+    {
+      "id": "chrysler/grand_voyager/2",
+      "name": "Chrysler Grand Voyager, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_1990_7369/"
+    },
+    {
+      "id": "chrysler/grand_voyager/3",
+      "name": "Chrysler Grand Voyager, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_1995_7370/"
+    },
+    {
+      "id": "chrysler/grand_voyager/4",
+      "name": "Chrysler Grand Voyager, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_2000_9030/"
+    },
+    {
+      "id": "chrysler/grand_voyager/5",
+      "name": "Chrysler Grand Voyager, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_2008_7376/"
+    },
+    {
+      "id": "chrysler/imperial/5",
+      "name": "Chrysler Imperial, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1946_13988/"
+    },
+    {
+      "id": "chrysler/imperial/6",
+      "name": "Chrysler Imperial, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1949_13990/"
+    },
+    {
+      "id": "chrysler/imperial/7",
+      "name": "Chrysler Imperial, 7 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1954_14001/"
+    },
+    {
+      "id": "chrysler/imperial/8",
+      "name": "Chrysler Imperial, 8 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1956_14005/"
+    },
+    {
+      "id": "chrysler/imperial/9",
+      "name": "Chrysler Imperial, 9 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1966_14035/"
+    },
+    {
+      "id": "chrysler/imperial/10",
+      "name": "Chrysler Imperial, 10 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1968_14041/"
+    },
+    {
+      "id": "chrysler/imperial/11",
+      "name": "Chrysler Imperial, 11 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1973_14052/"
+    },
+    {
+      "id": "chrysler/imperial/12",
+      "name": "Chrysler Imperial, 12 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1980_14055/"
+    },
+    {
+      "id": "chrysler/imperial/13",
+      "name": "Chrysler Imperial, 13 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1989_14056/"
+    },
+    {
+      "id": "chrysler/intrepid/1",
+      "name": "Chrysler Intrepid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/intrepid/g_1992_11553/"
+    },
+    {
+      "id": "chrysler/intrepid/2",
+      "name": "Chrysler Intrepid, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/intrepid/g_1997_3011/"
+    },
+    {
+      "id": "chrysler/le_baron/1",
+      "name": "Chrysler Le Baron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1977_11545/"
+    },
+    {
+      "id": "chrysler/le_baron/2",
+      "name": "Chrysler Le Baron, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1982_10413/"
+    },
+    {
+      "id": "chrysler/le_baron/3",
+      "name": "Chrysler Le Baron, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1987_3013/"
+    },
+    {
+      "id": "chrysler/lhs/1",
+      "name": "Chrysler LHS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/lhs/g_1993_10422/"
+    },
+    {
+      "id": "chrysler/lhs/2",
+      "name": "Chrysler LHS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/lhs/g_1998_3016/"
+    },
+    {
+      "id": "chrysler/neon/1",
+      "name": "Chrysler Neon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/neon/g_1994_7113/"
+    },
+    {
+      "id": "chrysler/neon/2",
+      "name": "Chrysler Neon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/neon/g_1999_3017/"
+    },
+    {
+      "id": "chrysler/new_yorker/2",
+      "name": "Chrysler New Yorker, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1946_18996/"
+    },
+    {
+      "id": "chrysler/new_yorker/3",
+      "name": "Chrysler New Yorker, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1949_19002/"
+    },
+    {
+      "id": "chrysler/new_yorker/4",
+      "name": "Chrysler New Yorker, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1954_19037/"
+    },
+    {
+      "id": "chrysler/new_yorker/5",
+      "name": "Chrysler New Yorker, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1956_19073/"
+    },
+    {
+      "id": "chrysler/new_yorker/6",
+      "name": "Chrysler New Yorker, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1959_19090/"
+    },
+    {
+      "id": "chrysler/new_yorker/7",
+      "name": "Chrysler New Yorker, 7 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1964_19114/"
+    },
+    {
+      "id": "chrysler/new_yorker/8",
+      "name": "Chrysler New Yorker, 8 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1968_19125/"
+    },
+    {
+      "id": "chrysler/new_yorker/9",
+      "name": "Chrysler New Yorker, 9 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1973_19144/"
+    },
+    {
+      "id": "chrysler/new_yorker/10",
+      "name": "Chrysler New Yorker, 10 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1978_19152/"
+    },
+    {
+      "id": "chrysler/new_yorker/11",
+      "name": "Chrysler New Yorker, 11 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1981_19153/"
+    },
+    {
+      "id": "chrysler/new_yorker/12",
+      "name": "Chrysler New Yorker, 12 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1983_12412/"
+    },
+    {
+      "id": "chrysler/new_yorker/13",
+      "name": "Chrysler New Yorker, 13 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1987_12403/"
+    },
+    {
+      "id": "chrysler/new_yorker/14",
+      "name": "Chrysler New Yorker, 14 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1993_3018/"
+    },
+    {
+      "id": "chrysler/newport/1",
+      "name": "Chrysler Newport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1960_17846/"
+    },
+    {
+      "id": "chrysler/newport/2",
+      "name": "Chrysler Newport, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1964_17856/"
+    },
+    {
+      "id": "chrysler/newport/3",
+      "name": "Chrysler Newport, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1968_17872/"
+    },
+    {
+      "id": "chrysler/newport/4",
+      "name": "Chrysler Newport, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1973_17883/"
+    },
+    {
+      "id": "chrysler/newport/5",
+      "name": "Chrysler Newport, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1978_17889/"
+    },
+    {
+      "id": "chrysler/pacifica/1",
+      "name": "Chrysler Pacifica, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/pacifica/g_2003_3021/"
+    },
+    {
+      "id": "chrysler/pacifica/2",
+      "name": "Chrysler Pacifica, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/pacifica/g_2016_7875/"
+    },
+    {
+      "id": "chrysler/prowler/1",
+      "name": "Chrysler Prowler, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/prowler/g_2001_3022/"
+    },
+    {
+      "id": "chrysler/pt_cruiser/1",
+      "name": "Chrysler PT Cruiser, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/pt_cruiser/g_2004_12616/"
+    },
+    {
+      "id": "chrysler/saratoga/4",
+      "name": "Chrysler Saratoga, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/saratoga/g_1989_3025/"
+    },
+    {
+      "id": "chrysler/sebring/1",
+      "name": "Chrysler Sebring, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_1995_3490/"
+    },
+    {
+      "id": "chrysler/sebring/2",
+      "name": "Chrysler Sebring, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_2000_9024/"
+    },
+    {
+      "id": "chrysler/sebring/3",
+      "name": "Chrysler Sebring, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_2007_9033/"
+    },
+    {
+      "id": "chrysler/stratus/1",
+      "name": "Chrysler Stratus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/stratus/g_1995_3029/"
+    },
+    {
+      "id": "chrysler/town_country/2",
+      "name": "Chrysler Town and Country, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_1990_10499/"
+    },
+    {
+      "id": "chrysler/town_country/3",
+      "name": "Chrysler Town and Country, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_1995_10500/"
+    },
+    {
+      "id": "chrysler/town_country/4",
+      "name": "Chrysler Town and Country, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_2000_10504/"
+    },
+    {
+      "id": "chrysler/town_country/5",
+      "name": "Chrysler Town and Country, 5 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_2007_10506/"
+    },
+    {
+      "id": "chrysler/vision/1",
+      "name": "Chrysler Vision, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/vision/g_1992_3031/"
+    },
+    {
+      "id": "chrysler/voyager/1",
+      "name": "Chrysler Voyager, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1988_7149/"
+    },
+    {
+      "id": "chrysler/voyager/2",
+      "name": "Chrysler Voyager, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1991_7148/"
+    },
+    {
+      "id": "chrysler/voyager/3",
+      "name": "Chrysler Voyager, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1995_9027/"
+    },
+    {
+      "id": "chrysler/voyager/4",
+      "name": "Chrysler Voyager, 4 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_2000_9028/"
+    },
+    {
+      "id": "chrysler/voyager/6",
+      "name": "Chrysler Voyager, 6 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_2019_18873/"
+    },
+    {
+      "id": "chrysler/ypsilon/1",
+      "name": "Chrysler Ypsilon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chrysler/ypsilon/g_2012_15260/"
+    }
+  ]
+}

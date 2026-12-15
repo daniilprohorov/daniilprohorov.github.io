@@ -1,0 +1,145 @@
+{
+  "manufacturer": "Roewe",
+  "cars": [
+    {
+      "id": "roewe/750/1",
+      "name": "Roewe 750, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/750/g_2006_22838/"
+    },
+    {
+      "id": "roewe/950/1",
+      "name": "Roewe 950, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/950/g_2012_17525/"
+    },
+    {
+      "id": "roewe/clever/1",
+      "name": "Roewe Clever, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/clever/g_2020_17512/"
+    },
+    {
+      "id": "roewe/d5x/1",
+      "name": "Roewe D5X DMH, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/d5x/g_2024_25113/"
+    },
+    {
+      "id": "roewe/d6/1",
+      "name": "Roewe D6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/d6/g_2025_25107/"
+    },
+    {
+      "id": "roewe/d7/1",
+      "name": "Roewe D7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/d7/g_2023_20165/"
+    },
+    {
+      "id": "roewe/e50/1",
+      "name": "Roewe E50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/e50/g_2012_17523/"
+    },
+    {
+      "id": "roewe/e6/1",
+      "name": "Roewe E6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/e6/g_2025_25114/"
+    },
+    {
+      "id": "roewe/e950/1",
+      "name": "Roewe e950, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/e950/g_2015_17524/"
+    },
+    {
+      "id": "roewe/ei5/1",
+      "name": "Roewe ei5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/ei5/g_2017_12034/"
+    },
+    {
+      "id": "roewe/ei6/1",
+      "name": "Roewe ei6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/ei6/g_2016_17495/"
+    },
+    {
+      "id": "roewe/i5/1",
+      "name": "Roewe i5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/i5/g_2017_17510/"
+    },
+    {
+      "id": "roewe/i6/1",
+      "name": "Roewe i6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/i6/g_2016_17492/"
+    },
+    {
+      "id": "roewe/i6/2",
+      "name": "Roewe i6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/i6/g_2026_25101/"
+    },
+    {
+      "id": "roewe/i6_max/1",
+      "name": "Roewe i6 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/i6_max/g_2020_17491/"
+    },
+    {
+      "id": "roewe/i6_plus/1",
+      "name": "Roewe i6 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/i6_plus/g_2019_20162/"
+    },
+    {
+      "id": "roewe/imax8/1",
+      "name": "Roewe iMAX8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/imax8/g_2020_16709/"
+    },
+    {
+      "id": "roewe/jiayue_07/1",
+      "name": "Roewe Jiayue 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/jiayue_07/g_2026_25139/"
+    },
+    {
+      "id": "roewe/m7/1",
+      "name": "Roewe M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/m7/g_2025_23948/"
+    },
+    {
+      "id": "roewe/marvel_x/1",
+      "name": "Roewe Marvel X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/marvel_x/g_2018_17490/"
+    },
+    {
+      "id": "roewe/rx3/1",
+      "name": "Roewe RX3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx3/g_2017_17484/"
+    },
+    {
+      "id": "roewe/rx3_pro/1",
+      "name": "Roewe RX3 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx3_pro/g_2021_17483/"
+    },
+    {
+      "id": "roewe/rx5/1",
+      "name": "Roewe RX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx5/g_2016_17480/"
+    },
+    {
+      "id": "roewe/rx5/2",
+      "name": "Roewe RX5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx5/g_2022_19990/"
+    },
+    {
+      "id": "roewe/rx5_max/1",
+      "name": "Roewe RX5 Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx5_max/g_2019_17349/"
+    },
+    {
+      "id": "roewe/rx5_plus/1",
+      "name": "Roewe RX5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx5_plus/g_2020_17481/"
+    },
+    {
+      "id": "roewe/rx8/1",
+      "name": "Roewe RX8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx8/g_2018_17479/"
+    },
+    {
+      "id": "roewe/rx9/1",
+      "name": "Roewe RX9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/roewe/rx9/g_2022_19880/"
+    }
+  ]
+}

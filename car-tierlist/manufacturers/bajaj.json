@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Bajaj",
+  "cars": [
+    {
+      "id": "bajaj/qute/1",
+      "name": "Bajaj Qute, 1 поколение",
+      "source": "https://www.drom.ru/catalog/bajaj/qute/g_2015_21067/"
+    }
+  ]
+}

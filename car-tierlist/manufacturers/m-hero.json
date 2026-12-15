@@ -1,0 +1,15 @@
+{
+  "manufacturer": "M-Hero",
+  "cars": [
+    {
+      "id": "m-hero/i/1",
+      "name": "M-Hero I, 1 поколение",
+      "source": "https://www.drom.ru/catalog/m-hero/i/g_2023_19576/"
+    },
+    {
+      "id": "m-hero/m817/1",
+      "name": "M-Hero M817, 1 поколение",
+      "source": "https://www.drom.ru/catalog/m-hero/m817/g_2025_23213/"
+    }
+  ]
+}

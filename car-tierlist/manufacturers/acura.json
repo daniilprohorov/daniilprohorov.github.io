@@ -1,0 +1,195 @@
+{
+  "manufacturer": "Acura",
+  "cars": [
+    {
+      "id": "acura/adx/1",
+      "name": "Acura ADX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/adx/g_2024_23314/"
+    },
+    {
+      "id": "acura/cdx/1",
+      "name": "Acura CDX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/cdx/g_2016_16807/"
+    },
+    {
+      "id": "acura/cl/1",
+      "name": "Acura CL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/cl/g_1996_3767/"
+    },
+    {
+      "id": "acura/cl/2",
+      "name": "Acura CL, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/cl/g_2000_3089/"
+    },
+    {
+      "id": "acura/el/1",
+      "name": "Acura EL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/el/g_1996_3897/"
+    },
+    {
+      "id": "acura/el/2",
+      "name": "Acura EL, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/el/g_2000_3898/"
+    },
+    {
+      "id": "acura/ilx/1",
+      "name": "Acura ILX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/ilx/g_2012_3090/"
+    },
+    {
+      "id": "acura/integra/1",
+      "name": "Acura Integra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/integra/g_1985_14761/"
+    },
+    {
+      "id": "acura/integra/2",
+      "name": "Acura Integra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/integra/g_1989_3092/"
+    },
+    {
+      "id": "acura/integra/3",
+      "name": "Acura Integra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/acura/integra/g_1993_3770/"
+    },
+    {
+      "id": "acura/integra/4",
+      "name": "Acura Integra, 4 поколение",
+      "source": "https://www.drom.ru/catalog/acura/integra/g_2022_16971/"
+    },
+    {
+      "id": "acura/legend/1",
+      "name": "Acura Legend, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/legend/g_1986_14758/"
+    },
+    {
+      "id": "acura/legend/2",
+      "name": "Acura Legend, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/legend/g_1990_14759/"
+    },
+    {
+      "id": "acura/mdx/1",
+      "name": "Acura MDX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2000_3772/"
+    },
+    {
+      "id": "acura/mdx/2",
+      "name": "Acura MDX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2006_6702/"
+    },
+    {
+      "id": "acura/mdx/3",
+      "name": "Acura MDX, 3 поколение",
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2014_2047/"
+    },
+    {
+      "id": "acura/mdx/4",
+      "name": "Acura MDX, 4 поколение",
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2020_14325/"
+    },
+    {
+      "id": "acura/nsx/1",
+      "name": "Acura NSX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/nsx/g_1989_3096/"
+    },
+    {
+      "id": "acura/nsx/2",
+      "name": "Acura NSX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/nsx/g_2015_3589/"
+    },
+    {
+      "id": "acura/rdx/1",
+      "name": "Acura RDX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/rdx/g_2006_3773/"
+    },
+    {
+      "id": "acura/rdx/2",
+      "name": "Acura RDX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/rdx/g_2012_2048/"
+    },
+    {
+      "id": "acura/rdx/3",
+      "name": "Acura RDX, 3 поколение",
+      "source": "https://www.drom.ru/catalog/acura/rdx/g_2018_21705/"
+    },
+    {
+      "id": "acura/rl/1",
+      "name": "Acura RL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/rl/g_1995_3097/"
+    },
+    {
+      "id": "acura/rl/2",
+      "name": "Acura RL, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/rl/g_2004_21720/"
+    },
+    {
+      "id": "acura/rlx/1",
+      "name": "Acura RLX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/rlx/g_2012_3098/"
+    },
+    {
+      "id": "acura/rsx/1",
+      "name": "Acura RSX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/rsx/g_2001_3099/"
+    },
+    {
+      "id": "acura/slx/1",
+      "name": "Acura SLX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/slx/g_1995_16819/"
+    },
+    {
+      "id": "acura/tl/1",
+      "name": "Acura TL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tl/g_1996_3100/"
+    },
+    {
+      "id": "acura/tl/2",
+      "name": "Acura TL, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tl/g_1998_3775/"
+    },
+    {
+      "id": "acura/tl/3",
+      "name": "Acura TL, 3 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tl/g_2003_3776/"
+    },
+    {
+      "id": "acura/tl/4",
+      "name": "Acura TL, 4 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tl/g_2008_21714/"
+    },
+    {
+      "id": "acura/tlx/1",
+      "name": "Acura TLX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tlx/g_2014_2259/"
+    },
+    {
+      "id": "acura/tlx/2",
+      "name": "Acura TLX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tlx/g_2020_16810/"
+    },
+    {
+      "id": "acura/tsx/1",
+      "name": "Acura TSX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tsx/g_2003_3778/"
+    },
+    {
+      "id": "acura/tsx/2",
+      "name": "Acura TSX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/tsx/g_2008_3779/"
+    },
+    {
+      "id": "acura/vigor/1",
+      "name": "Acura Vigor, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/vigor/g_1991_16825/"
+    },
+    {
+      "id": "acura/zdx/1",
+      "name": "Acura ZDX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/acura/zdx/g_2009_21716/"
+    },
+    {
+      "id": "acura/zdx/2",
+      "name": "Acura ZDX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/acura/zdx/g_2024_23305/"
+    }
+  ]
+}

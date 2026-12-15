@@ -1,0 +1,120 @@
+{
+  "manufacturer": "Baojun",
+  "cars": [
+    {
+      "id": "baojun/310/1",
+      "name": "Baojun 310, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/310/g_2017_18445/"
+    },
+    {
+      "id": "baojun/360/1",
+      "name": "Baojun 360, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/360/g_2018_18443/"
+    },
+    {
+      "id": "baojun/510/1",
+      "name": "Baojun 510, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/510/g_2016_18447/"
+    },
+    {
+      "id": "baojun/530/1",
+      "name": "Baojun 530, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/530/g_2017_18450/"
+    },
+    {
+      "id": "baojun/730/1",
+      "name": "Baojun 730, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/730/g_2014_18466/"
+    },
+    {
+      "id": "baojun/730/2",
+      "name": "Baojun 730, 2 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/730/g_2017_18468/"
+    },
+    {
+      "id": "baojun/e100/1",
+      "name": "Baojun E100, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/e100/g_2017_18470/"
+    },
+    {
+      "id": "baojun/e200/1",
+      "name": "Baojun E200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/e200/g_2018_18472/"
+    },
+    {
+      "id": "baojun/e300/1",
+      "name": "Baojun E300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/e300/g_2020_18253/"
+    },
+    {
+      "id": "baojun/e6/1",
+      "name": "Baojun E6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/e6/g_2025_25212/"
+    },
+    {
+      "id": "baojun/kiwi_ev/1",
+      "name": "Baojun KiWi EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/kiwi_ev/g_2021_18479/"
+    },
+    {
+      "id": "baojun/rc-5/1",
+      "name": "Baojun RC-5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/rc-5/g_2020_18486/"
+    },
+    {
+      "id": "baojun/rc-6/1",
+      "name": "Baojun RC-6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/rc-6/g_2019_18487/"
+    },
+    {
+      "id": "baojun/rm-5/1",
+      "name": "Baojun RM-5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/rm-5/g_2019_18488/"
+    },
+    {
+      "id": "baojun/rs-3/1",
+      "name": "Baojun RS-3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/rs-3/g_2019_18499/"
+    },
+    {
+      "id": "baojun/rs-5/1",
+      "name": "Baojun RS-5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/rs-5/g_2019_18511/"
+    },
+    {
+      "id": "baojun/rs-7/1",
+      "name": "Baojun RS-7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/rs-7/g_2020_18510/"
+    },
+    {
+      "id": "baojun/valli/1",
+      "name": "Baojun Valli, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/valli/g_2021_18478/"
+    },
+    {
+      "id": "baojun/xiangjing/1",
+      "name": "Baojun Xiangjing, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/xiangjing/g_2024_25208/"
+    },
+    {
+      "id": "baojun/yep/1",
+      "name": "Baojun Yep, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/yep/g_2023_18477/"
+    },
+    {
+      "id": "baojun/yep_plus/1",
+      "name": "Baojun Yep Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/yep_plus/g_2023_22506/"
+    },
+    {
+      "id": "baojun/yunduo/1",
+      "name": "Baojun Yunduo Cloud, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/yunduo/g_2023_19833/"
+    },
+    {
+      "id": "baojun/yunhai/1",
+      "name": "Baojun Yunhai, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baojun/yunhai/g_2024_25205/"
+    }
+  ]
+}

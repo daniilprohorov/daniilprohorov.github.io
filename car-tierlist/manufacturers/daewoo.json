@@ -1,0 +1,170 @@
+{
+  "manufacturer": "Daewoo",
+  "cars": [
+    {
+      "id": "daewoo/alpheon/1",
+      "name": "Daewoo Alpheon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/alpheon/g_2010_3274/"
+    },
+    {
+      "id": "daewoo/cielo/1",
+      "name": "Daewoo Cielo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/cielo/g_1994_3278/"
+    },
+    {
+      "id": "daewoo/damas/1",
+      "name": "Daewoo Damas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/damas/g_1991_9002/"
+    },
+    {
+      "id": "daewoo/damas/2",
+      "name": "Daewoo Damas, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/damas/g_2003_3272/"
+    },
+    {
+      "id": "daewoo/espero/1",
+      "name": "Daewoo Espero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/espero/g_1990_5916/"
+    },
+    {
+      "id": "daewoo/evanda/1",
+      "name": "Daewoo Evanda, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/evanda/g_2002_3271/"
+    },
+    {
+      "id": "daewoo/g2x/1",
+      "name": "Daewoo G2X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/g2x/g_2007_3270/"
+    },
+    {
+      "id": "daewoo/gentra/1",
+      "name": "Daewoo Gentra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/gentra/g_2005_5922/"
+    },
+    {
+      "id": "daewoo/gentra/2",
+      "name": "Daewoo Gentra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/gentra/g_2013_2085/"
+    },
+    {
+      "id": "daewoo/kalos/1",
+      "name": "Daewoo Kalos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/kalos/g_2002_3268/"
+    },
+    {
+      "id": "daewoo/korando/1",
+      "name": "Daewoo Korando, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/korando/g_1999_3267/"
+    },
+    {
+      "id": "daewoo/lacetti/1",
+      "name": "Daewoo Lacetti, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/lacetti/g_2002_7157/"
+    },
+    {
+      "id": "daewoo/lacetti/2",
+      "name": "Daewoo Lacetti, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/lacetti/g_2008_7160/"
+    },
+    {
+      "id": "daewoo/lanos/1",
+      "name": "Daewoo Lanos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/lanos/g_1997_5934/"
+    },
+    {
+      "id": "daewoo/leganza/1",
+      "name": "Daewoo Leganza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/leganza/g_1997_3264/"
+    },
+    {
+      "id": "daewoo/lemans/1",
+      "name": "Daewoo LeMans, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/lemans/g_1986_3263/"
+    },
+    {
+      "id": "daewoo/lublin_3/1",
+      "name": "Daewoo Lublin 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/lublin_3/g_1997_11617/"
+    },
+    {
+      "id": "daewoo/magnus/1",
+      "name": "Daewoo Magnus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/magnus/g_1999_5929/"
+    },
+    {
+      "id": "daewoo/matiz/1",
+      "name": "Daewoo Matiz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_1998_15547/"
+    },
+    {
+      "id": "daewoo/matiz/2",
+      "name": "Daewoo Matiz, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_2005_15546/"
+    },
+    {
+      "id": "daewoo/matiz/3",
+      "name": "Daewoo Matiz, 3 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_2009_12477/"
+    },
+    {
+      "id": "daewoo/nexia/1",
+      "name": "Daewoo Nexia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/nexia/g_1994_5392/"
+    },
+    {
+      "id": "daewoo/nubira/1",
+      "name": "Daewoo Nubira, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/nubira/g_1997_7132/"
+    },
+    {
+      "id": "daewoo/nubira/2",
+      "name": "Daewoo Nubira, 2 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/nubira/g_2002_7330/"
+    },
+    {
+      "id": "daewoo/prince/1",
+      "name": "Daewoo Prince, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/prince/g_1991_3259/"
+    },
+    {
+      "id": "daewoo/racer/1",
+      "name": "Daewoo Racer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/racer/g_1986_3258/"
+    },
+    {
+      "id": "daewoo/rezzo/1",
+      "name": "Daewoo Rezzo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/rezzo/g_2000_12081/"
+    },
+    {
+      "id": "daewoo/royale/1",
+      "name": "Daewoo Royale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/royale/g_1983_13401/"
+    },
+    {
+      "id": "daewoo/sens/1",
+      "name": "Daewoo Sens, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/sens/g_2002_3280/"
+    },
+    {
+      "id": "daewoo/tacuma/1",
+      "name": "Daewoo Tacuma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/tacuma/g_2000_9879/"
+    },
+    {
+      "id": "daewoo/tico/1",
+      "name": "Daewoo Tico, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/tico/g_1996_3256/"
+    },
+    {
+      "id": "daewoo/tosca/1",
+      "name": "Daewoo Tosca, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/tosca/g_2006_9862/"
+    },
+    {
+      "id": "daewoo/winstorm/1",
+      "name": "Daewoo Winstorm, 1 поколение",
+      "source": "https://www.drom.ru/catalog/daewoo/winstorm/g_2006_1807/"
+    }
+  ]
+}

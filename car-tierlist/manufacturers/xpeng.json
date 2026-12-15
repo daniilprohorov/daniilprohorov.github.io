@@ -1,0 +1,80 @@
+{
+  "manufacturer": "Xpeng",
+  "cars": [
+    {
+      "id": "xpeng/g3/1",
+      "name": "Xpeng G3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/g3/g_2018_12046/"
+    },
+    {
+      "id": "xpeng/g6/1",
+      "name": "Xpeng G6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/g6/g_2026_25297/"
+    },
+    {
+      "id": "xpeng/g7/1",
+      "name": "Xpeng G7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/g7/g_2025_21912/"
+    },
+    {
+      "id": "xpeng/g9/1",
+      "name": "Xpeng G9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/g9/g_2026_25298/"
+    },
+    {
+      "id": "xpeng/g9l/1",
+      "name": "Xpeng G9L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/g9l/g_2026_25293/"
+    },
+    {
+      "id": "xpeng/gx/1",
+      "name": "Xpeng GX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/gx/g_2026_24565/"
+    },
+    {
+      "id": "xpeng/l03/1",
+      "name": "Xpeng L03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/l03/g_2026_25294/"
+    },
+    {
+      "id": "xpeng/l05/1",
+      "name": "Xpeng L05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/l05/g_2026_25295/"
+    },
+    {
+      "id": "xpeng/m03/1",
+      "name": "Xpeng M03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/m03/g_2024_21354/"
+    },
+    {
+      "id": "xpeng/p5/1",
+      "name": "Xpeng P5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/p5/g_2021_17304/"
+    },
+    {
+      "id": "xpeng/p7/1",
+      "name": "Xpeng P7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/p7/g_2020_12615/"
+    },
+    {
+      "id": "xpeng/p7/2",
+      "name": "Xpeng P7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/p7/g_2025_22526/"
+    },
+    {
+      "id": "xpeng/p7plus/1",
+      "name": "Xpeng P7+, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/p7plus/g_2024_21352/"
+    },
+    {
+      "id": "xpeng/p7plus/2",
+      "name": "Xpeng P7+, 2 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/p7plus/g_2026_24169/"
+    },
+    {
+      "id": "xpeng/x9/1",
+      "name": "Xpeng X9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xpeng/x9/g_2026_25296/"
+    }
+  ]
+}

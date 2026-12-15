@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Spyker",
+  "cars": [
+    {
+      "id": "spyker/c8/1",
+      "name": "Spyker C8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/spyker/c8/g_2001_23619/"
+    },
+    {
+      "id": "spyker/c8/2",
+      "name": "Spyker C8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/spyker/c8/g_2008_23621/"
+    },
+    {
+      "id": "spyker/c8/3",
+      "name": "Spyker C8, 3 поколение",
+      "source": "https://www.drom.ru/catalog/spyker/c8/g_2016_23622/"
+    }
+  ]
+}

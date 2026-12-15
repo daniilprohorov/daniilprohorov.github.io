@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Hafei",
+  "cars": [
+    {
+      "id": "hafei/brio/1",
+      "name": "Hafei Brio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hafei/brio/g_2002_12332/"
+    },
+    {
+      "id": "hafei/princip/1",
+      "name": "Hafei Princip, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hafei/princip/g_2005_18070/"
+    },
+    {
+      "id": "hafei/saibao/1",
+      "name": "Hafei Saibao, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hafei/saibao/g_2005_22770/"
+    },
+    {
+      "id": "hafei/sigma/1",
+      "name": "Hafei Sigma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hafei/sigma/g_2002_18825/"
+    },
+    {
+      "id": "hafei/simbo/1",
+      "name": "Hafei Simbo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hafei/simbo/g_2006_12385/"
+    }
+  ]
+}

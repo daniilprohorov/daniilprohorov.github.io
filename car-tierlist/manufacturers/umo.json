@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Umo",
+  "cars": [
+    {
+      "id": "umo/5/1",
+      "name": "Umo 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/umo/5/g_2026_24197/"
+    },
+    {
+      "id": "umo/8/1",
+      "name": "Umo 8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/umo/8/g_2026_24754/"
+    }
+  ]
+}

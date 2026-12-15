@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Coda",
+  "cars": [
+    {
+      "id": "coda/ev/1",
+      "name": "Coda EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/coda/ev/g_2012_24294/"
+    }
+  ]
+}

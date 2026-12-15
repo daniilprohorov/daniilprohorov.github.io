@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Barkas",
+  "cars": [
+    {
+      "id": "barkas/b1000/1",
+      "name": "Barkas B1000, 1 поколение",
+      "source": "https://www.drom.ru/catalog/barkas/b1000/g_1961_10992/"
+    }
+  ]
+}

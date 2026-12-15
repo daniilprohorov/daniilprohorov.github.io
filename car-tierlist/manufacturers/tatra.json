@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Tatra",
+  "cars": [
+    {
+      "id": "tatra/613/1",
+      "name": "Tatra 613, 1 поколение",
+      "source": "https://www.drom.ru/catalog/tatra/613/g_1984_22543/"
+    }
+  ]
+}

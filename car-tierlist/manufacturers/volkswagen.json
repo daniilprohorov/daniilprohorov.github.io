@@ -1,0 +1,820 @@
+{
+  "manufacturer": "Volkswagen",
+  "cars": [
+    {
+      "id": "volkswagen/amarok/1",
+      "name": "Volkswagen Amarok, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/amarok/g_2010_2054/"
+    },
+    {
+      "id": "volkswagen/amarok/2",
+      "name": "Volkswagen Amarok, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/amarok/g_2022_15762/"
+    },
+    {
+      "id": "volkswagen/arteon/1",
+      "name": "Volkswagen Arteon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/arteon/g_2017_11628/"
+    },
+    {
+      "id": "volkswagen/atlas/1",
+      "name": "Volkswagen Atlas, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/atlas/g_2016_20008/"
+    },
+    {
+      "id": "volkswagen/atlas_cross_sport/1",
+      "name": "Volkswagen Atlas Cross Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/atlas_cross_sport/g_2019_20012/"
+    },
+    {
+      "id": "volkswagen/beetle/1",
+      "name": "Volkswagen Beetle, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/beetle/g_1997_9234/"
+    },
+    {
+      "id": "volkswagen/beetle/2",
+      "name": "Volkswagen Beetle, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/beetle/g_2011_2063/"
+    },
+    {
+      "id": "volkswagen/bora/1",
+      "name": "Volkswagen Bora, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_1998_1909/"
+    },
+    {
+      "id": "volkswagen/bora/2",
+      "name": "Volkswagen Bora, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2006_14219/"
+    },
+    {
+      "id": "volkswagen/bora/3",
+      "name": "Volkswagen Bora, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2008_14217/"
+    },
+    {
+      "id": "volkswagen/bora/4",
+      "name": "Volkswagen Bora, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2016_14216/"
+    },
+    {
+      "id": "volkswagen/bora/5",
+      "name": "Volkswagen Bora, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2018_14059/"
+    },
+    {
+      "id": "volkswagen/c_trek/1",
+      "name": "Volkswagen C-Trek, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/c_trek/g_2016_22211/"
+    },
+    {
+      "id": "volkswagen/caddy/1",
+      "name": "Volkswagen Caddy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_1982_14228/"
+    },
+    {
+      "id": "volkswagen/caddy/2",
+      "name": "Volkswagen Caddy, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_1996_3788/"
+    },
+    {
+      "id": "volkswagen/caddy/3",
+      "name": "Volkswagen Caddy, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2003_9236/"
+    },
+    {
+      "id": "volkswagen/caddy/4",
+      "name": "Volkswagen Caddy, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2015_3759/"
+    },
+    {
+      "id": "volkswagen/caddy/5",
+      "name": "Volkswagen Caddy, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2020_10699/"
+    },
+    {
+      "id": "volkswagen/california/5",
+      "name": "Volkswagen California, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/california/g_2003_3313/"
+    },
+    {
+      "id": "volkswagen/california/6",
+      "name": "Volkswagen California, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/california/g_2015_3799/"
+    },
+    {
+      "id": "volkswagen/caravelle/3",
+      "name": "Volkswagen Caravelle, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_1979_18678/"
+    },
+    {
+      "id": "volkswagen/caravelle/4",
+      "name": "Volkswagen Caravelle, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_1990_10489/"
+    },
+    {
+      "id": "volkswagen/caravelle/5",
+      "name": "Volkswagen Caravelle, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2002_3312/"
+    },
+    {
+      "id": "volkswagen/caravelle/6",
+      "name": "Volkswagen Caravelle, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2015_3794/"
+    },
+    {
+      "id": "volkswagen/caravelle/7",
+      "name": "Volkswagen Caravelle, 7 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2024_23193/"
+    },
+    {
+      "id": "volkswagen/corrado/1",
+      "name": "Volkswagen Corrado, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/corrado/g_1988_12710/"
+    },
+    {
+      "id": "volkswagen/eos/1",
+      "name": "Volkswagen Eos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/eos/g_2005_12785/"
+    },
+    {
+      "id": "volkswagen/fox/1",
+      "name": "Volkswagen Fox, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_1987_14230/"
+    },
+    {
+      "id": "volkswagen/fox/2",
+      "name": "Volkswagen Fox, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_2003_13325/"
+    },
+    {
+      "id": "volkswagen/fox/3",
+      "name": "Volkswagen Fox, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_2009_14234/"
+    },
+    {
+      "id": "volkswagen/golf/1",
+      "name": "Volkswagen Golf, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1974_11502/"
+    },
+    {
+      "id": "volkswagen/golf/2",
+      "name": "Volkswagen Golf, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1983_7967/"
+    },
+    {
+      "id": "volkswagen/golf/3",
+      "name": "Volkswagen Golf, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1994_15650/"
+    },
+    {
+      "id": "volkswagen/golf/4",
+      "name": "Volkswagen Golf, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1999_8201/"
+    },
+    {
+      "id": "volkswagen/golf/5",
+      "name": "Volkswagen Golf, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2003_8195/"
+    },
+    {
+      "id": "volkswagen/golf/6",
+      "name": "Volkswagen Golf, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2008_7337/"
+    },
+    {
+      "id": "volkswagen/golf/7",
+      "name": "Volkswagen Golf, 7 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2012_7338/"
+    },
+    {
+      "id": "volkswagen/golf/8",
+      "name": "Volkswagen Golf, 8 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2019_9858/"
+    },
+    {
+      "id": "volkswagen/country/1",
+      "name": "Volkswagen Golf Country, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/country/g_1990_3334/"
+    },
+    {
+      "id": "volkswagen/golf_plus/5",
+      "name": "Volkswagen Golf Plus, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf_plus/g_2004_1510/"
+    },
+    {
+      "id": "volkswagen/golf_sportsvan/1",
+      "name": "Volkswagen Golf Sportsvan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/golf_sportsvan/g_2014_19765/"
+    },
+    {
+      "id": "volkswagen/id3/1",
+      "name": "Volkswagen ID.3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id3/g_2019_17934/"
+    },
+    {
+      "id": "volkswagen/id4/1",
+      "name": "Volkswagen ID.4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id4/g_2022_18162/"
+    },
+    {
+      "id": "volkswagen/id4_crozz/1",
+      "name": "Volkswagen ID.4 Crozz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id4_crozz/g_2020_17194/"
+    },
+    {
+      "id": "volkswagen/id4_x/1",
+      "name": "Volkswagen ID.4 X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id4_x/g_2020_17199/"
+    },
+    {
+      "id": "volkswagen/id5/1",
+      "name": "Volkswagen ID.5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id5/g_2021_14381/"
+    },
+    {
+      "id": "volkswagen/id6_crozz/1",
+      "name": "Volkswagen ID.6 Crozz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id6_crozz/g_2021_15336/"
+    },
+    {
+      "id": "volkswagen/id6_x/1",
+      "name": "Volkswagen ID.6 X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id6_x/g_2021_15337/"
+    },
+    {
+      "id": "volkswagen/id7/1",
+      "name": "Volkswagen ID.7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id7/g_2023_20127/"
+    },
+    {
+      "id": "volkswagen/id_aura_l5/1",
+      "name": "Volkswagen ID.Aura L5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id_aura_l5/g_2026_25367/"
+    },
+    {
+      "id": "volkswagen/idaura/1",
+      "name": "Volkswagen ID.Aura T6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idaura/g_2026_24942/"
+    },
+    {
+      "id": "volkswagen/idbuzz/1",
+      "name": "Volkswagen ID.Buzz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idbuzz/g_2025_23730/"
+    },
+    {
+      "id": "volkswagen/idcross/1",
+      "name": "Volkswagen ID.Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idcross/g_2026_24858/"
+    },
+    {
+      "id": "volkswagen/idera_5s/1",
+      "name": "Volkswagen ID.Era 5S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_5s/g_2026_25104/"
+    },
+    {
+      "id": "volkswagen/idera_5x/1",
+      "name": "Volkswagen ID.Era 5X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_5x/g_2026_25355/"
+    },
+    {
+      "id": "volkswagen/idera_8x/1",
+      "name": "Volkswagen ID.Era 8X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_8x/g_2026_25417/"
+    },
+    {
+      "id": "volkswagen/idera_9x/1",
+      "name": "Volkswagen ID.Era 9X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_9x/g_2026_23961/"
+    },
+    {
+      "id": "volkswagen/idpolo/1",
+      "name": "Volkswagen ID.Polo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/idpolo/g_2025_25178/"
+    },
+    {
+      "id": "volkswagen/id_tiguan/1",
+      "name": "Volkswagen ID.Tiguan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id_tiguan/g_2026_25446/"
+    },
+    {
+      "id": "volkswagen/id_unix/1",
+      "name": "Volkswagen ID.Unyx, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unix/g_2023_22571/"
+    },
+    {
+      "id": "volkswagen/id_unyx_6/1",
+      "name": "Volkswagen ID.Unyx 06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_6/g_2025_25125/"
+    },
+    {
+      "id": "volkswagen/id_unyx_07/1",
+      "name": "Volkswagen ID.Unyx 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_07/g_2026_25126/"
+    },
+    {
+      "id": "volkswagen/id_unyx_08/1",
+      "name": "Volkswagen ID.Unyx 08, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_08/g_2025_23603/"
+    },
+    {
+      "id": "volkswagen/id_unyx_09/1",
+      "name": "Volkswagen ID.Unyx 09, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_09/g_2026_25071/"
+    },
+    {
+      "id": "volkswagen/jetta/1",
+      "name": "Volkswagen Jetta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1979_12663/"
+    },
+    {
+      "id": "volkswagen/jetta/2",
+      "name": "Volkswagen Jetta, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1983_12632/"
+    },
+    {
+      "id": "volkswagen/jetta/3",
+      "name": "Volkswagen Jetta, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1993_20117/"
+    },
+    {
+      "id": "volkswagen/jetta/4",
+      "name": "Volkswagen Jetta, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1998_6166/"
+    },
+    {
+      "id": "volkswagen/jetta/5",
+      "name": "Volkswagen Jetta, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2005_5319/"
+    },
+    {
+      "id": "volkswagen/jetta/6",
+      "name": "Volkswagen Jetta, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2010_1488/"
+    },
+    {
+      "id": "volkswagen/jetta/7",
+      "name": "Volkswagen Jetta, 7 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2018_8124/"
+    },
+    {
+      "id": "volkswagen/k70/1",
+      "name": "Volkswagen K70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/k70/g_1969_20642/"
+    },
+    {
+      "id": "volkswagen/kaefer/1",
+      "name": "Volkswagen Kaefer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/kaefer/g_1938_14909/"
+    },
+    {
+      "id": "volkswagen/lamando/1",
+      "name": "Volkswagen Lamando, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/lamando/g_2014_21189/"
+    },
+    {
+      "id": "volkswagen/lamando_l/1",
+      "name": "Volkswagen Lamando L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/lamando_l/g_2022_20698/"
+    },
+    {
+      "id": "volkswagen/lavida/3",
+      "name": "Volkswagen Lavida, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/lavida/g_2018_12038/"
+    },
+    {
+      "id": "volkswagen/lavida/4",
+      "name": "Volkswagen Lavida, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/lavida/g_2025_23975/"
+    },
+    {
+      "id": "volkswagen/lavida_xr/1",
+      "name": "Volkswagen Lavida XR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/lavida_xr/g_2023_19311/"
+    },
+    {
+      "id": "volkswagen/lupo/1",
+      "name": "Volkswagen Lupo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/lupo/g_1998_3294/"
+    },
+    {
+      "id": "volkswagen/magotan/2",
+      "name": "Volkswagen Magotan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/magotan/g_2019_18769/"
+    },
+    {
+      "id": "volkswagen/multivan/4",
+      "name": "Volkswagen Multivan, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_1990_3824/"
+    },
+    {
+      "id": "volkswagen/multivan/5",
+      "name": "Volkswagen Multivan, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2003_2609/"
+    },
+    {
+      "id": "volkswagen/multivan/6",
+      "name": "Volkswagen Multivan, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2015_3797/"
+    },
+    {
+      "id": "volkswagen/multivan/7",
+      "name": "Volkswagen Multivan, 7 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2021_13548/"
+    },
+    {
+      "id": "volkswagen/passat/1",
+      "name": "Volkswagen Passat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1973_8869/"
+    },
+    {
+      "id": "volkswagen/passat/2",
+      "name": "Volkswagen Passat, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1985_8871/"
+    },
+    {
+      "id": "volkswagen/passat/3",
+      "name": "Volkswagen Passat, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1988_8444/"
+    },
+    {
+      "id": "volkswagen/passat/4",
+      "name": "Volkswagen Passat, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1993_8442/"
+    },
+    {
+      "id": "volkswagen/passat/5",
+      "name": "Volkswagen Passat, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1996_8144/"
+    },
+    {
+      "id": "volkswagen/passat/6",
+      "name": "Volkswagen Passat, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2005_8127/"
+    },
+    {
+      "id": "volkswagen/passat/7",
+      "name": "Volkswagen Passat, 7 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2010_1489/"
+    },
+    {
+      "id": "volkswagen/passat/8",
+      "name": "Volkswagen Passat, 8 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2014_3715/"
+    },
+    {
+      "id": "volkswagen/passat/9",
+      "name": "Volkswagen Passat, 9 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2024_23181/"
+    },
+    {
+      "id": "volkswagen/passat_cc/1",
+      "name": "Volkswagen Passat CC, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_cc/g_2008_1490/"
+    },
+    {
+      "id": "volkswagen/passat_cc/2",
+      "name": "Volkswagen Passat CC, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_cc/g_2017_14300/"
+    },
+    {
+      "id": "volkswagen/passat_epro/1",
+      "name": "Volkswagen Passat ePro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_epro/g_2026_25128/"
+    },
+    {
+      "id": "volkswagen/passat_pro/9",
+      "name": "Volkswagen Passat Pro, 9 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_pro/g_2024_24096/"
+    },
+    {
+      "id": "volkswagen/phaeton/1",
+      "name": "Volkswagen Phaeton, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/phaeton/g_2002_1491/"
+    },
+    {
+      "id": "volkswagen/phideon/1",
+      "name": "Volkswagen Phideon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/phideon/g_2020_20699/"
+    },
+    {
+      "id": "volkswagen/pointer/1",
+      "name": "Volkswagen Pointer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/pointer/g_2004_9834/"
+    },
+    {
+      "id": "volkswagen/polo/1",
+      "name": "Volkswagen Polo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1975_14698/"
+    },
+    {
+      "id": "volkswagen/polo/2",
+      "name": "Volkswagen Polo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1985_8749/"
+    },
+    {
+      "id": "volkswagen/polo/3",
+      "name": "Volkswagen Polo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1996_14676/"
+    },
+    {
+      "id": "volkswagen/polo/4",
+      "name": "Volkswagen Polo, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2001_8837/"
+    },
+    {
+      "id": "volkswagen/polo/5",
+      "name": "Volkswagen Polo, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2010_1487/"
+    },
+    {
+      "id": "volkswagen/polo/6",
+      "name": "Volkswagen Polo, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2020_10873/"
+    },
+    {
+      "id": "volkswagen/rabbit/2",
+      "name": "Volkswagen Rabbit, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/rabbit/g_2005_15204/"
+    },
+    {
+      "id": "volkswagen/routan/1",
+      "name": "Volkswagen Routan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/routan/g_2008_3302/"
+    },
+    {
+      "id": "volkswagen/sagitar/3",
+      "name": "Volkswagen Sagitar, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/sagitar/g_2019_23376/"
+    },
+    {
+      "id": "volkswagen/sagitar_l/1",
+      "name": "Volkswagen Sagitar L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/sagitar_l/g_2025_23442/"
+    },
+    {
+      "id": "volkswagen/sagitar_s/1",
+      "name": "Volkswagen Sagitar S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/sagitar_s/g_2026_24949/"
+    },
+    {
+      "id": "volkswagen/santana/1",
+      "name": "Volkswagen Santana, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/santana/g_1981_24840/"
+    },
+    {
+      "id": "volkswagen/santana/7",
+      "name": "Volkswagen Santana, 7 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/santana/g_2016_20697/"
+    },
+    {
+      "id": "volkswagen/saveiro/1",
+      "name": "Volkswagen Saveiro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_1983_14256/"
+    },
+    {
+      "id": "volkswagen/saveiro/2",
+      "name": "Volkswagen Saveiro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_1996_14253/"
+    },
+    {
+      "id": "volkswagen/saveiro/3",
+      "name": "Volkswagen Saveiro, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_2009_11812/"
+    },
+    {
+      "id": "volkswagen/scirocco/1",
+      "name": "Volkswagen Scirocco, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_1973_14240/"
+    },
+    {
+      "id": "volkswagen/scirocco/2",
+      "name": "Volkswagen Scirocco, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_1981_14242/"
+    },
+    {
+      "id": "volkswagen/scirocco/3",
+      "name": "Volkswagen Scirocco, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_2009_1486/"
+    },
+    {
+      "id": "volkswagen/sharan/1",
+      "name": "Volkswagen Sharan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/sharan/g_1997_16474/"
+    },
+    {
+      "id": "volkswagen/sharan/2",
+      "name": "Volkswagen Sharan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/sharan/g_2010_16472/"
+    },
+    {
+      "id": "volkswagen/t-cross/1",
+      "name": "Volkswagen T-Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/t-cross/g_2019_18163/"
+    },
+    {
+      "id": "volkswagen/t-roc/1",
+      "name": "Volkswagen T-Roc, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/t-roc/g_2020_18164/"
+    },
+    {
+      "id": "volkswagen/t-roc/2",
+      "name": "Volkswagen T-Roc, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/t-roc/g_2025_23338/"
+    },
+    {
+      "id": "volkswagen/tacqua/1",
+      "name": "Volkswagen Tacqua, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tacqua/g_2019_19188/"
+    },
+    {
+      "id": "volkswagen/taigo/1",
+      "name": "Volkswagen Taigo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/taigo/g_2021_24703/"
+    },
+    {
+      "id": "volkswagen/talagon/1",
+      "name": "Volkswagen Talagon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/talagon/g_2021_17205/"
+    },
+    {
+      "id": "volkswagen/taos/1",
+      "name": "Volkswagen Taos, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/taos/g_2020_13020/"
+    },
+    {
+      "id": "volkswagen/tavendor/1",
+      "name": "Volkswagen Tavendor, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tavendor/g_2022_17156/"
+    },
+    {
+      "id": "volkswagen/tayron/1",
+      "name": "Volkswagen Tayron, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tayron/g_2018_17385/"
+    },
+    {
+      "id": "volkswagen/tayron_l/1",
+      "name": "Volkswagen Tayron L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tayron_l/g_2024_21665/"
+    },
+    {
+      "id": "volkswagen/tayron_x/1",
+      "name": "Volkswagen Tayron X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tayron_x/g_2020_17386/"
+    },
+    {
+      "id": "volkswagen/teramont/1",
+      "name": "Volkswagen Teramont, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/teramont/g_2016_7590/"
+    },
+    {
+      "id": "volkswagen/teramont/2",
+      "name": "Volkswagen Teramont, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/teramont/g_2023_23988/"
+    },
+    {
+      "id": "volkswagen/teramont_pro/1",
+      "name": "Volkswagen Teramont Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/teramont_pro/g_2025_22129/"
+    },
+    {
+      "id": "volkswagen/teramont_x/1",
+      "name": "Volkswagen Teramont X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/teramont_x/g_2019_17244/"
+    },
+    {
+      "id": "volkswagen/tharu/1",
+      "name": "Volkswagen Tharu, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tharu/g_2018_9867/"
+    },
+    {
+      "id": "volkswagen/tharu_xr/1",
+      "name": "Volkswagen Tharu XR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tharu_xr/g_2024_21668/"
+    },
+    {
+      "id": "volkswagen/tiguan/1",
+      "name": "Volkswagen Tiguan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2006_1494/"
+    },
+    {
+      "id": "volkswagen/tiguan/2",
+      "name": "Volkswagen Tiguan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2016_6595/"
+    },
+    {
+      "id": "volkswagen/tiguan/3",
+      "name": "Volkswagen Tiguan, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2024_21158/"
+    },
+    {
+      "id": "volkswagen/tiguan_allspace/1",
+      "name": "Volkswagen Tiguan Allspace, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_allspace/g_2017_17984/"
+    },
+    {
+      "id": "volkswagen/tiguan_l/1",
+      "name": "Volkswagen Tiguan L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l/g_2016_23803/"
+    },
+    {
+      "id": "volkswagen/tiguan_l/2",
+      "name": "Volkswagen Tiguan L, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l/g_2024_20653/"
+    },
+    {
+      "id": "volkswagen/tiguan_l_epro/1",
+      "name": "Volkswagen Tiguan L ePro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l_epro/g_2026_24709/"
+    },
+    {
+      "id": "volkswagen/tiguan_x/1",
+      "name": "Volkswagen Tiguan X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_x/g_2020_17246/"
+    },
+    {
+      "id": "volkswagen/touareg/1",
+      "name": "Volkswagen Touareg, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2002_3583/"
+    },
+    {
+      "id": "volkswagen/touareg/2",
+      "name": "Volkswagen Touareg, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2010_1495/"
+    },
+    {
+      "id": "volkswagen/touareg/3",
+      "name": "Volkswagen Touareg, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2018_8221/"
+    },
+    {
+      "id": "volkswagen/touran/1",
+      "name": "Volkswagen Touran, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/touran/g_2003_1492/"
+    },
+    {
+      "id": "volkswagen/touran/2",
+      "name": "Volkswagen Touran, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/touran/g_2015_16462/"
+    },
+    {
+      "id": "volkswagen/touran_l/1",
+      "name": "Volkswagen Touran L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/touran_l/g_2020_20715/"
+    },
+    {
+      "id": "volkswagen/transporter/3",
+      "name": "Volkswagen Transporter, 3 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_1979_10974/"
+    },
+    {
+      "id": "volkswagen/transporter/4",
+      "name": "Volkswagen Transporter, 4 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_1990_3877/"
+    },
+    {
+      "id": "volkswagen/transporter/5",
+      "name": "Volkswagen Transporter, 5 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_2002_12470/"
+    },
+    {
+      "id": "volkswagen/transporter/6",
+      "name": "Volkswagen Transporter, 6 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_2015_3754/"
+    },
+    {
+      "id": "volkswagen/type_2/1",
+      "name": "Volkswagen Type 2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/type_2/g_1950_10951/"
+    },
+    {
+      "id": "volkswagen/type_2/2",
+      "name": "Volkswagen Type 2, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/type_2/g_1967_10968/"
+    },
+    {
+      "id": "volkswagen/up/1",
+      "name": "Volkswagen up!, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/up/g_2012_16427/"
+    },
+    {
+      "id": "volkswagen/vento/1",
+      "name": "Volkswagen Vento, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/vento/g_1992_12131/"
+    },
+    {
+      "id": "volkswagen/vento/2",
+      "name": "Volkswagen Vento, 2 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/vento/g_2010_3290/"
+    },
+    {
+      "id": "volkswagen/viloran/1",
+      "name": "Volkswagen Viloran, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/viloran/g_2019_17118/"
+    },
+    {
+      "id": "volkswagen/xl1/1",
+      "name": "Volkswagen XL1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/volkswagen/xl1/g_2011_9518/"
+    }
+  ]
+}

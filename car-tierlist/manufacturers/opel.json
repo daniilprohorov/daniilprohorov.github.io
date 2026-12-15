@@ -1,0 +1,550 @@
+{
+  "manufacturer": "Opel",
+  "cars": [
+    {
+      "id": "opel/1200/1",
+      "name": "Opel 1200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/1200/g_1959_14703/"
+    },
+    {
+      "id": "opel/1900/1",
+      "name": "Opel 1900, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/1900/g_1970_15075/"
+    },
+    {
+      "id": "opel/adam/1",
+      "name": "Opel Adam, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/adam/g_2013_2943/"
+    },
+    {
+      "id": "opel/admiral/1",
+      "name": "Opel Admiral, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/admiral/g_1937_15062/"
+    },
+    {
+      "id": "opel/admiral/2",
+      "name": "Opel Admiral, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/admiral/g_1964_15064/"
+    },
+    {
+      "id": "opel/admiral/3",
+      "name": "Opel Admiral, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/admiral/g_1969_15065/"
+    },
+    {
+      "id": "opel/agila/1",
+      "name": "Opel Agila, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/agila/g_2000_12524/"
+    },
+    {
+      "id": "opel/agila/2",
+      "name": "Opel Agila, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/agila/g_2007_3254/"
+    },
+    {
+      "id": "opel/ampera/1",
+      "name": "Opel Ampera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/ampera/g_2011_9519/"
+    },
+    {
+      "id": "opel/ampera/2",
+      "name": "Opel Ampera, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/ampera/g_2016_9522/"
+    },
+    {
+      "id": "opel/antara/1",
+      "name": "Opel Antara, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/antara/g_2006_1504/"
+    },
+    {
+      "id": "opel/ascona/1",
+      "name": "Opel Ascona, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/ascona/g_1970_15054/"
+    },
+    {
+      "id": "opel/ascona/2",
+      "name": "Opel Ascona, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/ascona/g_1975_15043/"
+    },
+    {
+      "id": "opel/ascona/3",
+      "name": "Opel Ascona, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/ascona/g_1981_3356/"
+    },
+    {
+      "id": "opel/astra/1",
+      "name": "Opel Astra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra/g_1993_12092/"
+    },
+    {
+      "id": "opel/astra/2",
+      "name": "Opel Astra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra/g_1998_5797/"
+    },
+    {
+      "id": "opel/astra/3",
+      "name": "Opel Astra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2004_5165/"
+    },
+    {
+      "id": "opel/astra/4",
+      "name": "Opel Astra, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2010_1647/"
+    },
+    {
+      "id": "opel/astra/5",
+      "name": "Opel Astra, 5 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2016_8441/"
+    },
+    {
+      "id": "opel/astra/6",
+      "name": "Opel Astra, 6 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2021_25405/"
+    },
+    {
+      "id": "opel/astra_family/3",
+      "name": "Opel Astra Family, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra_family/g_2011_2059/"
+    },
+    {
+      "id": "opel/astra_gtc/3",
+      "name": "Opel Astra GTC, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra_gtc/g_2004_5175/"
+    },
+    {
+      "id": "opel/astra_gtc/4",
+      "name": "Opel Astra GTC, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/astra_gtc/g_2011_1503/"
+    },
+    {
+      "id": "opel/calibra/1",
+      "name": "Opel Calibra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/calibra/g_1989_3253/"
+    },
+    {
+      "id": "opel/campo/1",
+      "name": "Opel Campo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/campo/g_1991_14600/"
+    },
+    {
+      "id": "opel/cascada/1",
+      "name": "Opel Cascada, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/cascada/g_2013_3251/"
+    },
+    {
+      "id": "opel/combo/3",
+      "name": "Opel Combo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/combo/g_2001_12334/"
+    },
+    {
+      "id": "opel/combo/4",
+      "name": "Opel Combo, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/combo/g_2012_3250/"
+    },
+    {
+      "id": "opel/combo/5",
+      "name": "Opel Combo, 5 поколение",
+      "source": "https://www.drom.ru/catalog/opel/combo/g_2021_13124/"
+    },
+    {
+      "id": "opel/commodore/1",
+      "name": "Opel Commodore, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/commodore/g_1967_15014/"
+    },
+    {
+      "id": "opel/commodore/2",
+      "name": "Opel Commodore, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/commodore/g_1972_15016/"
+    },
+    {
+      "id": "opel/commodore/3",
+      "name": "Opel Commodore, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/commodore/g_1978_15029/"
+    },
+    {
+      "id": "opel/corsa/1",
+      "name": "Opel Corsa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_1982_12144/"
+    },
+    {
+      "id": "opel/corsa/2",
+      "name": "Opel Corsa, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_1993_12133/"
+    },
+    {
+      "id": "opel/corsa/3",
+      "name": "Opel Corsa, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2000_5852/"
+    },
+    {
+      "id": "opel/corsa/4",
+      "name": "Opel Corsa, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2006_5205/"
+    },
+    {
+      "id": "opel/corsa/5",
+      "name": "Opel Corsa, 5 поколение",
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2014_13916/"
+    },
+    {
+      "id": "opel/corsa/6",
+      "name": "Opel Corsa, 6 поколение",
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2019_13907/"
+    },
+    {
+      "id": "opel/crossland_x/1",
+      "name": "Opel Crossland, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/crossland_x/g_2017_14367/"
+    },
+    {
+      "id": "opel/diplomat/1",
+      "name": "Opel Diplomat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/diplomat/g_1965_3247/"
+    },
+    {
+      "id": "opel/diplomat/2",
+      "name": "Opel Diplomat, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/diplomat/g_1969_14754/"
+    },
+    {
+      "id": "opel/frontera/1",
+      "name": "Opel Frontera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/frontera/g_1991_9935/"
+    },
+    {
+      "id": "opel/frontera/2",
+      "name": "Opel Frontera, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/frontera/g_1998_9937/"
+    },
+    {
+      "id": "opel/frontera/3",
+      "name": "Opel Frontera, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/frontera/g_2024_22184/"
+    },
+    {
+      "id": "opel/grandland_x/1",
+      "name": "Opel Grandland X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/grandland_x/g_2017_9672/"
+    },
+    {
+      "id": "opel/grandland_x/2",
+      "name": "Opel Grandland X, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/grandland_x/g_2024_24505/"
+    },
+    {
+      "id": "opel/gt/1",
+      "name": "Opel GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/gt/g_1968_14767/"
+    },
+    {
+      "id": "opel/gt/2",
+      "name": "Opel GT, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/gt/g_2006_3244/"
+    },
+    {
+      "id": "opel/insignia/1",
+      "name": "Opel Insignia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/insignia/g_2008_1651/"
+    },
+    {
+      "id": "opel/insignia/2",
+      "name": "Opel Insignia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/insignia/g_2017_13844/"
+    },
+    {
+      "id": "opel/kadett/1",
+      "name": "Opel Kadett, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1936_12507/"
+    },
+    {
+      "id": "opel/kadett/2",
+      "name": "Opel Kadett, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1963_15185/"
+    },
+    {
+      "id": "opel/kadett/3",
+      "name": "Opel Kadett, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1965_15188/"
+    },
+    {
+      "id": "opel/kadett/4",
+      "name": "Opel Kadett, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1973_15199/"
+    },
+    {
+      "id": "opel/kadett/5",
+      "name": "Opel Kadett, 5 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1979_15215/"
+    },
+    {
+      "id": "opel/kadett/6",
+      "name": "Opel Kadett, 6 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1987_5881/"
+    },
+    {
+      "id": "opel/kapitan/1",
+      "name": "Opel Kapitan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1938_15249/"
+    },
+    {
+      "id": "opel/kapitan/2",
+      "name": "Opel Kapitan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1948_15248/"
+    },
+    {
+      "id": "opel/kapitan/3",
+      "name": "Opel Kapitan, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1953_15245/"
+    },
+    {
+      "id": "opel/kapitan/4",
+      "name": "Opel Kapitan, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1958_15230/"
+    },
+    {
+      "id": "opel/kapitan/5",
+      "name": "Opel Kapitan, 5 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1959_15229/"
+    },
+    {
+      "id": "opel/kapitan/6",
+      "name": "Opel Kapitan, 6 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1964_15228/"
+    },
+    {
+      "id": "opel/kapitan/7",
+      "name": "Opel Kapitan, 7 поколение",
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1969_15227/"
+    },
+    {
+      "id": "opel/karl/1",
+      "name": "Opel Karl, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/karl/g_2015_3504/"
+    },
+    {
+      "id": "opel/manta/1",
+      "name": "Opel Manta, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/manta/g_1970_14763/"
+    },
+    {
+      "id": "opel/manta/2",
+      "name": "Opel Manta, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/manta/g_1975_3237/"
+    },
+    {
+      "id": "opel/meriva/1",
+      "name": "Opel Meriva, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/meriva/g_2002_5416/"
+    },
+    {
+      "id": "opel/meriva/2",
+      "name": "Opel Meriva, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/meriva/g_2009_1507/"
+    },
+    {
+      "id": "opel/mokka/1",
+      "name": "Opel Mokka, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/mokka/g_2012_1656/"
+    },
+    {
+      "id": "opel/mokka/2",
+      "name": "Opel Mokka, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/mokka/g_2020_14397/"
+    },
+    {
+      "id": "opel/monterey/1",
+      "name": "Opel Monterey, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/monterey/g_1992_10894/"
+    },
+    {
+      "id": "opel/monza/1",
+      "name": "Opel Monza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/monza/g_1978_14597/"
+    },
+    {
+      "id": "opel/olympia/1",
+      "name": "Opel Olympia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1935_15104/"
+    },
+    {
+      "id": "opel/olympia/2",
+      "name": "Opel Olympia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1937_15106/"
+    },
+    {
+      "id": "opel/olympia/3",
+      "name": "Opel Olympia, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1950_15115/"
+    },
+    {
+      "id": "opel/olympia/4",
+      "name": "Opel Olympia, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1953_15123/"
+    },
+    {
+      "id": "opel/olympia/5",
+      "name": "Opel Olympia, 5 поколение",
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1957_15131/"
+    },
+    {
+      "id": "opel/olympia/6",
+      "name": "Opel Olympia, 6 поколение",
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1967_15071/"
+    },
+    {
+      "id": "opel/omega/1",
+      "name": "Opel Omega, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/omega/g_1986_5872/"
+    },
+    {
+      "id": "opel/omega/2",
+      "name": "Opel Omega, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/omega/g_1994_5860/"
+    },
+    {
+      "id": "opel/p4/1",
+      "name": "Opel P4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/p4/g_1931_23244/"
+    },
+    {
+      "id": "opel/rekord/1",
+      "name": "Opel Rekord, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1957_14988/"
+    },
+    {
+      "id": "opel/rekord/2",
+      "name": "Opel Rekord, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1960_14986/"
+    },
+    {
+      "id": "opel/rekord/3",
+      "name": "Opel Rekord, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1963_14959/"
+    },
+    {
+      "id": "opel/rekord/4",
+      "name": "Opel Rekord, 4 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1965_14951/"
+    },
+    {
+      "id": "opel/rekord/5",
+      "name": "Opel Rekord, 5 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1966_14929/"
+    },
+    {
+      "id": "opel/rekord/6",
+      "name": "Opel Rekord, 6 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1971_14922/"
+    },
+    {
+      "id": "opel/rekord/7",
+      "name": "Opel Rekord, 7 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1977_3368/"
+    },
+    {
+      "id": "opel/rocks-e/1",
+      "name": "Opel Rocks-e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/rocks-e/g_2021_14753/"
+    },
+    {
+      "id": "opel/senator/1",
+      "name": "Opel Senator, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/senator/g_1978_14382/"
+    },
+    {
+      "id": "opel/senator/2",
+      "name": "Opel Senator, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/senator/g_1987_3230/"
+    },
+    {
+      "id": "opel/signum/1",
+      "name": "Opel Signum, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/signum/g_2003_12067/"
+    },
+    {
+      "id": "opel/sintra/1",
+      "name": "Opel Sintra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/sintra/g_1996_3217/"
+    },
+    {
+      "id": "opel/speedster/1",
+      "name": "Opel Speedster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/speedster/g_2000_14752/"
+    },
+    {
+      "id": "opel/super_6/1",
+      "name": "Opel Super 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/super_6/g_1937_22415/"
+    },
+    {
+      "id": "opel/tigra/1",
+      "name": "Opel Tigra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/tigra/g_1995_17586/"
+    },
+    {
+      "id": "opel/tigra/2",
+      "name": "Opel Tigra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/tigra/g_2004_3214/"
+    },
+    {
+      "id": "opel/vectra/1",
+      "name": "Opel Vectra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vectra/g_1988_5397/"
+    },
+    {
+      "id": "opel/vectra/2",
+      "name": "Opel Vectra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vectra/g_1995_5377/"
+    },
+    {
+      "id": "opel/vectra/3",
+      "name": "Opel Vectra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vectra/g_2002_5357/"
+    },
+    {
+      "id": "opel/vita/1",
+      "name": "Opel Vita, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vita/g_1995_11131/"
+    },
+    {
+      "id": "opel/vita/2",
+      "name": "Opel Vita, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vita/g_2001_11133/"
+    },
+    {
+      "id": "opel/vivaro/1",
+      "name": "Opel Vivaro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2001_12377/"
+    },
+    {
+      "id": "opel/vivaro/2",
+      "name": "Opel Vivaro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2014_3369/"
+    },
+    {
+      "id": "opel/vivaro/3",
+      "name": "Opel Vivaro, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2019_10844/"
+    },
+    {
+      "id": "opel/zafira/1",
+      "name": "Opel Zafira, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/zafira/g_1999_5402/"
+    },
+    {
+      "id": "opel/zafira/2",
+      "name": "Opel Zafira, 2 поколение",
+      "source": "https://www.drom.ru/catalog/opel/zafira/g_2005_5401/"
+    },
+    {
+      "id": "opel/zafira/3",
+      "name": "Opel Zafira, 3 поколение",
+      "source": "https://www.drom.ru/catalog/opel/zafira/g_2011_1649/"
+    },
+    {
+      "id": "opel/zafira_life/1",
+      "name": "Opel Zafira Life, 1 поколение",
+      "source": "https://www.drom.ru/catalog/opel/zafira_life/g_2019_9671/"
+    }
+  ]
+}

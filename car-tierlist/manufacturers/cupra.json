@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Cupra",
+  "cars": [
+    {
+      "id": "cupra/ateca/1",
+      "name": "Cupra Ateca, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cupra/ateca/g_2018_17942/"
+    },
+    {
+      "id": "cupra/born/1",
+      "name": "Cupra Born, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cupra/born/g_2021_17944/"
+    },
+    {
+      "id": "cupra/formentor/1",
+      "name": "Cupra Formentor, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cupra/formentor/g_2020_17939/"
+    },
+    {
+      "id": "cupra/leon/1",
+      "name": "Cupra Leon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cupra/leon/g_2020_17950/"
+    },
+    {
+      "id": "cupra/tavascan/1",
+      "name": "Cupra Tavascan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cupra/tavascan/g_2023_18191/"
+    },
+    {
+      "id": "cupra/terramar/1",
+      "name": "Cupra Terramar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cupra/terramar/g_2024_21902/"
+    }
+  ]
+}

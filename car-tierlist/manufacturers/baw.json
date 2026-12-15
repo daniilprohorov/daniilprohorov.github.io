@@ -1,0 +1,45 @@
+{
+  "manufacturer": "BAW",
+  "cars": [
+    {
+      "id": "baw/ace_m7/1",
+      "name": "BAW Ace M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baw/ace_m7/g_2022_19932/"
+    },
+    {
+      "id": "baw/bj212/1",
+      "name": "BAW BJ 212, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baw/bj212/g_2012_22818/"
+    },
+    {
+      "id": "baw/bj212/2",
+      "name": "BAW BJ 212, 2 поколение",
+      "source": "https://www.drom.ru/catalog/baw/bj212/g_2024_23119/"
+    },
+    {
+      "id": "baw/calorie/1",
+      "name": "BAW Calorie, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baw/calorie/g_2022_17412/"
+    },
+    {
+      "id": "baw/leichi/1",
+      "name": "BAW Leichi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baw/leichi/g_2003_23983/"
+    },
+    {
+      "id": "baw/luba/1",
+      "name": "BAW Luba, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baw/luba/g_2001_22109/"
+    },
+    {
+      "id": "baw/mpv/1",
+      "name": "BAW MPV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baw/mpv/g_2025_23131/"
+    },
+    {
+      "id": "baw/007/1",
+      "name": "BAW Yusheng 007, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baw/007/g_2011_15328/"
+    }
+  ]
+}

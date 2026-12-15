@@ -1,0 +1,115 @@
+{
+  "manufacturer": "Dacia",
+  "cars": [
+    {
+      "id": "dacia/bigster/1",
+      "name": "Dacia Bigster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/bigster/g_2024_24438/"
+    },
+    {
+      "id": "dacia/duster/1",
+      "name": "Dacia Duster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/duster/g_2010_20361/"
+    },
+    {
+      "id": "dacia/duster/2",
+      "name": "Dacia Duster, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/duster/g_2017_20363/"
+    },
+    {
+      "id": "dacia/duster/3",
+      "name": "Dacia Duster, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/duster/g_2023_20367/"
+    },
+    {
+      "id": "dacia/lodgy/1",
+      "name": "Dacia Lodgy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/lodgy/g_2012_11447/"
+    },
+    {
+      "id": "dacia/lodgy_stepway/1",
+      "name": "Dacia Lodgy Stepway, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/lodgy_stepway/g_2014_11596/"
+    },
+    {
+      "id": "dacia/logan/1",
+      "name": "Dacia Logan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/logan/g_2004_8389/"
+    },
+    {
+      "id": "dacia/logan/2",
+      "name": "Dacia Logan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/logan/g_2012_24828/"
+    },
+    {
+      "id": "dacia/logan/3",
+      "name": "Dacia Logan, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/logan/g_2020_24830/"
+    },
+    {
+      "id": "dacia/logan_mcv/1",
+      "name": "Dacia Logan MCV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/logan_mcv/g_2006_10353/"
+    },
+    {
+      "id": "dacia/logan_mcv/2",
+      "name": "Dacia Logan MCV, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/logan_mcv/g_2013_11430/"
+    },
+    {
+      "id": "dacia/logan_mcv_stepway/2",
+      "name": "Dacia Logan MCV Stepway, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/logan_mcv_stepway/g_2017_11582/"
+    },
+    {
+      "id": "dacia/logan_pick-up/1",
+      "name": "Dacia Logan Pick-Up, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/logan_pick-up/g_2008_10764/"
+    },
+    {
+      "id": "dacia/sandero/1",
+      "name": "Dacia Sandero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2008_11494/"
+    },
+    {
+      "id": "dacia/sandero/2",
+      "name": "Dacia Sandero, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2013_11537/"
+    },
+    {
+      "id": "dacia/sandero/3",
+      "name": "Dacia Sandero, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2020_15430/"
+    },
+    {
+      "id": "dacia/sandero_stepway/1",
+      "name": "Dacia Sandero Stepway, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2009_11535/"
+    },
+    {
+      "id": "dacia/sandero_stepway/2",
+      "name": "Dacia Sandero Stepway, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2013_11536/"
+    },
+    {
+      "id": "dacia/sandero_stepway/3",
+      "name": "Dacia Sandero Stepway, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2020_20358/"
+    },
+    {
+      "id": "dacia/spring/1",
+      "name": "Dacia Spring, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/spring/g_2020_19979/"
+    },
+    {
+      "id": "dacia/spring/2",
+      "name": "Dacia Spring, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/spring/g_2026_25089/"
+    },
+    {
+      "id": "dacia/stiker/1",
+      "name": "Dacia Stiker, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dacia/stiker/g_2026_24434/"
+    }
+  ]
+}

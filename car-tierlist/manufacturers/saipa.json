@@ -1,0 +1,25 @@
+{
+  "manufacturer": "SAIPA",
+  "cars": [
+    {
+      "id": "saipa/quick/1",
+      "name": "SAIPA Quick, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saipa/quick/g_2017_17891/"
+    },
+    {
+      "id": "saipa/saina/1",
+      "name": "SAIPA Saina, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saipa/saina/g_2014_16263/"
+    },
+    {
+      "id": "saipa/shahin/1",
+      "name": "SAIPA Shahin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saipa/shahin/g_2020_16265/"
+    },
+    {
+      "id": "saipa/tiba/1",
+      "name": "SAIPA Tiba, 1 поколение",
+      "source": "https://www.drom.ru/catalog/saipa/tiba/g_2009_16266/"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Hummer",
+  "cars": [
+    {
+      "id": "hummer/h1_alpha/1",
+      "name": "Hummer H1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hummer/h1_alpha/g_1992_10478/"
+    },
+    {
+      "id": "hummer/h2/1",
+      "name": "Hummer H2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hummer/h2/g_2002_8175/"
+    },
+    {
+      "id": "hummer/h3/1",
+      "name": "Hummer H3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hummer/h3/g_2005_8177/"
+    }
+  ]
+}

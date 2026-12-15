@@ -1,0 +1,10 @@
+{
+  "manufacturer": "LEVC",
+  "cars": [
+    {
+      "id": "levc/tx/1",
+      "name": "LEVC TX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/levc/tx/g_2018_22997/"
+    }
+  ]
+}

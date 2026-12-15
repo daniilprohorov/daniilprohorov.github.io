@@ -1,0 +1,30 @@
+{
+  "manufacturer": "AITO",
+  "cars": [
+    {
+      "id": "aito/m5/1",
+      "name": "AITO M5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aito/m5/g_2021_17568/"
+    },
+    {
+      "id": "aito/m6/1",
+      "name": "AITO M6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aito/m6/g_2026_25098/"
+    },
+    {
+      "id": "aito/m7/1",
+      "name": "AITO M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aito/m7/g_2022_17570/"
+    },
+    {
+      "id": "aito/m8/1",
+      "name": "AITO M8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aito/m8/g_2023_21935/"
+    },
+    {
+      "id": "aito/m9/1",
+      "name": "AITO M9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/aito/m9/g_2023_20390/"
+    }
+  ]
+}

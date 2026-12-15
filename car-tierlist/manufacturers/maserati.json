@@ -1,0 +1,95 @@
+{
+  "manufacturer": "Maserati",
+  "cars": [
+    {
+      "id": "maserati/3200gt/1",
+      "name": "Maserati 3200 GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/3200gt/g_1998_2291/"
+    },
+    {
+      "id": "maserati/biturbo/1",
+      "name": "Maserati Biturbo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/biturbo/g_1981_25144/"
+    },
+    {
+      "id": "maserati/biturbo/2",
+      "name": "Maserati Biturbo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/biturbo/g_1988_25148/"
+    },
+    {
+      "id": "maserati/coupe-model/1",
+      "name": "Maserati Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/coupe-model/g_2002_20129/"
+    },
+    {
+      "id": "maserati/ghibli/2",
+      "name": "Maserati Ghibli, 2 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/ghibli/g_1992_20966/"
+    },
+    {
+      "id": "maserati/ghibli/3",
+      "name": "Maserati Ghibli, 3 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/ghibli/g_2013_2228/"
+    },
+    {
+      "id": "maserati/grancabrio/1",
+      "name": "Maserati GranCabrio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/grancabrio/g_2009_2226/"
+    },
+    {
+      "id": "maserati/grancabrio/2",
+      "name": "Maserati GranCabrio, 2 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/grancabrio/g_2024_20208/"
+    },
+    {
+      "id": "maserati/gransport/1",
+      "name": "Maserati GranSport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/gransport/g_2004_2293/"
+    },
+    {
+      "id": "maserati/granturismo/1",
+      "name": "Maserati GranTurismo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/granturismo/g_2007_2003/"
+    },
+    {
+      "id": "maserati/granturismo/2",
+      "name": "Maserati GranTurismo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/granturismo/g_2022_16488/"
+    },
+    {
+      "id": "maserati/grecale/1",
+      "name": "Maserati Grecale, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/grecale/g_2022_15320/"
+    },
+    {
+      "id": "maserati/levante/1",
+      "name": "Maserati Levante, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/levante/g_2016_4835/"
+    },
+    {
+      "id": "maserati/mc20/1",
+      "name": "Maserati MC20, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/mc20/g_2020_12080/"
+    },
+    {
+      "id": "maserati/quattroporte/4",
+      "name": "Maserati Quattroporte, 4 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_1994_20953/"
+    },
+    {
+      "id": "maserati/quattroporte/5",
+      "name": "Maserati Quattroporte, 5 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_2003_12408/"
+    },
+    {
+      "id": "maserati/quattroporte/6",
+      "name": "Maserati Quattroporte, 6 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_2012_2227/"
+    },
+    {
+      "id": "maserati/spyder/1",
+      "name": "Maserati Spyder, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maserati/spyder/g_2001_2290/"
+    }
+  ]
+}

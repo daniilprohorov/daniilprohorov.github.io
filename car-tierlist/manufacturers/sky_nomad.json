@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Sky Nomad",
+  "cars": [
+    {
+      "id": "sky_nomad/n70/1",
+      "name": "Sky Nomad N70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sky_nomad/n70/g_2026_24824/"
+    },
+    {
+      "id": "sky_nomad/n90/1",
+      "name": "Sky Nomad N90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/sky_nomad/n90/g_2026_24823/"
+    }
+  ]
+}

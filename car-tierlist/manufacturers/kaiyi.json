@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Kaiyi",
+  "cars": [
+    {
+      "id": "kaiyi/e5/1",
+      "name": "Kaiyi E5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kaiyi/e5/g_2021_17704/"
+    },
+    {
+      "id": "kaiyi/x3/1",
+      "name": "Kaiyi X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kaiyi/x3/g_2016_18167/"
+    },
+    {
+      "id": "kaiyi/x3/2",
+      "name": "Kaiyi X3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/kaiyi/x3/g_2023_19147/"
+    },
+    {
+      "id": "kaiyi/x3_pro/1",
+      "name": "Kaiyi X3 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kaiyi/x3_pro/g_2023_19148/"
+    },
+    {
+      "id": "kaiyi/x7_kunlun/1",
+      "name": "Kaiyi X7 Kunlun, 1 поколение",
+      "source": "https://www.drom.ru/catalog/kaiyi/x7_kunlun/g_2024_19943/"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Shuanghuan",
+  "cars": [
+    {
+      "id": "shuanghuan/sceo/1",
+      "name": "Shuanghuan Sceo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/shuanghuan/sceo/g_2005_13001/"
+    }
+  ]
+}

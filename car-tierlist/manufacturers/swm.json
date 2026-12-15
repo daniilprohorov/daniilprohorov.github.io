@@ -1,0 +1,65 @@
+{
+  "manufacturer": "SWM",
+  "cars": [
+    {
+      "id": "swm/g01/1",
+      "name": "SWM G01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/g01/g_2018_18215/"
+    },
+    {
+      "id": "swm/g01_pro/1",
+      "name": "SWM G01 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/g01_pro/g_2025_24232/"
+    },
+    {
+      "id": "swm/g01f/1",
+      "name": "SWM G01F, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/g01f/g_2018_18216/"
+    },
+    {
+      "id": "swm/g01ff/1",
+      "name": "SWM G01FF, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/g01ff/g_2018_18171/"
+    },
+    {
+      "id": "swm/g03f/1",
+      "name": "SWM G03F, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/g03f/g_2022_21863/"
+    },
+    {
+      "id": "swm/g05/1",
+      "name": "SWM G05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/g05/g_2019_18172/"
+    },
+    {
+      "id": "swm/g05_pro/1",
+      "name": "SWM G05 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/g05_pro/g_2020_18214/"
+    },
+    {
+      "id": "swm/iron_man/1",
+      "name": "SWM Iron Man, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/iron_man/g_2021_18173/"
+    },
+    {
+      "id": "swm/tiger/1",
+      "name": "SWM Tiger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/tiger/g_2022_18174/"
+    },
+    {
+      "id": "swm/x2/1",
+      "name": "SWM X2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/x2/g_2020_18175/"
+    },
+    {
+      "id": "swm/x3/1",
+      "name": "SWM X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/x3/g_2017_18176/"
+    },
+    {
+      "id": "swm/x7/1",
+      "name": "SWM X7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/swm/x7/g_2016_18177/"
+    }
+  ]
+}

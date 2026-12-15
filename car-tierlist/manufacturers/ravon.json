@@ -1,0 +1,30 @@
+{
+  "manufacturer": "Ravon",
+  "cars": [
+    {
+      "id": "ravon/gentra/1",
+      "name": "Ravon Gentra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ravon/gentra/g_2015_3992/"
+    },
+    {
+      "id": "ravon/matiz/1",
+      "name": "Ravon Matiz, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ravon/matiz/g_2015_3993/"
+    },
+    {
+      "id": "ravon/nexia_r3/1",
+      "name": "Ravon Nexia R3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ravon/nexia_r3/g_2016_3994/"
+    },
+    {
+      "id": "ravon/r2/1",
+      "name": "Ravon R2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ravon/r2/g_2016_3995/"
+    },
+    {
+      "id": "ravon/r4/1",
+      "name": "Ravon R4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ravon/r4/g_2016_3996/"
+    }
+  ]
+}

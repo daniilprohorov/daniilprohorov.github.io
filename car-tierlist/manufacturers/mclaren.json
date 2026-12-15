@@ -1,0 +1,55 @@
+{
+  "manufacturer": "McLaren",
+  "cars": [
+    {
+      "id": "mclaren/520s/1",
+      "name": "McLaren 520S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/520s/g_2015_14558/"
+    },
+    {
+      "id": "mclaren/540c/1",
+      "name": "McLaren 540C, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/540c/g_2015_18693/"
+    },
+    {
+      "id": "mclaren/570gt/1",
+      "name": "McLaren 570GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/570gt/g_2016_18700/"
+    },
+    {
+      "id": "mclaren/570s/1",
+      "name": "McLaren 570S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/570s/g_2015_24203/"
+    },
+    {
+      "id": "mclaren/720s/1",
+      "name": "McLaren 720S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/720s/g_2017_13863/"
+    },
+    {
+      "id": "mclaren/750s/1",
+      "name": "McLaren 750S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/750s/g_2023_24385/"
+    },
+    {
+      "id": "mclaren/artura/1",
+      "name": "McLaren Artura, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/artura/g_2020_20331/"
+    },
+    {
+      "id": "mclaren/gt/1",
+      "name": "McLaren GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/gt/g_2019_21255/"
+    },
+    {
+      "id": "mclaren/p1/1",
+      "name": "McLaren P1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/p1/g_2012_9622/"
+    },
+    {
+      "id": "mclaren/w1/1",
+      "name": "McLaren W1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mclaren/w1/g_2024_21380/"
+    }
+  ]
+}

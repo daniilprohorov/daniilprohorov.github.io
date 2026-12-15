@@ -1,0 +1,15 @@
+{
+  "manufacturer": "DW Hower",
+  "cars": [
+    {
+      "id": "dw_hower/h3/1",
+      "name": "DW Hower H3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dw_hower/h3/g_2017_7687/"
+    },
+    {
+      "id": "dw_hower/h5/1",
+      "name": "DW Hower H5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dw_hower/h5/g_2017_7919/"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "manufacturer": "УАЗ",
+  "cars": [
+    {
+      "id": "uaz/469/1",
+      "name": "УАЗ 469, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/469/g_1972_6218/"
+    },
+    {
+      "id": "uaz/3151/1",
+      "name": "УАЗ 3151, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/3151/g_1985_2298/"
+    },
+    {
+      "id": "uaz/3153/1",
+      "name": "УАЗ 3153, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/3153/g_1996_2299/"
+    },
+    {
+      "id": "uaz/3159/1",
+      "name": "УАЗ 3159, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/3159/g_1999_2300/"
+    },
+    {
+      "id": "uaz/3160/1",
+      "name": "УАЗ 3160, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/3160/g_1997_17384/"
+    },
+    {
+      "id": "uaz/patriot/1",
+      "name": "УАЗ Патриот, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/patriot/g_2005_16260/"
+    },
+    {
+      "id": "uaz/patriot_x/1",
+      "name": "УАЗ Патриот X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/patriot_x/g_2026_25066/"
+    },
+    {
+      "id": "uaz/3164/1",
+      "name": "УАЗ Патриот Спорт, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/3164/g_2010_2301/"
+    },
+    {
+      "id": "uaz/pick-up/1",
+      "name": "УАЗ Пикап, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/pick-up/g_2008_2095/"
+    },
+    {
+      "id": "uaz/simbir/1",
+      "name": "УАЗ Симбир, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/simbir/g_1997_2297/"
+    },
+    {
+      "id": "uaz/hunter/1",
+      "name": "УАЗ Хантер, 1 поколение",
+      "source": "https://www.drom.ru/catalog/uaz/hunter/g_2003_1816/"
+    }
+  ]
+}

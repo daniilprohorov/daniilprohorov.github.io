@@ -1,0 +1,35 @@
+{
+  "manufacturer": "Jeland",
+  "cars": [
+    {
+      "id": "jeland/c4/1",
+      "name": "Jeland C4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeland/c4/g_2026_25234/"
+    },
+    {
+      "id": "jeland/c5/1",
+      "name": "Jeland C5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeland/c5/g_2026_24757/"
+    },
+    {
+      "id": "jeland/c7/1",
+      "name": "Jeland C7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeland/c7/g_2026_25465/"
+    },
+    {
+      "id": "jeland/j6/1",
+      "name": "Jeland J6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeland/j6/g_2026_24375/"
+    },
+    {
+      "id": "jeland/j7/1",
+      "name": "Jeland J7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeland/j7/g_2026_24702/"
+    },
+    {
+      "id": "jeland/j8/1",
+      "name": "Jeland J8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jeland/j8/g_2026_24711/"
+    }
+  ]
+}

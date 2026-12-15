@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Hycan",
+  "cars": [
+    {
+      "id": "hycan/007/1",
+      "name": "Hycan 007, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hycan/007/g_2019_22790/"
+    },
+    {
+      "id": "hycan/a06/1",
+      "name": "Hycan A06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hycan/a06/g_2022_22792/"
+    },
+    {
+      "id": "hycan/v09/1",
+      "name": "Hycan V09, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hycan/v09/g_2022_22793/"
+    },
+    {
+      "id": "hycan/z03/1",
+      "name": "Hycan Z03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hycan/z03/g_2021_22791/"
+    }
+  ]
+}

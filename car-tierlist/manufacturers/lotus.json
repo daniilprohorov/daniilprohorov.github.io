@@ -1,0 +1,65 @@
+{
+  "manufacturer": "Lotus",
+  "cars": [
+    {
+      "id": "lotus/2-eleven/1",
+      "name": "Lotus 2-Eleven, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/2-eleven/g_2007_18409/"
+    },
+    {
+      "id": "lotus/eletre/1",
+      "name": "Lotus Eletre, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/eletre/g_2022_15332/"
+    },
+    {
+      "id": "lotus/elise/1",
+      "name": "Lotus Elise, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/elise/g_1996_18792/"
+    },
+    {
+      "id": "lotus/elise/2",
+      "name": "Lotus Elise, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/elise/g_2000_18785/"
+    },
+    {
+      "id": "lotus/elise/3",
+      "name": "Lotus Elise, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/elise/g_2010_2223/"
+    },
+    {
+      "id": "lotus/emeya/1",
+      "name": "Lotus Emeya, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/emeya/g_2023_19276/"
+    },
+    {
+      "id": "lotus/emira/1",
+      "name": "Lotus Emira, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/emira/g_2022_21015/"
+    },
+    {
+      "id": "lotus/esprit/5",
+      "name": "Lotus Esprit, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/esprit/g_1993_2339/"
+    },
+    {
+      "id": "lotus/europa_s/1",
+      "name": "Lotus Europa S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/europa_s/g_2006_2338/"
+    },
+    {
+      "id": "lotus/evora/1",
+      "name": "Lotus Evora, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/evora/g_2009_2225/"
+    },
+    {
+      "id": "lotus/exige/3",
+      "name": "Lotus Exige, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/exige/g_2011_1933/"
+    },
+    {
+      "id": "lotus/for_me/1",
+      "name": "Lotus For Me, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lotus/for_me/g_2025_24036/"
+    }
+  ]
+}

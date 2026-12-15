@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Enovate",
+  "cars": [
+    {
+      "id": "enovate/me5/1",
+      "name": "Enovate ME5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/enovate/me5/g_2021_22872/"
+    },
+    {
+      "id": "enovate/me7/1",
+      "name": "Enovate ME7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/enovate/me7/g_2020_22871/"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "manufacturer": "Cadillac",
+  "cars": [
+    {
+      "id": "cadillac/ats/1",
+      "name": "Cadillac ATS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/ats/g_2012_1966/"
+    },
+    {
+      "id": "cadillac/bls/1",
+      "name": "Cadillac BLS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/bls/g_2006_3034/"
+    },
+    {
+      "id": "cadillac/brougham/1",
+      "name": "Cadillac Brougham, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/brougham/g_1986_3036/"
+    },
+    {
+      "id": "cadillac/catera/1",
+      "name": "Cadillac Catera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/catera/g_1996_3037/"
+    },
+    {
+      "id": "cadillac/celestiq/1",
+      "name": "Cadillac Celestiq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/celestiq/g_2022_24340/"
+    },
+    {
+      "id": "cadillac/ct4/1",
+      "name": "Cadillac CT4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/ct4/g_2019_19855/"
+    },
+    {
+      "id": "cadillac/ct5/1",
+      "name": "Cadillac CT5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/ct5/g_2019_19856/"
+    },
+    {
+      "id": "cadillac/ct5/2",
+      "name": "Cadillac CT5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/ct5/g_2023_19857/"
+    },
+    {
+      "id": "cadillac/ct6/1",
+      "name": "Cadillac CT6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/ct6/g_2015_7985/"
+    },
+    {
+      "id": "cadillac/ct6/2",
+      "name": "Cadillac CT6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/ct6/g_2022_18798/"
+    },
+    {
+      "id": "cadillac/cts/1",
+      "name": "Cadillac CTS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2002_5844/"
+    },
+    {
+      "id": "cadillac/cts/2",
+      "name": "Cadillac CTS, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2009_1692/"
+    },
+    {
+      "id": "cadillac/cts/3",
+      "name": "Cadillac CTS, 3 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2013_1691/"
+    },
+    {
+      "id": "cadillac/deville/1",
+      "name": "Cadillac DeVille, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1948_11980/"
+    },
+    {
+      "id": "cadillac/deville/2",
+      "name": "Cadillac DeVille, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1954_11981/"
+    },
+    {
+      "id": "cadillac/deville/3",
+      "name": "Cadillac DeVille, 3 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1958_11985/"
+    },
+    {
+      "id": "cadillac/deville/4",
+      "name": "Cadillac DeVille, 4 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1960_11988/"
+    },
+    {
+      "id": "cadillac/deville/5",
+      "name": "Cadillac DeVille, 5 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1964_12001/"
+    },
+    {
+      "id": "cadillac/deville/6",
+      "name": "Cadillac DeVille, 6 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1970_12010/"
+    },
+    {
+      "id": "cadillac/deville/7",
+      "name": "Cadillac DeVille, 7 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1976_12056/"
+    },
+    {
+      "id": "cadillac/deville/8",
+      "name": "Cadillac DeVille, 8 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1984_12070/"
+    },
+    {
+      "id": "cadillac/deville/9",
+      "name": "Cadillac DeVille, 9 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1993_12074/"
+    },
+    {
+      "id": "cadillac/deville/10",
+      "name": "Cadillac DeVille, 10 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1999_3038/"
+    },
+    {
+      "id": "cadillac/dts/1",
+      "name": "Cadillac DTS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/dts/g_2005_3039/"
+    },
+    {
+      "id": "cadillac/eldorado/1",
+      "name": "Cadillac Eldorado, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1953_14771/"
+    },
+    {
+      "id": "cadillac/eldorado/2",
+      "name": "Cadillac Eldorado, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1954_14772/"
+    },
+    {
+      "id": "cadillac/eldorado/3",
+      "name": "Cadillac Eldorado, 3 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1956_14777/"
+    },
+    {
+      "id": "cadillac/eldorado/4",
+      "name": "Cadillac Eldorado, 4 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1958_14782/"
+    },
+    {
+      "id": "cadillac/eldorado/5",
+      "name": "Cadillac Eldorado, 5 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1960_14787/"
+    },
+    {
+      "id": "cadillac/eldorado/6",
+      "name": "Cadillac Eldorado, 6 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1962_14789/"
+    },
+    {
+      "id": "cadillac/eldorado/7",
+      "name": "Cadillac Eldorado, 7 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1964_14791/"
+    },
+    {
+      "id": "cadillac/eldorado/8",
+      "name": "Cadillac Eldorado, 8 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1966_14793/"
+    },
+    {
+      "id": "cadillac/eldorado/9",
+      "name": "Cadillac Eldorado, 9 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1970_14798/"
+    },
+    {
+      "id": "cadillac/eldorado/10",
+      "name": "Cadillac Eldorado, 10 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1978_14811/"
+    },
+    {
+      "id": "cadillac/eldorado/11",
+      "name": "Cadillac Eldorado, 11 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1985_14821/"
+    },
+    {
+      "id": "cadillac/eldorado/12",
+      "name": "Cadillac Eldorado, 12 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1991_14820/"
+    },
+    {
+      "id": "cadillac/elr/1",
+      "name": "Cadillac ELR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/elr/g_2013_9520/"
+    },
+    {
+      "id": "cadillac/escalade/1",
+      "name": "Cadillac Escalade, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_1999_5771/"
+    },
+    {
+      "id": "cadillac/escalade/2",
+      "name": "Cadillac Escalade, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2002_5785/"
+    },
+    {
+      "id": "cadillac/escalade/3",
+      "name": "Cadillac Escalade, 3 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2006_1693/"
+    },
+    {
+      "id": "cadillac/escalade/4",
+      "name": "Cadillac Escalade, 4 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2013_3538/"
+    },
+    {
+      "id": "cadillac/escalade/5",
+      "name": "Cadillac Escalade, 5 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2020_13533/"
+    },
+    {
+      "id": "cadillac/escalade_iq/1",
+      "name": "Cadillac Escalade IQ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/escalade_iq/g_2025_23315/"
+    },
+    {
+      "id": "cadillac/fleetwood/1",
+      "name": "Cadillac Fleetwood, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/fleetwood/g_1984_11689/"
+    },
+    {
+      "id": "cadillac/fleetwood/2",
+      "name": "Cadillac Fleetwood, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/fleetwood/g_1993_3042/"
+    },
+    {
+      "id": "cadillac/gt4/1",
+      "name": "Cadillac GT4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/gt4/g_2023_18797/"
+    },
+    {
+      "id": "cadillac/lyriq/1",
+      "name": "Cadillac Lyriq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/lyriq/g_2020_17207/"
+    },
+    {
+      "id": "cadillac/optiq/1",
+      "name": "Cadillac Optiq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/optiq/g_2023_20922/"
+    },
+    {
+      "id": "cadillac/seville/1",
+      "name": "Cadillac Seville, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1975_11095/"
+    },
+    {
+      "id": "cadillac/seville/2",
+      "name": "Cadillac Seville, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1979_11096/"
+    },
+    {
+      "id": "cadillac/seville/3",
+      "name": "Cadillac Seville, 3 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1985_11097/"
+    },
+    {
+      "id": "cadillac/seville/4",
+      "name": "Cadillac Seville, 4 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1991_11098/"
+    },
+    {
+      "id": "cadillac/seville/5",
+      "name": "Cadillac Seville, 5 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1997_3043/"
+    },
+    {
+      "id": "cadillac/srx/1",
+      "name": "Cadillac SRX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/srx/g_2003_5749/"
+    },
+    {
+      "id": "cadillac/srx/2",
+      "name": "Cadillac SRX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/srx/g_2009_5766/"
+    },
+    {
+      "id": "cadillac/sts/1",
+      "name": "Cadillac STS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/sts/g_2004_9071/"
+    },
+    {
+      "id": "cadillac/vistiq/1",
+      "name": "Cadillac Vistiq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/vistiq/g_2024_24444/"
+    },
+    {
+      "id": "cadillac/xlr/1",
+      "name": "Cadillac XLR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/xlr/g_2003_14764/"
+    },
+    {
+      "id": "cadillac/xt4/1",
+      "name": "Cadillac XT4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/xt4/g_2018_10864/"
+    },
+    {
+      "id": "cadillac/xt5/1",
+      "name": "Cadillac XT5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/xt5/g_2016_3887/"
+    },
+    {
+      "id": "cadillac/xt5/2",
+      "name": "Cadillac XT5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/xt5/g_2024_22911/"
+    },
+    {
+      "id": "cadillac/xt6/1",
+      "name": "Cadillac XT6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/xt6/g_2019_10778/"
+    },
+    {
+      "id": "cadillac/xts/1",
+      "name": "Cadillac XTS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/cadillac/xts/g_2012_14769/"
+    }
+  ]
+}

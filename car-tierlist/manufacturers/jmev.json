@@ -1,0 +1,15 @@
+{
+  "manufacturer": "JMEV",
+  "cars": [
+    {
+      "id": "jmev/ev3/1",
+      "name": "JMEV EV3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmev/ev3/g_2023_22807/"
+    },
+    {
+      "id": "jmev/yi/1",
+      "name": "JMEV Yi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jmev/yi/g_2021_20865/"
+    }
+  ]
+}

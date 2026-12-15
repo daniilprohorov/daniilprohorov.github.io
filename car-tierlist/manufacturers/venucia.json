@@ -1,0 +1,40 @@
+{
+  "manufacturer": "Venucia",
+  "cars": [
+    {
+      "id": "venucia/d60/1",
+      "name": "Venucia D60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/venucia/d60/g_2017_25084/"
+    },
+    {
+      "id": "venucia/d60_ev/1",
+      "name": "Venucia D60 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/venucia/d60_ev/g_2019_25083/"
+    },
+    {
+      "id": "venucia/d60_plus/1",
+      "name": "Venucia D60 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/venucia/d60_plus/g_2021_19748/"
+    },
+    {
+      "id": "venucia/star/1",
+      "name": "Venucia Star, 1 поколение",
+      "source": "https://www.drom.ru/catalog/venucia/star/g_2020_25081/"
+    },
+    {
+      "id": "venucia/v-online/1",
+      "name": "Venucia V-Online, 1 поколение",
+      "source": "https://www.drom.ru/catalog/venucia/v-online/g_2021_19402/"
+    },
+    {
+      "id": "venucia/v-online_dd-i/1",
+      "name": "Venucia V-Online DD-i, 1 поколение",
+      "source": "https://www.drom.ru/catalog/venucia/v-online_dd-i/g_2021_19408/"
+    },
+    {
+      "id": "venucia/vx6/1",
+      "name": "Venucia VX6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/venucia/vx6/g_2023_25080/"
+    }
+  ]
+}

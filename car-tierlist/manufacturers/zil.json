@@ -1,0 +1,20 @@
+{
+  "manufacturer": "ЗИЛ",
+  "cars": [
+    {
+      "id": "zil/111/1",
+      "name": "ЗИЛ 111, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zil/111/g_1960_24127/"
+    },
+    {
+      "id": "zil/114/1",
+      "name": "ЗИЛ 114, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zil/114/g_1967_17895/"
+    },
+    {
+      "id": "zil/4104/1",
+      "name": "ЗИЛ 4104, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zil/4104/g_1981_16738/"
+    }
+  ]
+}

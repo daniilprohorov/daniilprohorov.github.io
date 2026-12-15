@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Qiantu",
+  "cars": [
+    {
+      "id": "qiantu/k50/1",
+      "name": "Qiantu K50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/qiantu/k50/g_2018_22868/"
+    }
+  ]
+}

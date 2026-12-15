@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Jinbei",
+  "cars": [
+    {
+      "id": "jinbei/haise/1",
+      "name": "Jinbei Haise, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jinbei/haise/g_2014_22808/"
+    },
+    {
+      "id": "jinbei/haixing_x30/1",
+      "name": "Jinbei Haixing X30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jinbei/haixing_x30/g_2013_19068/"
+    }
+  ]
+}

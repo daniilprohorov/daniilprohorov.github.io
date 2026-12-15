@@ -1,0 +1,135 @@
+{
+  "manufacturer": "Hongqi",
+  "cars": [
+    {
+      "id": "hongqi/e-hs3/1",
+      "name": "Hongqi E-HS3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/e-hs3/g_2018_16719/"
+    },
+    {
+      "id": "hongqi/e-hs9/1",
+      "name": "Hongqi E-HS9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/e-hs9/g_2022_18474/"
+    },
+    {
+      "id": "hongqi/e-qm5/1",
+      "name": "Hongqi E-QM5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/e-qm5/g_2021_16730/"
+    },
+    {
+      "id": "hongqi/eh7/1",
+      "name": "Hongqi EH7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/eh7/g_2024_21620/"
+    },
+    {
+      "id": "hongqi/g919/1",
+      "name": "Hongqi G919, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/g919/g_2026_24662/"
+    },
+    {
+      "id": "hongqi/guoya/1",
+      "name": "Hongqi Guoya, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/guoya/g_2024_23990/"
+    },
+    {
+      "id": "hongqi/h5/1",
+      "name": "Hongqi H5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/h5/g_2018_16732/"
+    },
+    {
+      "id": "hongqi/h5/2",
+      "name": "Hongqi H5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/h5/g_2022_15697/"
+    },
+    {
+      "id": "hongqi/h6/1",
+      "name": "Hongqi H6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/h6/g_2022_21947/"
+    },
+    {
+      "id": "hongqi/h7/1",
+      "name": "Hongqi H7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/h7/g_2012_16735/"
+    },
+    {
+      "id": "hongqi/h7/2",
+      "name": "Hongqi H7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/h7/g_2026_24443/"
+    },
+    {
+      "id": "hongqi/h9/1",
+      "name": "Hongqi H9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/h9/g_2020_15698/"
+    },
+    {
+      "id": "hongqi/hq9/1",
+      "name": "Hongqi HQ9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/hq9/g_2022_22029/"
+    },
+    {
+      "id": "hongqi/hs3/1",
+      "name": "Hongqi HS3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/hs3/g_2023_20825/"
+    },
+    {
+      "id": "hongqi/hs5/1",
+      "name": "Hongqi HS5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/hs5/g_2018_18471/"
+    },
+    {
+      "id": "hongqi/hs6/1",
+      "name": "Hongqi HS6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/hs6/g_2025_24666/"
+    },
+    {
+      "id": "hongqi/hs7/1",
+      "name": "Hongqi HS7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/hs7/g_2018_16715/"
+    },
+    {
+      "id": "hongqi/hs7/2",
+      "name": "Hongqi HS7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/hs7/g_2023_22028/"
+    },
+    {
+      "id": "hongqi/hs9/1",
+      "name": "Hongqi HS9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/hs9/g_2025_22986/"
+    },
+    {
+      "id": "hongqi/l5/1",
+      "name": "Hongqi L5 Guoli, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/l5/g_2013_16734/"
+    },
+    {
+      "id": "hongqi/l5/2",
+      "name": "Hongqi L5 Guoli, 2 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/l5/g_2023_18108/"
+    },
+    {
+      "id": "hongqi/ls7/1",
+      "name": "Hongqi LS7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/ls7/g_2022_15415/"
+    },
+    {
+      "id": "hongqi/tiangong_05/1",
+      "name": "Hongqi Tiangong 05, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/tiangong_05/g_2025_22151/"
+    },
+    {
+      "id": "hongqi/tiangong_06/1",
+      "name": "Hongqi Tiangong 06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/tiangong_06/g_2025_22302/"
+    },
+    {
+      "id": "hongqi/tiangong_07/1",
+      "name": "Hongqi Tiangong 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/tiangong_07/g_2026_25020/"
+    },
+    {
+      "id": "hongqi/tiangong_08/1",
+      "name": "Hongqi Tiangong 08, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hongqi/tiangong_08/g_2025_22150/"
+    }
+  ]
+}

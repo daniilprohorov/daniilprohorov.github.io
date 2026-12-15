@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Lucid",
+  "cars": [
+    {
+      "id": "lucid/air/1",
+      "name": "Lucid Air, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lucid/air/g_2021_14117/"
+    },
+    {
+      "id": "lucid/gravity/1",
+      "name": "Lucid Gravity, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lucid/gravity/g_2023_19624/"
+    }
+  ]
+}

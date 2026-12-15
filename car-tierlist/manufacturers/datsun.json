@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Datsun",
+  "cars": [
+    {
+      "id": "datsun/cross/1",
+      "name": "Datsun Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/datsun/cross/g_2018_24459/"
+    },
+    {
+      "id": "datsun/go/1",
+      "name": "Datsun Go, 1 поколение",
+      "source": "https://www.drom.ru/catalog/datsun/go/g_2013_24457/"
+    },
+    {
+      "id": "datsun/mi-do/1",
+      "name": "Datsun mi-Do, 1 поколение",
+      "source": "https://www.drom.ru/catalog/datsun/mi-do/g_2014_2604/"
+    },
+    {
+      "id": "datsun/on-do/1",
+      "name": "Datsun on-DO, 1 поколение",
+      "source": "https://www.drom.ru/catalog/datsun/on-do/g_2014_2241/"
+    }
+  ]
+}

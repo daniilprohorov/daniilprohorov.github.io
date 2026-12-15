@@ -1,0 +1,50 @@
+{
+  "manufacturer": "ORA",
+  "cars": [
+    {
+      "id": "ora/03/1",
+      "name": "ORA 03, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/03/g_2020_19452/"
+    },
+    {
+      "id": "ora/5/1",
+      "name": "ORA 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/5/g_2026_25088/"
+    },
+    {
+      "id": "ora/7/1",
+      "name": "ORA 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/7/g_2026_25328/"
+    },
+    {
+      "id": "ora/ballet_cat/1",
+      "name": "ORA Ballet Cat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/ballet_cat/g_2021_19238/"
+    },
+    {
+      "id": "ora/black_cat/1",
+      "name": "ORA Black Cat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/black_cat/g_2019_19244/"
+    },
+    {
+      "id": "ora/good_cat/1",
+      "name": "ORA Good Cat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/good_cat/g_2020_19231/"
+    },
+    {
+      "id": "ora/lightning_cat/1",
+      "name": "ORA Lightning Cat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/lightning_cat/g_2021_19239/"
+    },
+    {
+      "id": "ora/mecha_dragon/1",
+      "name": "ORA Mecha Dragon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/mecha_dragon/g_2021_19453/"
+    },
+    {
+      "id": "ora/white_cat/1",
+      "name": "ORA White Cat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ora/white_cat/g_2020_19243/"
+    }
+  ]
+}

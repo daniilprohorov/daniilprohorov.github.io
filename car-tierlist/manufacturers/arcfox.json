@@ -1,0 +1,70 @@
+{
+  "manufacturer": "Arcfox",
+  "cars": [
+    {
+      "id": "arcfox/alpha-s/1",
+      "name": "Arcfox Alpha S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha-s/g_2021_19439/"
+    },
+    {
+      "id": "arcfox/alpha-s5/1",
+      "name": "Arcfox Alpha S5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha-s5/g_2024_22062/"
+    },
+    {
+      "id": "arcfox/alpha_s6/1",
+      "name": "Arcfox Alpha S6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha_s6/g_2025_23070/"
+    },
+    {
+      "id": "arcfox/alpha-t/1",
+      "name": "Arcfox Alpha T, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha-t/g_2020_19443/"
+    },
+    {
+      "id": "arcfox/alpha-t1/1",
+      "name": "Arcfox Alpha T1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha-t1/g_2025_23291/"
+    },
+    {
+      "id": "arcfox/alpha-t5/1",
+      "name": "Arcfox Alpha T5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha-t5/g_2023_19749/"
+    },
+    {
+      "id": "arcfox/alpha-t6/1",
+      "name": "Arcfox Alpha T6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha-t6/g_2025_23069/"
+    },
+    {
+      "id": "arcfox/alpha-t7/1",
+      "name": "Arcfox Alpha T7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/alpha-t7/g_2026_25021/"
+    },
+    {
+      "id": "arcfox/beta_s3/1",
+      "name": "Arcfox Beta S3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/beta_s3/g_2026_24689/"
+    },
+    {
+      "id": "arcfox/beta_t1/1",
+      "name": "Arcfox Beta T1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/beta_t1/g_2026_24688/"
+    },
+    {
+      "id": "arcfox/kaola/1",
+      "name": "Arcfox Kaola, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/kaola/g_2023_19444/"
+    },
+    {
+      "id": "arcfox/lite/1",
+      "name": "Arcfox Lite, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/lite/g_2017_19445/"
+    },
+    {
+      "id": "arcfox/wendao_v9/1",
+      "name": "Arcfox Wendao V9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/arcfox/wendao_v9/g_2026_24638/"
+    }
+  ]
+}

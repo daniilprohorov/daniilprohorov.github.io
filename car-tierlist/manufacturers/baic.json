@@ -1,0 +1,190 @@
+{
+  "manufacturer": "BAIC",
+  "cars": [
+    {
+      "id": "baic/beijing_bj30/1",
+      "name": "BAIC BJ30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj30/g_2020_16834/"
+    },
+    {
+      "id": "baic/beijing_bj30/2",
+      "name": "BAIC BJ30, 2 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj30/g_2024_23632/"
+    },
+    {
+      "id": "baic/beijing_bj40/1",
+      "name": "BAIC BJ40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj40/g_2013_16037/"
+    },
+    {
+      "id": "baic/beijing_bj40/2",
+      "name": "BAIC BJ40, 2 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj40/g_2023_20929/"
+    },
+    {
+      "id": "baic/bj40_plus/1",
+      "name": "BAIC BJ40 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/bj40_plus/g_2018_17955/"
+    },
+    {
+      "id": "baic/bj41/1",
+      "name": "BAIC BJ41, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/bj41/g_2025_23631/"
+    },
+    {
+      "id": "baic/beijing_bj60/1",
+      "name": "BAIC BJ60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj60/g_2022_21946/"
+    },
+    {
+      "id": "baic/bj60_thunder/1",
+      "name": "BAIC BJ60 Thunder, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/bj60_thunder/g_2024_21596/"
+    },
+    {
+      "id": "baic/beijing_bj80/1",
+      "name": "BAIC BJ80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj80/g_2016_16845/"
+    },
+    {
+      "id": "baic/bj81/1",
+      "name": "BAIC BJ81, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/bj81/g_2026_24266/"
+    },
+    {
+      "id": "baic/beijing_bj90/1",
+      "name": "BAIC BJ90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj90/g_2017_16844/"
+    },
+    {
+      "id": "baic/bjev_ex5/1",
+      "name": "BAIC BJEV EX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/bjev_ex5/g_2019_13952/"
+    },
+    {
+      "id": "baic/eu5/1",
+      "name": "BAIC EU5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/eu5/g_2018_12039/"
+    },
+    {
+      "id": "baic/beijing_eu5_plus/1",
+      "name": "BAIC EU5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_eu5_plus/g_2021_17158/"
+    },
+    {
+      "id": "baic/beijing_eu7/1",
+      "name": "BAIC EU7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_eu7/g_2019_17159/"
+    },
+    {
+      "id": "baic/eu8/1",
+      "name": "BAIC EU8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/eu8/g_2025_24267/"
+    },
+    {
+      "id": "baic/ex3/1",
+      "name": "BAIC EX3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/ex3/g_2019_22853/"
+    },
+    {
+      "id": "baic/huansu_s6/1",
+      "name": "BAIC Huansu S6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/huansu_s6/g_2015_22819/"
+    },
+    {
+      "id": "baic/jeep_2500/1",
+      "name": "BAIC Jeep 2500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/jeep_2500/g_2003_24215/"
+    },
+    {
+      "id": "baic/beijing_rubics_cube/1",
+      "name": "BAIC Rubics Cube, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_rubics_cube/g_2022_18808/"
+    },
+    {
+      "id": "baic/ruixiang_x3/1",
+      "name": "BAIC Ruixiang X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/ruixiang_x3/g_2022_18831/"
+    },
+    {
+      "id": "baic/ruixiang_x5/1",
+      "name": "BAIC Ruixiang X5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/ruixiang_x5/g_2021_18832/"
+    },
+    {
+      "id": "baic/senova_e_series/1",
+      "name": "BAIC Senova E-Series, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/senova_e_series/g_2013_22987/"
+    },
+    {
+      "id": "baic/senova_x55/1",
+      "name": "BAIC Senova X55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/senova_x55/g_2015_18833/"
+    },
+    {
+      "id": "baic/senova_x55/2",
+      "name": "BAIC Senova X55, 2 поколение",
+      "source": "https://www.drom.ru/catalog/baic/senova_x55/g_2017_18834/"
+    },
+    {
+      "id": "baic/senova_zhixing/1",
+      "name": "BAIC Senova Zhixing, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/senova_zhixing/g_2018_18835/"
+    },
+    {
+      "id": "baic/taitan_700/1",
+      "name": "BAIC Taitan 700, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/taitan_700/g_2026_24872/"
+    },
+    {
+      "id": "baic/u5/1",
+      "name": "BAIC U5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/u5/g_2020_22855/"
+    },
+    {
+      "id": "baic/u5_plus/1",
+      "name": "BAIC U5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/u5_plus/g_2021_17953/"
+    },
+    {
+      "id": "baic/u7/1",
+      "name": "BAIC U7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/u7/g_2018_22854/"
+    },
+    {
+      "id": "baic/beijing_x3/1",
+      "name": "BAIC X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_x3/g_2019_17169/"
+    },
+    {
+      "id": "baic/x35/1",
+      "name": "BAIC X35, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/x35/g_2023_17956/"
+    },
+    {
+      "id": "baic/beijing_x5/1",
+      "name": "BAIC X5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_x5/g_2020_18823/"
+    },
+    {
+      "id": "baic/x55/1",
+      "name": "BAIC X55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/x55/g_2022_18809/"
+    },
+    {
+      "id": "baic/beijing_x7/1",
+      "name": "BAIC X7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/beijing_x7/g_2020_19682/"
+    },
+    {
+      "id": "baic/x75/1",
+      "name": "BAIC X75, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/x75/g_2024_20156/"
+    },
+    {
+      "id": "baic/xingtan_5x/1",
+      "name": "BAIC Xingtan 5X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/baic/xingtan_5x/g_2026_25235/"
+    }
+  ]
+}

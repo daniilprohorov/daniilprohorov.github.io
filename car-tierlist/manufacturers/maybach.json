@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Maybach",
+  "cars": [
+    {
+      "id": "maybach/57/1",
+      "name": "Maybach 57, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maybach/57/g_2002_13818/"
+    },
+    {
+      "id": "maybach/62/1",
+      "name": "Maybach 62, 1 поколение",
+      "source": "https://www.drom.ru/catalog/maybach/62/g_2008_13821/"
+    }
+  ]
+}

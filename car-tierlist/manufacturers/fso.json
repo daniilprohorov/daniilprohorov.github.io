@@ -1,0 +1,10 @@
+{
+  "manufacturer": "FSO",
+  "cars": [
+    {
+      "id": "fso/varszawa/1",
+      "name": "FSO Warszawa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/fso/varszawa/g_1950_22401/"
+    }
+  ]
+}

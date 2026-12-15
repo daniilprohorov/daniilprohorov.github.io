@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Metrocab",
+  "cars": [
+    {
+      "id": "metrocab/ii/1",
+      "name": "Metrocab Series 2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/metrocab/ii/g_1997_24371/"
+    }
+  ]
+}

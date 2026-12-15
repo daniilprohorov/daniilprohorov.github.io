@@ -1,0 +1,45 @@
+{
+  "manufacturer": "Hawtai",
+  "cars": [
+    {
+      "id": "hawtai/a25/1",
+      "name": "Hawtai A25, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/a25/g_2014_18620/"
+    },
+    {
+      "id": "hawtai/b21/1",
+      "name": "Hawtai B21, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/b21/g_2013_3849/"
+    },
+    {
+      "id": "hawtai/boliger/1",
+      "name": "Hawtai Boliger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/boliger/g_2011_3851/"
+    },
+    {
+      "id": "hawtai/iev230/1",
+      "name": "Hawtai iEV230, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/iev230/g_2015_12035/"
+    },
+    {
+      "id": "hawtai/laville/1",
+      "name": "Hawtai Laville, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/laville/g_2017_7881/"
+    },
+    {
+      "id": "hawtai/shengdafei/1",
+      "name": "Hawtai Shengdafei, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/shengdafei/g_2014_3850/"
+    },
+    {
+      "id": "hawtai/shengdafei_5/1",
+      "name": "Hawtai Shengdafei 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/shengdafei_5/g_2017_18621/"
+    },
+    {
+      "id": "hawtai/xev260/1",
+      "name": "Hawtai XEV260, 1 поколение",
+      "source": "https://www.drom.ru/catalog/hawtai/xev260/g_2015_12036/"
+    }
+  ]
+}

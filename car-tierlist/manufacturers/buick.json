@@ -1,0 +1,420 @@
+{
+  "manufacturer": "Buick",
+  "cars": [
+    {
+      "id": "buick/cascada/1",
+      "name": "Buick Cascada, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/cascada/g_2015_12238/"
+    },
+    {
+      "id": "buick/century/2",
+      "name": "Buick Century, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/century/g_1954_21467/"
+    },
+    {
+      "id": "buick/century/3",
+      "name": "Buick Century, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/century/g_1972_21491/"
+    },
+    {
+      "id": "buick/century/4",
+      "name": "Buick Century, 4 поколение",
+      "source": "https://www.drom.ru/catalog/buick/century/g_1977_21511/"
+    },
+    {
+      "id": "buick/century/5",
+      "name": "Buick Century, 5 поколение",
+      "source": "https://www.drom.ru/catalog/buick/century/g_1981_21519/"
+    },
+    {
+      "id": "buick/century/6",
+      "name": "Buick Century, 6 поколение",
+      "source": "https://www.drom.ru/catalog/buick/century/g_1996_21537/"
+    },
+    {
+      "id": "buick/electra_e5/1",
+      "name": "Buick Electra E5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/electra_e5/g_2022_17617/"
+    },
+    {
+      "id": "buick/electra_e7/1",
+      "name": "Buick Electra E7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/electra_e7/g_2026_24450/"
+    },
+    {
+      "id": "buick/electra_l7/1",
+      "name": "Buick Electra L7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/electra_l7/g_2025_24452/"
+    },
+    {
+      "id": "buick/enclave/1",
+      "name": "Buick Enclave, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/enclave/g_2007_12435/"
+    },
+    {
+      "id": "buick/enclave/2",
+      "name": "Buick Enclave, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/enclave/g_2019_16087/"
+    },
+    {
+      "id": "buick/enclave/3",
+      "name": "Buick Enclave, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/enclave/g_2024_24577/"
+    },
+    {
+      "id": "buick/encore/1",
+      "name": "Buick Encore, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/encore/g_2012_16094/"
+    },
+    {
+      "id": "buick/encore/2",
+      "name": "Buick Encore, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/encore/g_2019_16096/"
+    },
+    {
+      "id": "buick/encore_gx/1",
+      "name": "Buick Encore GX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/encore_gx/g_2019_16091/"
+    },
+    {
+      "id": "buick/envision/1",
+      "name": "Buick Envision, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/envision/g_2014_16106/"
+    },
+    {
+      "id": "buick/envision/2",
+      "name": "Buick Envision, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/envision/g_2020_16110/"
+    },
+    {
+      "id": "buick/envision_plus/1",
+      "name": "Buick Envision Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/envision_plus/g_2021_16128/"
+    },
+    {
+      "id": "buick/envista/1",
+      "name": "Buick Envista, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/envista/g_2022_17509/"
+    },
+    {
+      "id": "buick/excelle/1",
+      "name": "Buick Excelle, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/excelle/g_2003_17268/"
+    },
+    {
+      "id": "buick/excelle/2",
+      "name": "Buick Excelle, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/excelle/g_2018_17271/"
+    },
+    {
+      "id": "buick/excelle_gt/1",
+      "name": "Buick Excelle GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/excelle_gt/g_2010_17277/"
+    },
+    {
+      "id": "buick/excelle_gt/2",
+      "name": "Buick Excelle GT, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/excelle_gt/g_2015_17278/"
+    },
+    {
+      "id": "buick/excelle_gx/1",
+      "name": "Buick Excelle GX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/excelle_gx/g_2017_17287/"
+    },
+    {
+      "id": "buick/excelle_xt/1",
+      "name": "Buick Excelle XT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/excelle_xt/g_2009_17276/"
+    },
+    {
+      "id": "buick/gl6/1",
+      "name": "Buick GL6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl6/g_2017_17699/"
+    },
+    {
+      "id": "buick/gl8/1",
+      "name": "Buick GL8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8/g_1999_17701/"
+    },
+    {
+      "id": "buick/gl8/2",
+      "name": "Buick GL8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8/g_2010_17730/"
+    },
+    {
+      "id": "buick/gl8/3",
+      "name": "Buick GL8, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8/g_2022_19693/"
+    },
+    {
+      "id": "buick/gl8_avenir/1",
+      "name": "Buick GL8 Avenir, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8_avenir/g_2016_17745/"
+    },
+    {
+      "id": "buick/gl8_avenir/2",
+      "name": "Buick GL8 Avenir, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8_avenir/g_2022_19685/"
+    },
+    {
+      "id": "buick/gl8_century/1",
+      "name": "Buick GL8 Century, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8_century/g_2022_17700/"
+    },
+    {
+      "id": "buick/gl8_encasa/1",
+      "name": "Buick GL8 Encasa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8_encasa/g_2025_24453/"
+    },
+    {
+      "id": "buick/gl8_es/1",
+      "name": "Buick GL8 ES, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8_es/g_2016_17747/"
+    },
+    {
+      "id": "buick/gl8_es/2",
+      "name": "Buick GL8 ES, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8_es/g_2022_19689/"
+    },
+    {
+      "id": "buick/gl8_firstland/1",
+      "name": "Buick GL8 Firstland, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/gl8_firstland/g_2005_17721/"
+    },
+    {
+      "id": "buick/lacrosse/1",
+      "name": "Buick LaCrosse, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2006_16164/"
+    },
+    {
+      "id": "buick/lacrosse/2",
+      "name": "Buick LaCrosse, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2009_16168/"
+    },
+    {
+      "id": "buick/lacrosse/3",
+      "name": "Buick LaCrosse, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2015_16171/"
+    },
+    {
+      "id": "buick/lacrosse/4",
+      "name": "Buick LaCrosse, 4 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2023_23250/"
+    },
+    {
+      "id": "buick/lesabre/1",
+      "name": "Buick LeSabre, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1958_21547/"
+    },
+    {
+      "id": "buick/lesabre/2",
+      "name": "Buick LeSabre, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1960_21555/"
+    },
+    {
+      "id": "buick/lesabre/3",
+      "name": "Buick LeSabre, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1964_21579/"
+    },
+    {
+      "id": "buick/lesabre/4",
+      "name": "Buick LeSabre, 4 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1970_21603/"
+    },
+    {
+      "id": "buick/lucerne/1",
+      "name": "Buick Lucerne, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/lucerne/g_2005_16153/"
+    },
+    {
+      "id": "buick/park_avenue/1",
+      "name": "Buick Park Avenue, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_1990_19698/"
+    },
+    {
+      "id": "buick/park_avenue/2",
+      "name": "Buick Park Avenue, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_1996_19699/"
+    },
+    {
+      "id": "buick/park_avenue/3",
+      "name": "Buick Park Avenue, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_2007_17960/"
+    },
+    {
+      "id": "buick/rainier/1",
+      "name": "Buick Rainier, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/rainier/g_2003_16070/"
+    },
+    {
+      "id": "buick/regal/1",
+      "name": "Buick Regal, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1972_19593/"
+    },
+    {
+      "id": "buick/regal/2",
+      "name": "Buick Regal, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1977_19627/"
+    },
+    {
+      "id": "buick/regal/3",
+      "name": "Buick Regal, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1987_19642/"
+    },
+    {
+      "id": "buick/regal/4",
+      "name": "Buick Regal, 4 поколение",
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1999_19657/"
+    },
+    {
+      "id": "buick/regal/5",
+      "name": "Buick Regal, 5 поколение",
+      "source": "https://www.drom.ru/catalog/buick/regal/g_2008_19658/"
+    },
+    {
+      "id": "buick/regal/6",
+      "name": "Buick Regal, 6 поколение",
+      "source": "https://www.drom.ru/catalog/buick/regal/g_2017_19660/"
+    },
+    {
+      "id": "buick/rendezvous/1",
+      "name": "Buick Rendezvous, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/rendezvous/g_2001_16133/"
+    },
+    {
+      "id": "buick/riviera/1",
+      "name": "Buick Riviera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1962_16134/"
+    },
+    {
+      "id": "buick/riviera/2",
+      "name": "Buick Riviera, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1965_16136/"
+    },
+    {
+      "id": "buick/riviera/3",
+      "name": "Buick Riviera, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1970_16142/"
+    },
+    {
+      "id": "buick/riviera/4",
+      "name": "Buick Riviera, 4 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1973_16147/"
+    },
+    {
+      "id": "buick/riviera/5",
+      "name": "Buick Riviera, 5 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1976_16150/"
+    },
+    {
+      "id": "buick/riviera/6",
+      "name": "Buick Riviera, 6 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1978_12241/"
+    },
+    {
+      "id": "buick/riviera/7",
+      "name": "Buick Riviera, 7 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1985_12239/"
+    },
+    {
+      "id": "buick/riviera/8",
+      "name": "Buick Riviera, 8 поколение",
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1994_12236/"
+    },
+    {
+      "id": "buick/sail/1",
+      "name": "Buick Sail, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/sail/g_2001_17962/"
+    },
+    {
+      "id": "buick/skylark/1",
+      "name": "Buick Skylark, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1952_16197/"
+    },
+    {
+      "id": "buick/skylark/2",
+      "name": "Buick Skylark, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1960_16209/"
+    },
+    {
+      "id": "buick/skylark/3",
+      "name": "Buick Skylark, 3 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1963_16214/"
+    },
+    {
+      "id": "buick/skylark/4",
+      "name": "Buick Skylark, 4 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1967_16917/"
+    },
+    {
+      "id": "buick/skylark/5",
+      "name": "Buick Skylark, 5 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1974_16990/"
+    },
+    {
+      "id": "buick/skylark/6",
+      "name": "Buick Skylark, 6 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1979_16993/"
+    },
+    {
+      "id": "buick/skylark/7",
+      "name": "Buick Skylark, 7 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1985_16997/"
+    },
+    {
+      "id": "buick/skylark/8",
+      "name": "Buick Skylark, 8 поколение",
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1991_16998/"
+    },
+    {
+      "id": "buick/special/1",
+      "name": "Buick Special, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/special/g_1935_22572/"
+    },
+    {
+      "id": "buick/special/2",
+      "name": "Buick Special, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/special/g_1949_13868/"
+    },
+    {
+      "id": "buick/terraza/1",
+      "name": "Buick Terraza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/terraza/g_2004_16152/"
+    },
+    {
+      "id": "buick/velite_5/1",
+      "name": "Buick Velite 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/velite_5/g_2017_17615/"
+    },
+    {
+      "id": "buick/velite_6/1",
+      "name": "Buick Velite 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/velite_6/g_2019_16405/"
+    },
+    {
+      "id": "buick/velite_7/1",
+      "name": "Buick Velite 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/velite_7/g_2020_17616/"
+    },
+    {
+      "id": "buick/verano/1",
+      "name": "Buick Verano, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/verano/g_2011_17749/"
+    },
+    {
+      "id": "buick/verano/2",
+      "name": "Buick Verano, 2 поколение",
+      "source": "https://www.drom.ru/catalog/buick/verano/g_2015_17771/"
+    },
+    {
+      "id": "buick/verano_gs/1",
+      "name": "Buick Verano GS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/verano_gs/g_2015_17759/"
+    },
+    {
+      "id": "buick/verano_pro/1",
+      "name": "Buick Verano Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/buick/verano_pro/g_2021_17775/"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Xin Kai",
+  "cars": [
+    {
+      "id": "xin_kai/pickup_x3/1",
+      "name": "Xin Kai Pickup X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xin_kai/pickup_x3/g_2003_24194/"
+    },
+    {
+      "id": "xin_kai/sr-v/1",
+      "name": "Xin Kai SR-V X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xin_kai/sr-v/g_2003_24195/"
+    },
+    {
+      "id": "xin_kai/suv_x3/1",
+      "name": "Xin Kai SUV X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/xin_kai/suv_x3/g_2003_24196/"
+    }
+  ]
+}

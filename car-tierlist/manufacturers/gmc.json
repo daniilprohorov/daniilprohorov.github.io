@@ -1,0 +1,155 @@
+{
+  "manufacturer": "GMC",
+  "cars": [
+    {
+      "id": "gmc/acadia/1",
+      "name": "GMC Acadia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/acadia/g_2006_12123/"
+    },
+    {
+      "id": "gmc/acadia/2",
+      "name": "GMC Acadia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/acadia/g_2016_12148/"
+    },
+    {
+      "id": "gmc/acadia/3",
+      "name": "GMC Acadia, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/acadia/g_2023_24322/"
+    },
+    {
+      "id": "gmc/canyon/1",
+      "name": "GMC Canyon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/canyon/g_2004_12220/"
+    },
+    {
+      "id": "gmc/canyon/2",
+      "name": "GMC Canyon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/canyon/g_2013_12221/"
+    },
+    {
+      "id": "gmc/canyon/3",
+      "name": "GMC Canyon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/canyon/g_2022_24326/"
+    },
+    {
+      "id": "gmc/envoy/1",
+      "name": "GMC Envoy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/envoy/g_1998_11589/"
+    },
+    {
+      "id": "gmc/envoy/2",
+      "name": "GMC Envoy, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/envoy/g_2001_11590/"
+    },
+    {
+      "id": "gmc/hummer_ev/1",
+      "name": "GMC Hummer EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/hummer_ev/g_2021_13130/"
+    },
+    {
+      "id": "gmc/jimmy/1",
+      "name": "GMC Jimmy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/jimmy/g_1969_15420/"
+    },
+    {
+      "id": "gmc/jimmy/2",
+      "name": "GMC Jimmy, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/jimmy/g_1982_10403/"
+    },
+    {
+      "id": "gmc/jimmy/3",
+      "name": "GMC Jimmy, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/jimmy/g_1995_10405/"
+    },
+    {
+      "id": "gmc/sierra/1",
+      "name": "GMC Sierra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/sierra/g_1973_10832/"
+    },
+    {
+      "id": "gmc/sierra/2",
+      "name": "GMC Sierra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/sierra/g_1987_10835/"
+    },
+    {
+      "id": "gmc/sierra/3",
+      "name": "GMC Sierra, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/sierra/g_1998_11092/"
+    },
+    {
+      "id": "gmc/sierra/4",
+      "name": "GMC Sierra, 4 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/sierra/g_2007_11101/"
+    },
+    {
+      "id": "gmc/sierra/5",
+      "name": "GMC Sierra, 5 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/sierra/g_2014_11104/"
+    },
+    {
+      "id": "gmc/sierra/6",
+      "name": "GMC Sierra, 6 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/sierra/g_2018_16889/"
+    },
+    {
+      "id": "gmc/sierra_ev/1",
+      "name": "GMC Sierra EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/sierra_ev/g_2022_24327/"
+    },
+    {
+      "id": "gmc/suburban/1",
+      "name": "GMC Suburban, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/suburban/g_1991_12076/"
+    },
+    {
+      "id": "gmc/terrain/1",
+      "name": "GMC Terrain, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/terrain/g_2009_11193/"
+    },
+    {
+      "id": "gmc/terrain/2",
+      "name": "GMC Terrain, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/terrain/g_2017_11197/"
+    },
+    {
+      "id": "gmc/terrain/3",
+      "name": "GMC Terrain, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/terrain/g_2024_21653/"
+    },
+    {
+      "id": "gmc/typhoon/1",
+      "name": "GMC Typhoon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/typhoon/g_1991_12077/"
+    },
+    {
+      "id": "gmc/yukon/1",
+      "name": "GMC Yukon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/yukon/g_1991_10056/"
+    },
+    {
+      "id": "gmc/yukon/2",
+      "name": "GMC Yukon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/yukon/g_2000_10394/"
+    },
+    {
+      "id": "gmc/yukon/3",
+      "name": "GMC Yukon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/yukon/g_2007_10395/"
+    },
+    {
+      "id": "gmc/yukon/4",
+      "name": "GMC Yukon, 4 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/yukon/g_2014_10396/"
+    },
+    {
+      "id": "gmc/yukon/5",
+      "name": "GMC Yukon, 5 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/yukon/g_2020_17782/"
+    },
+    {
+      "id": "gmc/yukon/6",
+      "name": "GMC Yukon, 6 поколение",
+      "source": "https://www.drom.ru/catalog/gmc/yukon/g_2024_21652/"
+    }
+  ]
+}

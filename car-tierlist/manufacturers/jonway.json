@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Jonway",
+  "cars": [
+    {
+      "id": "jonway/a380/1",
+      "name": "Jonway A380, 1 поколение",
+      "source": "https://www.drom.ru/catalog/jonway/a380/g_2005_22944/"
+    }
+  ]
+}

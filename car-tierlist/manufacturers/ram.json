@@ -1,0 +1,25 @@
+{
+  "manufacturer": "RAM",
+  "cars": [
+    {
+      "id": "ram/1500/1",
+      "name": "RAM 1500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ram/1500/g_2013_14919/"
+    },
+    {
+      "id": "ram/1500/2",
+      "name": "RAM 1500, 2 поколение",
+      "source": "https://www.drom.ru/catalog/ram/1500/g_2018_14893/"
+    },
+    {
+      "id": "ram/2500/1",
+      "name": "RAM 2500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ram/2500/g_2010_15346/"
+    },
+    {
+      "id": "ram/3500/1",
+      "name": "RAM 3500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/ram/3500/g_2010_15394/"
+    }
+  ]
+}

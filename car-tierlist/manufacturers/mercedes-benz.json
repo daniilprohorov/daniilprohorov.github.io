@@ -1,0 +1,620 @@
+{
+  "manufacturer": "Mercedes-Benz",
+  "cars": [
+    {
+      "id": "mercedes-benz/190/1",
+      "name": "Mercedes-Benz 190, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/190/g_1982_2464/"
+    },
+    {
+      "id": "mercedes-benz/a-class/1",
+      "name": "Mercedes-Benz A-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_1997_8094/"
+    },
+    {
+      "id": "mercedes-benz/a-class/2",
+      "name": "Mercedes-Benz A-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2004_9705/"
+    },
+    {
+      "id": "mercedes-benz/a-class/3",
+      "name": "Mercedes-Benz A-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2012_1975/"
+    },
+    {
+      "id": "mercedes-benz/a-class/4",
+      "name": "Mercedes-Benz A-Class, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2018_8547/"
+    },
+    {
+      "id": "mercedes-benz/amg_gt/1",
+      "name": "Mercedes-Benz AMG GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt/g_2018_8242/"
+    },
+    {
+      "id": "mercedes-benz/amg_gt/2",
+      "name": "Mercedes-Benz AMG GT, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt/g_2023_23936/"
+    },
+    {
+      "id": "mercedes-benz/amg_gt_suv/1",
+      "name": "Mercedes-Benz AMG GT SUV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt_suv/g_2026_25221/"
+    },
+    {
+      "id": "mercedes-benz/amg_one/1",
+      "name": "Mercedes-Benz AMG One, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_one/g_2022_21825/"
+    },
+    {
+      "id": "mercedes-benz/b-class/1",
+      "name": "Mercedes-Benz B-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2005_1561/"
+    },
+    {
+      "id": "mercedes-benz/b-class/2",
+      "name": "Mercedes-Benz B-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2011_1838/"
+    },
+    {
+      "id": "mercedes-benz/b-class/3",
+      "name": "Mercedes-Benz B-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2018_8971/"
+    },
+    {
+      "id": "mercedes-benz/c-class/1",
+      "name": "Mercedes-Benz C-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_1993_14422/"
+    },
+    {
+      "id": "mercedes-benz/c-class/2",
+      "name": "Mercedes-Benz C-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2000_5410/"
+    },
+    {
+      "id": "mercedes-benz/c-class/3",
+      "name": "Mercedes-Benz C-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2007_5432/"
+    },
+    {
+      "id": "mercedes-benz/c-class/4",
+      "name": "Mercedes-Benz C-Class, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2015_3796/"
+    },
+    {
+      "id": "mercedes-benz/c-class/5",
+      "name": "Mercedes-Benz C-Class, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2021_12987/"
+    },
+    {
+      "id": "mercedes-benz/c-class/6",
+      "name": "Mercedes-Benz C-Class, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2026_24594/"
+    },
+    {
+      "id": "mercedes-benz/citan/1",
+      "name": "Mercedes-Benz Citan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/citan/g_2012_8773/"
+    },
+    {
+      "id": "mercedes-benz/citan/2",
+      "name": "Mercedes-Benz Citan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/citan/g_2021_25423/"
+    },
+    {
+      "id": "mercedes-benz/cl-class/1",
+      "name": "Mercedes-Benz CL-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_1992_9392/"
+    },
+    {
+      "id": "mercedes-benz/cl-class/2",
+      "name": "Mercedes-Benz CL-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_1999_9148/"
+    },
+    {
+      "id": "mercedes-benz/cl-class/3",
+      "name": "Mercedes-Benz CL-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_2006_6306/"
+    },
+    {
+      "id": "mercedes-benz/cla-class/1",
+      "name": "Mercedes-Benz CLA-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2013_2006/"
+    },
+    {
+      "id": "mercedes-benz/cla-class/2",
+      "name": "Mercedes-Benz CLA-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2019_9393/"
+    },
+    {
+      "id": "mercedes-benz/cla-class/3",
+      "name": "Mercedes-Benz CLA-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2025_25246/"
+    },
+    {
+      "id": "mercedes-benz/clc-class/1",
+      "name": "Mercedes-Benz CLC-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/clc-class/g_2008_2368/"
+    },
+    {
+      "id": "mercedes-benz/cle-class/1",
+      "name": "Mercedes-Benz CLE-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cle-class/g_2023_22022/"
+    },
+    {
+      "id": "mercedes-benz/clk-class/1",
+      "name": "Mercedes-Benz CLK-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/clk-class/g_1997_22125/"
+    },
+    {
+      "id": "mercedes-benz/clk-class/2",
+      "name": "Mercedes-Benz CLK-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/clk-class/g_2002_6203/"
+    },
+    {
+      "id": "mercedes-benz/cls-class/1",
+      "name": "Mercedes-Benz CLS-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2004_6081/"
+    },
+    {
+      "id": "mercedes-benz/cls-class/2",
+      "name": "Mercedes-Benz CLS-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2010_6102/"
+    },
+    {
+      "id": "mercedes-benz/cls-class/3",
+      "name": "Mercedes-Benz CLS-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2017_7986/"
+    },
+    {
+      "id": "mercedes-benz/e-class/1",
+      "name": "Mercedes-Benz E-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_1987_5629/"
+    },
+    {
+      "id": "mercedes-benz/e-class/2",
+      "name": "Mercedes-Benz E-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_1995_5126/"
+    },
+    {
+      "id": "mercedes-benz/e-class/3",
+      "name": "Mercedes-Benz E-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2002_5296/"
+    },
+    {
+      "id": "mercedes-benz/e-class/4",
+      "name": "Mercedes-Benz E-Class, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2009_4037/"
+    },
+    {
+      "id": "mercedes-benz/e-class/5",
+      "name": "Mercedes-Benz E-Class, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2017_7515/"
+    },
+    {
+      "id": "mercedes-benz/e-class/6",
+      "name": "Mercedes-Benz E-Class, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2024_21089/"
+    },
+    {
+      "id": "mercedes-benz/eqa/1",
+      "name": "Mercedes-Benz EQA, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqa/g_2021_18007/"
+    },
+    {
+      "id": "mercedes-benz/eqb/1",
+      "name": "Mercedes-Benz EQB, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqb/g_2022_18126/"
+    },
+    {
+      "id": "mercedes-benz/eqc/1",
+      "name": "Mercedes-Benz EQC, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqc/g_2019_18127/"
+    },
+    {
+      "id": "mercedes-benz/eqe/1",
+      "name": "Mercedes-Benz EQE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqe/g_2022_17521/"
+    },
+    {
+      "id": "mercedes-benz/eqe_suv/1",
+      "name": "Mercedes-Benz EQE SUV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqe_suv/g_2023_21128/"
+    },
+    {
+      "id": "mercedes-benz/eqs/1",
+      "name": "Mercedes-Benz EQS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqs/g_2022_17526/"
+    },
+    {
+      "id": "mercedes-benz/eqs_suv/1",
+      "name": "Mercedes-Benz EQS SUV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqs_suv/g_2023_18414/"
+    },
+    {
+      "id": "mercedes-benz/eqt/1",
+      "name": "Mercedes-Benz EQT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqt/g_2022_25454/"
+    },
+    {
+      "id": "mercedes-benz/eqv/1",
+      "name": "Mercedes-Benz EQV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqv/g_2019_13968/"
+    },
+    {
+      "id": "mercedes-benz/g-class/1",
+      "name": "Mercedes-Benz G-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_1979_9788/"
+    },
+    {
+      "id": "mercedes-benz/g-class/2",
+      "name": "Mercedes-Benz G-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_1989_9824/"
+    },
+    {
+      "id": "mercedes-benz/g-class/3",
+      "name": "Mercedes-Benz G-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_2018_8048/"
+    },
+    {
+      "id": "mercedes-benz/gl-class/1",
+      "name": "Mercedes-Benz GL-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gl-class/g_2006_9739/"
+    },
+    {
+      "id": "mercedes-benz/gl-class/2",
+      "name": "Mercedes-Benz GL-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gl-class/g_2012_1836/"
+    },
+    {
+      "id": "mercedes-benz/gla-class/1",
+      "name": "Mercedes-Benz GLA-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2013_2126/"
+    },
+    {
+      "id": "mercedes-benz/gla-class/2",
+      "name": "Mercedes-Benz GLA-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2019_10603/"
+    },
+    {
+      "id": "mercedes-benz/gla-class/3",
+      "name": "Mercedes-Benz GLA-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2026_24912/"
+    },
+    {
+      "id": "mercedes-benz/glb/1",
+      "name": "Mercedes-Benz GLB-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glb/g_2019_9929/"
+    },
+    {
+      "id": "mercedes-benz/glb/2",
+      "name": "Mercedes-Benz GLB-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glb/g_2025_23824/"
+    },
+    {
+      "id": "mercedes-benz/glc_coupe/1",
+      "name": "Mercedes-Benz GLC Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_coupe/g_2016_6491/"
+    },
+    {
+      "id": "mercedes-benz/glc_coupe/2",
+      "name": "Mercedes-Benz GLC Coupe, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_coupe/g_2023_21093/"
+    },
+    {
+      "id": "mercedes-benz/glc_eq/1",
+      "name": "Mercedes-Benz GLC EQ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_eq/g_2025_24433/"
+    },
+    {
+      "id": "mercedes-benz/glc-class/1",
+      "name": "Mercedes-Benz GLC-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc-class/g_2015_3735/"
+    },
+    {
+      "id": "mercedes-benz/glc-class/2",
+      "name": "Mercedes-Benz GLC-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc-class/g_2023_17761/"
+    },
+    {
+      "id": "mercedes-benz/gle_coupe/1",
+      "name": "Mercedes-Benz GLE Coupe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle_coupe/g_2014_3528/"
+    },
+    {
+      "id": "mercedes-benz/gle_coupe/2",
+      "name": "Mercedes-Benz GLE Coupe, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle_coupe/g_2019_10272/"
+    },
+    {
+      "id": "mercedes-benz/gle-class/1",
+      "name": "Mercedes-Benz GLE-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle-class/g_2015_3593/"
+    },
+    {
+      "id": "mercedes-benz/gle-class/2",
+      "name": "Mercedes-Benz GLE-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle-class/g_2018_8890/"
+    },
+    {
+      "id": "mercedes-benz/glk-class/1",
+      "name": "Mercedes-Benz GLK-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glk-class/g_2008_4539/"
+    },
+    {
+      "id": "mercedes-benz/gls-class/1",
+      "name": "Mercedes-Benz GLS-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gls-class/g_2015_3885/"
+    },
+    {
+      "id": "mercedes-benz/gls-class/2",
+      "name": "Mercedes-Benz GLS-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gls-class/g_2019_9737/"
+    },
+    {
+      "id": "mercedes-benz/m-class/1",
+      "name": "Mercedes-Benz M-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_1997_9152/"
+    },
+    {
+      "id": "mercedes-benz/m-class/2",
+      "name": "Mercedes-Benz M-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_2005_9155/"
+    },
+    {
+      "id": "mercedes-benz/m-class/3",
+      "name": "Mercedes-Benz M-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_2011_1575/"
+    },
+    {
+      "id": "mercedes-benz/metris/1",
+      "name": "Mercedes-Benz Metris, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/metris/g_2015_17582/"
+    },
+    {
+      "id": "mercedes-benz/r-class/1",
+      "name": "Mercedes-Benz R-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/r-class/g_2005_8100/"
+    },
+    {
+      "id": "mercedes-benz/s-class/1",
+      "name": "Mercedes-Benz S-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1972_8763/"
+    },
+    {
+      "id": "mercedes-benz/s-class/2",
+      "name": "Mercedes-Benz S-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1981_8764/"
+    },
+    {
+      "id": "mercedes-benz/s-class/3",
+      "name": "Mercedes-Benz S-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1991_5826/"
+    },
+    {
+      "id": "mercedes-benz/s-class/4",
+      "name": "Mercedes-Benz S-Class, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1998_5289/"
+    },
+    {
+      "id": "mercedes-benz/s-class/5",
+      "name": "Mercedes-Benz S-Class, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2005_5273/"
+    },
+    {
+      "id": "mercedes-benz/s-class/6",
+      "name": "Mercedes-Benz S-Class, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2014_2248/"
+    },
+    {
+      "id": "mercedes-benz/s-class/7",
+      "name": "Mercedes-Benz S-Class, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2020_12497/"
+    },
+    {
+      "id": "mercedes-benz/sl-class/1",
+      "name": "Mercedes-Benz SL-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1954_9420/"
+    },
+    {
+      "id": "mercedes-benz/sl-class/2",
+      "name": "Mercedes-Benz SL-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1963_9425/"
+    },
+    {
+      "id": "mercedes-benz/sl-class/3",
+      "name": "Mercedes-Benz SL-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1971_9427/"
+    },
+    {
+      "id": "mercedes-benz/sl-class/4",
+      "name": "Mercedes-Benz SL-Class, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1989_9434/"
+    },
+    {
+      "id": "mercedes-benz/sl-class/5",
+      "name": "Mercedes-Benz SL-Class, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2001_9171/"
+    },
+    {
+      "id": "mercedes-benz/sl-class/6",
+      "name": "Mercedes-Benz SL-Class, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2012_1837/"
+    },
+    {
+      "id": "mercedes-benz/sl-class/7",
+      "name": "Mercedes-Benz SL-Class, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2022_18187/"
+    },
+    {
+      "id": "mercedes-benz/slc-class/1",
+      "name": "Mercedes-Benz SLC-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slc-class/g_1971_14737/"
+    },
+    {
+      "id": "mercedes-benz/slc-class/2",
+      "name": "Mercedes-Benz SLC-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slc-class/g_2016_4121/"
+    },
+    {
+      "id": "mercedes-benz/slk-class/1",
+      "name": "Mercedes-Benz SLK-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_1996_9141/"
+    },
+    {
+      "id": "mercedes-benz/slk-class/2",
+      "name": "Mercedes-Benz SLK-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_2004_9167/"
+    },
+    {
+      "id": "mercedes-benz/slk-class/3",
+      "name": "Mercedes-Benz SLK-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_2011_1578/"
+    },
+    {
+      "id": "mercedes-benz/slr_mclaren/1",
+      "name": "Mercedes-Benz SLR McLaren, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slr_mclaren/g_2003_2366/"
+    },
+    {
+      "id": "mercedes-benz/sls_amg/1",
+      "name": "Mercedes-Benz SLS AMG, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sls_amg/g_2009_1579/"
+    },
+    {
+      "id": "mercedes-benz/t-class/1",
+      "name": "Mercedes-Benz T-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/t-class/g_2022_25425/"
+    },
+    {
+      "id": "mercedes-benz/v-class/1",
+      "name": "Mercedes-Benz V-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_1996_9151/"
+    },
+    {
+      "id": "mercedes-benz/v-class/2",
+      "name": "Mercedes-Benz V-Class, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_2006_17937/"
+    },
+    {
+      "id": "mercedes-benz/v-class/3",
+      "name": "Mercedes-Benz V-Class, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_2014_2189/"
+    },
+    {
+      "id": "mercedes-benz/vaneo/1",
+      "name": "Mercedes-Benz Vaneo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vaneo/g_2002_9925/"
+    },
+    {
+      "id": "mercedes-benz/viano/2",
+      "name": "Mercedes-Benz Viano, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/viano/g_2003_9161/"
+    },
+    {
+      "id": "mercedes-benz/vito/1",
+      "name": "Mercedes-Benz Vito, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_1996_9157/"
+    },
+    {
+      "id": "mercedes-benz/vito/2",
+      "name": "Mercedes-Benz Vito, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_2003_6210/"
+    },
+    {
+      "id": "mercedes-benz/vito/3",
+      "name": "Mercedes-Benz Vito, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_2014_3446/"
+    },
+    {
+      "id": "mercedes-benz/vle/1",
+      "name": "Mercedes-Benz VLE, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vle/g_2026_24254/"
+    },
+    {
+      "id": "mercedes-benz/w108/1",
+      "name": "Mercedes-Benz W108, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w108/g_1965_20355/"
+    },
+    {
+      "id": "mercedes-benz/w111/1",
+      "name": "Mercedes-Benz W111, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w111/g_1961_19416/"
+    },
+    {
+      "id": "mercedes-benz/w114/1",
+      "name": "Mercedes-Benz W114, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w114/g_1967_16789/"
+    },
+    {
+      "id": "mercedes-benz/w115/1",
+      "name": "Mercedes-Benz W115, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w115/g_1967_16806/"
+    },
+    {
+      "id": "mercedes-benz/w120/1",
+      "name": "Mercedes-Benz W120, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w120/g_1953_22244/"
+    },
+    {
+      "id": "mercedes-benz/w121/1",
+      "name": "Mercedes-Benz W121, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w121/g_1956_22245/"
+    },
+    {
+      "id": "mercedes-benz/w123/1",
+      "name": "Mercedes-Benz W123, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w123/g_1975_12140/"
+    },
+    {
+      "id": "mercedes-benz/w128/1",
+      "name": "Mercedes-Benz W128, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w128/g_1958_14720/"
+    },
+    {
+      "id": "mercedes-benz/w136/1",
+      "name": "Mercedes-Benz W136, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w136/g_1936_14373/"
+    },
+    {
+      "id": "mercedes-benz/w142/1",
+      "name": "Mercedes-Benz W142, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w142/g_1937_23357/"
+    },
+    {
+      "id": "mercedes-benz/w143/1",
+      "name": "Mercedes-Benz W143, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w143/g_1937_15675/"
+    },
+    {
+      "id": "mercedes-benz/w180/1",
+      "name": "Mercedes-Benz W180, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w180/g_1954_14713/"
+    },
+    {
+      "id": "mercedes-benz/w180/2",
+      "name": "Mercedes-Benz W180, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w180/g_1956_14715/"
+    },
+    {
+      "id": "mercedes-benz/w187/1",
+      "name": "Mercedes-Benz W187, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w187/g_1953_14711/"
+    },
+    {
+      "id": "mercedes-benz/w189/1",
+      "name": "Mercedes-Benz W189, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w189/g_1958_18975/"
+    },
+    {
+      "id": "mercedes-benz/w21/1",
+      "name": "Mercedes-Benz W21, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w21/g_1933_22994/"
+    },
+    {
+      "id": "mercedes-benz/x-class/1",
+      "name": "Mercedes-Benz X-Class, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mercedes-benz/x-class/g_2017_8207/"
+    }
+  ]
+}

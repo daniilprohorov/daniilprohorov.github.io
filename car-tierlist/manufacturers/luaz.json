@@ -1,0 +1,20 @@
+{
+  "manufacturer": "ЛуАЗ",
+  "cars": [
+    {
+      "id": "luaz/967/1",
+      "name": "ЛуАЗ 967, 1 поколение",
+      "source": "https://www.drom.ru/catalog/luaz/967/g_1975_20499/"
+    },
+    {
+      "id": "luaz/luaz-969/1",
+      "name": "ЛуАЗ 969, 1 поколение",
+      "source": "https://www.drom.ru/catalog/luaz/luaz-969/g_1967_12331/"
+    },
+    {
+      "id": "luaz/luaz-1302/1",
+      "name": "ЛуАЗ 1302, 1 поколение",
+      "source": "https://www.drom.ru/catalog/luaz/luaz-1302/g_1990_14271/"
+    }
+  ]
+}

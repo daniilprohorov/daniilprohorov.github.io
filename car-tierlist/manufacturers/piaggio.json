@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Piaggio",
+  "cars": [
+    {
+      "id": "piaggio/porter/2",
+      "name": "Piaggio Porter, 2 поколение",
+      "source": "https://www.drom.ru/catalog/piaggio/porter/g_2009_11403/"
+    },
+    {
+      "id": "piaggio/vespa_400/1",
+      "name": "Piaggio Vespa 400, 1 поколение",
+      "source": "https://www.drom.ru/catalog/piaggio/vespa_400/g_1957_14196/"
+    }
+  ]
+}

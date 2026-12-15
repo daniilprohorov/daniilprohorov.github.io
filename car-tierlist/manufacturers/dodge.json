@@ -1,0 +1,355 @@
+{
+  "manufacturer": "Dodge",
+  "cars": [
+    {
+      "id": "dodge/aries/1",
+      "name": "Dodge Aries, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/aries/g_1980_18979/"
+    },
+    {
+      "id": "dodge/avenger/1",
+      "name": "Dodge Avenger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/avenger/g_1994_10521/"
+    },
+    {
+      "id": "dodge/avenger/2",
+      "name": "Dodge Avenger, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/avenger/g_2007_2981/"
+    },
+    {
+      "id": "dodge/caliber/1",
+      "name": "Dodge Caliber, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/caliber/g_2006_6749/"
+    },
+    {
+      "id": "dodge/caravan/1",
+      "name": "Dodge Caravan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1983_11111/"
+    },
+    {
+      "id": "dodge/caravan/2",
+      "name": "Dodge Caravan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1990_5989/"
+    },
+    {
+      "id": "dodge/caravan/3",
+      "name": "Dodge Caravan, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1995_5990/"
+    },
+    {
+      "id": "dodge/caravan/4",
+      "name": "Dodge Caravan, 4 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_2000_5991/"
+    },
+    {
+      "id": "dodge/challenger/1",
+      "name": "Dodge Challenger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/challenger/g_1969_12539/"
+    },
+    {
+      "id": "dodge/challenger/2",
+      "name": "Dodge Challenger, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/challenger/g_1977_12541/"
+    },
+    {
+      "id": "dodge/challenger/3",
+      "name": "Dodge Challenger, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/challenger/g_2008_2982/"
+    },
+    {
+      "id": "dodge/charger/1",
+      "name": "Dodge Charger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1965_10544/"
+    },
+    {
+      "id": "dodge/charger/2",
+      "name": "Dodge Charger, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1967_10554/"
+    },
+    {
+      "id": "dodge/charger/3",
+      "name": "Dodge Charger, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1970_10563/"
+    },
+    {
+      "id": "dodge/charger/4",
+      "name": "Dodge Charger, 4 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1974_10578/"
+    },
+    {
+      "id": "dodge/charger/5",
+      "name": "Dodge Charger, 5 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1981_10582/"
+    },
+    {
+      "id": "dodge/charger/6",
+      "name": "Dodge Charger, 6 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_2005_10583/"
+    },
+    {
+      "id": "dodge/charger/7",
+      "name": "Dodge Charger, 7 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_2011_10584/"
+    },
+    {
+      "id": "dodge/charger/8",
+      "name": "Dodge Charger, 8 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_2025_24846/"
+    },
+    {
+      "id": "dodge/dakota/1",
+      "name": "Dodge Dakota, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dakota/g_1986_15503/"
+    },
+    {
+      "id": "dodge/dakota/2",
+      "name": "Dodge Dakota, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dakota/g_1996_15505/"
+    },
+    {
+      "id": "dodge/dakota/3",
+      "name": "Dodge Dakota, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dakota/g_2004_2985/"
+    },
+    {
+      "id": "dodge/dart/1",
+      "name": "Dodge Dart, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1959_14832/"
+    },
+    {
+      "id": "dodge/dart/2",
+      "name": "Dodge Dart, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1961_14841/"
+    },
+    {
+      "id": "dodge/dart/3",
+      "name": "Dodge Dart, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1962_14846/"
+    },
+    {
+      "id": "dodge/dart/4",
+      "name": "Dodge Dart, 4 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1966_14862/"
+    },
+    {
+      "id": "dodge/dart/5",
+      "name": "Dodge Dart, 5 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1969_14882/"
+    },
+    {
+      "id": "dodge/dart/6",
+      "name": "Dodge Dart, 6 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_2012_2986/"
+    },
+    {
+      "id": "dodge/durango/1",
+      "name": "Dodge Durango, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/durango/g_1997_7111/"
+    },
+    {
+      "id": "dodge/durango/2",
+      "name": "Dodge Durango, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/durango/g_2003_2988/"
+    },
+    {
+      "id": "dodge/durango/3",
+      "name": "Dodge Durango, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/durango/g_2010_2987/"
+    },
+    {
+      "id": "dodge/dynasty/1",
+      "name": "Dodge Dynasty, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/dynasty/g_1987_2989/"
+    },
+    {
+      "id": "dodge/grand_caravan/1",
+      "name": "Dodge Grand Caravan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1987_6010/"
+    },
+    {
+      "id": "dodge/grand_caravan/2",
+      "name": "Dodge Grand Caravan, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1990_6009/"
+    },
+    {
+      "id": "dodge/grand_caravan/3",
+      "name": "Dodge Grand Caravan, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1995_6011/"
+    },
+    {
+      "id": "dodge/grand_caravan/4",
+      "name": "Dodge Grand Caravan, 4 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_2000_6012/"
+    },
+    {
+      "id": "dodge/grand_caravan/5",
+      "name": "Dodge Grand Caravan, 5 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_2007_2990/"
+    },
+    {
+      "id": "dodge/hornet/1",
+      "name": "Dodge Hornet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/hornet/g_2022_18701/"
+    },
+    {
+      "id": "dodge/intrepid/1",
+      "name": "Dodge Intrepid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/intrepid/g_1992_7365/"
+    },
+    {
+      "id": "dodge/intrepid/2",
+      "name": "Dodge Intrepid, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/intrepid/g_1997_2991/"
+    },
+    {
+      "id": "dodge/jc/1",
+      "name": "Dodge JC, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/jc/g_2009_24762/"
+    },
+    {
+      "id": "dodge/jcuv/1",
+      "name": "Dodge JCUV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/jcuv/g_2008_24779/"
+    },
+    {
+      "id": "dodge/journey/1",
+      "name": "Dodge Journey, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/journey/g_2007_9063/"
+    },
+    {
+      "id": "dodge/magnum/1",
+      "name": "Dodge Magnum, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/magnum/g_1977_11093/"
+    },
+    {
+      "id": "dodge/magnum/2",
+      "name": "Dodge Magnum, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/magnum/g_2004_2992/"
+    },
+    {
+      "id": "dodge/mirada/1",
+      "name": "Dodge Mirada, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/mirada/g_1979_22162/"
+    },
+    {
+      "id": "dodge/neon/1",
+      "name": "Dodge Neon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/neon/g_1994_2994/"
+    },
+    {
+      "id": "dodge/neon/2",
+      "name": "Dodge Neon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/neon/g_1999_7225/"
+    },
+    {
+      "id": "dodge/neon/3",
+      "name": "Dodge Neon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/neon/g_2016_18699/"
+    },
+    {
+      "id": "dodge/nitro/1",
+      "name": "Dodge Nitro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/nitro/g_2006_9061/"
+    },
+    {
+      "id": "dodge/omni/1",
+      "name": "Dodge Omni, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/omni/g_1979_22419/"
+    },
+    {
+      "id": "dodge/polara/4",
+      "name": "Dodge Polara, 4 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/polara/g_1968_24750/"
+    },
+    {
+      "id": "dodge/raider/1",
+      "name": "Dodge Raider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/raider/g_1986_2996/"
+    },
+    {
+      "id": "dodge/ram/1",
+      "name": "Dodge Ram, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_1980_6032/"
+    },
+    {
+      "id": "dodge/ram/2",
+      "name": "Dodge Ram, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_1993_6038/"
+    },
+    {
+      "id": "dodge/ram/3",
+      "name": "Dodge Ram, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_2001_6040/"
+    },
+    {
+      "id": "dodge/ram/4",
+      "name": "Dodge Ram, 4 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_2008_2997/"
+    },
+    {
+      "id": "dodge/ramcharger/1",
+      "name": "Dodge Ramcharger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/ramcharger/g_1973_15162/"
+    },
+    {
+      "id": "dodge/ramcharger/2",
+      "name": "Dodge Ramcharger, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/ramcharger/g_1980_15194/"
+    },
+    {
+      "id": "dodge/shadow/1",
+      "name": "Dodge Shadow, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/shadow/g_1986_18698/"
+    },
+    {
+      "id": "dodge/spirit/1",
+      "name": "Dodge Spirit, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/spirit/g_1989_2998/"
+    },
+    {
+      "id": "dodge/stealth/1",
+      "name": "Dodge Stealth, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/stealth/g_1990_10590/"
+    },
+    {
+      "id": "dodge/stealth/2",
+      "name": "Dodge Stealth, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/stealth/g_1993_3000/"
+    },
+    {
+      "id": "dodge/stratus/1",
+      "name": "Dodge Stratus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/stratus/g_1995_6776/"
+    },
+    {
+      "id": "dodge/stratus/2",
+      "name": "Dodge Stratus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/stratus/g_2000_1926/"
+    },
+    {
+      "id": "dodge/viper/1",
+      "name": "Dodge Viper, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_1991_14825/"
+    },
+    {
+      "id": "dodge/viper/2",
+      "name": "Dodge Viper, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_1995_14827/"
+    },
+    {
+      "id": "dodge/viper/3",
+      "name": "Dodge Viper, 3 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_2002_10646/"
+    },
+    {
+      "id": "dodge/viper/4",
+      "name": "Dodge Viper, 4 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_2007_13900/"
+    },
+    {
+      "id": "dodge/viper/5",
+      "name": "Dodge Viper, 5 поколение",
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_2012_3001/"
+    }
+  ]
+}

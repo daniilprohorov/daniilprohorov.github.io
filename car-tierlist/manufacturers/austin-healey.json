@@ -1,0 +1,50 @@
+{
+  "manufacturer": "Austin-Healey",
+  "cars": [
+    {
+      "id": "austin-healey/100/1",
+      "name": "Austin-Healey 100, 1 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/100/g_1953_24820/"
+    },
+    {
+      "id": "austin-healey/100/2",
+      "name": "Austin-Healey 100, 2 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/100/g_1958_24822/"
+    },
+    {
+      "id": "austin-healey/3000/1",
+      "name": "Austin-Healey 3000, 1 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1959_24806/"
+    },
+    {
+      "id": "austin-healey/3000/2",
+      "name": "Austin-Healey 3000, 2 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1962_24809/"
+    },
+    {
+      "id": "austin-healey/3000/3",
+      "name": "Austin-Healey 3000, 3 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1964_24810/"
+    },
+    {
+      "id": "austin-healey/sprite/1",
+      "name": "Austin-Healey Sprite, 1 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1958_24795/"
+    },
+    {
+      "id": "austin-healey/sprite/2",
+      "name": "Austin-Healey Sprite, 2 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1961_24796/"
+    },
+    {
+      "id": "austin-healey/sprite/3",
+      "name": "Austin-Healey Sprite, 3 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1964_24797/"
+    },
+    {
+      "id": "austin-healey/sprite/4",
+      "name": "Austin-Healey Sprite, 4 поколение",
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1966_24798/"
+    }
+  ]
+}

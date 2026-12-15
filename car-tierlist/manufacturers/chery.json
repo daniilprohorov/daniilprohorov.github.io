@@ -1,0 +1,485 @@
+{
+  "manufacturer": "Chery",
+  "cars": [
+    {
+      "id": "chery/amulet/1",
+      "name": "Chery Amulet A15, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/amulet/g_2003_2350/"
+    },
+    {
+      "id": "chery/arrizo_3/1",
+      "name": "Chery Arrizo 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_3/g_2014_17011/"
+    },
+    {
+      "id": "chery/arrizo_3/2",
+      "name": "Chery Arrizo 3, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_3/g_2018_17012/"
+    },
+    {
+      "id": "chery/arrizo_5/1",
+      "name": "Chery Arrizo 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_5/g_2015_16959/"
+    },
+    {
+      "id": "chery/arrizo_5_gt/1",
+      "name": "Chery Arrizo 5 GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_5_gt/g_2022_16983/"
+    },
+    {
+      "id": "chery/arrizo_5_plus/1",
+      "name": "Chery Arrizo 5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_5_plus/g_2020_16980/"
+    },
+    {
+      "id": "chery/arrizo_5_pro/1",
+      "name": "Chery Arrizo 5 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_5_pro/g_2019_16984/"
+    },
+    {
+      "id": "chery/arrizo_5e/1",
+      "name": "Chery Arrizo 5e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_5e/g_2017_16960/"
+    },
+    {
+      "id": "chery/arrizo_5e/2",
+      "name": "Chery Arrizo 5e, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_5e/g_2018_16961/"
+    },
+    {
+      "id": "chery/arrizo_6/2",
+      "name": "Chery Arrizo 6, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_6/g_2025_24650/"
+    },
+    {
+      "id": "chery/arrizo_6_pro/1",
+      "name": "Chery Arrizo 6 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_6_pro/g_2020_19189/"
+    },
+    {
+      "id": "chery/arrizo_7/1",
+      "name": "Chery Arrizo 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_7/g_2014_2420/"
+    },
+    {
+      "id": "chery/arrizo_8/1",
+      "name": "Chery Arrizo 8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_8/g_2022_18610/"
+    },
+    {
+      "id": "chery/arrizo_8_pro/1",
+      "name": "Chery Arrizo 8 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_8_pro/g_2025_23958/"
+    },
+    {
+      "id": "chery/arrizo_ex/1",
+      "name": "Chery Arrizo EX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_ex/g_2018_17014/"
+    },
+    {
+      "id": "chery/arrizo_gx/1",
+      "name": "Chery Arrizo GX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_gx/g_2018_17013/"
+    },
+    {
+      "id": "chery/arrizo_m7/1",
+      "name": "Chery Arrizo M7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/arrizo_m7/g_2015_17023/"
+    },
+    {
+      "id": "chery/beat/1",
+      "name": "Chery Beat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/beat/g_2011_24511/"
+    },
+    {
+      "id": "chery/eq5/1",
+      "name": "Chery Big Ant eQ5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/eq5/g_2020_15288/"
+    },
+    {
+      "id": "chery/a19/1",
+      "name": "Chery Bonus 3 - A19, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/a19/g_2014_2422/"
+    },
+    {
+      "id": "chery/bonus/1",
+      "name": "Chery Bonus A13, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/bonus/g_2011_1984/"
+    },
+    {
+      "id": "chery/crosseastar/1",
+      "name": "Chery CrossEastar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/crosseastar/g_2008_1985/"
+    },
+    {
+      "id": "chery/e5/1",
+      "name": "Chery E5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/e5/g_2011_12491/"
+    },
+    {
+      "id": "chery/eastar_b11/1",
+      "name": "Chery Eastar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/eastar_b11/g_2005_20042/"
+    },
+    {
+      "id": "chery/eastar_b11/2",
+      "name": "Chery Eastar, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/eastar_b11/g_2011_2354/"
+    },
+    {
+      "id": "chery/eq1/1",
+      "name": "Chery eQ1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/eq1/g_2017_16958/"
+    },
+    {
+      "id": "chery/eq7/1",
+      "name": "Chery eQ7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/eq7/g_2023_19477/"
+    },
+    {
+      "id": "chery/explore_06/1",
+      "name": "Chery Explore 06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/explore_06/g_2023_18929/"
+    },
+    {
+      "id": "chery/fora/1",
+      "name": "Chery Fora A21, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fora/g_2006_2353/"
+    },
+    {
+      "id": "chery/fulwin_a8/1",
+      "name": "Chery Fulwin A8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_a8/g_2023_21821/"
+    },
+    {
+      "id": "chery/fulwin_a8l/1",
+      "name": "Chery Fulwin A8L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_a8l/g_2024_21824/"
+    },
+    {
+      "id": "chery/fulwin_a9/1",
+      "name": "Chery Fulwin A9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_a9/g_2024_22117/"
+    },
+    {
+      "id": "chery/fulwin_a9l/1",
+      "name": "Chery Fulwin A9L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_a9l/g_2025_23324/"
+    },
+    {
+      "id": "chery/fulwin_t10/1",
+      "name": "Chery Fulwin T10, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t10/g_2024_21818/"
+    },
+    {
+      "id": "chery/fulwin_t11/1",
+      "name": "Chery Fulwin T11, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t11/g_2025_23663/"
+    },
+    {
+      "id": "chery/fulwin_t6/1",
+      "name": "Chery Fulwin T6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t6/g_2024_21819/"
+    },
+    {
+      "id": "chery/fulwin_t7/1",
+      "name": "Chery Fulwin T7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t7/g_2026_24987/"
+    },
+    {
+      "id": "chery/fulwin_t8/1",
+      "name": "Chery Fulwin T8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t8/g_2025_23323/"
+    },
+    {
+      "id": "chery/fulwin_t8l/1",
+      "name": "Chery Fulwin T8L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t8l/g_2025_23660/"
+    },
+    {
+      "id": "chery/fulwin_t9/1",
+      "name": "Chery Fulwin T9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t9/g_2024_21817/"
+    },
+    {
+      "id": "chery/fulwin_t9l/1",
+      "name": "Chery Fulwin T9L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_t9l/g_2025_23661/"
+    },
+    {
+      "id": "chery/fulwin_x3/1",
+      "name": "Chery Fulwin X3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_x3/g_2025_23326/"
+    },
+    {
+      "id": "chery/fulwin_x3_plus/1",
+      "name": "Chery Fulwin X3 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_x3_plus/g_2025_23327/"
+    },
+    {
+      "id": "chery/fulwin_x3l/1",
+      "name": "Chery Fulwin X3L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/fulwin_x3l/g_2025_23328/"
+    },
+    {
+      "id": "chery/indis/1",
+      "name": "Chery indiS S18D, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/indis/g_2011_1986/"
+    },
+    {
+      "id": "chery/kimo/1",
+      "name": "Chery Kimo A1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/kimo/g_2008_1987/"
+    },
+    {
+      "id": "chery/little_ant/1",
+      "name": "Chery Little Ant, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/little_ant/g_2021_23053/"
+    },
+    {
+      "id": "chery/m11/1",
+      "name": "Chery M11, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/m11/g_2010_1988/"
+    },
+    {
+      "id": "chery/omoda_5/1",
+      "name": "Chery Omoda 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/omoda_5/g_2021_21823/"
+    },
+    {
+      "id": "chery/b11/1",
+      "name": "Chery Oriental Son, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/b11/g_2003_20043/"
+    },
+    {
+      "id": "chery/b11/2",
+      "name": "Chery Oriental Son, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/b11/g_2011_20045/"
+    },
+    {
+      "id": "chery/qq_domi/1",
+      "name": "Chery QQ Domi, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/qq_domi/g_2025_23054/"
+    },
+    {
+      "id": "chery/qq_ice_cream/1",
+      "name": "Chery QQ Ice Cream, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/qq_ice_cream/g_2021_17022/"
+    },
+    {
+      "id": "chery/qq/1",
+      "name": "Chery QQ Sweet, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/qq/g_2005_4814/"
+    },
+    {
+      "id": "chery/qq/2",
+      "name": "Chery QQ Sweet, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/qq/g_2013_17020/"
+    },
+    {
+      "id": "chery/qq3/1",
+      "name": "Chery QQ3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/qq3/g_2025_23662/"
+    },
+    {
+      "id": "chery/qq6_s21/1",
+      "name": "Chery QQ6 S21, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/qq6_s21/g_2006_8549/"
+    },
+    {
+      "id": "chery/tiggo_2/1",
+      "name": "Chery Tiggo 2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_2/g_2017_7586/"
+    },
+    {
+      "id": "chery/tiggo_2/2",
+      "name": "Chery Tiggo 2, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_2/g_2023_19564/"
+    },
+    {
+      "id": "chery/tiggo_2_pro/1",
+      "name": "Chery Tiggo 2 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_2_pro/g_2021_13397/"
+    },
+    {
+      "id": "chery/tiggo_2_pro/2",
+      "name": "Chery Tiggo 2 Pro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_2_pro/g_2023_20040/"
+    },
+    {
+      "id": "chery/tiggo_3/1",
+      "name": "Chery Tiggo 3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_3/g_2014_7431/"
+    },
+    {
+      "id": "chery/tiggo_3x/1",
+      "name": "Chery Tiggo 3x, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_3x/g_2016_19060/"
+    },
+    {
+      "id": "chery/tiggo_3xe/1",
+      "name": "Chery Tiggo 3xe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_3xe/g_2017_14349/"
+    },
+    {
+      "id": "chery/tiggo_4/1",
+      "name": "Chery Tiggo 4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_4/g_2017_9583/"
+    },
+    {
+      "id": "chery/tiggo_4_pro/1",
+      "name": "Chery Tiggo 4 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_4_pro/g_2021_16186/"
+    },
+    {
+      "id": "chery/tiggo_5/1",
+      "name": "Chery Tiggo 5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_5/g_2014_2423/"
+    },
+    {
+      "id": "chery/tiggo_5/2",
+      "name": "Chery Tiggo 5, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_5/g_2026_24422/"
+    },
+    {
+      "id": "chery/tiggo_5x/1",
+      "name": "Chery Tiggo 5x, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_5x/g_2017_19282/"
+    },
+    {
+      "id": "chery/tiggo_5x/2",
+      "name": "Chery Tiggo 5x, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_5x/g_2024_22182/"
+    },
+    {
+      "id": "chery/tiggo_7/1",
+      "name": "Chery Tiggo 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7/g_2016_9409/"
+    },
+    {
+      "id": "chery/tiggo_7/2",
+      "name": "Chery Tiggo 7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7/g_2020_21799/"
+    },
+    {
+      "id": "chery/tiggo_7/3",
+      "name": "Chery Tiggo 7, 3 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7/g_2024_21801/"
+    },
+    {
+      "id": "chery/tiggo_7_plus/1",
+      "name": "Chery Tiggo 7 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7_plus/g_2021_18182/"
+    },
+    {
+      "id": "chery/tiggo_7_pro/1",
+      "name": "Chery Tiggo 7 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7_pro/g_2019_11964/"
+    },
+    {
+      "id": "chery/tiggo_7_pro_max/1",
+      "name": "Chery Tiggo 7 Pro Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7_pro_max/g_2022_17054/"
+    },
+    {
+      "id": "chery/tiggo_7_pro_plug-in-hybrid/1",
+      "name": "Chery Tiggo 7 Pro Plug-In-Hybrid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7_pro_plug-in-hybrid/g_2023_19598/"
+    },
+    {
+      "id": "chery/tiggo_7l/1",
+      "name": "Chery Tiggo 7L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7l/g_2024_22412/"
+    },
+    {
+      "id": "chery/tiggo_7l/2",
+      "name": "Chery Tiggo 7L, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_7l/g_2026_24424/"
+    },
+    {
+      "id": "chery/tiggo_8/1",
+      "name": "Chery Tiggo 8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8/g_2018_10683/"
+    },
+    {
+      "id": "chery/tiggo_8/2",
+      "name": "Chery Tiggo 8, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8/g_2025_23664/"
+    },
+    {
+      "id": "chery/tiggo_8_plus/1",
+      "name": "Chery Tiggo 8 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8_plus/g_2020_19236/"
+    },
+    {
+      "id": "chery/tiggo_8_pro/1",
+      "name": "Chery Tiggo 8 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8_pro/g_2021_13032/"
+    },
+    {
+      "id": "chery/tiggo_8_pro/2",
+      "name": "Chery Tiggo 8 Pro, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8_pro/g_2022_21813/"
+    },
+    {
+      "id": "chery/tiggo_8_pro_e_plus_hybrid/1",
+      "name": "Chery Tiggo 8 Pro e+ Hybrid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8_pro_e_plus_hybrid/g_2023_19524/"
+    },
+    {
+      "id": "chery/tiggo_8_pro_max/1",
+      "name": "Chery Tiggo 8 Pro Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8_pro_max/g_2021_15431/"
+    },
+    {
+      "id": "chery/tiggo_8_pro_plug-in-hybrid/1",
+      "name": "Chery Tiggo 8 Pro Plug-In-Hybrid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8_pro_plug-in-hybrid/g_2023_19646/"
+    },
+    {
+      "id": "chery/tiggo_8l/1",
+      "name": "Chery Tiggo 8L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_8l/g_2024_21816/"
+    },
+    {
+      "id": "chery/tiggo_9/1",
+      "name": "Chery Tiggo 9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_9/g_2023_18458/"
+    },
+    {
+      "id": "chery/tiggo_9/2",
+      "name": "Chery Tiggo 9, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_9/g_2024_21628/"
+    },
+    {
+      "id": "chery/tiggo_9x/1",
+      "name": "Chery Tiggo 9X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_9x/g_2025_23672/"
+    },
+    {
+      "id": "chery/tiggo_e/1",
+      "name": "Chery Tiggo e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_e/g_2019_15712/"
+    },
+    {
+      "id": "chery/tiggo_e/2",
+      "name": "Chery Tiggo e, 2 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo_e/g_2020_15711/"
+    },
+    {
+      "id": "chery/tiggo/1",
+      "name": "Chery Tiggo T11, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/tiggo/g_2005_4367/"
+    },
+    {
+      "id": "chery/very/1",
+      "name": "Chery Very A13, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/very/g_2011_1990/"
+    },
+    {
+      "id": "chery/x1/1",
+      "name": "Chery X1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/chery/x1/g_2009_24512/"
+    }
+  ]
+}

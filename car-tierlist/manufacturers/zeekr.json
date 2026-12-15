@@ -1,0 +1,45 @@
+{
+  "manufacturer": "Zeekr",
+  "cars": [
+    {
+      "id": "zeekr/001/1",
+      "name": "Zeekr 001, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/001/g_2021_15801/"
+    },
+    {
+      "id": "zeekr/007/1",
+      "name": "Zeekr 007, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/007/g_2023_19623/"
+    },
+    {
+      "id": "zeekr/009/1",
+      "name": "Zeekr 009, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/009/g_2022_16132/"
+    },
+    {
+      "id": "zeekr/7x/1",
+      "name": "Zeekr 7X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/7x/g_2024_21055/"
+    },
+    {
+      "id": "zeekr/8x/1",
+      "name": "Zeekr 8X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/8x/g_2025_24130/"
+    },
+    {
+      "id": "zeekr/9x/1",
+      "name": "Zeekr 9X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/9x/g_2025_22527/"
+    },
+    {
+      "id": "zeekr/mix/1",
+      "name": "Zeekr Mix, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/mix/g_2024_21568/"
+    },
+    {
+      "id": "zeekr/x/1",
+      "name": "Zeekr X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/zeekr/x/g_2023_19485/"
+    }
+  ]
+}

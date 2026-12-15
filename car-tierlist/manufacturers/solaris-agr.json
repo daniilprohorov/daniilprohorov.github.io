@@ -1,0 +1,25 @@
+{
+  "manufacturer": "Solaris",
+  "cars": [
+    {
+      "id": "solaris-agr/hc/1",
+      "name": "Solaris HC, 1 поколение",
+      "source": "https://www.drom.ru/catalog/solaris-agr/hc/g_2024_20195/"
+    },
+    {
+      "id": "solaris-agr/hs/1",
+      "name": "Solaris HS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/solaris-agr/hs/g_2024_20194/"
+    },
+    {
+      "id": "solaris-agr/krs/1",
+      "name": "Solaris KRS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/solaris-agr/krs/g_2024_20199/"
+    },
+    {
+      "id": "solaris-agr/krx/1",
+      "name": "Solaris KRX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/solaris-agr/krx/g_2024_20200/"
+    }
+  ]
+}

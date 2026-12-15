@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Yema",
+  "cars": [
+    {
+      "id": "yema/spica/1",
+      "name": "Yema Spica, 1 поколение",
+      "source": "https://www.drom.ru/catalog/yema/spica/g_2018_22881/"
+    },
+    {
+      "id": "yema/t70/1",
+      "name": "Yema T70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/yema/t70/g_2014_22936/"
+    }
+  ]
+}

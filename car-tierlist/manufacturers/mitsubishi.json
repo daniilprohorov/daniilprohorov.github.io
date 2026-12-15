@@ -1,0 +1,1065 @@
+{
+  "manufacturer": "Mitsubishi",
+  "cars": [
+    {
+      "id": "mitsubishi/3000gt/1",
+      "name": "Mitsubishi 3000GT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/3000gt/g_1990_2926/"
+    },
+    {
+      "id": "mitsubishi/3000gt/2",
+      "name": "Mitsubishi 3000GT, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/3000gt/g_1994_9553/"
+    },
+    {
+      "id": "mitsubishi/airtrek/1",
+      "name": "Mitsubishi Airtrek, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/airtrek/g_2001_4458/"
+    },
+    {
+      "id": "mitsubishi/airtrek/2",
+      "name": "Mitsubishi Airtrek, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/airtrek/g_2021_15824/"
+    },
+    {
+      "id": "mitsubishi/aspire/1",
+      "name": "Mitsubishi Aspire, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/aspire/g_1998_270/"
+    },
+    {
+      "id": "mitsubishi/asx/1",
+      "name": "Mitsubishi ASX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/asx/g_2010_4373/"
+    },
+    {
+      "id": "mitsubishi/asx/2",
+      "name": "Mitsubishi ASX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/asx/g_2022_17978/"
+    },
+    {
+      "id": "mitsubishi/attrage/1",
+      "name": "Mitsubishi Attrage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/attrage/g_2013_9610/"
+    },
+    {
+      "id": "mitsubishi/bravo/1",
+      "name": "Mitsubishi Bravo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/bravo/g_1989_323/"
+    },
+    {
+      "id": "mitsubishi/bravo/2",
+      "name": "Mitsubishi Bravo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/bravo/g_1991_324/"
+    },
+    {
+      "id": "mitsubishi/carisma/1",
+      "name": "Mitsubishi Carisma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/carisma/g_1999_5163/"
+    },
+    {
+      "id": "mitsubishi/celeste/1",
+      "name": "Mitsubishi Celeste, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/celeste/g_1975_18090/"
+    },
+    {
+      "id": "mitsubishi/challenger/1",
+      "name": "Mitsubishi Challenger, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/challenger/g_1996_4917/"
+    },
+    {
+      "id": "mitsubishi/chariot/1",
+      "name": "Mitsubishi Chariot, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/chariot/g_1983_20081/"
+    },
+    {
+      "id": "mitsubishi/chariot/2",
+      "name": "Mitsubishi Chariot, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/chariot/g_1991_4719/"
+    },
+    {
+      "id": "mitsubishi/chariot_grandis/1",
+      "name": "Mitsubishi Chariot Grandis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/chariot_grandis/g_1997_4716/"
+    },
+    {
+      "id": "mitsubishi/colt/1",
+      "name": "Mitsubishi Colt, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1978_9612/"
+    },
+    {
+      "id": "mitsubishi/colt/2",
+      "name": "Mitsubishi Colt, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1984_9615/"
+    },
+    {
+      "id": "mitsubishi/colt/3",
+      "name": "Mitsubishi Colt, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1988_9617/"
+    },
+    {
+      "id": "mitsubishi/colt/4",
+      "name": "Mitsubishi Colt, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1992_9620/"
+    },
+    {
+      "id": "mitsubishi/colt/5",
+      "name": "Mitsubishi Colt, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1995_8993/"
+    },
+    {
+      "id": "mitsubishi/colt/6",
+      "name": "Mitsubishi Colt, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_2002_955/"
+    },
+    {
+      "id": "mitsubishi/colt/7",
+      "name": "Mitsubishi Colt, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_2023_18596/"
+    },
+    {
+      "id": "mitsubishi/colt_plus/6",
+      "name": "Mitsubishi Colt Plus, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt_plus/g_2004_4833/"
+    },
+    {
+      "id": "mitsubishi/cordia/1",
+      "name": "Mitsubishi Cordia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/cordia/g_1982_20196/"
+    },
+    {
+      "id": "mitsubishi/debonair/1",
+      "name": "Mitsubishi Debonair, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1964_16496/"
+    },
+    {
+      "id": "mitsubishi/debonair/2",
+      "name": "Mitsubishi Debonair, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1986_14436/"
+    },
+    {
+      "id": "mitsubishi/debonair/3",
+      "name": "Mitsubishi Debonair, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1992_306/"
+    },
+    {
+      "id": "mitsubishi/delica/1",
+      "name": "Mitsubishi Delica, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1969_18020/"
+    },
+    {
+      "id": "mitsubishi/delica/2",
+      "name": "Mitsubishi Delica, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1979_12573/"
+    },
+    {
+      "id": "mitsubishi/delica/3",
+      "name": "Mitsubishi Delica, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1986_4291/"
+    },
+    {
+      "id": "mitsubishi/delica/4",
+      "name": "Mitsubishi Delica, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1994_4293/"
+    },
+    {
+      "id": "mitsubishi/delica_d_2/1",
+      "name": "Mitsubishi Delica D:2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2011_1387/"
+    },
+    {
+      "id": "mitsubishi/delica_d_2/2",
+      "name": "Mitsubishi Delica D:2, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2015_3969/"
+    },
+    {
+      "id": "mitsubishi/delica_d_2/3",
+      "name": "Mitsubishi Delica D:2, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2020_12681/"
+    },
+    {
+      "id": "mitsubishi/delica_d_3/1",
+      "name": "Mitsubishi Delica D:3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_3/g_2011_1467/"
+    },
+    {
+      "id": "mitsubishi/delica_d_5/1",
+      "name": "Mitsubishi Delica D:5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_5/g_2007_1139/"
+    },
+    {
+      "id": "mitsubishi/delica_mini/1",
+      "name": "Mitsubishi Delica Mini, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_mini/g_2022_17105/"
+    },
+    {
+      "id": "mitsubishi/delica_mini/2",
+      "name": "Mitsubishi Delica Mini, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_mini/g_2025_23268/"
+    },
+    {
+      "id": "mitsubishi/destinator/1",
+      "name": "Mitsubishi Destinator, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/destinator/g_2025_24079/"
+    },
+    {
+      "id": "mitsubishi/diamante/1",
+      "name": "Mitsubishi Diamante, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/diamante/g_1990_299/"
+    },
+    {
+      "id": "mitsubishi/diamante/2",
+      "name": "Mitsubishi Diamante, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/diamante/g_1995_4430/"
+    },
+    {
+      "id": "mitsubishi/dignity/1",
+      "name": "Mitsubishi Dignity, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/dignity/g_1999_304/"
+    },
+    {
+      "id": "mitsubishi/dignity/2",
+      "name": "Mitsubishi Dignity, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/dignity/g_2012_1722/"
+    },
+    {
+      "id": "mitsubishi/dion/1",
+      "name": "Mitsubishi Dion, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/dion/g_2000_4790/"
+    },
+    {
+      "id": "mitsubishi/eclipse/1",
+      "name": "Mitsubishi Eclipse, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_1989_272/"
+    },
+    {
+      "id": "mitsubishi/eclipse/2",
+      "name": "Mitsubishi Eclipse, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_1994_4792/"
+    },
+    {
+      "id": "mitsubishi/eclipse/3",
+      "name": "Mitsubishi Eclipse, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_1999_859/"
+    },
+    {
+      "id": "mitsubishi/eclipse/4",
+      "name": "Mitsubishi Eclipse, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_2005_8807/"
+    },
+    {
+      "id": "mitsubishi/eclipse_cross/1",
+      "name": "Mitsubishi Eclipse Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse_cross/g_2017_7948/"
+    },
+    {
+      "id": "mitsubishi/eclipse_cross/2",
+      "name": "Mitsubishi Eclipse Cross, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse_cross/g_2025_23346/"
+    },
+    {
+      "id": "mitsubishi/eclipse_sportback/1",
+      "name": "Mitsubishi Eclipse Sportback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse_sportback/g_2026_24661/"
+    },
+    {
+      "id": "mitsubishi/ek-active/1",
+      "name": "Mitsubishi eK Active, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-active/g_2004_266/"
+    },
+    {
+      "id": "mitsubishi/ek-classy/1",
+      "name": "Mitsubishi eK classy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-classy/g_2003_267/"
+    },
+    {
+      "id": "mitsubishi/ek-custom/1",
+      "name": "Mitsubishi ek Custom, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-custom/g_2013_2026/"
+    },
+    {
+      "id": "mitsubishi/ek_space/1",
+      "name": "Mitsubishi eK Space, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2014_2122/"
+    },
+    {
+      "id": "mitsubishi/ek_space/2",
+      "name": "Mitsubishi eK Space, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2020_10698/"
+    },
+    {
+      "id": "mitsubishi/ek_space/3",
+      "name": "Mitsubishi eK Space, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2025_23269/"
+    },
+    {
+      "id": "mitsubishi/ek-sport/1",
+      "name": "Mitsubishi eK Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-sport/g_2002_268/"
+    },
+    {
+      "id": "mitsubishi/ek-sport/2",
+      "name": "Mitsubishi eK Sport, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-sport/g_2006_1100/"
+    },
+    {
+      "id": "mitsubishi/ek-wagon/1",
+      "name": "Mitsubishi eK Wagon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2001_4761/"
+    },
+    {
+      "id": "mitsubishi/ek-wagon/2",
+      "name": "Mitsubishi eK Wagon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2006_4764/"
+    },
+    {
+      "id": "mitsubishi/ek-wagon/3",
+      "name": "Mitsubishi eK Wagon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2013_4765/"
+    },
+    {
+      "id": "mitsubishi/ek-wagon/4",
+      "name": "Mitsubishi eK Wagon, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2019_9706/"
+    },
+    {
+      "id": "mitsubishi/ek_x_ev/1",
+      "name": "Mitsubishi eK X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_x_ev/g_2019_15561/"
+    },
+    {
+      "id": "mitsubishi/ekxev/1",
+      "name": "Mitsubishi eK X EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/ekxev/g_2022_24686/"
+    },
+    {
+      "id": "mitsubishi/emeraude/1",
+      "name": "Mitsubishi Emeraude, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/emeraude/g_1992_278/"
+    },
+    {
+      "id": "mitsubishi/endeavor/1",
+      "name": "Mitsubishi Endeavor, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/endeavor/g_2003_9625/"
+    },
+    {
+      "id": "mitsubishi/eterna/1",
+      "name": "Mitsubishi Eterna, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eterna/g_1978_20100/"
+    },
+    {
+      "id": "mitsubishi/eterna/2",
+      "name": "Mitsubishi Eterna, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eterna/g_1980_20094/"
+    },
+    {
+      "id": "mitsubishi/eterna/3",
+      "name": "Mitsubishi Eterna, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eterna/g_1984_20089/"
+    },
+    {
+      "id": "mitsubishi/eterna/4",
+      "name": "Mitsubishi Eterna, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eterna/g_1988_275/"
+    },
+    {
+      "id": "mitsubishi/eterna/5",
+      "name": "Mitsubishi Eterna, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/eterna/g_1992_6839/"
+    },
+    {
+      "id": "mitsubishi/expo/1",
+      "name": "Mitsubishi Expo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/expo/g_1992_2931/"
+    },
+    {
+      "id": "mitsubishi/freeca/1",
+      "name": "Mitsubishi Freeca, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/freeca/g_1997_2932/"
+    },
+    {
+      "id": "mitsubishi/fto/1",
+      "name": "Mitsubishi FTO, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/fto/g_1994_4930/"
+    },
+    {
+      "id": "mitsubishi/galant/1",
+      "name": "Mitsubishi Galant, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1970_18047/"
+    },
+    {
+      "id": "mitsubishi/galant/2",
+      "name": "Mitsubishi Galant, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1973_18043/"
+    },
+    {
+      "id": "mitsubishi/galant/3",
+      "name": "Mitsubishi Galant, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1976_18038/"
+    },
+    {
+      "id": "mitsubishi/galant/4",
+      "name": "Mitsubishi Galant, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1980_18037/"
+    },
+    {
+      "id": "mitsubishi/galant/5",
+      "name": "Mitsubishi Galant, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1984_12554/"
+    },
+    {
+      "id": "mitsubishi/galant/6",
+      "name": "Mitsubishi Galant, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1987_6573/"
+    },
+    {
+      "id": "mitsubishi/galant/7",
+      "name": "Mitsubishi Galant, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1992_4260/"
+    },
+    {
+      "id": "mitsubishi/galant/8",
+      "name": "Mitsubishi Galant, 8 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1996_4261/"
+    },
+    {
+      "id": "mitsubishi/galant/9",
+      "name": "Mitsubishi Galant, 9 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_2003_6124/"
+    },
+    {
+      "id": "mitsubishi/galant_fortis/1",
+      "name": "Mitsubishi Galant Fortis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant_fortis/g_2007_1134/"
+    },
+    {
+      "id": "mitsubishi/grandis/1",
+      "name": "Mitsubishi Grandis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/grandis/g_2003_956/"
+    },
+    {
+      "id": "mitsubishi/grandis/2",
+      "name": "Mitsubishi Grandis, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/grandis/g_2025_23057/"
+    },
+    {
+      "id": "mitsubishi/grunder/1",
+      "name": "Mitsubishi Grunder, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/grunder/g_2007_16548/"
+    },
+    {
+      "id": "mitsubishi/gto/1",
+      "name": "Mitsubishi GTO, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/gto/g_1990_4940/"
+    },
+    {
+      "id": "mitsubishi/i/1",
+      "name": "Mitsubishi i, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/i/g_2006_1072/"
+    },
+    {
+      "id": "mitsubishi/i-miev/1",
+      "name": "Mitsubishi i-MiEV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/i-miev/g_2011_1618/"
+    },
+    {
+      "id": "mitsubishi/jeep/1",
+      "name": "Mitsubishi Jeep, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/jeep/g_1975_291/"
+    },
+    {
+      "id": "mitsubishi/l200/1",
+      "name": "Mitsubishi L200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1978_8003/"
+    },
+    {
+      "id": "mitsubishi/l200/2",
+      "name": "Mitsubishi L200, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1986_8005/"
+    },
+    {
+      "id": "mitsubishi/l200/3",
+      "name": "Mitsubishi L200, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1996_963/"
+    },
+    {
+      "id": "mitsubishi/l200/4",
+      "name": "Mitsubishi L200, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2006_4354/"
+    },
+    {
+      "id": "mitsubishi/l200/5",
+      "name": "Mitsubishi L200, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2015_3803/"
+    },
+    {
+      "id": "mitsubishi/l200/6",
+      "name": "Mitsubishi L200, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2023_20489/"
+    },
+    {
+      "id": "mitsubishi/l300/2",
+      "name": "Mitsubishi L300, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l300/g_1987_2933/"
+    },
+    {
+      "id": "mitsubishi/l400/1",
+      "name": "Mitsubishi L400, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/l400/g_1994_2935/"
+    },
+    {
+      "id": "mitsubishi/lancer/1",
+      "name": "Mitsubishi Lancer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1973_6353/"
+    },
+    {
+      "id": "mitsubishi/lancer/2",
+      "name": "Mitsubishi Lancer, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1976_6355/"
+    },
+    {
+      "id": "mitsubishi/lancer/3",
+      "name": "Mitsubishi Lancer, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1979_6360/"
+    },
+    {
+      "id": "mitsubishi/lancer/4",
+      "name": "Mitsubishi Lancer, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1982_6446/"
+    },
+    {
+      "id": "mitsubishi/lancer/5",
+      "name": "Mitsubishi Lancer, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1983_6448/"
+    },
+    {
+      "id": "mitsubishi/lancer/6",
+      "name": "Mitsubishi Lancer, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1988_6454/"
+    },
+    {
+      "id": "mitsubishi/lancer/7",
+      "name": "Mitsubishi Lancer, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1991_24008/"
+    },
+    {
+      "id": "mitsubishi/lancer/8",
+      "name": "Mitsubishi Lancer, 8 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1996_8591/"
+    },
+    {
+      "id": "mitsubishi/lancer/9",
+      "name": "Mitsubishi Lancer, 9 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_2002_1209/"
+    },
+    {
+      "id": "mitsubishi/lancer/10",
+      "name": "Mitsubishi Lancer, 10 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_2007_5004/"
+    },
+    {
+      "id": "mitsubishi/lancer_cedia/9",
+      "name": "Mitsubishi Lancer Cedia, 9 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_cedia/g_2000_358/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/1",
+      "name": "Mitsubishi Lancer Evolution, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1992_349/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/2",
+      "name": "Mitsubishi Lancer Evolution, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1994_350/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/3",
+      "name": "Mitsubishi Lancer Evolution, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1995_351/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/4",
+      "name": "Mitsubishi Lancer Evolution, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1996_352/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/5",
+      "name": "Mitsubishi Lancer Evolution, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1998_353/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/6",
+      "name": "Mitsubishi Lancer Evolution, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1999_354/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/7",
+      "name": "Mitsubishi Lancer Evolution, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2001_355/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/8",
+      "name": "Mitsubishi Lancer Evolution, 8 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2003_959/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/9",
+      "name": "Mitsubishi Lancer Evolution, 9 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2006_978/"
+    },
+    {
+      "id": "mitsubishi/lancer_evolution/10",
+      "name": "Mitsubishi Lancer Evolution, 10 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2008_1619/"
+    },
+    {
+      "id": "mitsubishi/lancer_ex/1",
+      "name": "Mitsubishi Lancer EX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_ex/g_2009_17980/"
+    },
+    {
+      "id": "mitsubishi/lancer_fortis/1",
+      "name": "Mitsubishi Lancer Fortis, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_fortis/g_2013_17979/"
+    },
+    {
+      "id": "mitsubishi/legnum/1",
+      "name": "Mitsubishi Legnum, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/legnum/g_1996_4759/"
+    },
+    {
+      "id": "mitsubishi/libero/1",
+      "name": "Mitsubishi Libero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/libero/g_1992_6369/"
+    },
+    {
+      "id": "mitsubishi/minica/1",
+      "name": "Mitsubishi Minica, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1962_18063/"
+    },
+    {
+      "id": "mitsubishi/minica/2",
+      "name": "Mitsubishi Minica, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1971_18056/"
+    },
+    {
+      "id": "mitsubishi/minica/3",
+      "name": "Mitsubishi Minica, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1972_18052/"
+    },
+    {
+      "id": "mitsubishi/minica/4",
+      "name": "Mitsubishi Minica, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1977_18051/"
+    },
+    {
+      "id": "mitsubishi/minica/5",
+      "name": "Mitsubishi Minica, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1984_13030/"
+    },
+    {
+      "id": "mitsubishi/minica/6",
+      "name": "Mitsubishi Minica, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1989_4923/"
+    },
+    {
+      "id": "mitsubishi/minica/7",
+      "name": "Mitsubishi Minica, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1993_327/"
+    },
+    {
+      "id": "mitsubishi/minica/8",
+      "name": "Mitsubishi Minica, 8 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1998_9630/"
+    },
+    {
+      "id": "mitsubishi/minica_toppo/1",
+      "name": "Mitsubishi Minica Toppo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica_toppo/g_1990_330/"
+    },
+    {
+      "id": "mitsubishi/minica_toppo/2",
+      "name": "Mitsubishi Minica Toppo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica_toppo/g_1993_331/"
+    },
+    {
+      "id": "mitsubishi/minicab/1",
+      "name": "Mitsubishi Minicab, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1968_18088/"
+    },
+    {
+      "id": "mitsubishi/minicab/3",
+      "name": "Mitsubishi Minicab, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1976_18076/"
+    },
+    {
+      "id": "mitsubishi/minicab/4",
+      "name": "Mitsubishi Minicab, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1984_337/"
+    },
+    {
+      "id": "mitsubishi/minicab/5",
+      "name": "Mitsubishi Minicab, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1994_5025/"
+    },
+    {
+      "id": "mitsubishi/minicab/6",
+      "name": "Mitsubishi Minicab, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1999_4944/"
+    },
+    {
+      "id": "mitsubishi/minicab/7",
+      "name": "Mitsubishi Minicab, 7 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_2014_2131/"
+    },
+    {
+      "id": "mitsubishi/minicab/8",
+      "name": "Mitsubishi Minicab, 8 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_2015_3597/"
+    },
+    {
+      "id": "mitsubishi/minicab_miev/1",
+      "name": "Mitsubishi Minicab MiEV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab_miev/g_2011_1512/"
+    },
+    {
+      "id": "mitsubishi/mirage/1",
+      "name": "Mitsubishi Mirage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1978_18104/"
+    },
+    {
+      "id": "mitsubishi/mirage/2",
+      "name": "Mitsubishi Mirage, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1983_18098/"
+    },
+    {
+      "id": "mitsubishi/mirage/3",
+      "name": "Mitsubishi Mirage, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1988_8223/"
+    },
+    {
+      "id": "mitsubishi/mirage/4",
+      "name": "Mitsubishi Mirage, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1993_4710/"
+    },
+    {
+      "id": "mitsubishi/mirage/5",
+      "name": "Mitsubishi Mirage, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1995_4712/"
+    },
+    {
+      "id": "mitsubishi/mirage/6",
+      "name": "Mitsubishi Mirage, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_2012_4705/"
+    },
+    {
+      "id": "mitsubishi/dingo/1",
+      "name": "Mitsubishi Mirage Dingo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/dingo/g_1998_4718/"
+    },
+    {
+      "id": "mitsubishi/montero/1",
+      "name": "Mitsubishi Montero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_1982_6301/"
+    },
+    {
+      "id": "mitsubishi/montero/2",
+      "name": "Mitsubishi Montero, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_1991_13146/"
+    },
+    {
+      "id": "mitsubishi/montero/3",
+      "name": "Mitsubishi Montero, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_2000_6303/"
+    },
+    {
+      "id": "mitsubishi/montero/4",
+      "name": "Mitsubishi Montero, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_2006_9642/"
+    },
+    {
+      "id": "mitsubishi/montero_sport/1",
+      "name": "Mitsubishi Montero Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero_sport/g_1996_12303/"
+    },
+    {
+      "id": "mitsubishi/montero_sport/3",
+      "name": "Mitsubishi Montero Sport, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero_sport/g_2019_16002/"
+    },
+    {
+      "id": "mitsubishi/outlander/1",
+      "name": "Mitsubishi Outlander, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2003_960/"
+    },
+    {
+      "id": "mitsubishi/outlander/2",
+      "name": "Mitsubishi Outlander, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2007_5140/"
+    },
+    {
+      "id": "mitsubishi/outlander/3",
+      "name": "Mitsubishi Outlander, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2012_4108/"
+    },
+    {
+      "id": "mitsubishi/outlander/4",
+      "name": "Mitsubishi Outlander, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2021_14339/"
+    },
+    {
+      "id": "mitsubishi/outlander_sport/1",
+      "name": "Mitsubishi Outlander Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander_sport/g_2010_12040/"
+    },
+    {
+      "id": "mitsubishi/pajero/1",
+      "name": "Mitsubishi Pajero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1981_311/"
+    },
+    {
+      "id": "mitsubishi/pajero/2",
+      "name": "Mitsubishi Pajero, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1991_4203/"
+    },
+    {
+      "id": "mitsubishi/pajero/3",
+      "name": "Mitsubishi Pajero, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1999_5948/"
+    },
+    {
+      "id": "mitsubishi/pajero/4",
+      "name": "Mitsubishi Pajero, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_2006_4985/"
+    },
+    {
+      "id": "mitsubishi/pajero/5",
+      "name": "Mitsubishi Pajero, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_2026_25054/"
+    },
+    {
+      "id": "mitsubishi/pajero_io/1",
+      "name": "Mitsubishi Pajero iO, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_io/g_1998_9453/"
+    },
+    {
+      "id": "mitsubishi/pajero_junior/1",
+      "name": "Mitsubishi Pajero Junior, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_junior/g_1995_319/"
+    },
+    {
+      "id": "mitsubishi/pajero_mini/1",
+      "name": "Mitsubishi Pajero Mini, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_mini/g_1994_320/"
+    },
+    {
+      "id": "mitsubishi/pajero_mini/2",
+      "name": "Mitsubishi Pajero Mini, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_mini/g_1998_4380/"
+    },
+    {
+      "id": "mitsubishi/pajero_pinin/1",
+      "name": "Mitsubishi Pajero Pinin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_pinin/g_1999_8575/"
+    },
+    {
+      "id": "mitsubishi/pajero_sport/1",
+      "name": "Mitsubishi Pajero Sport, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_1996_24383/"
+    },
+    {
+      "id": "mitsubishi/pajero_sport/2",
+      "name": "Mitsubishi Pajero Sport, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_2008_5203/"
+    },
+    {
+      "id": "mitsubishi/pajero_sport/3",
+      "name": "Mitsubishi Pajero Sport, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_2016_3790/"
+    },
+    {
+      "id": "mitsubishi/pistachio/1",
+      "name": "Mitsubishi Pistachio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/pistachio/g_1999_322/"
+    },
+    {
+      "id": "mitsubishi/proudia/1",
+      "name": "Mitsubishi Proudia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/proudia/g_1999_325/"
+    },
+    {
+      "id": "mitsubishi/proudia/2",
+      "name": "Mitsubishi Proudia, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/proudia/g_2012_1715/"
+    },
+    {
+      "id": "mitsubishi/raider/1",
+      "name": "Mitsubishi Raider, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/raider/g_2006_2952/"
+    },
+    {
+      "id": "mitsubishi/rvr/1",
+      "name": "Mitsubishi RVR, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_1991_4316/"
+    },
+    {
+      "id": "mitsubishi/rvr/2",
+      "name": "Mitsubishi RVR, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_1997_4321/"
+    },
+    {
+      "id": "mitsubishi/rvr/3",
+      "name": "Mitsubishi RVR, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_2010_4324/"
+    },
+    {
+      "id": "mitsubishi/sapporo/1",
+      "name": "Mitsubishi Sapporo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/sapporo/g_1978_2923/"
+    },
+    {
+      "id": "mitsubishi/sapporo/2",
+      "name": "Mitsubishi Sapporo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/sapporo/g_1987_2922/"
+    },
+    {
+      "id": "mitsubishi/savrin/1",
+      "name": "Mitsubishi Savrin, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/savrin/g_2001_9725/"
+    },
+    {
+      "id": "mitsubishi/savrin/2",
+      "name": "Mitsubishi Savrin, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/savrin/g_2004_2937/"
+    },
+    {
+      "id": "mitsubishi/sigma/1",
+      "name": "Mitsubishi Sigma, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/sigma/g_1990_286/"
+    },
+    {
+      "id": "mitsubishi/space_gear/1",
+      "name": "Mitsubishi Space Gear, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_gear/g_1994_9727/"
+    },
+    {
+      "id": "mitsubishi/space_runner/1",
+      "name": "Mitsubishi Space Runner, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_runner/g_1991_9733/"
+    },
+    {
+      "id": "mitsubishi/space_runner/2",
+      "name": "Mitsubishi Space Runner, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_runner/g_1999_2939/"
+    },
+    {
+      "id": "mitsubishi/space_star/1",
+      "name": "Mitsubishi Space Star, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_star/g_1998_9756/"
+    },
+    {
+      "id": "mitsubishi/space_star/2",
+      "name": "Mitsubishi Space Star, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_star/g_2012_9757/"
+    },
+    {
+      "id": "mitsubishi/space_wagon/1",
+      "name": "Mitsubishi Space Wagon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1983_9804/"
+    },
+    {
+      "id": "mitsubishi/space_wagon/2",
+      "name": "Mitsubishi Space Wagon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1991_9805/"
+    },
+    {
+      "id": "mitsubishi/space_wagon/3",
+      "name": "Mitsubishi Space Wagon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1997_2929/"
+    },
+    {
+      "id": "mitsubishi/starion/1",
+      "name": "Mitsubishi Starion, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/starion/g_1982_13047/"
+    },
+    {
+      "id": "mitsubishi/strada/1",
+      "name": "Mitsubishi Strada, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/strada/g_1991_294/"
+    },
+    {
+      "id": "mitsubishi/strada/2",
+      "name": "Mitsubishi Strada, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/strada/g_1997_295/"
+    },
+    {
+      "id": "mitsubishi/toppo/1",
+      "name": "Mitsubishi Toppo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/toppo/g_2008_1186/"
+    },
+    {
+      "id": "mitsubishi/toppo_bj/1",
+      "name": "Mitsubishi Toppo BJ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/toppo_bj/g_1998_309/"
+    },
+    {
+      "id": "mitsubishi/toppo_bj_wide/1",
+      "name": "Mitsubishi Toppo BJ Wide, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/toppo_bj_wide/g_1999_310/"
+    },
+    {
+      "id": "mitsubishi/town_box/1",
+      "name": "Mitsubishi Town Box, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_1999_296/"
+    },
+    {
+      "id": "mitsubishi/town_box/2",
+      "name": "Mitsubishi Town Box, 2 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_2014_2130/"
+    },
+    {
+      "id": "mitsubishi/town_box/3",
+      "name": "Mitsubishi Town Box, 3 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_2015_3588/"
+    },
+    {
+      "id": "mitsubishi/town_box_wide/1",
+      "name": "Mitsubishi Town Box Wide, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box_wide/g_1999_297/"
+    },
+    {
+      "id": "mitsubishi/tredia/1",
+      "name": "Mitsubishi Tredia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/tredia/g_1982_20188/"
+    },
+    {
+      "id": "mitsubishi/triton/4",
+      "name": "Mitsubishi Triton, 4 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/triton/g_2006_1101/"
+    },
+    {
+      "id": "mitsubishi/triton/5",
+      "name": "Mitsubishi Triton, 5 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/triton/g_2018_15716/"
+    },
+    {
+      "id": "mitsubishi/triton/6",
+      "name": "Mitsubishi Triton, 6 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/triton/g_2023_19655/"
+    },
+    {
+      "id": "mitsubishi/xforce/1",
+      "name": "Mitsubishi Xforce, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/xforce/g_2023_22253/"
+    },
+    {
+      "id": "mitsubishi/xpander/1",
+      "name": "Mitsubishi Xpander, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/xpander/g_2017_15429/"
+    },
+    {
+      "id": "mitsubishi/xpander_cross/1",
+      "name": "Mitsubishi Xpander Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/mitsubishi/xpander_cross/g_2019_19529/"
+    }
+  ]
+}

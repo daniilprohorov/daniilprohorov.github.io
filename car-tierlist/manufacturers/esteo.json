@@ -1,0 +1,30 @@
+{
+  "manufacturer": "ESTEO",
+  "cars": [
+    {
+      "id": "esteo/exlantix_es/1",
+      "name": "ESTEO Exlantix ES, 1 поколение",
+      "source": "https://www.drom.ru/catalog/esteo/exlantix_es/g_2025_24629/"
+    },
+    {
+      "id": "esteo/exlantix_et/1",
+      "name": "ESTEO Exlantix ET, 1 поколение",
+      "source": "https://www.drom.ru/catalog/esteo/exlantix_et/g_2025_24628/"
+    },
+    {
+      "id": "esteo/exlantix_et8/1",
+      "name": "ESTEO Exlantix ET8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/esteo/exlantix_et8/g_2026_24713/"
+    },
+    {
+      "id": "esteo/mx/1",
+      "name": "ESTEO MX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/esteo/mx/g_2026_24513/"
+    },
+    {
+      "id": "esteo/v27/1",
+      "name": "ESTEO V27, 1 поколение",
+      "source": "https://www.drom.ru/catalog/esteo/v27/g_2026_24743/"
+    }
+  ]
+}

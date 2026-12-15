@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Karma",
+  "cars": [
+    {
+      "id": "karma/gyesera/1",
+      "name": "Karma Gyesera, 1 поколение",
+      "source": "https://www.drom.ru/catalog/karma/gyesera/g_2024_20192/"
+    },
+    {
+      "id": "karma/kaveya/1",
+      "name": "Karma Kaveya, 1 поколение",
+      "source": "https://www.drom.ru/catalog/karma/kaveya/g_2023_20193/"
+    },
+    {
+      "id": "karma/revero/1",
+      "name": "Karma Revero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/karma/revero/g_2016_20190/"
+    }
+  ]
+}

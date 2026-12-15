@@ -1,0 +1,165 @@
+{
+  "manufacturer": "FAW",
+  "cars": [
+    {
+      "id": "faw/6350/1",
+      "name": "FAW 6350, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/6350/g_2005_11014/"
+    },
+    {
+      "id": "faw/6371/1",
+      "name": "FAW 6371, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/6371/g_2007_10945/"
+    },
+    {
+      "id": "faw/bestune_b70/3",
+      "name": "FAW Bestune B70, 3 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_b70/g_2020_17943/"
+    },
+    {
+      "id": "faw/bestune_b70/4",
+      "name": "FAW Bestune B70, 4 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_b70/g_2023_20329/"
+    },
+    {
+      "id": "faw/bestune_b70s/1",
+      "name": "FAW Bestune B70S, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_b70s/g_2021_18059/"
+    },
+    {
+      "id": "faw/bestune_e01/1",
+      "name": "FAW Bestune E01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_e01/g_2020_18062/"
+    },
+    {
+      "id": "faw/bestune_m9/1",
+      "name": "FAW Bestune M9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_m9/g_2022_20683/"
+    },
+    {
+      "id": "faw/bestune_nat/1",
+      "name": "FAW Bestune NAT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_nat/g_2021_16763/"
+    },
+    {
+      "id": "faw/bestune_pony/1",
+      "name": "FAW Bestune Pony, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_pony/g_2023_21776/"
+    },
+    {
+      "id": "faw/bestune_t33/1",
+      "name": "FAW Bestune T33, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_t33/g_2019_18057/"
+    },
+    {
+      "id": "faw/bestune_t55/1",
+      "name": "FAW Bestune T55, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_t55/g_2021_17945/"
+    },
+    {
+      "id": "faw/bestune_t77/1",
+      "name": "FAW Bestune T77, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_t77/g_2018_12906/"
+    },
+    {
+      "id": "faw/bestune_t90/1",
+      "name": "FAW Bestune T90, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_t90/g_2023_20684/"
+    },
+    {
+      "id": "faw/bestune_t99/1",
+      "name": "FAW Bestune T99, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_t99/g_2019_16762/"
+    },
+    {
+      "id": "faw/bestune_yueyi_07/1",
+      "name": "FAW Bestune Yueyi 07, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/bestune_yueyi_07/g_2025_23100/"
+    },
+    {
+      "id": "faw/besturn_b30/1",
+      "name": "FAW Besturn B30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_b30/g_2015_10355/"
+    },
+    {
+      "id": "faw/besturn_b50/1",
+      "name": "FAW Besturn B50, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_b50/g_2009_22906/"
+    },
+    {
+      "id": "faw/besturn_b50/2",
+      "name": "FAW Besturn B50, 2 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_b50/g_2016_18884/"
+    },
+    {
+      "id": "faw/besturn_b70/1",
+      "name": "FAW Besturn B70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_b70/g_2013_2038/"
+    },
+    {
+      "id": "faw/besturn_b70/2",
+      "name": "FAW Besturn B70, 2 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_b70/g_2014_18887/"
+    },
+    {
+      "id": "faw/besturn_x40/1",
+      "name": "FAW Besturn X40, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_x40/g_2016_9374/"
+    },
+    {
+      "id": "faw/besturn_x40_ev/1",
+      "name": "FAW Besturn X40 EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_x40_ev/g_2016_12037/"
+    },
+    {
+      "id": "faw/besturn_x80/1",
+      "name": "FAW Besturn X80, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/besturn_x80/g_2014_2212/"
+    },
+    {
+      "id": "faw/jinn/1",
+      "name": "FAW Jinn, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/jinn/g_2005_2348/"
+    },
+    {
+      "id": "faw/junpai_d60/1",
+      "name": "FAW Junpai D60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/junpai_d60/g_2014_12875/"
+    },
+    {
+      "id": "faw/landmark_old/1",
+      "name": "FAW Landmark, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/landmark_old/g_2006_3554/"
+    },
+    {
+      "id": "faw/oley/1",
+      "name": "FAW Oley, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/oley/g_2014_2128/"
+    },
+    {
+      "id": "faw/senia_r7/1",
+      "name": "FAW Senia R7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/senia_r7/g_2016_19071/"
+    },
+    {
+      "id": "faw/senia_r9/1",
+      "name": "FAW Senia R9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/senia_r9/g_2018_19072/"
+    },
+    {
+      "id": "faw/v2/1",
+      "name": "FAW V2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/v2/g_2012_1865/"
+    },
+    {
+      "id": "faw/v5/1",
+      "name": "FAW V5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/v5/g_2012_2009/"
+    },
+    {
+      "id": "faw/vita/1",
+      "name": "FAW Vita, 1 поколение",
+      "source": "https://www.drom.ru/catalog/faw/vita/g_2008_2346/"
+    }
+  ]
+}

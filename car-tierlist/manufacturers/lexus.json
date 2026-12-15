@@ -1,0 +1,695 @@
+{
+  "manufacturer": "Lexus",
+  "cars": [
+    {
+      "id": "lexus/ct200h/1",
+      "name": "Lexus CT200h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ct200h/g_2011_7812/"
+    },
+    {
+      "id": "lexus/es200/6",
+      "name": "Lexus ES200, 6 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es200/g_2015_3811/"
+    },
+    {
+      "id": "lexus/es200/7",
+      "name": "Lexus ES200, 7 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es200/g_2018_8364/"
+    },
+    {
+      "id": "lexus/es250/1",
+      "name": "Lexus ES250, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es250/g_1989_3625/"
+    },
+    {
+      "id": "lexus/es250/2",
+      "name": "Lexus ES250, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es250/g_1991_12381/"
+    },
+    {
+      "id": "lexus/es250/6",
+      "name": "Lexus ES250, 6 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es250/g_2012_6540/"
+    },
+    {
+      "id": "lexus/es250/7",
+      "name": "Lexus ES250, 7 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es250/g_2018_8366/"
+    },
+    {
+      "id": "lexus/es260/7",
+      "name": "Lexus ES260, 7 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es260/g_2021_20022/"
+    },
+    {
+      "id": "lexus/es300/2",
+      "name": "Lexus ES300, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es300/g_1991_3623/"
+    },
+    {
+      "id": "lexus/es300/3",
+      "name": "Lexus ES300, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es300/g_1996_3622/"
+    },
+    {
+      "id": "lexus/es300/4",
+      "name": "Lexus ES300, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es300/g_2001_3621/"
+    },
+    {
+      "id": "lexus/es300h/6",
+      "name": "Lexus ES300h, 6 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es300h/g_2012_1833/"
+    },
+    {
+      "id": "lexus/es300h/7",
+      "name": "Lexus ES300h, 7 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es300h/g_2018_9087/"
+    },
+    {
+      "id": "lexus/es300h/8",
+      "name": "Lexus ES300h, 8 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es300h/g_2025_22433/"
+    },
+    {
+      "id": "lexus/es330/4",
+      "name": "Lexus ES330, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es330/g_2004_3620/"
+    },
+    {
+      "id": "lexus/es350/5",
+      "name": "Lexus ES350, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es350/g_2006_3617/"
+    },
+    {
+      "id": "lexus/es350/6",
+      "name": "Lexus ES350, 6 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es350/g_2012_6781/"
+    },
+    {
+      "id": "lexus/es350/7",
+      "name": "Lexus ES350, 7 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es350/g_2018_8365/"
+    },
+    {
+      "id": "lexus/es350e/8",
+      "name": "Lexus ES350e, 8 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es350e/g_2025_25262/"
+    },
+    {
+      "id": "lexus/es350h/8",
+      "name": "Lexus ES350h, 8 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es350h/g_2025_25263/"
+    },
+    {
+      "id": "lexus/es500e/8",
+      "name": "Lexus ES500e, 8 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/es500e/g_2025_25261/"
+    },
+    {
+      "id": "lexus/gs_f/1",
+      "name": "Lexus GS F, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs_f/g_2016_4597/"
+    },
+    {
+      "id": "lexus/gs_f/4",
+      "name": "Lexus GS F, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs_f/g_2015_3908/"
+    },
+    {
+      "id": "lexus/gs200t/4",
+      "name": "Lexus GS200t, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs200t/g_2016_7114/"
+    },
+    {
+      "id": "lexus/gs250/4",
+      "name": "Lexus GS250, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs250/g_2011_1624/"
+    },
+    {
+      "id": "lexus/gs300/1",
+      "name": "Lexus GS300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs300/g_1993_12406/"
+    },
+    {
+      "id": "lexus/gs300/2",
+      "name": "Lexus GS300, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs300/g_1997_12409/"
+    },
+    {
+      "id": "lexus/gs300/3",
+      "name": "Lexus GS300, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs300/g_2005_940/"
+    },
+    {
+      "id": "lexus/gs300/4",
+      "name": "Lexus GS300, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs300/g_2017_7821/"
+    },
+    {
+      "id": "lexus/gs300h/4",
+      "name": "Lexus GS300h, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs300h/g_2013_2081/"
+    },
+    {
+      "id": "lexus/gs350/3",
+      "name": "Lexus GS350, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs350/g_2005_6649/"
+    },
+    {
+      "id": "lexus/gs350/4",
+      "name": "Lexus GS350, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs350/g_2011_1625/"
+    },
+    {
+      "id": "lexus/gs400/2",
+      "name": "Lexus GS400, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs400/g_1997_3649/"
+    },
+    {
+      "id": "lexus/gs430/2",
+      "name": "Lexus GS430, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs430/g_2000_9240/"
+    },
+    {
+      "id": "lexus/gs430/3",
+      "name": "Lexus GS430, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs430/g_2005_941/"
+    },
+    {
+      "id": "lexus/gs450h/3",
+      "name": "Lexus GS450h, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs450h/g_2005_6875/"
+    },
+    {
+      "id": "lexus/gs450h/4",
+      "name": "Lexus GS450h, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs450h/g_2011_1666/"
+    },
+    {
+      "id": "lexus/gs460/3",
+      "name": "Lexus GS460, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gs460/g_2008_1439/"
+    },
+    {
+      "id": "lexus/gx460/2",
+      "name": "Lexus GX460, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gx460/g_2009_5106/"
+    },
+    {
+      "id": "lexus/gx470/1",
+      "name": "Lexus GX470, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gx470/g_2002_3677/"
+    },
+    {
+      "id": "lexus/gx550/3",
+      "name": "Lexus GX550, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gx550/g_2024_20426/"
+    },
+    {
+      "id": "lexus/gx550h/1",
+      "name": "Lexus GX550h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/gx550h/g_2023_20567/"
+    },
+    {
+      "id": "lexus/hs250h/1",
+      "name": "Lexus HS250h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/hs250h/g_2009_1036/"
+    },
+    {
+      "id": "lexus/is_f/2",
+      "name": "Lexus IS F, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is_f/g_2008_1640/"
+    },
+    {
+      "id": "lexus/is200/1",
+      "name": "Lexus IS200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is200/g_1998_3321/"
+    },
+    {
+      "id": "lexus/is200d/2",
+      "name": "Lexus IS200d, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is200d/g_2010_3320/"
+    },
+    {
+      "id": "lexus/is200t/3",
+      "name": "Lexus IS200t, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is200t/g_2015_3763/"
+    },
+    {
+      "id": "lexus/is220d/2",
+      "name": "Lexus IS220d, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is220d/g_2005_3319/"
+    },
+    {
+      "id": "lexus/is250/2",
+      "name": "Lexus IS250, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is250/g_2005_1455/"
+    },
+    {
+      "id": "lexus/is250/3",
+      "name": "Lexus IS250, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is250/g_2013_2039/"
+    },
+    {
+      "id": "lexus/is250c/2",
+      "name": "Lexus IS250C, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is250c/g_2008_1639/"
+    },
+    {
+      "id": "lexus/is300/1",
+      "name": "Lexus IS300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is300/g_1999_3645/"
+    },
+    {
+      "id": "lexus/is300/2",
+      "name": "Lexus IS300, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is300/g_2006_12480/"
+    },
+    {
+      "id": "lexus/is300/3",
+      "name": "Lexus IS300, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is300/g_2015_14487/"
+    },
+    {
+      "id": "lexus/is300c/2",
+      "name": "Lexus IS300C, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is300c/g_2009_12481/"
+    },
+    {
+      "id": "lexus/is300h/3",
+      "name": "Lexus IS300h, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is300h/g_2013_2041/"
+    },
+    {
+      "id": "lexus/is350/2",
+      "name": "Lexus IS350, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is350/g_2005_1094/"
+    },
+    {
+      "id": "lexus/is350/3",
+      "name": "Lexus IS350, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is350/g_2013_2015/"
+    },
+    {
+      "id": "lexus/is350c/2",
+      "name": "Lexus IS350C, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is350c/g_2009_1317/"
+    },
+    {
+      "id": "lexus/is500/3",
+      "name": "Lexus IS500, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/is500/g_2022_16160/"
+    },
+    {
+      "id": "lexus/lbx/1",
+      "name": "Lexus LBX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lbx/g_2023_19568/"
+    },
+    {
+      "id": "lexus/lc500/1",
+      "name": "Lexus LC500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lc500/g_2017_7499/"
+    },
+    {
+      "id": "lexus/lc500h/1",
+      "name": "Lexus LC500h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lc500h/g_2017_7522/"
+    },
+    {
+      "id": "lexus/lfa/1",
+      "name": "Lexus LFA, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lfa/g_2010_2065/"
+    },
+    {
+      "id": "lexus/lm300h/1",
+      "name": "Lexus LM300h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lm300h/g_2019_9752/"
+    },
+    {
+      "id": "lexus/lm350/1",
+      "name": "Lexus LM350, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lm350/g_2019_18093/"
+    },
+    {
+      "id": "lexus/lm350h/2",
+      "name": "Lexus LM350h, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lm350h/g_2023_18161/"
+    },
+    {
+      "id": "lexus/lm500h/2",
+      "name": "Lexus LM500h, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lm500h/g_2023_19479/"
+    },
+    {
+      "id": "lexus/ls350/5",
+      "name": "Lexus LS350, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls350/g_2017_7731/"
+    },
+    {
+      "id": "lexus/ls400/1",
+      "name": "Lexus LS400, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls400/g_1989_7236/"
+    },
+    {
+      "id": "lexus/ls400/2",
+      "name": "Lexus LS400, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls400/g_1994_7238/"
+    },
+    {
+      "id": "lexus/ls430/3",
+      "name": "Lexus LS430, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls430/g_2000_6670/"
+    },
+    {
+      "id": "lexus/ls460/4",
+      "name": "Lexus LS460, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls460/g_2006_991/"
+    },
+    {
+      "id": "lexus/ls460l/4",
+      "name": "Lexus LS460L, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls460l/g_2006_8247/"
+    },
+    {
+      "id": "lexus/ls500/5",
+      "name": "Lexus LS500, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls500/g_2017_7979/"
+    },
+    {
+      "id": "lexus/ls500h/5",
+      "name": "Lexus LS500h, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls500h/g_2017_7929/"
+    },
+    {
+      "id": "lexus/ls600h/4",
+      "name": "Lexus LS600h, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls600h/g_2007_1127/"
+    },
+    {
+      "id": "lexus/ls600hl/4",
+      "name": "Lexus LS600hL, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ls600hl/g_2006_1445/"
+    },
+    {
+      "id": "lexus/lx450/1",
+      "name": "Lexus LX450, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lx450/g_1995_3676/"
+    },
+    {
+      "id": "lexus/lx450d/3",
+      "name": "Lexus LX450d, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lx450d/g_2015_3854/"
+    },
+    {
+      "id": "lexus/lx470/2",
+      "name": "Lexus LX470, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lx470/g_1998_3675/"
+    },
+    {
+      "id": "lexus/lx500d/4",
+      "name": "Lexus LX500d, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lx500d/g_2021_14214/"
+    },
+    {
+      "id": "lexus/lx570/3",
+      "name": "Lexus LX570, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lx570/g_2007_1438/"
+    },
+    {
+      "id": "lexus/lx600/4",
+      "name": "Lexus LX600, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lx600/g_2021_14186/"
+    },
+    {
+      "id": "lexus/lx700h/4",
+      "name": "Lexus LX700h, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/lx700h/g_2025_22192/"
+    },
+    {
+      "id": "lexus/nx200/1",
+      "name": "Lexus NX200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx200/g_2014_2265/"
+    },
+    {
+      "id": "lexus/nx200/2",
+      "name": "Lexus NX200, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx200/g_2021_24487/"
+    },
+    {
+      "id": "lexus/nx200t/1",
+      "name": "Lexus NX200t, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx200t/g_2014_2266/"
+    },
+    {
+      "id": "lexus/nx250/2",
+      "name": "Lexus NX250, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx250/g_2021_13558/"
+    },
+    {
+      "id": "lexus/nx260/2",
+      "name": "Lexus NX260, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx260/g_2021_21315/"
+    },
+    {
+      "id": "lexus/nx300/1",
+      "name": "Lexus NX300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx300/g_2017_7594/"
+    },
+    {
+      "id": "lexus/nx300h/1",
+      "name": "Lexus NX300h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx300h/g_2014_2267/"
+    },
+    {
+      "id": "lexus/nx350/2",
+      "name": "Lexus NX350, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx350/g_2021_13556/"
+    },
+    {
+      "id": "lexus/nx350h/2",
+      "name": "Lexus NX350h, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx350h/g_2021_14178/"
+    },
+    {
+      "id": "lexus/nx400hplus/2",
+      "name": "Lexus NX400h+, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx400hplus/g_2021_21240/"
+    },
+    {
+      "id": "lexus/nx450hplus/2",
+      "name": "Lexus NX450h+, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/nx450hplus/g_2021_14179/"
+    },
+    {
+      "id": "lexus/rc_f/1",
+      "name": "Lexus RC F, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rc_f/g_2015_3526/"
+    },
+    {
+      "id": "lexus/rc200t/1",
+      "name": "Lexus RC200t, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rc200t/g_2016_4027/"
+    },
+    {
+      "id": "lexus/rc300/1",
+      "name": "Lexus RC300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rc300/g_2017_8044/"
+    },
+    {
+      "id": "lexus/rc300h/1",
+      "name": "Lexus RC300h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rc300h/g_2014_2946/"
+    },
+    {
+      "id": "lexus/rc350/1",
+      "name": "Lexus RC350, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rc350/g_2014_2269/"
+    },
+    {
+      "id": "lexus/rx200t/4",
+      "name": "Lexus RX200t, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx200t/g_2015_3874/"
+    },
+    {
+      "id": "lexus/rx270/3",
+      "name": "Lexus RX270, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx270/g_2010_6640/"
+    },
+    {
+      "id": "lexus/rx300/1",
+      "name": "Lexus RX300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx300/g_1998_8099/"
+    },
+    {
+      "id": "lexus/rx300/2",
+      "name": "Lexus RX300, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx300/g_2003_945/"
+    },
+    {
+      "id": "lexus/rx300/4",
+      "name": "Lexus RX300, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx300/g_2017_8043/"
+    },
+    {
+      "id": "lexus/rx300/5",
+      "name": "Lexus RX300, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx300/g_2023_22144/"
+    },
+    {
+      "id": "lexus/rx330/2",
+      "name": "Lexus RX330, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx330/g_2003_1748/"
+    },
+    {
+      "id": "lexus/rx350/2",
+      "name": "Lexus RX350, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2006_983/"
+    },
+    {
+      "id": "lexus/rx350/3",
+      "name": "Lexus RX350, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2008_1419/"
+    },
+    {
+      "id": "lexus/rx350/4",
+      "name": "Lexus RX350, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2015_3880/"
+    },
+    {
+      "id": "lexus/rx350/5",
+      "name": "Lexus RX350, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2022_16721/"
+    },
+    {
+      "id": "lexus/rx350h/5",
+      "name": "Lexus RX350h, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx350h/g_2023_18903/"
+    },
+    {
+      "id": "lexus/rx350l/1",
+      "name": "Lexus RX350L, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx350l/g_2017_8045/"
+    },
+    {
+      "id": "lexus/rx400h/2",
+      "name": "Lexus RX400h, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx400h/g_2005_944/"
+    },
+    {
+      "id": "lexus/rx450h/3",
+      "name": "Lexus RX450h, 3 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx450h/g_2009_6641/"
+    },
+    {
+      "id": "lexus/rx450h/4",
+      "name": "Lexus RX450h, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx450h/g_2015_3881/"
+    },
+    {
+      "id": "lexus/rx450hplus/5",
+      "name": "Lexus RX450h+, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx450hplus/g_2022_16722/"
+    },
+    {
+      "id": "lexus/rx450hl/1",
+      "name": "Lexus RX450hL, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx450hl/g_2017_16907/"
+    },
+    {
+      "id": "lexus/rx450hl/4",
+      "name": "Lexus RX450hL, 4 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx450hl/g_2017_8053/"
+    },
+    {
+      "id": "lexus/rx500h/5",
+      "name": "Lexus RX500h, 5 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rx500h/g_2022_16720/"
+    },
+    {
+      "id": "lexus/rz300e/1",
+      "name": "Lexus RZ300e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rz300e/g_2023_19700/"
+    },
+    {
+      "id": "lexus/rz350e/1",
+      "name": "Lexus RZ350e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rz350e/g_2025_23896/"
+    },
+    {
+      "id": "lexus/rz450e/1",
+      "name": "Lexus RZ450e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rz450e/g_2023_17925/"
+    },
+    {
+      "id": "lexus/rz500e/1",
+      "name": "Lexus RZ500e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rz500e/g_2025_23895/"
+    },
+    {
+      "id": "lexus/rz550e/1",
+      "name": "Lexus RZ550e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rz550e/g_2025_23894/"
+    },
+    {
+      "id": "lexus/rz600e/1",
+      "name": "Lexus RZ600e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/rz600e/g_2025_23898/"
+    },
+    {
+      "id": "lexus/sc300/1",
+      "name": "Lexus SC300, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/sc300/g_1991_12709/"
+    },
+    {
+      "id": "lexus/sc400/1",
+      "name": "Lexus SC400, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/sc400/g_1991_12708/"
+    },
+    {
+      "id": "lexus/sc430/2",
+      "name": "Lexus SC430, 2 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/sc430/g_2001_946/"
+    },
+    {
+      "id": "lexus/tx350/1",
+      "name": "Lexus TX350, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/tx350/g_2023_18597/"
+    },
+    {
+      "id": "lexus/tx500h/1",
+      "name": "Lexus TX500h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/tx500h/g_2023_18598/"
+    },
+    {
+      "id": "lexus/tx550hplus/1",
+      "name": "Lexus TX550h+, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/tx550hplus/g_2023_18599/"
+    },
+    {
+      "id": "lexus/ux200/1",
+      "name": "Lexus UX200, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ux200/g_2018_8229/"
+    },
+    {
+      "id": "lexus/ux250h/1",
+      "name": "Lexus UX250h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ux250h/g_2018_8723/"
+    },
+    {
+      "id": "lexus/ux260h/1",
+      "name": "Lexus UX260h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ux260h/g_2018_22237/"
+    },
+    {
+      "id": "lexus/ux300e/1",
+      "name": "Lexus UX300e, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ux300e/g_2020_12344/"
+    },
+    {
+      "id": "lexus/ux300h/1",
+      "name": "Lexus UX300h, 1 поколение",
+      "source": "https://www.drom.ru/catalog/lexus/ux300h/g_2023_19800/"
+    }
+  ]
+}

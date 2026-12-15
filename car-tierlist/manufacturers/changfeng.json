@@ -1,0 +1,10 @@
+{
+  "manufacturer": "Changfeng",
+  "cars": [
+    {
+      "id": "changfeng/liebao_leopard/1",
+      "name": "Changfeng Liebao Leopard, 1 поколение",
+      "source": "https://www.drom.ru/catalog/changfeng/liebao_leopard/g_1995_21081/"
+    }
+  ]
+}

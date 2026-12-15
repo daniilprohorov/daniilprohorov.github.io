@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Car Tierlist Maker | Rank Cars from S to F</title>
-  <meta name="description" content="Build your own car tierlist with models from Porsche, Nissan, Mazda, Ford, and Toyota. Rank cars from S to F and download your list as a PDF.">
+  <meta name="description" content="Rank car models and generations from S to F and download your tierlist as a PDF.">
   <link rel="canonical" href="https://daniilprohorov.github.io/car-tierlist/">
   <style>
     :root { color-scheme: dark; }
@@ -35,6 +35,7 @@
     }
     .cars { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px; padding: 6px; }
     .garage { margin-top: 12px; }
+    .garage-search { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
     .garage .rank { padding: 6px 12px; font-size: 1rem; min-height: 36px; }
     .garage .cars { min-height: 42px; }
     .destination.over { background: #2e4569; }
@@ -53,6 +54,7 @@
     .car img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
     .car span { padding: 5px 6px; font-size: .75rem; font-weight: 650; }
     .car[aria-pressed="true"], button:focus-visible { outline: 3px solid #a6c8ff; outline-offset: 1px; }
+    .car[hidden] { display: none; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   </style>
 </head>
@@ -74,6 +76,7 @@
       <div class="destination row"><button class="rank" type="button" style="--color:#d6c6fb">F</button><div class="cars" id="tier-F"></div></div>
     </div>
 
+    <label class="garage-search">Search unranked cars <input id="car-search" type="search" disabled></label>
     <div class="destination garage">
       <button class="rank" type="button" style="--color:#e2e8f4">Unranked</button>
       <div class="cars" id="unranked"></div>
@@ -92,8 +95,8 @@
     const rows = [...document.querySelectorAll('.cars')];
     const cards = new Map();
     const catalog = new Map();
-    const manufacturers = ['porsche', 'nissan', 'mazda', 'ford', 'toyota'];
     const unranked = document.querySelector('#unranked');
+    const carSearch = document.querySelector('#car-search');
     const catalogStatus = document.querySelector('#catalog-status');
     const downloadPdf = document.querySelector('#download-pdf');
     const pdfStatus = document.querySelector('#pdf-status');
@@ -108,13 +111,16 @@
       car.dataset.car = id;
       car.setAttribute('aria-pressed', 'false');
 
-      const photo = document.createElement('img');
-      photo.src = image;
-      photo.alt = '';
-      photo.draggable = false;
+      if (image) {
+        const photo = document.createElement('img');
+        photo.src = image;
+        photo.alt = '';
+        photo.draggable = false;
+        car.append(photo);
+      }
       const label = document.createElement('span');
       label.textContent = name;
-      car.append(photo, label);
+      car.append(label);
       unranked.append(car);
       cards.set(id, car);
 
@@ -127,11 +133,16 @@
       car.addEventListener('dragend', () => { draggedCar = null; });
     }
 
+    async function fetchJson(path) {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error('HTTP ' + response.status + ' for ' + path);
+      return response.json();
+    }
+
     async function loadCatalog() {
+      const manufacturers = await fetchJson('./manufacturers.json');
       const catalogs = await Promise.all(manufacturers.map(async manufacturer => {
-        const response = await fetch('./manufacturers/' + manufacturer + '.json');
-        if (!response.ok) throw new Error('HTTP ' + response.status);
-        const { cars } = await response.json();
+        const { cars } = await fetchJson('./manufacturers/' + manufacturer + '.json');
         if (!Array.isArray(cars)) throw new Error('Invalid car catalog');
         return cars;
       }));
@@ -142,8 +153,20 @@
       }
       restoreRanking();
       updateDownloadButton();
+      carSearch.disabled = false;
+      filterUnranked();
       catalogStatus.hidden = true;
     }
+
+    function filterUnranked() {
+      const query = carSearch.value.trim().toLowerCase();
+      for (const card of unranked.children) {
+        card.hidden = !card.textContent.toLowerCase().includes(query);
+      }
+      if (selectedCar?.hidden) selectCar(null);
+    }
+
+    carSearch.addEventListener('input', filterUnranked);
 
     function restoreRanking() {
       let ranking;
@@ -186,7 +209,9 @@
     }
 
     function moveCar(car, destination) {
-      destination.querySelector('.cars').append(car);
+      const row = destination.querySelector('.cars');
+      row.append(car);
+      if (row === unranked) filterUnranked();
       saveRanking();
       updateDownloadButton();
       selectCar(null);

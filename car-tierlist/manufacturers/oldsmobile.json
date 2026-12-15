@@ -1,0 +1,50 @@
+{
+  "manufacturer": "Oldsmobile",
+  "cars": [
+    {
+      "id": "oldsmobile/98/12",
+      "name": "Oldsmobile 98, 12 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/98/g_1990_20080/"
+    },
+    {
+      "id": "oldsmobile/achieva/1",
+      "name": "Oldsmobile Achieva, 1 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/achieva/g_1991_17161/"
+    },
+    {
+      "id": "oldsmobile/alero/1",
+      "name": "Oldsmobile Alero, 1 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/alero/g_1998_17168/"
+    },
+    {
+      "id": "oldsmobile/aurora/1",
+      "name": "Oldsmobile Aurora, 1 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/aurora/g_1994_17165/"
+    },
+    {
+      "id": "oldsmobile/aurora/2",
+      "name": "Oldsmobile Aurora, 2 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/aurora/g_1999_17166/"
+    },
+    {
+      "id": "oldsmobile/bravada/1",
+      "name": "Oldsmobile Bravada, 1 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_1990_17171/"
+    },
+    {
+      "id": "oldsmobile/bravada/2",
+      "name": "Oldsmobile Bravada, 2 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_1995_17172/"
+    },
+    {
+      "id": "oldsmobile/bravada/3",
+      "name": "Oldsmobile Bravada, 3 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_2001_17175/"
+    },
+    {
+      "id": "oldsmobile/cutlass/3",
+      "name": "Oldsmobile Cutlass, 3 поколение",
+      "source": "https://www.drom.ru/catalog/oldsmobile/cutlass/g_1971_24329/"
+    }
+  ]
+}

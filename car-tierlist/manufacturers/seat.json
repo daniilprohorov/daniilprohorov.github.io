@@ -1,0 +1,135 @@
+{
+  "manufacturer": "SEAT",
+  "cars": [
+    {
+      "id": "seat/131/1",
+      "name": "SEAT 131, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/131/g_1975_19338/"
+    },
+    {
+      "id": "seat/133/1",
+      "name": "SEAT 133, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/133/g_1974_15622/"
+    },
+    {
+      "id": "seat/alhambra/1",
+      "name": "SEAT Alhambra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/alhambra/g_1996_16544/"
+    },
+    {
+      "id": "seat/alhambra/2",
+      "name": "SEAT Alhambra, 2 поколение",
+      "source": "https://www.drom.ru/catalog/seat/alhambra/g_2010_2008/"
+    },
+    {
+      "id": "seat/altea/1",
+      "name": "SEAT Altea, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/altea/g_2004_9260/"
+    },
+    {
+      "id": "seat/arona/1",
+      "name": "SEAT Arona, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/arona/g_2017_21771/"
+    },
+    {
+      "id": "seat/arosa/1",
+      "name": "SEAT Arosa, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/arosa/g_2000_3200/"
+    },
+    {
+      "id": "seat/cordoba/1",
+      "name": "SEAT Cordoba, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/cordoba/g_1993_11357/"
+    },
+    {
+      "id": "seat/cordoba/2",
+      "name": "SEAT Cordoba, 2 поколение",
+      "source": "https://www.drom.ru/catalog/seat/cordoba/g_2002_3195/"
+    },
+    {
+      "id": "seat/exeo/1",
+      "name": "SEAT Exeo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/exeo/g_2008_9262/"
+    },
+    {
+      "id": "seat/ibiza/1",
+      "name": "SEAT Ibiza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/ibiza/g_1984_15563/"
+    },
+    {
+      "id": "seat/ibiza/2",
+      "name": "SEAT Ibiza, 2 поколение",
+      "source": "https://www.drom.ru/catalog/seat/ibiza/g_1993_12313/"
+    },
+    {
+      "id": "seat/ibiza/3",
+      "name": "SEAT Ibiza, 3 поколение",
+      "source": "https://www.drom.ru/catalog/seat/ibiza/g_2002_9245/"
+    },
+    {
+      "id": "seat/ibiza/4",
+      "name": "SEAT Ibiza, 4 поколение",
+      "source": "https://www.drom.ru/catalog/seat/ibiza/g_2008_7242/"
+    },
+    {
+      "id": "seat/ibiza/5",
+      "name": "SEAT Ibiza, 5 поколение",
+      "source": "https://www.drom.ru/catalog/seat/ibiza/g_2017_24850/"
+    },
+    {
+      "id": "seat/inca/1",
+      "name": "SEAT Inca, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/inca/g_1995_11018/"
+    },
+    {
+      "id": "seat/leon/1",
+      "name": "SEAT Leon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/leon/g_1998_9246/"
+    },
+    {
+      "id": "seat/leon/2",
+      "name": "SEAT Leon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/seat/leon/g_2005_9257/"
+    },
+    {
+      "id": "seat/leon/3",
+      "name": "SEAT Leon, 3 поколение",
+      "source": "https://www.drom.ru/catalog/seat/leon/g_2013_2215/"
+    },
+    {
+      "id": "seat/leon/4",
+      "name": "SEAT Leon, 4 поколение",
+      "source": "https://www.drom.ru/catalog/seat/leon/g_2020_20168/"
+    },
+    {
+      "id": "seat/tarraco/1",
+      "name": "SEAT Tarraco, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/tarraco/g_2018_17155/"
+    },
+    {
+      "id": "seat/terra/1",
+      "name": "SEAT Terra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/terra/g_1986_11603/"
+    },
+    {
+      "id": "seat/toledo/1",
+      "name": "SEAT Toledo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/seat/toledo/g_1991_12418/"
+    },
+    {
+      "id": "seat/toledo/2",
+      "name": "SEAT Toledo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/seat/toledo/g_1998_9256/"
+    },
+    {
+      "id": "seat/toledo/3",
+      "name": "SEAT Toledo, 3 поколение",
+      "source": "https://www.drom.ru/catalog/seat/toledo/g_2004_24508/"
+    },
+    {
+      "id": "seat/toledo/4",
+      "name": "SEAT Toledo, 4 поколение",
+      "source": "https://www.drom.ru/catalog/seat/toledo/g_2012_24523/"
+    }
+  ]
+}

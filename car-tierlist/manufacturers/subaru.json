@@ -1,0 +1,550 @@
+{
+  "manufacturer": "Subaru",
+  "cars": [
+    {
+      "id": "subaru/alcyone/1",
+      "name": "Subaru Alcyone, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/alcyone/g_1985_521/"
+    },
+    {
+      "id": "subaru/alcyone/2",
+      "name": "Subaru Alcyone, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/alcyone/g_1991_522/"
+    },
+    {
+      "id": "subaru/ascent/1",
+      "name": "Subaru Ascent, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/ascent/g_2017_15637/"
+    },
+    {
+      "id": "subaru/b9_tribeca/1",
+      "name": "Subaru B9 Tribeca, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/b9_tribeca/g_2004_6857/"
+    },
+    {
+      "id": "subaru/baja/1",
+      "name": "Subaru Baja, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/baja/g_2002_2535/"
+    },
+    {
+      "id": "subaru/brat/1",
+      "name": "Subaru Brat, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/brat/g_1981_2538/"
+    },
+    {
+      "id": "subaru/brz/1",
+      "name": "Subaru BRZ, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/brz/g_2012_1775/"
+    },
+    {
+      "id": "subaru/brz/2",
+      "name": "Subaru BRZ, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/brz/g_2021_13132/"
+    },
+    {
+      "id": "subaru/chiffon/1",
+      "name": "Subaru Chiffon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/chiffon/g_2016_7409/"
+    },
+    {
+      "id": "subaru/chiffon/2",
+      "name": "Subaru Chiffon, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/chiffon/g_2019_10117/"
+    },
+    {
+      "id": "subaru/crosstrek/1",
+      "name": "Subaru Crosstrek, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2012_14195/"
+    },
+    {
+      "id": "subaru/crosstrek/2",
+      "name": "Subaru Crosstrek, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2017_9527/"
+    },
+    {
+      "id": "subaru/crosstrek/3",
+      "name": "Subaru Crosstrek, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2022_16284/"
+    },
+    {
+      "id": "subaru/crosstrek_tb/1",
+      "name": "Subaru Crosstrek tb, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/crosstrek_tb/g_2026_25453/"
+    },
+    {
+      "id": "subaru/dex/1",
+      "name": "Subaru Dex, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/dex/g_2008_1201/"
+    },
+    {
+      "id": "subaru/dias_wagon/1",
+      "name": "Subaru Dias Wagon, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/dias_wagon/g_2009_1200/"
+    },
+    {
+      "id": "subaru/domingo/1",
+      "name": "Subaru Domingo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/domingo/g_1983_539/"
+    },
+    {
+      "id": "subaru/domingo/2",
+      "name": "Subaru Domingo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/domingo/g_1994_540/"
+    },
+    {
+      "id": "subaru/exiga/1",
+      "name": "Subaru Exiga, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/exiga/g_2008_1182/"
+    },
+    {
+      "id": "subaru/exiga_crossover_7/1",
+      "name": "Subaru Exiga Crossover 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/exiga_crossover_7/g_2015_3608/"
+    },
+    {
+      "id": "subaru/forester/1",
+      "name": "Subaru Forester, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_1997_6082/"
+    },
+    {
+      "id": "subaru/forester/2",
+      "name": "Subaru Forester, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2002_5101/"
+    },
+    {
+      "id": "subaru/forester/3",
+      "name": "Subaru Forester, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2007_1019/"
+    },
+    {
+      "id": "subaru/forester/4",
+      "name": "Subaru Forester, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2012_2000/"
+    },
+    {
+      "id": "subaru/forester/5",
+      "name": "Subaru Forester, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2018_8274/"
+    },
+    {
+      "id": "subaru/forester/6",
+      "name": "Subaru Forester, 6 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2025_22303/"
+    },
+    {
+      "id": "subaru/getaway/1",
+      "name": "Subaru Getaway, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/getaway/g_2026_24349/"
+    },
+    {
+      "id": "subaru/impreza/1",
+      "name": "Subaru Impreza, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_1994_527/"
+    },
+    {
+      "id": "subaru/impreza/2",
+      "name": "Subaru Impreza, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2000_7597/"
+    },
+    {
+      "id": "subaru/impreza/3",
+      "name": "Subaru Impreza, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2007_6916/"
+    },
+    {
+      "id": "subaru/impreza/4",
+      "name": "Subaru Impreza, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2011_1843/"
+    },
+    {
+      "id": "subaru/impreza/5",
+      "name": "Subaru Impreza, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2016_7206/"
+    },
+    {
+      "id": "subaru/impreza/6",
+      "name": "Subaru Impreza, 6 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2023_17354/"
+    },
+    {
+      "id": "subaru/impreza_wrx/1",
+      "name": "Subaru Impreza WRX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_1992_528/"
+    },
+    {
+      "id": "subaru/impreza_wrx/2",
+      "name": "Subaru Impreza WRX, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2000_7592/"
+    },
+    {
+      "id": "subaru/impreza_wrx/3",
+      "name": "Subaru Impreza WRX, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2007_1423/"
+    },
+    {
+      "id": "subaru/impreza_wrx/4",
+      "name": "Subaru Impreza WRX, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2014_2211/"
+    },
+    {
+      "id": "subaru/impreza_wrx/5",
+      "name": "Subaru Impreza WRX, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2021_14502/"
+    },
+    {
+      "id": "subaru/impreza_wrx_sti/1",
+      "name": "Subaru Impreza WRX STI, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_1994_1061/"
+    },
+    {
+      "id": "subaru/impreza_wrx_sti/2",
+      "name": "Subaru Impreza WRX STI, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2000_8085/"
+    },
+    {
+      "id": "subaru/impreza_wrx_sti/3",
+      "name": "Subaru Impreza WRX STI, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2007_1422/"
+    },
+    {
+      "id": "subaru/impreza_wrx_sti/4",
+      "name": "Subaru Impreza WRX STI, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2014_2186/"
+    },
+    {
+      "id": "subaru/impreza_wrx_sti/5",
+      "name": "Subaru Impreza WRX STI, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2025_21925/"
+    },
+    {
+      "id": "subaru/impreza_xv/3",
+      "name": "Subaru Impreza XV, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/impreza_xv/g_2010_1421/"
+    },
+    {
+      "id": "subaru/justy/1",
+      "name": "Subaru Justy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_1984_12938/"
+    },
+    {
+      "id": "subaru/justy/2",
+      "name": "Subaru Justy, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_1995_14204/"
+    },
+    {
+      "id": "subaru/justy/3",
+      "name": "Subaru Justy, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_2003_14202/"
+    },
+    {
+      "id": "subaru/justy/4",
+      "name": "Subaru Justy, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_2007_2539/"
+    },
+    {
+      "id": "subaru/justy/5",
+      "name": "Subaru Justy, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_2016_7335/"
+    },
+    {
+      "id": "subaru/layback/1",
+      "name": "Subaru Layback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/layback/g_2023_19262/"
+    },
+    {
+      "id": "subaru/legacy/1",
+      "name": "Subaru Legacy, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1989_544/"
+    },
+    {
+      "id": "subaru/legacy/2",
+      "name": "Subaru Legacy, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1993_545/"
+    },
+    {
+      "id": "subaru/legacy/3",
+      "name": "Subaru Legacy, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1998_9186/"
+    },
+    {
+      "id": "subaru/legacy/4",
+      "name": "Subaru Legacy, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2003_927/"
+    },
+    {
+      "id": "subaru/legacy/5",
+      "name": "Subaru Legacy, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2009_4397/"
+    },
+    {
+      "id": "subaru/legacy/6",
+      "name": "Subaru Legacy, 6 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2014_9847/"
+    },
+    {
+      "id": "subaru/legacy/7",
+      "name": "Subaru Legacy, 7 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2019_9673/"
+    },
+    {
+      "id": "subaru/legacy_b4/3",
+      "name": "Subaru Legacy B4, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_1998_546/"
+    },
+    {
+      "id": "subaru/legacy_b4/4",
+      "name": "Subaru Legacy B4, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2003_552/"
+    },
+    {
+      "id": "subaru/legacy_b4/5",
+      "name": "Subaru Legacy B4, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2009_1170/"
+    },
+    {
+      "id": "subaru/legacy_b4/6",
+      "name": "Subaru Legacy B4, 6 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2014_2948/"
+    },
+    {
+      "id": "subaru/legacy_lancaster/1",
+      "name": "Subaru Legacy Lancaster, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy_lancaster/g_1995_18239/"
+    },
+    {
+      "id": "subaru/legacy_lancaster/2",
+      "name": "Subaru Legacy Lancaster, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/legacy_lancaster/g_1998_551/"
+    },
+    {
+      "id": "subaru/leone/1",
+      "name": "Subaru Leone, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/leone/g_1973_15448/"
+    },
+    {
+      "id": "subaru/leone/2",
+      "name": "Subaru Leone, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/leone/g_1979_15440/"
+    },
+    {
+      "id": "subaru/leone/3",
+      "name": "Subaru Leone, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/leone/g_1984_2541/"
+    },
+    {
+      "id": "subaru/levorg/1",
+      "name": "Subaru Levorg, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/levorg/g_2014_2193/"
+    },
+    {
+      "id": "subaru/levorg/2",
+      "name": "Subaru Levorg, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/levorg/g_2020_11901/"
+    },
+    {
+      "id": "subaru/lucra/1",
+      "name": "Subaru Lucra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/lucra/g_2010_1274/"
+    },
+    {
+      "id": "subaru/outback/1",
+      "name": "Subaru Outback, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_1994_9462/"
+    },
+    {
+      "id": "subaru/outback/2",
+      "name": "Subaru Outback, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_1998_6123/"
+    },
+    {
+      "id": "subaru/outback/3",
+      "name": "Subaru Outback, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2003_929/"
+    },
+    {
+      "id": "subaru/outback/4",
+      "name": "Subaru Outback, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2009_4021/"
+    },
+    {
+      "id": "subaru/outback/5",
+      "name": "Subaru Outback, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2014_3564/"
+    },
+    {
+      "id": "subaru/outback/6",
+      "name": "Subaru Outback, 6 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2019_9769/"
+    },
+    {
+      "id": "subaru/outback/7",
+      "name": "Subaru Outback, 7 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2025_22385/"
+    },
+    {
+      "id": "subaru/pleo/1",
+      "name": "Subaru Pleo, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/pleo/g_1998_543/"
+    },
+    {
+      "id": "subaru/pleo/2",
+      "name": "Subaru Pleo, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/pleo/g_2010_10265/"
+    },
+    {
+      "id": "subaru/pleo_plus/1",
+      "name": "Subaru Pleo Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/pleo_plus/g_2012_1948/"
+    },
+    {
+      "id": "subaru/pleo_plus/2",
+      "name": "Subaru Pleo Plus, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/pleo_plus/g_2017_7612/"
+    },
+    {
+      "id": "subaru/r1/1",
+      "name": "Subaru R1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/r1/g_2004_873/"
+    },
+    {
+      "id": "subaru/r2/1",
+      "name": "Subaru R2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/r2/g_2003_520/"
+    },
+    {
+      "id": "subaru/rex/1",
+      "name": "Subaru Rex, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_1972_18137/"
+    },
+    {
+      "id": "subaru/rex/2",
+      "name": "Subaru Rex, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_1981_10677/"
+    },
+    {
+      "id": "subaru/rex/3",
+      "name": "Subaru Rex, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_1986_10681/"
+    },
+    {
+      "id": "subaru/rex/4",
+      "name": "Subaru Rex, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_2022_16651/"
+    },
+    {
+      "id": "subaru/sambar/1",
+      "name": "Subaru Sambar, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1961_18144/"
+    },
+    {
+      "id": "subaru/sambar/2",
+      "name": "Subaru Sambar, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1966_18142/"
+    },
+    {
+      "id": "subaru/sambar/3",
+      "name": "Subaru Sambar, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1973_18140/"
+    },
+    {
+      "id": "subaru/sambar/4",
+      "name": "Subaru Sambar, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1982_18138/"
+    },
+    {
+      "id": "subaru/sambar/5",
+      "name": "Subaru Sambar, 5 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1990_533/"
+    },
+    {
+      "id": "subaru/sambar/6",
+      "name": "Subaru Sambar, 6 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1999_1124/"
+    },
+    {
+      "id": "subaru/sambar/7",
+      "name": "Subaru Sambar, 7 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_2012_1634/"
+    },
+    {
+      "id": "subaru/sambar/8",
+      "name": "Subaru Sambar, 8 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_2022_14881/"
+    },
+    {
+      "id": "subaru/solterra/1",
+      "name": "Subaru Solterra, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/solterra/g_2021_14404/"
+    },
+    {
+      "id": "subaru/stella/1",
+      "name": "Subaru Stella, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2006_1090/"
+    },
+    {
+      "id": "subaru/stella/2",
+      "name": "Subaru Stella, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2011_1390/"
+    },
+    {
+      "id": "subaru/stella/3",
+      "name": "Subaru Stella, 3 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2014_3529/"
+    },
+    {
+      "id": "subaru/stella/4",
+      "name": "Subaru Stella, 4 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2025_22980/"
+    },
+    {
+      "id": "subaru/svx/1",
+      "name": "Subaru SVX, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/svx/g_1992_2544/"
+    },
+    {
+      "id": "subaru/trailseeker/1",
+      "name": "Subaru Trailseeker, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/trailseeker/g_2025_23530/"
+    },
+    {
+      "id": "subaru/traviq/1",
+      "name": "Subaru Traviq, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/traviq/g_2001_538/"
+    },
+    {
+      "id": "subaru/trezia/1",
+      "name": "Subaru Trezia, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/trezia/g_2010_1368/"
+    },
+    {
+      "id": "subaru/tribeca/1",
+      "name": "Subaru Tribeca, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/tribeca/g_2007_1424/"
+    },
+    {
+      "id": "subaru/uncharted/1",
+      "name": "Subaru Uncharted, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/uncharted/g_2025_23154/"
+    },
+    {
+      "id": "subaru/vivio/1",
+      "name": "Subaru Vivio, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/vivio/g_1993_558/"
+    },
+    {
+      "id": "subaru/xt/1",
+      "name": "Subaru XT, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/xt/g_1985_2546/"
+    },
+    {
+      "id": "subaru/xv/1",
+      "name": "Subaru XV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/xv/g_2011_1613/"
+    },
+    {
+      "id": "subaru/xv/2",
+      "name": "Subaru XV, 2 поколение",
+      "source": "https://www.drom.ru/catalog/subaru/xv/g_2017_7730/"
+    }
+  ]
+}

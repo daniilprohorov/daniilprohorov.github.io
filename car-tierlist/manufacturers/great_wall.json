@@ -1,0 +1,110 @@
+{
+  "manufacturer": "Great Wall",
+  "cars": [
+    {
+      "id": "great_wall/coolbear/1",
+      "name": "Great Wall Coolbear, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/coolbear/g_2009_2755/"
+    },
+    {
+      "id": "great_wall/cowry/1",
+      "name": "Great Wall Cowry, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/cowry/g_2007_14086/"
+    },
+    {
+      "id": "great_wall/florid/1",
+      "name": "Great Wall Florid, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/florid/g_2009_2756/"
+    },
+    {
+      "id": "great_wall/hover/1",
+      "name": "Great Wall Hover, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/hover/g_2005_2758/"
+    },
+    {
+      "id": "great_wall/hover_h3/1",
+      "name": "Great Wall Hover H3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/hover_h3/g_2010_1795/"
+    },
+    {
+      "id": "great_wall/hover_h5/1",
+      "name": "Great Wall Hover H5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/hover_h5/g_2011_1796/"
+    },
+    {
+      "id": "great_wall/hover_h6/1",
+      "name": "Great Wall Hover H6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/hover_h6/g_2012_1797/"
+    },
+    {
+      "id": "great_wall/hover_m2/1",
+      "name": "Great Wall Hover M2, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/hover_m2/g_2013_2007/"
+    },
+    {
+      "id": "great_wall/hover_m4/1",
+      "name": "Great Wall Hover M4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/hover_m4/g_2013_2032/"
+    },
+    {
+      "id": "great_wall/peri/1",
+      "name": "Great Wall Peri, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/peri/g_2008_2757/"
+    },
+    {
+      "id": "great_wall/poer/1",
+      "name": "Great Wall Poer (Pao), 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/poer/g_2021_13599/"
+    },
+    {
+      "id": "great_wall/poer_kingkong/1",
+      "name": "Great Wall Poer KingKong, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/poer_kingkong/g_2021_17842/"
+    },
+    {
+      "id": "great_wall/safe/1",
+      "name": "Great Wall Safe, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/safe/g_2001_2761/"
+    },
+    {
+      "id": "great_wall/sailor/1",
+      "name": "Great Wall Sailor, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/sailor/g_2001_2764/"
+    },
+    {
+      "id": "great_wall/shanhai_poer/1",
+      "name": "Great Wall Shanhai Poer, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/shanhai_poer/g_2022_19290/"
+    },
+    {
+      "id": "great_wall/sing/1",
+      "name": "Great Wall Sing, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/sing/g_2005_2762/"
+    },
+    {
+      "id": "great_wall/voleex_c30/1",
+      "name": "Great Wall Voleex c30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/voleex_c30/g_2010_3565/"
+    },
+    {
+      "id": "great_wall/wingle/1",
+      "name": "Great Wall Wingle, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2006_13022/"
+    },
+    {
+      "id": "great_wall/wingle/2",
+      "name": "Great Wall Wingle, 2 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2011_2029/"
+    },
+    {
+      "id": "great_wall/wingle/3",
+      "name": "Great Wall Wingle, 3 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2016_20750/"
+    },
+    {
+      "id": "great_wall/wingle_7/1",
+      "name": "Great Wall Wingle 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/great_wall/wingle_7/g_2018_10987/"
+    }
+  ]
+}

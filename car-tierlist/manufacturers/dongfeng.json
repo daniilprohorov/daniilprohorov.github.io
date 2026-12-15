@@ -1,0 +1,305 @@
+{
+  "manufacturer": "Dongfeng",
+  "cars": [
+    {
+      "id": "dongfeng/580/1",
+      "name": "Dongfeng 580, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/580/g_2016_17228/"
+    },
+    {
+      "id": "dongfeng/a9/1",
+      "name": "Dongfeng A9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/a9/g_2015_17225/"
+    },
+    {
+      "id": "dongfeng/aeolus_a30/1",
+      "name": "Dongfeng Aeolus A30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_a30/g_2014_17224/"
+    },
+    {
+      "id": "dongfeng/aeolus_a60/1",
+      "name": "Dongfeng Aeolus A60, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_a60/g_2011_17195/"
+    },
+    {
+      "id": "dongfeng/aeolus_ax3/1",
+      "name": "Dongfeng Aeolus AX3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_ax3/g_2015_17197/"
+    },
+    {
+      "id": "dongfeng/aeolus_ax4/1",
+      "name": "Dongfeng Aeolus AX4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_ax4/g_2017_17187/"
+    },
+    {
+      "id": "dongfeng/aeolus_ax5/1",
+      "name": "Dongfeng Aeolus AX5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_ax5/g_2016_17185/"
+    },
+    {
+      "id": "dongfeng/aeolus_ax7/1",
+      "name": "Dongfeng Aeolus AX7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_ax7/g_2014_17135/"
+    },
+    {
+      "id": "dongfeng/aeolus_ax7/2",
+      "name": "Dongfeng Aeolus AX7, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_ax7/g_2018_17137/"
+    },
+    {
+      "id": "dongfeng/aeolus_ax7_plus/1",
+      "name": "Dongfeng Aeolus AX7 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_ax7_plus/g_2021_17139/"
+    },
+    {
+      "id": "dongfeng/aeolus_ax7_pro/1",
+      "name": "Dongfeng Aeolus AX7 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_ax7_pro/g_2020_17138/"
+    },
+    {
+      "id": "dongfeng/aeolus_e70/1",
+      "name": "Dongfeng Aeolus E70, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_e70/g_2017_17184/"
+    },
+    {
+      "id": "dongfeng/aeolus_haohan/1",
+      "name": "Dongfeng Aeolus Haohan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_haohan/g_2023_19404/"
+    },
+    {
+      "id": "dongfeng/aeolus_haoji/1",
+      "name": "Dongfeng Aeolus Huge, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_haoji/g_2022_17130/"
+    },
+    {
+      "id": "dongfeng/aeolus_l7/1",
+      "name": "Dongfeng Aeolus L7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_l7/g_2024_24922/"
+    },
+    {
+      "id": "dongfeng/aeolus_l7x/1",
+      "name": "Dongfeng Aeolus L7X, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_l7x/g_2025_25078/"
+    },
+    {
+      "id": "dongfeng/aeolus_l8/1",
+      "name": "Dongfeng Aeolus L8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_l8/g_2025_25373/"
+    },
+    {
+      "id": "dongfeng/aeolus_l8y/1",
+      "name": "Dongfeng Aeolus L8Y, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_l8y/g_2026_25374/"
+    },
+    {
+      "id": "dongfeng/sky_ev01/1",
+      "name": "Dongfeng Aeolus Sky EV01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/sky_ev01/g_2024_22860/"
+    },
+    {
+      "id": "dongfeng/aeolus_yixuan/1",
+      "name": "Dongfeng Aeolus Yixuan, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_yixuan/g_2019_17119/"
+    },
+    {
+      "id": "dongfeng/aeolus_yixuan_gs/1",
+      "name": "Dongfeng Aeolus Yixuan GS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_yixuan_gs/g_2020_17129/"
+    },
+    {
+      "id": "dongfeng/aeolus_yixuan_max/1",
+      "name": "Dongfeng Aeolus Yixuan Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/aeolus_yixuan_max/g_2021_17120/"
+    },
+    {
+      "id": "dongfeng/ax4/1",
+      "name": "Dongfeng AX4, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/ax4/g_2017_9680/"
+    },
+    {
+      "id": "dongfeng/ax7/1",
+      "name": "Dongfeng AX7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/ax7/g_2015_3864/"
+    },
+    {
+      "id": "dongfeng/c-series/1",
+      "name": "Dongfeng C-Series, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/c-series/g_2012_21685/"
+    },
+    {
+      "id": "dongfeng/df6/1",
+      "name": "Dongfeng DF6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/df6/g_2022_15593/"
+    },
+    {
+      "id": "dongfeng/fengon_500/1",
+      "name": "Dongfeng DFSK Fengon 500, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_500/g_2020_21054/"
+    },
+    {
+      "id": "dongfeng/fengon_ix5/1",
+      "name": "Dongfeng DFSK Fengon ix5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_ix5/g_2018_20086/"
+    },
+    {
+      "id": "dongfeng/fengon_ix7/1",
+      "name": "Dongfeng DFSK Fengon ix7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_ix7/g_2019_20087/"
+    },
+    {
+      "id": "dongfeng/e11k/1",
+      "name": "Dongfeng E11K, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/e11k/g_2018_20884/"
+    },
+    {
+      "id": "dongfeng/ec36/1",
+      "name": "Dongfeng EC36, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/ec36/g_2019_21692/"
+    },
+    {
+      "id": "dongfeng/ep_007/1",
+      "name": "Dongfeng EP 007, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/ep_007/g_2024_22845/"
+    },
+    {
+      "id": "dongfeng/ep_008/1",
+      "name": "Dongfeng EP 008, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/ep_008/g_2024_22848/"
+    },
+    {
+      "id": "dongfeng/ep_m8/1",
+      "name": "Dongfeng EP M8, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/ep_m8/g_2026_25375/"
+    },
+    {
+      "id": "dongfeng/fengon_370/1",
+      "name": "Dongfeng Fengon 370, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_370/g_2015_22823/"
+    },
+    {
+      "id": "dongfeng/fengon_580/1",
+      "name": "Dongfeng Fengon 580, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_580/g_2021_18898/"
+    },
+    {
+      "id": "dongfeng/fengon_580_pro/1",
+      "name": "Dongfeng Fengon 580 Pro, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_580_pro/g_2019_17174/"
+    },
+    {
+      "id": "dongfeng/fengon_e3/1",
+      "name": "Dongfeng Fengon e3, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_e3/g_2019_17170/"
+    },
+    {
+      "id": "dongfeng/fengon_mini_ev/1",
+      "name": "Dongfeng Fengon Mini EV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_mini_ev/g_2022_17176/"
+    },
+    {
+      "id": "dongfeng/fengon_s560/1",
+      "name": "Dongfeng Fengon S560, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/fengon_s560/g_2019_18894/"
+    },
+    {
+      "id": "dongfeng/h30_cross/1",
+      "name": "Dongfeng H30 Cross, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/h30_cross/g_2014_2235/"
+    },
+    {
+      "id": "dongfeng/huge/1",
+      "name": "Dongfeng Huge, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/huge/g_2025_22977/"
+    },
+    {
+      "id": "dongfeng/k33-561/1",
+      "name": "Dongfeng K33-561, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/k33-561/g_2023_21175/"
+    },
+    {
+      "id": "dongfeng/landian_e5/1",
+      "name": "Dongfeng Landian E5, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/landian_e5/g_2022_19786/"
+    },
+    {
+      "id": "dongfeng/landian_e5_plus/1",
+      "name": "Dongfeng Landian E5 Plus, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/landian_e5_plus/g_2024_23081/"
+    },
+    {
+      "id": "dongfeng/mage/1",
+      "name": "Dongfeng Mage, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/mage/g_2025_22978/"
+    },
+    {
+      "id": "dongfeng/mengshi_ms600/1",
+      "name": "Dongfeng Mengshi MS600, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/mengshi_ms600/g_2023_22524/"
+    },
+    {
+      "id": "dongfeng/mpv/1",
+      "name": "Dongfeng MPV, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/mpv/g_2007_11859/"
+    },
+    {
+      "id": "dongfeng/nammi_01/1",
+      "name": "Dongfeng Nammi 01, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/nammi_01/g_2024_20461/"
+    },
+    {
+      "id": "dongfeng/nammi_06/1",
+      "name": "Dongfeng Nammi 06, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/nammi_06/g_2025_22989/"
+    },
+    {
+      "id": "dongfeng/ex1/1",
+      "name": "Dongfeng Nano EX1, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/ex1/g_2020_21975/"
+    },
+    {
+      "id": "dongfeng/oting/1",
+      "name": "Dongfeng Oting, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/oting/g_2007_17028/"
+    },
+    {
+      "id": "dongfeng/rich/1",
+      "name": "Dongfeng Rich, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/rich/g_2006_3507/"
+    },
+    {
+      "id": "dongfeng/rich/2",
+      "name": "Dongfeng Rich, 2 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/rich/g_2014_17029/"
+    },
+    {
+      "id": "dongfeng/rich_6/1",
+      "name": "Dongfeng Rich 6, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/rich_6/g_2017_19200/"
+    },
+    {
+      "id": "dongfeng/rich_7/1",
+      "name": "Dongfeng Rich 7, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/rich_7/g_2022_19164/"
+    },
+    {
+      "id": "dongfeng/s30/1",
+      "name": "Dongfeng S30, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/s30/g_2014_2236/"
+    },
+    {
+      "id": "dongfeng/shine_gs/1",
+      "name": "Dongfeng Shine GS, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/shine_gs/g_2020_21695/"
+    },
+    {
+      "id": "dongfeng/shine_max/1",
+      "name": "Dongfeng Shine Max, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/shine_max/g_2021_18386/"
+    },
+    {
+      "id": "dongfeng/z9/1",
+      "name": "Dongfeng Z9, 1 поколение",
+      "source": "https://www.drom.ru/catalog/dongfeng/z9/g_2024_21843/"
+    }
+  ]
+}
