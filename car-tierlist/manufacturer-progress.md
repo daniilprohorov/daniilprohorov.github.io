@@ -4,41 +4,41 @@
 
 | Марка | Статус |
 | --- | --- |
-| [Citroen](https://www.drom.ru/catalog/citroen/) | Не обработана |
-| [212](https://www.drom.ru/catalog/212/) | Не обработана |
-| [Abarth](https://www.drom.ru/catalog/abarth/) | Не обработана |
-| [AC](https://www.drom.ru/catalog/ac/) | Не обработана |
-| [Acura](https://www.drom.ru/catalog/acura/) | Не обработана |
-| [AITO](https://www.drom.ru/catalog/aito/) | Не обработана |
-| [Aiways](https://www.drom.ru/catalog/aiways/) | Не обработана |
-| [Alfa Romeo](https://www.drom.ru/catalog/alfa_romeo/) | Не обработана |
-| [Alpina](https://www.drom.ru/catalog/alpina/) | Не обработана |
-| [Alpine](https://www.drom.ru/catalog/alpine/) | Не обработана |
-| [Ambertruck](https://www.drom.ru/catalog/ambertruck/) | Не обработана |
-| [AMC](https://www.drom.ru/catalog/amc/) | Не обработана |
-| [Arcfox](https://www.drom.ru/catalog/arcfox/) | Не обработана |
-| [Aro](https://www.drom.ru/catalog/aro/) | Не обработана |
-| [Asia](https://www.drom.ru/catalog/asia/) | Не обработана |
-| [Aston Martin](https://www.drom.ru/catalog/aston_martin/) | Не обработана |
-| [Audi](https://www.drom.ru/catalog/audi/) | Не обработана |
-| [Aurus](https://www.drom.ru/catalog/aurus/) | Не обработана |
-| [Austin-Healey](https://www.drom.ru/catalog/austin-healey/) | Не обработана |
-| [Austin](https://www.drom.ru/catalog/austin/) | Не обработана |
-| [Avatr](https://www.drom.ru/catalog/avatr/) | Не обработана |
-| [BAIC](https://www.drom.ru/catalog/baic/) | Не обработана |
-| [Bajaj](https://www.drom.ru/catalog/bajaj/) | Не обработана |
-| [Baojun](https://www.drom.ru/catalog/baojun/) | Не обработана |
-| [Barkas](https://www.drom.ru/catalog/barkas/) | Не обработана |
-| [BAW](https://www.drom.ru/catalog/baw/) | Не обработана |
-| [Bedford](https://www.drom.ru/catalog/bedford/) | Не обработана |
-| [Belgee](https://www.drom.ru/catalog/belgee/) | Не обработана |
-| [Bentley](https://www.drom.ru/catalog/bentley/) | Не обработана |
-| [Bestune](https://www.drom.ru/catalog/bestune/) | Не обработана |
-| [BMW](https://www.drom.ru/catalog/bmw/) | Не обработана |
-| [Borgward](https://www.drom.ru/catalog/borgward/) | Не обработана |
-| [Brilliance](https://www.drom.ru/catalog/brilliance/) | Не обработана |
-| [Bugatti](https://www.drom.ru/catalog/bugatti/) | Не обработана |
-| [Buick](https://www.drom.ru/catalog/buick/) | Не обработана |
+| [Citroen](https://www.drom.ru/catalog/citroen/) | Обработана, 51 моделей и 72 поколений |
+| [212](https://www.drom.ru/catalog/212/) | Обработана, 4 моделей и 4 поколений |
+| [Abarth](https://www.drom.ru/catalog/abarth/) | Обработана, 5 моделей и 5 поколений |
+| [AC](https://www.drom.ru/catalog/ac/) | Обработана, 1 моделей и 7 поколений |
+| [Acura](https://www.drom.ru/catalog/acura/) | Обработана, 19 моделей и 38 поколений |
+| [AITO](https://www.drom.ru/catalog/aito/) | Обработана, 5 моделей и 5 поколений |
+| [Aiways](https://www.drom.ru/catalog/aiways/) | Обработана, 2 моделей и 2 поколений |
+| [Alfa Romeo](https://www.drom.ru/catalog/alfa_romeo/) | Обработана, 25 моделей и 31 поколений |
+| [Alpina](https://www.drom.ru/catalog/alpina/) | Обработана, 20 моделей и 33 поколений |
+| [Alpine](https://www.drom.ru/catalog/alpine/) | Обработана, 2 моделей и 2 поколений |
+| [Ambertruck](https://www.drom.ru/catalog/ambertruck/) | Обработана, 1 моделей и 1 поколений |
+| [AMC](https://www.drom.ru/catalog/amc/) | Обработана, 1 моделей и 2 поколений |
+| [Arcfox](https://www.drom.ru/catalog/arcfox/) | Обработана, 13 моделей и 13 поколений |
+| [Aro](https://www.drom.ru/catalog/aro/) | Обработана, 1 моделей и 1 поколений |
+| [Asia](https://www.drom.ru/catalog/asia/) | Обработана, 1 моделей и 1 поколений |
+| [Aston Martin](https://www.drom.ru/catalog/aston_martin/) | Обработана, 19 моделей и 27 поколений |
+| [Audi](https://www.drom.ru/catalog/audi/) | Обработана, 80 моделей и 164 поколений |
+| [Aurus](https://www.drom.ru/catalog/aurus/) | Обработана, 3 моделей и 3 поколений |
+| [Austin-Healey](https://www.drom.ru/catalog/austin-healey/) | Обработана, 3 моделей и 9 поколений |
+| [Austin](https://www.drom.ru/catalog/austin/) | Обработана, 3 моделей и 3 поколений |
+| [Avatr](https://www.drom.ru/catalog/avatr/) | Обработана, 5 моделей и 5 поколений |
+| [BAIC](https://www.drom.ru/catalog/baic/) | Частично обработана, 33 из 34 моделей |
+| [Bajaj](https://www.drom.ru/catalog/bajaj/) | Обработана, 1 моделей и 1 поколений |
+| [Baojun](https://www.drom.ru/catalog/baojun/) | Обработана, 22 моделей и 23 поколений |
+| [Barkas](https://www.drom.ru/catalog/barkas/) | Обработана, 1 моделей и 1 поколений |
+| [BAW](https://www.drom.ru/catalog/baw/) | Обработана, 7 моделей и 8 поколений |
+| [Bedford](https://www.drom.ru/catalog/bedford/) | Обработана, 1 моделей и 2 поколений |
+| [Belgee](https://www.drom.ru/catalog/belgee/) | Обработана, 5 моделей и 5 поколений |
+| [Bentley](https://www.drom.ru/catalog/bentley/) | Обработана, 13 моделей и 25 поколений |
+| [Bestune](https://www.drom.ru/catalog/bestune/) | Обработана, 4 моделей и 5 поколений |
+| [BMW](https://www.drom.ru/catalog/bmw/) | Обработана, 54 моделей и 118 поколений |
+| [Borgward](https://www.drom.ru/catalog/borgward/) | Обработана, 4 моделей и 4 поколений |
+| [Brilliance](https://www.drom.ru/catalog/brilliance/) | Обработана, 10 моделей и 10 поколений |
+| [Bugatti](https://www.drom.ru/catalog/bugatti/) | Обработана, 3 моделей и 3 поколений |
+| [Buick](https://www.drom.ru/catalog/buick/) | Обработана, 40 моделей и 83 поколений |
 | [BYD](https://www.drom.ru/catalog/byd/) | Не обработана |
 | [Cadillac](https://www.drom.ru/catalog/cadillac/) | Не обработана |
 | [Changan](https://www.drom.ru/catalog/changan/) | Не обработана |
