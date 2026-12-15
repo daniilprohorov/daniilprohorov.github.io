@@ -21,6 +21,8 @@
     .row { display: grid; grid-template-columns: 58px minmax(0, 1fr); }
     .row + .row { border-top: 1px solid #414e65; }
     button { font: inherit; color: inherit; cursor: pointer; }
+    #download-pdf { margin: 0 0 12px; padding: 8px 12px; border: 1px solid #526179; border-radius: 4px; background: #263248; }
+    #download-pdf:disabled { opacity: .6; cursor: default; }
     .rank {
       min-height: 44px;
       border: 0;
@@ -58,6 +60,8 @@
     <a href="../">← На главную</a>
     <h1>Тирлист машин</h1>
     <p>Перетащите машину в нужный ряд или выберите карточку, затем уровень.</p>
+    <button id="download-pdf" type="button" disabled>Скачать PDF</button>
+    <p id="pdf-status" role="status" hidden></p>
 
     <div class="board" aria-label="Уровни">
       <div class="destination row"><button class="rank" type="button" style="--color:#ffb1ad">S</button><div class="cars" id="tier-S"></div></div>
@@ -92,10 +96,15 @@
     const storageKey = 'car-tierlist:ranking';
     const rows = [...document.querySelectorAll('.cars')];
     const cards = new Map();
+    const catalog = new Map();
     const manufacturers = ['porsche', 'nissan', 'mazda', 'ford', 'toyota'];
     const unranked = document.querySelector('#unranked');
     const credits = document.querySelector('#photo-credits');
     const catalogStatus = document.querySelector('#catalog-status');
+    const downloadPdf = document.querySelector('#download-pdf');
+    const pdfStatus = document.querySelector('#pdf-status');
+    const tierRows = rows.filter(row => row !== unranked);
+    let exportingPdf = false;
 
     function link(text, href) {
       const anchor = document.createElement('a');
@@ -144,8 +153,12 @@
         return cars;
       }));
 
-      catalogs.flat().forEach(addCar);
+      for (const car of catalogs.flat()) {
+        catalog.set(car.id, car);
+        addCar(car);
+      }
       restoreRanking();
+      updateDownloadButton();
       catalogStatus.hidden = true;
     }
 
@@ -192,9 +205,43 @@
     function moveCar(car, destination) {
       destination.querySelector('.cars').append(car);
       saveRanking();
+      updateDownloadButton();
       selectCar(null);
       status.textContent = car.textContent + ' → ' + destination.querySelector('.rank').textContent;
     }
+
+    function updateDownloadButton() {
+      downloadPdf.disabled = exportingPdf || !tierRows.some(row => row.childElementCount);
+    }
+
+    downloadPdf.addEventListener('click', async () => {
+      const tiers = tierRows.filter(row => row.childElementCount).map(row => {
+        const label = row.previousElementSibling;
+        return {
+          name: label.textContent,
+          color: label.style.getPropertyValue('--color'),
+          cars: [...row.children].map(card => catalog.get(card.dataset.car)),
+        };
+      });
+
+      exportingPdf = true;
+      updateDownloadButton();
+      pdfStatus.hidden = false;
+      pdfStatus.textContent = 'Готовим PDF…';
+      try {
+        const { saveTierlistPdf } = await import('./export-pdf.js');
+        const missingPhotos = await saveTierlistPdf(tiers);
+        pdfStatus.textContent = missingPhotos
+          ? 'PDF скачан. Некоторые фотографии не загрузились.'
+          : 'PDF скачан.';
+      } catch (error) {
+        pdfStatus.textContent = 'Не удалось скачать PDF. Попробуйте ещё раз.';
+        console.error(error);
+      } finally {
+        exportingPdf = false;
+        updateDownloadButton();
+      }
+    });
 
     document.querySelectorAll('.destination').forEach(destination => {
       destination.addEventListener('click', event => {
