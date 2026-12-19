@@ -4,162 +4,321 @@
     {
       "id": "faw/6350/1",
       "name": "FAW 6350, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/6350/g_2005_11014/"
+      "source": "https://www.drom.ru/catalog/faw/6350/g_2005_11014/",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Jiefang_Jiebao_CA6350.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jiefang_Jiebao_CA6350.JPG",
+      "license": "Public domain",
+      "author": "Created by Redbomblhk ; cropped and red tape removed by Mr.choppers"
     },
     {
       "id": "faw/6371/1",
       "name": "FAW 6371, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/6371/g_2007_10945/"
+      "source": "https://www.drom.ru/catalog/faw/6371/g_2007_10945/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/FAW_6371_in_Dnipro.jpg/330px-FAW_6371_in_Dnipro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FAW_6371_in_Dnipro.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alex Blokha",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_b70/3",
       "name": "FAW Bestune B70, 3 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_b70/g_2020_17943/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_b70/g_2020_17943/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bestune_B70_III_009.jpg/330px-Bestune_B70_III_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_B70_III_009.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_b70/4",
       "name": "FAW Bestune B70, 4 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_b70/g_2023_20329/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_b70/g_2023_20329/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bestune_B70_III_facelift_001.jpg/330px-Bestune_B70_III_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_B70_III_facelift_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "faw/bestune_b70s/1",
       "name": "FAW Bestune B70S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_b70s/g_2021_18059/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_b70s/g_2021_18059/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Bestune_B70S_img01.jpg/330px-Bestune_B70S_img01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_B70S_img01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "FAWFTW",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_e01/1",
       "name": "FAW Bestune E01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_e01/g_2020_18062/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_e01/g_2020_18062/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bestune_E01_003.jpg/330px-Bestune_E01_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_E01_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "faw/bestune_m9/1",
       "name": "FAW Bestune M9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_m9/g_2022_20683/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_m9/g_2022_20683/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bestune_M9_02_China_2023-04-25.jpg/330px-Bestune_M9_02_China_2023-04-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_M9_02_China_2023-04-25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_nat/1",
       "name": "FAW Bestune NAT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_nat/g_2021_16763/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_nat/g_2021_16763/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2021_FAW_Bestune_E05_front.jpg/330px-2021_FAW_Bestune_E05_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_FAW_Bestune_E05_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_pony/1",
       "name": "FAW Bestune Pony, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_pony/g_2023_21776/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_pony/g_2023_21776/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2023_FAW_Bestune_Pony_%28front%29.jpg/330px-2023_FAW_Bestune_Pony_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_FAW_Bestune_Pony_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_t33/1",
       "name": "FAW Bestune T33, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_t33/g_2019_18057/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_t33/g_2019_18057/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bestune_T33_img07.jpg/330px-Bestune_T33_img07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_T33_img07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "FAWFTW",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_t55/1",
       "name": "FAW Bestune T55, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_t55/g_2021_17945/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_t55/g_2021_17945/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2021_FAW_Bestune_T55.jpg/330px-2021_FAW_Bestune_T55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_FAW_Bestune_T55.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_t77/1",
       "name": "FAW Bestune T77, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_t77/g_2018_12906/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_t77/g_2018_12906/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2018_FAW_Bestune_T77.jpg/330px-2018_FAW_Bestune_T77.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_FAW_Bestune_T77.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_t90/1",
       "name": "FAW Bestune T90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_t90/g_2023_20684/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_t90/g_2023_20684/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bestune_T90_001.jpg/330px-Bestune_T90_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_T90_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_t99/1",
       "name": "FAW Bestune T99, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_t99/g_2019_16762/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_t99/g_2019_16762/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bestune_T99_IMG001.jpg/330px-Bestune_T99_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_T99_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/bestune_yueyi_07/1",
       "name": "FAW Bestune Yueyi 07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/bestune_yueyi_07/g_2025_23100/"
+      "source": "https://www.drom.ru/catalog/faw/bestune_yueyi_07/g_2025_23100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bestune_Yueyi_07_001.jpg/330px-Bestune_Yueyi_07_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_Yueyi_07_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "faw/besturn_b30/1",
       "name": "FAW Besturn B30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_b30/g_2015_10355/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_b30/g_2015_10355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Besturn_B30_3_China_2016-04-07.jpg/330px-Besturn_B30_3_China_2016-04-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Besturn_B30_3_China_2016-04-07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/besturn_b50/1",
       "name": "FAW Besturn B50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_b50/g_2009_22906/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_b50/g_2009_22906/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Besturn_B50_01_China_2012-04-14.JPG/330px-Besturn_B50_01_China_2012-04-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Besturn_B50_01_China_2012-04-14.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "faw/besturn_b50/2",
       "name": "FAW Besturn B50, 2 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_b50/g_2016_18884/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_b50/g_2016_18884/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Besturn_B50_II_01_China_2017-03-25.jpg/330px-Besturn_B50_II_01_China_2017-03-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Besturn_B50_II_01_China_2017-03-25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/besturn_b70/1",
       "name": "FAW Besturn B70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_b70/g_2013_2038/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_b70/g_2013_2038/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Besturn_B70_facelift_01_China_2014-04-24.jpg/330px-Besturn_B70_facelift_01_China_2014-04-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Besturn_B70_facelift_01_China_2014-04-24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/besturn_b70/2",
       "name": "FAW Besturn B70, 2 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_b70/g_2014_18887/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_b70/g_2014_18887/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Besturn_B70_II_China_2015-04-13.jpg/330px-Besturn_B70_II_China_2015-04-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Besturn_B70_II_China_2015-04-13.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/besturn_x40/1",
       "name": "FAW Besturn X40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_x40/g_2016_9374/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_x40/g_2016_9374/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Besturn_X40_China_2017-03-22.jpg/330px-Besturn_X40_China_2017-03-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Besturn_X40_China_2017-03-22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/besturn_x40_ev/1",
       "name": "FAW Besturn X40 EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_x40_ev/g_2016_12037/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_x40_ev/g_2016_12037/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bestune_X40_EV_01.jpg/330px-Bestune_X40_EV_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bestune_X40_EV_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Li Yinghonghh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/besturn_x80/1",
       "name": "FAW Besturn X80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/besturn_x80/g_2014_2212/"
+      "source": "https://www.drom.ru/catalog/faw/besturn_x80/g_2014_2212/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Besturn_X80_01_China_2014-04-18.jpg/330px-Besturn_X80_01_China_2014-04-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Besturn_X80_01_China_2014-04-18.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "faw/jinn/1",
       "name": "FAW Jinn, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/jinn/g_2005_2348/"
+      "source": "https://www.drom.ru/catalog/faw/jinn/g_2005_2348/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2005_FAW-Huali%28Jiaxing%29_Happy_Messenger_TJ6341%2C_rear_8.8.18.jpg/330px-2005_FAW-Huali%28Jiaxing%29_Happy_Messenger_TJ6341%2C_rear_8.8.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_FAW-Huali(Jiaxing)_Happy_Messenger_TJ6341,_rear_8.8.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/junpai_d60/1",
       "name": "FAW Junpai D60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/junpai_d60/g_2014_12875/"
+      "source": "https://www.drom.ru/catalog/faw/junpai_d60/g_2014_12875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/FAW_Junpai_D60_001_China_2015-04-10.jpg/330px-FAW_Junpai_D60_001_China_2015-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FAW_Junpai_D60_001_China_2015-04-10.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/landmark_old/1",
       "name": "FAW Landmark, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/landmark_old/g_2006_3554/"
+      "source": "https://www.drom.ru/catalog/faw/landmark_old/g_2006_3554/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2006_Zhongxing_Landmark_%28front%29.jpg/330px-2006_Zhongxing_Landmark_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Zhongxing_Landmark_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/oley/1",
       "name": "FAW Oley, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/oley/g_2014_2128/"
+      "source": "https://www.drom.ru/catalog/faw/oley/g_2014_2128/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/FAW_Oley_sedan_China_2016-04-07.jpg/330px-FAW_Oley_sedan_China_2016-04-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FAW_Oley_sedan_China_2016-04-07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/senia_r7/1",
       "name": "FAW Senia R7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/senia_r7/g_2016_19071/"
+      "source": "https://www.drom.ru/catalog/faw/senia_r7/g_2016_19071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/FAW_Senya_R7_01_China_2017-03-25.jpg/330px-FAW_Senya_R7_01_China_2017-03-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FAW_Senya_R7_01_China_2017-03-25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/senia_r9/1",
       "name": "FAW Senia R9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/senia_r9/g_2018_19072/"
+      "source": "https://www.drom.ru/catalog/faw/senia_r9/g_2018_19072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2018_FAW-Jilin_Senia_R9%2C_front_8.5.18.jpg/330px-2018_FAW-Jilin_Senia_R9%2C_front_8.5.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_FAW-Jilin_Senia_R9,_front_8.5.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/v2/1",
       "name": "FAW V2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/v2/g_2012_1865/"
+      "source": "https://www.drom.ru/catalog/faw/v2/g_2012_1865/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2012_FAW-Tianjin_Weizhi_V2%2C_front_8.4.18.jpg/330px-2012_FAW-Tianjin_Weizhi_V2%2C_front_8.4.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_FAW-Tianjin_Weizhi_V2,_front_8.4.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "faw/v5/1",
       "name": "FAW V5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/v5/g_2012_2009/"
+      "source": "https://www.drom.ru/catalog/faw/v5/g_2012_2009/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/FAW_V5_1.5_2014_%2811214236775%29.jpg/330px-FAW_V5_1.5_2014_%2811214236775%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FAW_V5_1.5_2014_(11214236775).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "faw/vita/1",
       "name": "FAW Vita, 1 поколение",
-      "source": "https://www.drom.ru/catalog/faw/vita/g_2008_2346/"
+      "source": "https://www.drom.ru/catalog/faw/vita/g_2008_2346/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2007_FAW_Tianjin_Weizhi_sedan_%28front%29.jpg/330px-2007_FAW_Tianjin_Weizhi_sedan_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_FAW_Tianjin_Weizhi_sedan_(front).jpg",
+      "license": "CC BY 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

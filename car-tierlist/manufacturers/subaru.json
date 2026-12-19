@@ -4,67 +4,130 @@
     {
       "id": "subaru/alcyone/1",
       "name": "Subaru Alcyone, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/alcyone/g_1985_521/"
+      "source": "https://www.drom.ru/catalog/subaru/alcyone/g_1985_521/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/1985_Subaru_Alcyone_VR_Turbo_4WD.jpg/330px-1985_Subaru_Alcyone_VR_Turbo_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Subaru_Alcyone_VR_Turbo_4WD.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/alcyone/2",
       "name": "Subaru Alcyone, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/alcyone/g_1991_522/"
+      "source": "https://www.drom.ru/catalog/subaru/alcyone/g_1991_522/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/1992-1997_Subaru_SVX_coupe_02.jpg/330px-1992-1997_Subaru_SVX_coupe_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1997_Subaru_SVX_coupe_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/ascent/1",
       "name": "Subaru Ascent, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/ascent/g_2017_15637/"
+      "source": "https://www.drom.ru/catalog/subaru/ascent/g_2017_15637/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Subaru_Ascent_IMG_3632.jpg/330px-Subaru_Ascent_IMG_3632.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Ascent_IMG_3632.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/b9_tribeca/1",
       "name": "Subaru B9 Tribeca, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/b9_tribeca/g_2004_6857/"
+      "source": "https://www.drom.ru/catalog/subaru/b9_tribeca/g_2004_6857/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2006-2007_Subaru_Tribeca_%28B9_MY07%29_R_Premium_Pack_wagon_%282011-11-17%29.jpg/330px-2006-2007_Subaru_Tribeca_%28B9_MY07%29_R_Premium_Pack_wagon_%282011-11-17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2007_Subaru_Tribeca_(B9_MY07)_R_Premium_Pack_wagon_(2011-11-17).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/baja/1",
       "name": "Subaru Baja, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/baja/g_2002_2535/"
+      "source": "https://www.drom.ru/catalog/subaru/baja/g_2002_2535/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2006_Subaru_Baja_Sport%2C_front_right%2C_01-02-2023.jpg/330px-2006_Subaru_Baja_Sport%2C_front_right%2C_01-02-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Subaru_Baja_Sport,_front_right,_01-02-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/brat/1",
       "name": "Subaru Brat, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/brat/g_1981_2538/"
+      "source": "https://www.drom.ru/catalog/subaru/brat/g_1981_2538/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Subaru_Brat.jpg/330px-Subaru_Brat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Brat.jpg",
+      "license": "CC BY 2.0",
+      "author": "Jacob Frey 4A",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "subaru/brz/1",
       "name": "Subaru BRZ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/brz/g_2012_1775/"
+      "source": "https://www.drom.ru/catalog/subaru/brz/g_2012_1775/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Subaru_BRZ_SE_LUX_Automatic_2.0.jpg/330px-2018_Subaru_BRZ_SE_LUX_Automatic_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Subaru_BRZ_SE_LUX_Automatic_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/brz/2",
       "name": "Subaru BRZ, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/brz/g_2021_13132/"
+      "source": "https://www.drom.ru/catalog/subaru/brz/g_2021_13132/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2022_Subaru_BRZ_2.4_EyeSight.jpg/330px-2022_Subaru_BRZ_2.4_EyeSight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Subaru_BRZ_2.4_EyeSight.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/chiffon/1",
       "name": "Subaru Chiffon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/chiffon/g_2016_7409/"
+      "source": "https://www.drom.ru/catalog/subaru/chiffon/g_2016_7409/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2016-2019_Subaru_Chiffon_1.png/330px-2016-2019_Subaru_Chiffon_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016-2019_Subaru_Chiffon_1.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Kalmarle",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/chiffon/2",
       "name": "Subaru Chiffon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/chiffon/g_2019_10117/"
+      "source": "https://www.drom.ru/catalog/subaru/chiffon/g_2019_10117/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Subaru_Chiffon_Custom_R_%286BA-LA650F%29_in_Bright_Silver_Metallic%2C_rear_right.jpg/330px-Subaru_Chiffon_Custom_R_%286BA-LA650F%29_in_Bright_Silver_Metallic%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Chiffon_Custom_R_(6BA-LA650F)_in_Bright_Silver_Metallic,_rear_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/crosstrek/1",
       "name": "Subaru Crosstrek, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2012_14195/"
+      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2012_14195/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Subaru_XV_1.6i_Comfort_%E2%80%93_Frontansicht%2C_1._M%C3%A4rz_2014%2C_Wuppertal.jpg/330px-Subaru_XV_1.6i_Comfort_%E2%80%93_Frontansicht%2C_1._M%C3%A4rz_2014%2C_Wuppertal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_XV_1.6i_Comfort_%E2%80%93_Frontansicht,_1._M%C3%A4rz_2014,_Wuppertal.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "subaru/crosstrek/2",
       "name": "Subaru Crosstrek, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2017_9527/"
+      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2017_9527/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Subaru_XV_AWD_%28II%29_%E2%80%93_f_04082025.jpg/330px-Subaru_XV_AWD_%28II%29_%E2%80%93_f_04082025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_XV_AWD_(II)_%E2%80%93_f_04082025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "subaru/crosstrek/3",
       "name": "Subaru Crosstrek, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2022_16284/"
+      "source": "https://www.drom.ru/catalog/subaru/crosstrek/g_2022_16284/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Subaru_Crosstrek_5AA-GUE%2C_front_perspective_view.jpg/330px-Subaru_Crosstrek_5AA-GUE%2C_front_perspective_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Crosstrek_5AA-GUE,_front_perspective_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Raum 7597",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/crosstrek_tb/1",
@@ -74,142 +137,270 @@
     {
       "id": "subaru/dex/1",
       "name": "Subaru Dex, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/dex/g_2008_1201/"
+      "source": "https://www.drom.ru/catalog/subaru/dex/g_2008_1201/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Subaru_DEX_%28M401F%29_front.JPG/330px-Subaru_DEX_%28M401F%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_DEX_(M401F)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/dias_wagon/1",
       "name": "Subaru Dias Wagon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/dias_wagon/g_2009_1200/"
+      "source": "https://www.drom.ru/catalog/subaru/dias_wagon/g_2009_1200/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Subaru_DIAS_WAGON_RS_Limited_Smart_Assist_%28ABA-S321N%29_front.jpg/330px-Subaru_DIAS_WAGON_RS_Limited_Smart_Assist_%28ABA-S321N%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_DIAS_WAGON_RS_Limited_Smart_Assist_(ABA-S321N)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/domingo/1",
       "name": "Subaru Domingo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/domingo/g_1983_539/"
+      "source": "https://www.drom.ru/catalog/subaru/domingo/g_1983_539/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/1984_Subaru_Domingo_4WD_%2833745554402%29.jpg/330px-1984_Subaru_Domingo_4WD_%2833745554402%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Subaru_Domingo_4WD_(33745554402).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "subaru/domingo/2",
       "name": "Subaru Domingo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/domingo/g_1994_540/"
+      "source": "https://www.drom.ru/catalog/subaru/domingo/g_1994_540/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1995_Subaru_Domingo_GV_in_Deep_Green%2C_front_right_%28LIC%29.jpg/330px-1995_Subaru_Domingo_GV_in_Deep_Green%2C_front_right_%28LIC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Subaru_Domingo_GV_in_Deep_Green,_front_right_(LIC).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/exiga/1",
       "name": "Subaru Exiga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/exiga/g_2008_1182/"
+      "source": "https://www.drom.ru/catalog/subaru/exiga/g_2008_1182/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2012_Subaru_Liberty_Exiga_%28YA9_MY13%29_wagon_%282015-07-24%29_01.jpg/330px-2012_Subaru_Liberty_Exiga_%28YA9_MY13%29_wagon_%282015-07-24%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Subaru_Liberty_Exiga_(YA9_MY13)_wagon_(2015-07-24)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/exiga_crossover_7/1",
       "name": "Subaru Exiga Crossover 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/exiga_crossover_7/g_2015_3608/"
+      "source": "https://www.drom.ru/catalog/subaru/exiga_crossover_7/g_2015_3608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Subaru_EXIGA_CROSSOVER_7_%28YAM%29_front.JPG/330px-Subaru_EXIGA_CROSSOVER_7_%28YAM%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_EXIGA_CROSSOVER_7_(YAM)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/forester/1",
       "name": "Subaru Forester, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/forester/g_1997_6082/"
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_1997_6082/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/1998_Subaru_Forester_%28SF5%29_GX_wagon_%282011-10-25%29.jpg/330px-1998_Subaru_Forester_%28SF5%29_GX_wagon_%282011-10-25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Subaru_Forester_(SF5)_GX_wagon_(2011-10-25).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/forester/2",
       "name": "Subaru Forester, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/forester/g_2002_5101/"
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2002_5101/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2002-2005_Subaru_Forester_XT_wagon_%282011-11-18%29_01.jpg/330px-2002-2005_Subaru_Forester_XT_wagon_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2005_Subaru_Forester_XT_wagon_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/forester/3",
       "name": "Subaru Forester, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/forester/g_2007_1019/"
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2007_1019/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2008_Subaru_Forester_%28SH9_MY09%29_XS_wagon_%282011-11-18%29_01.jpg/330px-2008_Subaru_Forester_%28SH9_MY09%29_XS_wagon_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Subaru_Forester_(SH9_MY09)_XS_wagon_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/forester/4",
       "name": "Subaru Forester, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/forester/g_2012_2000/"
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2012_2000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2014_Subaru_Forester_%28MY14%29_2.5i_Luxury_wagon_%282015-06-25%29_01.jpg/330px-2014_Subaru_Forester_%28MY14%29_2.5i_Luxury_wagon_%282015-06-25%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Subaru_Forester_(MY14)_2.5i_Luxury_wagon_(2015-06-25)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/forester/5",
       "name": "Subaru Forester, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/forester/g_2018_8274/"
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2018_8274/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2019_Subaru_Forester_2.5i_Touring_AWD_front_3.17.19.jpg/330px-2019_Subaru_Forester_2.5i_Touring_AWD_front_3.17.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Subaru_Forester_2.5i_Touring_AWD_front_3.17.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/forester/6",
       "name": "Subaru Forester, 6 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/forester/g_2025_22303/"
+      "source": "https://www.drom.ru/catalog/subaru/forester/g_2025_22303/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2025_Subaru_Forester_Hybrid_Touring_in_Brilliant_Bronze_Metallic%2C_front_right.jpg/330px-2025_Subaru_Forester_Hybrid_Touring_in_Brilliant_Bronze_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Subaru_Forester_Hybrid_Touring_in_Brilliant_Bronze_Metallic,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/getaway/1",
       "name": "Subaru Getaway, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/getaway/g_2026_24349/"
+      "source": "https://www.drom.ru/catalog/subaru/getaway/g_2026_24349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2027_Subaru_Getaway_%282026-04-03%29.jpg/330px-2027_Subaru_Getaway_%282026-04-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2027_Subaru_Getaway_(2026-04-03).jpg",
+      "license": "CC BY 4.0",
+      "author": "NNXST",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "subaru/impreza/1",
       "name": "Subaru Impreza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza/g_1994_527/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_1994_527/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/1994_Subaru_Impreza_Sportswagon_%28GF6%29_GX_AWD_%282015-07-09%29_01.jpg/330px-1994_Subaru_Impreza_Sportswagon_%28GF6%29_GX_AWD_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Subaru_Impreza_Sportswagon_(GF6)_GX_AWD_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/impreza/2",
       "name": "Subaru Impreza, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2000_7597/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2000_7597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2001-2002_Subaru_Impreza_%28GDE_MY02%29_RS_sedan_%282011-06-15%29_01.jpg/330px-2001-2002_Subaru_Impreza_%28GDE_MY02%29_RS_sedan_%282011-06-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2002_Subaru_Impreza_(GDE_MY02)_RS_sedan_(2011-06-15)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/impreza/3",
       "name": "Subaru Impreza, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2007_6916/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2007_6916/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2007_Subaru_Impreza_%28GH7_MY08%29_R_hatchback_%282015-07-09%29_01_%28cropped%29.jpg/330px-2007_Subaru_Impreza_%28GH7_MY08%29_R_hatchback_%282015-07-09%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Subaru_Impreza_(GH7_MY08)_R_hatchback_(2015-07-09)_01_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/impreza/4",
       "name": "Subaru Impreza, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2011_1843/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2011_1843/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2014_Subaru_Impreza_%28GP7_MY14%29_2.0i-S_40th_Anniversary_hatchback_%282015-07-14%29_01_%28cropped%29.jpg/330px-2014_Subaru_Impreza_%28GP7_MY14%29_2.0i-S_40th_Anniversary_hatchback_%282015-07-14%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Subaru_Impreza_(GP7_MY14)_2.0i-S_40th_Anniversary_hatchback_(2015-07-14)_01_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/impreza/5",
       "name": "Subaru Impreza, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2016_7206/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2016_7206/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2017_Subaru_Impreza_%28GT7%29_2.0i-S_hatchback_%282018-07-30%29_01.jpg/330px-2017_Subaru_Impreza_%28GT7%29_2.0i-S_hatchback_%282018-07-30%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Subaru_Impreza_(GT7)_2.0i-S_hatchback_(2018-07-30)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/impreza/6",
       "name": "Subaru Impreza, 6 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2023_17354/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza/g_2023_17354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2024_Subaru_Impreza_Base%2C_front_right%2C_03-02-2024.jpg/330px-2024_Subaru_Impreza_Base%2C_front_right%2C_03-02-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Subaru_Impreza_Base,_front_right,_03-02-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/impreza_wrx/1",
       "name": "Subaru Impreza WRX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_1992_528/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_1992_528/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1998_Subaru_Impreza_%28GC8_MY98%29_WRX_sedan_%2813869590783%29.jpg/330px-1998_Subaru_Impreza_%28GC8_MY98%29_WRX_sedan_%2813869590783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Subaru_Impreza_(GC8_MY98)_WRX_sedan_(13869590783).jpg",
+      "license": "CC BY 2.0",
+      "author": "FotoSleuth",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "subaru/impreza_wrx/2",
       "name": "Subaru Impreza WRX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2000_7592/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2000_7592/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2002-03_Subaru_WRX_sedan.jpg/330px-2002-03_Subaru_WRX_sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-03_Subaru_WRX_sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "subaru/impreza_wrx/3",
       "name": "Subaru Impreza WRX, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2007_1423/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2007_1423/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2009_Subaru_WRX_hatchback_--_09-24-2009.jpg/330px-2009_Subaru_WRX_hatchback_--_09-24-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Subaru_WRX_hatchback_--_09-24-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "subaru/impreza_wrx/4",
       "name": "Subaru Impreza WRX, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2014_2211/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2014_2211/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2015_Subaru_WRX_%28VAG_MY15%29_Premium_sedan_%282015-07-15%29_01.jpg/330px-2015_Subaru_WRX_%28VAG_MY15%29_Premium_sedan_%282015-07-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Subaru_WRX_(VAG_MY15)_Premium_sedan_(2015-07-15)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/impreza_wrx/5",
       "name": "Subaru Impreza WRX, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2021_14502/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx/g_2021_14502/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2022_Subaru_WRX_2.4_EyeSight.jpg/330px-2022_Subaru_WRX_2.4_EyeSight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Subaru_WRX_2.4_EyeSight.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/impreza_wrx_sti/1",
       "name": "Subaru Impreza WRX STI, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_1994_1061/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_1994_1061/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/1999_Subaru_Impreza_%28MY99%29_WRX_STI_Version_5_coupe_%2823295614974%29.jpg/330px-1999_Subaru_Impreza_%28MY99%29_WRX_STI_Version_5_coupe_%2823295614974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Subaru_Impreza_(MY99)_WRX_STI_Version_5_coupe_(23295614974).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "subaru/impreza_wrx_sti/2",
       "name": "Subaru Impreza WRX STI, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2000_8085/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2000_8085/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Subaru_IMPREZA_S203_%28GDBE%29_front.JPG/330px-Subaru_IMPREZA_S203_%28GDBE%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_IMPREZA_S203_(GDBE)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/impreza_wrx_sti/3",
       "name": "Subaru Impreza WRX STI, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2007_1422/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2007_1422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/SUBARU_WRX_STI_S206_01.jpg/330px-SUBARU_WRX_STI_S206_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SUBARU_WRX_STI_S206_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/impreza_wrx_sti/4",
       "name": "Subaru Impreza WRX STI, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2014_2186/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_wrx_sti/g_2014_2186/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2015_Subaru_WRX_STi_Type_UK_Symetrica_2.5_Front.jpg/330px-2015_Subaru_WRX_STi_Type_UK_Symetrica_2.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Subaru_WRX_STi_Type_UK_Symetrica_2.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/impreza_wrx_sti/5",
@@ -219,332 +410,641 @@
     {
       "id": "subaru/impreza_xv/3",
       "name": "Subaru Impreza XV, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/impreza_xv/g_2010_1421/"
+      "source": "https://www.drom.ru/catalog/subaru/impreza_xv/g_2010_1421/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2010_Subaru_Impreza_%28GH7_MY11%29_XV_hatchback_%282010-10-19%29_01.jpg/330px-2010_Subaru_Impreza_%28GH7_MY11%29_XV_hatchback_%282010-10-19%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Subaru_Impreza_(GH7_MY11)_XV_hatchback_(2010-10-19)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/justy/1",
       "name": "Subaru Justy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/justy/g_1984_12938/"
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_1984_12938/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Subaru_Justy_4WD_first_gen_phase_I.jpg/330px-Subaru_Justy_4WD_first_gen_phase_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Justy_4WD_first_gen_phase_I.jpg",
+      "license": "Public domain",
+      "author": "User:Quadmachine The original uploader was Quadmachine at English Wikipedia ."
     },
     {
       "id": "subaru/justy/2",
       "name": "Subaru Justy, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/justy/g_1995_14204/"
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_1995_14204/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Subaru_Justy_2.JPG/330px-Subaru_Justy_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Justy_2.JPG",
+      "license": "Public domain",
+      "author": "Lukáš Malý"
     },
     {
       "id": "subaru/justy/3",
       "name": "Subaru Justy, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/justy/g_2003_14202/"
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_2003_14202/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Subaru_G3X_Justy.JPG/330px-Subaru_G3X_Justy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_G3X_Justy.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "subaru/justy/4",
       "name": "Subaru Justy, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/justy/g_2007_2539/"
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_2007_2539/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2009_Subaru_Justy_Twin_cam.jpg/330px-2009_Subaru_Justy_Twin_cam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Subaru_Justy_Twin_cam.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/justy/5",
       "name": "Subaru Justy, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/justy/g_2016_7335/"
+      "source": "https://www.drom.ru/catalog/subaru/justy/g_2016_7335/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Subaru_JUSTY_G_Smart_Assist_%28DBA-M900F%29.jpg/330px-Subaru_JUSTY_G_Smart_Assist_%28DBA-M900F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_JUSTY_G_Smart_Assist_(DBA-M900F).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/layback/1",
       "name": "Subaru Layback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/layback/g_2023_19262/"
+      "source": "https://www.drom.ru/catalog/subaru/layback/g_2023_19262/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2024_Subaru_Levorg_Layback_Limited_EX_in_Ice_Silver_Metallic%2C_right_front_side.jpg/330px-2024_Subaru_Levorg_Layback_Limited_EX_in_Ice_Silver_Metallic%2C_right_front_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Subaru_Levorg_Layback_Limited_EX_in_Ice_Silver_Metallic,_right_front_side.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/legacy/1",
       "name": "Subaru Legacy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1989_544/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1989_544/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Subaru_Legacy_Ti_Type_S_BC.jpg/330px-Subaru_Legacy_Ti_Type_S_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_Ti_Type_S_BC.jpg",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/legacy/2",
       "name": "Subaru Legacy, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1993_545/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1993_545/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Subaru_Legacy_wagon_--_08-28-2009.jpg/330px-Subaru_Legacy_wagon_--_08-28-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_wagon_--_08-28-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "subaru/legacy/3",
       "name": "Subaru Legacy, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1998_9186/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_1998_9186/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%2700-%2702_Subaru_Legacy_L_Sedan.JPG/330px-%2700-%2702_Subaru_Legacy_L_Sedan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2700-%2702_Subaru_Legacy_L_Sedan.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "subaru/legacy/4",
       "name": "Subaru Legacy, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2003_927/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2003_927/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/08-Subaru-Legacy-SpecB.jpg/330px-08-Subaru-Legacy-SpecB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:08-Subaru-Legacy-SpecB.jpg",
+      "license": "Public domain",
+      "author": "photographed by IFCAR post production by RichN"
     },
     {
       "id": "subaru/legacy/5",
       "name": "Subaru Legacy, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2009_4397/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2009_4397/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2010-2012_Subaru_Legacy_sedan_--_11-26-2011.jpg/330px-2010-2012_Subaru_Legacy_sedan_--_11-26-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010-2012_Subaru_Legacy_sedan_--_11-26-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "subaru/legacy/6",
       "name": "Subaru Legacy, 6 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2014_9847/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2014_9847/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2018_Subaru_Legacy_au_SIAM_2018.jpg/330px-2018_Subaru_Legacy_au_SIAM_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Subaru_Legacy_au_SIAM_2018.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "subaru/legacy/7",
       "name": "Subaru Legacy, 7 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2019_9673/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy/g_2019_9673/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2020_Subaru_Legacy%2C_front_10.1.20.jpg/330px-2020_Subaru_Legacy%2C_front_10.1.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Subaru_Legacy,_front_10.1.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/legacy_b4/3",
       "name": "Subaru Legacy B4, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_1998_546/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_1998_546/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Subaru_GF-BE5_Legacy_B4_RSK_%2822122613234%29.jpg/330px-Subaru_GF-BE5_Legacy_B4_RSK_%2822122613234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_GF-BE5_Legacy_B4_RSK_(22122613234).jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/legacy_b4/4",
       "name": "Subaru Legacy B4, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2003_552/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2003_552/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Subaru_Legacy_B4_BL.jpg/330px-Subaru_Legacy_B4_BL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_B4_BL.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "subaru/legacy_b4/5",
       "name": "Subaru Legacy B4, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2009_1170/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2009_1170/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Subaru_Legacy_B4_BM.jpg/330px-Subaru_Legacy_B4_BM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_B4_BM.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "subaru/legacy_b4/6",
       "name": "Subaru Legacy B4, 6 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2014_2948/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy_b4/g_2014_2948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Subaru_LEGACY_B4_%28BN9%29_front.JPG/330px-Subaru_LEGACY_B4_%28BN9%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_LEGACY_B4_(BN9)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/legacy_lancaster/1",
       "name": "Subaru Legacy Lancaster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy_lancaster/g_1995_18239/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy_lancaster/g_1995_18239/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1998_Subaru_Lancaster_Limited.jpg/330px-1998_Subaru_Lancaster_Limited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Subaru_Lancaster_Limited.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "WMSmith",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/legacy_lancaster/2",
       "name": "Subaru Legacy Lancaster, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/legacy_lancaster/g_1998_551/"
+      "source": "https://www.drom.ru/catalog/subaru/legacy_lancaster/g_1998_551/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Subaru_LEGACY_Lancaster6_%28BH%29_front.JPG/330px-Subaru_LEGACY_Lancaster6_%28BH%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_LEGACY_Lancaster6_(BH)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/leone/1",
       "name": "Subaru Leone, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/leone/g_1973_15448/"
+      "source": "https://www.drom.ru/catalog/subaru/leone/g_1973_15448/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/A22_leone_ht.jpg/330px-A22_leone_ht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A22_leone_ht.jpg",
+      "license": "Public domain",
+      "author": "CYS02663"
     },
     {
       "id": "subaru/leone/2",
       "name": "Subaru Leone, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/leone/g_1979_15440/"
+      "source": "https://www.drom.ru/catalog/subaru/leone/g_1979_15440/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Subaru_1983_4X4_My_First_Car.jpg/330px-Subaru_1983_4X4_My_First_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_1983_4X4_My_First_Car.jpg",
+      "license": "Public domain",
+      "author": "Taken by w:User:Ipsingh"
     },
     {
       "id": "subaru/leone/3",
       "name": "Subaru Leone, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/leone/g_1984_2541/"
+      "source": "https://www.drom.ru/catalog/subaru/leone/g_1984_2541/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/1994_Subaru_L_Series_Deluxe_Sportswagon_station_wagon_%282011-10-23%29_01.jpg/330px-1994_Subaru_L_Series_Deluxe_Sportswagon_station_wagon_%282011-10-23%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Subaru_L_Series_Deluxe_Sportswagon_station_wagon_(2011-10-23)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/levorg/1",
       "name": "Subaru Levorg, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/levorg/g_2014_2193/"
+      "source": "https://www.drom.ru/catalog/subaru/levorg/g_2014_2193/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Subaru_LEVORG_1.6GT-S_EyeSight.JPG/330px-Subaru_LEVORG_1.6GT-S_EyeSight.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_1.6GT-S_EyeSight.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/levorg/2",
       "name": "Subaru Levorg, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/levorg/g_2020_11901/"
+      "source": "https://www.drom.ru/catalog/subaru/levorg/g_2020_11901/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Subaru_Levorg_VN_STI_Sport.jpg/330px-Subaru_Levorg_VN_STI_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Levorg_VN_STI_Sport.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/lucra/1",
       "name": "Subaru Lucra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/lucra/g_2010_1274/"
+      "source": "https://www.drom.ru/catalog/subaru/lucra/g_2010_1274/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Subaru_LUCRA_CUSTOM_R_Limited_%28DBA-L455F%29_front.jpg/330px-Subaru_LUCRA_CUSTOM_R_Limited_%28DBA-L455F%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_LUCRA_CUSTOM_R_Limited_(DBA-L455F)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/outback/1",
       "name": "Subaru Outback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/outback/g_1994_9462/"
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_1994_9462/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1998_Subaru_Outback_%28BG9_MY98%29_Special_Edition_station_wagon_%282010-09-23%29_01.jpg/330px-1998_Subaru_Outback_%28BG9_MY98%29_Special_Edition_station_wagon_%282010-09-23%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Subaru_Outback_(BG9_MY98)_Special_Edition_station_wagon_(2010-09-23)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/outback/2",
       "name": "Subaru Outback, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/outback/g_1998_6123/"
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_1998_6123/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2001_Subaru_Outback_%28BHE_MY02%29_H6_station_wagon_%282011-03-10%29_01.jpg/330px-2001_Subaru_Outback_%28BHE_MY02%29_H6_station_wagon_%282011-03-10%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Subaru_Outback_(BHE_MY02)_H6_station_wagon_(2011-03-10)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/outback/3",
       "name": "Subaru Outback, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/outback/g_2003_929/"
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2003_929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/05-07_Subaru_Outback_wagon.jpg/330px-05-07_Subaru_Outback_wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:05-07_Subaru_Outback_wagon.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "subaru/outback/4",
       "name": "Subaru Outback, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/outback/g_2009_4021/"
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2009_4021/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2011_Subaru_Outback_%28BR9_MY11%29_2.5i_station_wagon_%282015-07-14%29_01.jpg/330px-2011_Subaru_Outback_%28BR9_MY11%29_2.5i_station_wagon_%282015-07-14%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Subaru_Outback_(BR9_MY11)_2.5i_station_wagon_(2015-07-14)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/outback/5",
       "name": "Subaru Outback, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/outback/g_2014_3564/"
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2014_3564/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2016_Subaru_Outback_%28BS9%29_2.5i_Premium_station_wagon_%282018-07-30%29.jpg/330px-2016_Subaru_Outback_%28BS9%29_2.5i_Premium_station_wagon_%282018-07-30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Subaru_Outback_(BS9)_2.5i_Premium_station_wagon_(2018-07-30).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/outback/6",
       "name": "Subaru Outback, 6 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/outback/g_2019_9769/"
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2019_9769/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2021_Subaru_Outback_Limited%2C_front_3.17.21.jpg/330px-2021_Subaru_Outback_Limited%2C_front_3.17.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Subaru_Outback_Limited,_front_3.17.21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/outback/7",
       "name": "Subaru Outback, 7 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/outback/g_2025_22385/"
+      "source": "https://www.drom.ru/catalog/subaru/outback/g_2025_22385/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2026_Subaru_Outback_Front_Right_Quater_NYC_2025.png/330px-2026_Subaru_Outback_Front_Right_Quater_NYC_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_Front_Right_Quater_NYC_2025.png",
+      "license": "CC BY 4.0",
+      "author": "Raszbeary",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "subaru/pleo/1",
       "name": "Subaru Pleo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/pleo/g_1998_543/"
+      "source": "https://www.drom.ru/catalog/subaru/pleo/g_1998_543/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/1998_Subaru_Pleo_01.jpg/330px-1998_Subaru_Pleo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Subaru_Pleo_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/pleo/2",
       "name": "Subaru Pleo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/pleo/g_2010_10265/"
+      "source": "https://www.drom.ru/catalog/subaru/pleo/g_2010_10265/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2nd_Subaru_Pleo_Van_1.jpg/330px-2nd_Subaru_Pleo_Van_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Subaru_Pleo_Van_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/pleo_plus/1",
       "name": "Subaru Pleo Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/pleo_plus/g_2012_1948/"
+      "source": "https://www.drom.ru/catalog/subaru/pleo_plus/g_2012_1948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Subaru_Pleo_%2B_G_Smart-Assist_LA300F.jpg/330px-Subaru_Pleo_%2B_G_Smart-Assist_LA300F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Pleo_%2B_G_Smart-Assist_LA300F.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/pleo_plus/2",
       "name": "Subaru Pleo Plus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/pleo_plus/g_2017_7612/"
+      "source": "https://www.drom.ru/catalog/subaru/pleo_plus/g_2017_7612/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Subaru_PLEO_%2B_L_Smart_Assist_%28DBA-LA350F%29.jpg/330px-Subaru_PLEO_%2B_L_Smart_Assist_%28DBA-LA350F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_PLEO_%2B_L_Smart_Assist_(DBA-LA350F).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/r1/1",
       "name": "Subaru R1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/r1/g_2004_873/"
+      "source": "https://www.drom.ru/catalog/subaru/r1/g_2004_873/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Subaru_R1.jpg/330px-Subaru_R1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_R1.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/r2/1",
       "name": "Subaru R2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/r2/g_2003_520/"
+      "source": "https://www.drom.ru/catalog/subaru/r2/g_2003_520/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Subaru_R2_203.JPG/330px-Subaru_R2_203.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_R2_203.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/rex/1",
       "name": "Subaru Rex, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/rex/g_1972_18137/"
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_1972_18137/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1stRex.jpg/330px-1stRex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1stRex.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "subaru/rex/2",
       "name": "Subaru Rex, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/rex/g_1981_10677/"
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_1981_10677/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/REX_2nd-early.jpg/330px-REX_2nd-early.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:REX_2nd-early.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Comyu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/rex/3",
       "name": "Subaru Rex, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/rex/g_1986_10681/"
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_1986_10681/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/1988_Subaru_M70_Super_Deluxe_3-door_hatchback_%282015-07-24%29_01.jpg/330px-1988_Subaru_M70_Super_Deluxe_3-door_hatchback_%282015-07-24%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Subaru_M70_Super_Deluxe_3-door_hatchback_(2015-07-24)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/rex/4",
       "name": "Subaru Rex, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/rex/g_2022_16651/"
+      "source": "https://www.drom.ru/catalog/subaru/rex/g_2022_16651/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Subaru_REX_Z_%285BA-A201F%29_front.jpg/330px-Subaru_REX_Z_%285BA-A201F%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_REX_Z_(5BA-A201F)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/sambar/1",
       "name": "Subaru Sambar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1961_18144/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1961_18144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sambar1st.jpg/330px-Sambar1st.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sambar1st.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "subaru/sambar/2",
       "name": "Subaru Sambar, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1966_18142/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1966_18142/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Subaru_Sambar_005.JPG/330px-Subaru_Sambar_005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Sambar_005.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "27 January 2008",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "subaru/sambar/3",
       "name": "Subaru Sambar, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1973_18140/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1973_18140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/1973_Subaru_Sambar.jpg/330px-1973_Subaru_Sambar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Subaru_Sambar.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/sambar/4",
       "name": "Subaru Sambar, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1982_18138/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1982_18138/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Subaru_Sambar_Truck_4WD_0020.JPG/330px-Subaru_Sambar_Truck_4WD_0020.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Sambar_Truck_4WD_0020.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/sambar/5",
       "name": "Subaru Sambar, 5 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1990_533/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1990_533/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Subaru_Sambar_Dias_001.JPG/330px-Subaru_Sambar_Dias_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Sambar_Dias_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "subaru/sambar/6",
       "name": "Subaru Sambar, 6 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1999_1124/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_1999_1124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2001_Subaru_Sambar_01.jpg/330px-2001_Subaru_Sambar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Subaru_Sambar_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/sambar/7",
       "name": "Subaru Sambar, 7 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_2012_1634/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_2012_1634/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/SUBARU_SAMBAR_2012_Daihatsu_Made.jpg/330px-SUBARU_SAMBAR_2012_Daihatsu_Made.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SUBARU_SAMBAR_2012_Daihatsu_Made.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/sambar/8",
       "name": "Subaru Sambar, 8 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/sambar/g_2022_14881/"
+      "source": "https://www.drom.ru/catalog/subaru/sambar/g_2022_14881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Subaru_SAMBAR_TRUCK_TA_%283BD-S500J%29_front.jpg/330px-Subaru_SAMBAR_TRUCK_TA_%283BD-S500J%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_SAMBAR_TRUCK_TA_(3BD-S500J)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/solterra/1",
       "name": "Subaru Solterra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/solterra/g_2021_14404/"
+      "source": "https://www.drom.ru/catalog/subaru/solterra/g_2021_14404/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2023_Subaru_Solterra_Touring_AWD_-_71.4kWh_%28215PS%29_EV_-_Platinum_White_Pearl_Mica_-_Front_Left%2C_05-08-2023.jpg/330px-2023_Subaru_Solterra_Touring_AWD_-_71.4kWh_%28215PS%29_EV_-_Platinum_White_Pearl_Mica_-_Front_Left%2C_05-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Subaru_Solterra_Touring_AWD_-_71.4kWh_(215PS)_EV_-_Platinum_White_Pearl_Mica_-_Front_Left,_05-08-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "DieselFordMondeo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/stella/1",
       "name": "Subaru Stella, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/stella/g_2006_1090/"
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2006_1090/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/1st_generation_Subaru_Stella_Custom.jpg/330px-1st_generation_Subaru_Stella_Custom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_generation_Subaru_Stella_Custom.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/stella/2",
       "name": "Subaru Stella, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/stella/g_2011_1390/"
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2011_1390/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Subaru_Stella_%28LA100F%29_Front.jpg/330px-Subaru_Stella_%28LA100F%29_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Stella_(LA100F)_Front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/stella/3",
       "name": "Subaru Stella, 3 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/stella/g_2014_3529/"
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2014_3529/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Subaru_STELLA_CUSTOM_RS_Smart_Assist_%28DBA-LA160F%29_front.JPG/330px-Subaru_STELLA_CUSTOM_RS_Smart_Assist_%28DBA-LA160F%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_STELLA_CUSTOM_RS_Smart_Assist_(DBA-LA160F)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/stella/4",
       "name": "Subaru Stella, 4 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/stella/g_2025_22980/"
+      "source": "https://www.drom.ru/catalog/subaru/stella/g_2025_22980/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Subaru_STELLA_G_%285BA-LA850F%29_front.jpg/330px-Subaru_STELLA_G_%285BA-LA850F%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_STELLA_G_(5BA-LA850F)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/svx/1",
       "name": "Subaru SVX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/svx/g_1992_2544/"
+      "source": "https://www.drom.ru/catalog/subaru/svx/g_1992_2544/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Subaru_SVX_in_parkland_in_the_British_West_Midlands_first_registered_February_1997_3317cc.JPG/330px-Subaru_SVX_in_parkland_in_the_British_West_Midlands_first_registered_February_1997_3317cc.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_SVX_in_parkland_in_the_British_West_Midlands_first_registered_February_1997_3317cc.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "subaru/trailseeker/1",
       "name": "Subaru Trailseeker, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/trailseeker/g_2025_23530/"
+      "source": "https://www.drom.ru/catalog/subaru/trailseeker/g_2025_23530/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2026_Subaru_Trailseeker_ET-HS.jpg/330px-2026_Subaru_Trailseeker_ET-HS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Trailseeker_ET-HS.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/traviq/1",
       "name": "Subaru Traviq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/traviq/g_2001_538/"
+      "source": "https://www.drom.ru/catalog/subaru/traviq/g_2001_538/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Subaru_TRAVIQ_L_package_%28GF-XM220%29_front.jpg/330px-Subaru_TRAVIQ_L_package_%28GF-XM220%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_TRAVIQ_L_package_(GF-XM220)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "subaru/trezia/1",
       "name": "Subaru Trezia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/trezia/g_2010_1368/"
+      "source": "https://www.drom.ru/catalog/subaru/trezia/g_2010_1368/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Subaru_Trezia.jpg/330px-Subaru_Trezia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_Trezia.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/tribeca/1",
       "name": "Subaru Tribeca, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/tribeca/g_2007_1424/"
+      "source": "https://www.drom.ru/catalog/subaru/tribeca/g_2007_1424/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2010_Subaru_Tribeca_%28B9_MY10%29_R_Premium_Pack_wagon_01.jpg/330px-2010_Subaru_Tribeca_%28B9_MY10%29_R_Premium_Pack_wagon_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Subaru_Tribeca_(B9_MY10)_R_Premium_Pack_wagon_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "subaru/uncharted/1",
       "name": "Subaru Uncharted, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/uncharted/g_2025_23154/"
+      "source": "https://www.drom.ru/catalog/subaru/uncharted/g_2025_23154/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/26_Subaru_Uncharted_GT.jpg/330px-26_Subaru_Uncharted_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:26_Subaru_Uncharted_GT.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/vivio/1",
       "name": "Subaru Vivio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/vivio/g_1993_558/"
+      "source": "https://www.drom.ru/catalog/subaru/vivio/g_1993_558/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/1992_Subaru_Vivio_01.jpg/330px-1992_Subaru_Vivio_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Subaru_Vivio_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "subaru/xt/1",
       "name": "Subaru XT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/xt/g_1985_2546/"
+      "source": "https://www.drom.ru/catalog/subaru/xt/g_1985_2546/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/1985_Subaru_Alcyone_VR_Turbo_4WD.jpg/330px-1985_Subaru_Alcyone_VR_Turbo_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Subaru_Alcyone_VR_Turbo_4WD.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "subaru/xv/1",
       "name": "Subaru XV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/xv/g_2011_1613/"
+      "source": "https://www.drom.ru/catalog/subaru/xv/g_2011_1613/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Subaru_XV_1.6i_Comfort_%E2%80%93_Frontansicht%2C_1._M%C3%A4rz_2014%2C_Wuppertal.jpg/330px-Subaru_XV_1.6i_Comfort_%E2%80%93_Frontansicht%2C_1._M%C3%A4rz_2014%2C_Wuppertal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_XV_1.6i_Comfort_%E2%80%93_Frontansicht,_1._M%C3%A4rz_2014,_Wuppertal.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "subaru/xv/2",
       "name": "Subaru XV, 2 поколение",
-      "source": "https://www.drom.ru/catalog/subaru/xv/g_2017_7730/"
+      "source": "https://www.drom.ru/catalog/subaru/xv/g_2017_7730/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Subaru_XV_AWD_%28II%29_%E2%80%93_f_04082025.jpg/330px-Subaru_XV_AWD_%28II%29_%E2%80%93_f_04082025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Subaru_XV_AWD_(II)_%E2%80%93_f_04082025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     }
   ]
 }

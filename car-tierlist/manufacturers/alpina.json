@@ -4,117 +4,232 @@
     {
       "id": "alpina/b10/1",
       "name": "Alpina B10, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b10/g_1985_13422/"
+      "source": "https://www.drom.ru/catalog/alpina/b10/g_1985_13422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/1985_Alpina_B10_3.5.jpg/330px-1985_Alpina_B10_3.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Alpina_B10_3.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b10/2",
       "name": "Alpina B10, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b10/g_1988_13413/"
+      "source": "https://www.drom.ru/catalog/alpina/b10/g_1988_13413/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/1989_Alpina_B10_3.5_1_FOS25.jpg/330px-1989_Alpina_B10_3.5_1_FOS25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Alpina_B10_3.5_1_FOS25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b10/3",
       "name": "Alpina B10, 3 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b10/g_1997_2398/"
+      "source": "https://www.drom.ru/catalog/alpina/b10/g_1997_2398/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ALPINA_B10_3.2_%28E39%29_front.jpg/330px-ALPINA_B10_3.2_%28E39%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ALPINA_B10_3.2_(E39)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b11/1",
       "name": "Alpina B11, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b11/g_1987_2402/"
+      "source": "https://www.drom.ru/catalog/alpina/b11/g_1987_2402/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Alpina_B11_Front.JPG/330px-Alpina_B11_Front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_B11_Front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "KarleHorn",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alpina/b12/1",
       "name": "Alpina B12, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b12/g_1988_13426/"
+      "source": "https://www.drom.ru/catalog/alpina/b12/g_1988_13426/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/1992_Alpina_B12_5.0_FOS25.jpg/330px-1992_Alpina_B12_5.0_FOS25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Alpina_B12_5.0_FOS25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b12/2",
       "name": "Alpina B12, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b12/g_1990_2401/"
+      "source": "https://www.drom.ru/catalog/alpina/b12/g_1990_2401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Alpina_B12_5.0_%28E31%29.jpg/330px-Alpina_B12_5.0_%28E31%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_B12_5.0_(E31).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b12/3",
       "name": "Alpina B12, 3 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b12/g_1995_13482/"
+      "source": "https://www.drom.ru/catalog/alpina/b12/g_1995_13482/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Alpina_B12_%28E38%29_%2816531947875%29_%28cropped%29.jpg/330px-Alpina_B12_%28E38%29_%2816531947875%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_B12_(E38)_(16531947875)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jason Lawrence from Boston",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alpina/b3/2",
       "name": "Alpina B3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b3/g_2010_1851/"
+      "source": "https://www.drom.ru/catalog/alpina/b3/g_2010_1851/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2010_BMW_Alpina_B3_S.jpg/330px-2010_BMW_Alpina_B3_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_BMW_Alpina_B3_S.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b3/3",
       "name": "Alpina B3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b3/g_2012_2198/"
+      "source": "https://www.drom.ru/catalog/alpina/b3/g_2012_2198/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BMW_ALPINA_B3_BITURBO_LIMOUSINE_%28F30%29_front.jpg/330px-BMW_ALPINA_B3_BITURBO_LIMOUSINE_%28F30%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_ALPINA_B3_BITURBO_LIMOUSINE_(F30)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b3/4",
       "name": "Alpina B3, 4 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b3/g_2019_22589/"
+      "source": "https://www.drom.ru/catalog/alpina/b3/g_2019_22589/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Alpina_B3_Limousine_Allrad.jpg/330px-Alpina_B3_Limousine_Allrad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_B3_Limousine_Allrad.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "alpina/b4/1",
       "name": "Alpina B4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b4/g_2012_2200/"
+      "source": "https://www.drom.ru/catalog/alpina/b4/g_2012_2200/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/ALPINA_B4_BITURBO_COUPE_%28F32%29_front.jpg/330px-ALPINA_B4_BITURBO_COUPE_%28F32%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ALPINA_B4_BITURBO_COUPE_(F32)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "alpina/b5/1",
       "name": "Alpina B5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b5/g_2005_13393/"
+      "source": "https://www.drom.ru/catalog/alpina/b5/g_2005_13393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2005_Alpina_B5.jpg/330px-2005_Alpina_B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Alpina_B5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b5/2",
       "name": "Alpina B5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b5/g_2010_2205/"
+      "source": "https://www.drom.ru/catalog/alpina/b5/g_2010_2205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/BMW_Alpina_B5_F10_%285698541247%29.jpg/330px-BMW_Alpina_B5_F10_%285698541247%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Alpina_B5_F10_(5698541247).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alpina/b5/3",
       "name": "Alpina B5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b5/g_2017_19860/"
+      "source": "https://www.drom.ru/catalog/alpina/b5/g_2017_19860/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/BMW_Alpina_B5_Biturbo.jpg/330px-BMW_Alpina_B5_Biturbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Alpina_B5_Biturbo.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b6/1",
       "name": "Alpina B6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b6/g_2011_2209/"
+      "source": "https://www.drom.ru/catalog/alpina/b6/g_2011_2209/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2012-03-07_Motorshow_Geneva_4356.JPG/330px-2012-03-07_Motorshow_Geneva_4356.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012-03-07_Motorshow_Geneva_4356.JPG",
+      "license": "CC BY 3.0",
+      "author": "Norbert Aepli, Switzerland ( User:Noebu )",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "alpina/b7/1",
       "name": "Alpina B7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b7/g_1978_13398/"
+      "source": "https://www.drom.ru/catalog/alpina/b7/g_1978_13398/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Alpina_B7_%28E12%29_DSC_0642.jpg/330px-Alpina_B7_%28E12%29_DSC_0642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_B7_(E12)_DSC_0642.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/b7/2",
       "name": "Alpina B7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b7/g_1984_2729/"
+      "source": "https://www.drom.ru/catalog/alpina/b7/g_1984_2729/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1986_Alpina_B7_Coupe_fl.jpg/330px-1986_Alpina_B7_Coupe_fl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Alpina_B7_Coupe_fl.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Herranderssvensson",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alpina/b7/3",
       "name": "Alpina B7, 3 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b7/g_2009_2207/"
+      "source": "https://www.drom.ru/catalog/alpina/b7/g_2009_2207/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2011_Alpina_B7.jpg/330px-2011_Alpina_B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Alpina_B7.jpg",
+      "license": "CC BY 2.0",
+      "author": "AdamsDblDwn",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alpina/b8/1",
       "name": "Alpina B8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b8/g_1995_13512/"
+      "source": "https://www.drom.ru/catalog/alpina/b8/g_1995_13512/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/BMW_Alpina_B8_4.6_Coup%C3%A9_E36_%287712800700%29.jpg/330px-BMW_Alpina_B8_4.6_Coup%C3%A9_E36_%287712800700%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Alpina_B8_4.6_Coup%C3%A9_E36_(7712800700).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alpina/b9/1",
       "name": "Alpina B9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/b9/g_1982_13411/"
+      "source": "https://www.drom.ru/catalog/alpina/b9/g_1982_13411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Alpina_B9_3.5_1Y7A6214.jpg/330px-Alpina_B9_3.5_1Y7A6214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_B9_3.5_1Y7A6214.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/c1/1",
       "name": "Alpina C1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/c1/g_1980_2413/"
+      "source": "https://www.drom.ru/catalog/alpina/c1/g_1980_2413/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Alpina_C1_2.3_at_Radwood_Austin.jpg/330px-Alpina_C1_2.3_at_Radwood_Austin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_C1_2.3_at_Radwood_Austin.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "TKOIII",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/c1/2",
       "name": "Alpina C1, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/c1/g_1983_13513/"
+      "source": "https://www.drom.ru/catalog/alpina/c1/g_1983_13513/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/1984_Alpina_C1_2.3-1.jpg/330px-1984_Alpina_C1_2.3-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Alpina_C1_2.3-1.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "alpina/c2/1",
       "name": "Alpina C2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/c2/g_1986_2412/"
+      "source": "https://www.drom.ru/catalog/alpina/c2/g_1986_2412/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/1986-1987_BMW_Alpina_C2_2.7_%2823463220811%29.jpg/330px-1986-1987_BMW_Alpina_C2_2.7_%2823463220811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986-1987_BMW_Alpina_C2_2.7_(23463220811).jpg",
+      "license": "CC BY 2.0",
+      "author": "Kieran White from Manchester, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alpina/d10/1",
@@ -124,47 +239,91 @@
     {
       "id": "alpina/d3/1",
       "name": "Alpina D3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/d3/g_2008_13519/"
+      "source": "https://www.drom.ru/catalog/alpina/d3/g_2008_13519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/BMW_Alpina_D3_Biturbo_Coup%C3%A9_%285699636888%29.jpg/330px-BMW_Alpina_D3_Biturbo_Coup%C3%A9_%285699636888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Alpina_D3_Biturbo_Coup%C3%A9_(5699636888).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alpina/d3/2",
       "name": "Alpina D3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/d3/g_2013_2409/"
+      "source": "https://www.drom.ru/catalog/alpina/d3/g_2013_2409/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/BMW_ALPINA_D3_BITURBO_LIMOUSINE_%28F30%29_front.jpg/330px-BMW_ALPINA_D3_BITURBO_LIMOUSINE_%28F30%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_ALPINA_D3_BITURBO_LIMOUSINE_(F30)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/d4/1",
       "name": "Alpina D4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/d4/g_2014_3544/"
+      "source": "https://www.drom.ru/catalog/alpina/d4/g_2014_3544/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ALPINA_D4_F.JPG/330px-ALPINA_D4_F.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ALPINA_D4_F.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Alpina yuki",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/d5/1",
       "name": "Alpina D5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/d5/g_2012_2203/"
+      "source": "https://www.drom.ru/catalog/alpina/d5/g_2012_2203/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alpina_D5_Turbo_Limousine.jpg/330px-Alpina_D5_Turbo_Limousine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_D5_Turbo_Limousine.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "alpina/roadster/1",
       "name": "Alpina Roadster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/roadster/g_2002_2399/"
+      "source": "https://www.drom.ru/catalog/alpina/roadster/g_2002_2399/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2002_Alpina_V8_Roadster_Silver.jpg/330px-2002_Alpina_V8_Roadster_Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Alpina_V8_Roadster_Silver.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/xb7/1",
       "name": "Alpina XB7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/xb7/g_2020_18284/"
+      "source": "https://www.drom.ru/catalog/alpina/xb7/g_2020_18284/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Alpina_XB7_Auto_Zuerich_2021_IMG_0067.jpg/330px-Alpina_XB7_Auto_Zuerich_2021_IMG_0067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_XB7_Auto_Zuerich_2021_IMG_0067.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/xd3/1",
       "name": "Alpina XD3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/xd3/g_2013_20467/"
+      "source": "https://www.drom.ru/catalog/alpina/xd3/g_2013_20467/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/BMW_Alpina_XD3_at_Legendy_2014.JPG/330px-BMW_Alpina_XD3_at_Legendy_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Alpina_XD3_at_Legendy_2014.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Jiří Sedláček",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/xd3/2",
       "name": "Alpina XD3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/xd3/g_2018_20469/"
+      "source": "https://www.drom.ru/catalog/alpina/xd3/g_2018_20469/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/2019_BMW_Alpina_XD3_3.0_Front.jpg/330px-2019_BMW_Alpina_XD3_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BMW_Alpina_XD3_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alpina/xd4/1",
       "name": "Alpina XD4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alpina/xd4/g_2018_11675/"
+      "source": "https://www.drom.ru/catalog/alpina/xd4/g_2018_11675/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Alpina_XD4_Genf_2018.jpg/330px-Alpina_XD4_Genf_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alpina_XD4_Genf_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

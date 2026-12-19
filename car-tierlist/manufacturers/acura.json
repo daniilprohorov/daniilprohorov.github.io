@@ -4,192 +4,363 @@
     {
       "id": "acura/adx/1",
       "name": "Acura ADX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/adx/g_2024_23314/"
+      "source": "https://www.drom.ru/catalog/acura/adx/g_2024_23314/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2025_Acura_ADX_A-Spec%2C_front_7.19.25.jpg/330px-2025_Acura_ADX_A-Spec%2C_front_7.19.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Acura_ADX_A-Spec,_front_7.19.25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/cdx/1",
       "name": "Acura CDX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/cdx/g_2016_16807/"
+      "source": "https://www.drom.ru/catalog/acura/cdx/g_2016_16807/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Acura_CDX_China_%28cropped%29.jpg/330px-Acura_CDX_China_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura_CDX_China_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/cl/1",
       "name": "Acura CL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/cl/g_1996_3767/"
+      "source": "https://www.drom.ru/catalog/acura/cl/g_1996_3767/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1998-1999_Acura_CL_--_04-11-2012_2.JPG/330px-1998-1999_Acura_CL_--_04-11-2012_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-1999_Acura_CL_--_04-11-2012_2.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/cl/2",
       "name": "Acura CL, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/cl/g_2000_3089/"
+      "source": "https://www.drom.ru/catalog/acura/cl/g_2000_3089/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2nd_Acura_CL_.jpg/330px-2nd_Acura_CL_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Acura_CL_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/el/1",
       "name": "Acura EL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/el/g_1996_3897/"
+      "source": "https://www.drom.ru/catalog/acura/el/g_1996_3897/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/%2797-%2798_Acura_EL.jpg/330px-%2797-%2798_Acura_EL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2797-%2798_Acura_EL.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "acura/el/2",
       "name": "Acura EL, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/el/g_2000_3898/"
+      "source": "https://www.drom.ru/catalog/acura/el/g_2000_3898/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Acura_1.7EL.jpg/330px-Acura_1.7EL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura_1.7EL.jpg",
+      "license": "Public domain",
+      "author": "User:Bull-Doser"
     },
     {
       "id": "acura/ilx/1",
       "name": "Acura ILX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/ilx/g_2012_3090/"
+      "source": "https://www.drom.ru/catalog/acura/ilx/g_2012_3090/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2013_Acura_ILX_2.4_--_07-13-2012.JPG/330px-2013_Acura_ILX_2.4_--_07-13-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Acura_ILX_2.4_--_07-13-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/integra/1",
       "name": "Acura Integra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/integra/g_1985_14761/"
+      "source": "https://www.drom.ru/catalog/acura/integra/g_1985_14761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/1st_gen_Acura_Integra_3-door_%28US%29.jpg/330px-1st_gen_Acura_Integra_3-door_%28US%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_gen_Acura_Integra_3-door_(US).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "TKOIII",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/integra/2",
       "name": "Acura Integra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/integra/g_1989_3092/"
+      "source": "https://www.drom.ru/catalog/acura/integra/g_1989_3092/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2nd_Acura_Integra_RS_sedan_--_03-14-2012.JPG/330px-2nd_Acura_Integra_RS_sedan_--_03-14-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Acura_Integra_RS_sedan_--_03-14-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/integra/3",
       "name": "Acura Integra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/acura/integra/g_1993_3770/"
+      "source": "https://www.drom.ru/catalog/acura/integra/g_1993_3770/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/3rd_Gen_Acura_Integra_Sedan.jpg/330px-3rd_Gen_Acura_Integra_Sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd_Gen_Acura_Integra_Sedan.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "acura/integra/4",
       "name": "Acura Integra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/acura/integra/g_2022_16971/"
+      "source": "https://www.drom.ru/catalog/acura/integra/g_2022_16971/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023_Acura_Integra_A-Spec%2C_front_4.3.23.jpg/330px-2023_Acura_Integra_A-Spec%2C_front_4.3.23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Acura_Integra_A-Spec,_front_4.3.23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/legend/1",
       "name": "Acura Legend, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/legend/g_1986_14758/"
+      "source": "https://www.drom.ru/catalog/acura/legend/g_1986_14758/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/1st_Acura_Legend_coupe_--_02-17-2010.jpg/330px-1st_Acura_Legend_coupe_--_02-17-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Acura_Legend_coupe_--_02-17-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/legend/2",
       "name": "Acura Legend, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/legend/g_1990_14759/"
+      "source": "https://www.drom.ru/catalog/acura/legend/g_1990_14759/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Acura-Legend-Coupe.jpg/330px-Acura-Legend-Coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura-Legend-Coupe.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/mdx/1",
       "name": "Acura MDX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/mdx/g_2000_3772/"
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2000_3772/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Acura-MDX.jpg/330px-Acura-MDX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura-MDX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/mdx/2",
       "name": "Acura MDX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/mdx/g_2006_6702/"
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2006_6702/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2007_Acura_MDX_--_NHTSA.jpg/330px-2007_Acura_MDX_--_NHTSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Acura_MDX_--_NHTSA.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "acura/mdx/3",
       "name": "Acura MDX, 3 поколение",
-      "source": "https://www.drom.ru/catalog/acura/mdx/g_2014_2047/"
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2014_2047/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2014_Acura_MDX_Greenwich.jpg/330px-2014_Acura_MDX_Greenwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Acura_MDX_Greenwich.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "acura/mdx/4",
       "name": "Acura MDX, 4 поколение",
-      "source": "https://www.drom.ru/catalog/acura/mdx/g_2020_14325/"
+      "source": "https://www.drom.ru/catalog/acura/mdx/g_2020_14325/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2022_Acura_MDX_A-Spec%2C_front_4.16.21.jpg/330px-2022_Acura_MDX_A-Spec%2C_front_4.16.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Acura_MDX_A-Spec,_front_4.16.21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/nsx/1",
       "name": "Acura NSX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/nsx/g_1989_3096/"
+      "source": "https://www.drom.ru/catalog/acura/nsx/g_1989_3096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/1991_Acura_NSX%2C_front_left_%28Huntington%29.jpg/330px-1991_Acura_NSX%2C_front_left_%28Huntington%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Acura_NSX,_front_left_(Huntington).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "acura/nsx/2",
       "name": "Acura NSX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/nsx/g_2015_3589/"
+      "source": "https://www.drom.ru/catalog/acura/nsx/g_2015_3589/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Honda_Heritage_Museum_%28Marysville%2C_Ohio%29_-_2017_Acura_NSX_3.5L_twin_turbo_V6.jpg/330px-Honda_Heritage_Museum_%28Marysville%2C_Ohio%29_-_2017_Acura_NSX_3.5L_twin_turbo_V6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Heritage_Museum_(Marysville,_Ohio)_-_2017_Acura_NSX_3.5L_twin_turbo_V6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nheyob",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/rdx/1",
       "name": "Acura RDX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/rdx/g_2006_3773/"
+      "source": "https://www.drom.ru/catalog/acura/rdx/g_2006_3773/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2007_Acura_RDX_--_NHTSA.jpg/330px-2007_Acura_RDX_--_NHTSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Acura_RDX_--_NHTSA.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "acura/rdx/2",
       "name": "Acura RDX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/rdx/g_2012_2048/"
+      "source": "https://www.drom.ru/catalog/acura/rdx/g_2012_2048/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2013_Acura_RDX_--_06-24-2012_1.JPG/330px-2013_Acura_RDX_--_06-24-2012_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Acura_RDX_--_06-24-2012_1.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/rdx/3",
       "name": "Acura RDX, 3 поколение",
-      "source": "https://www.drom.ru/catalog/acura/rdx/g_2018_21705/"
+      "source": "https://www.drom.ru/catalog/acura/rdx/g_2018_21705/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Acura_RDX_III_01_China_2019-03-28.jpg/330px-Acura_RDX_III_01_China_2019-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura_RDX_III_01_China_2019-03-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/rl/1",
       "name": "Acura RL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/rl/g_1995_3097/"
+      "source": "https://www.drom.ru/catalog/acura/rl/g_1995_3097/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/1st_Acura_RL.jpg/330px-1st_Acura_RL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Acura_RL.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/rl/2",
       "name": "Acura RL, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/rl/g_2004_21720/"
+      "source": "https://www.drom.ru/catalog/acura/rl/g_2004_21720/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/05-08_Acura_RL.jpg/330px-05-08_Acura_RL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:05-08_Acura_RL.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/rlx/1",
       "name": "Acura RLX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/rlx/g_2012_3098/"
+      "source": "https://www.drom.ru/catalog/acura/rlx/g_2012_3098/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2017_Acura_RLX_in_Bellanova_White_Pearl%2C_front_left.jpg/330px-2017_Acura_RLX_in_Bellanova_White_Pearl%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Acura_RLX_in_Bellanova_White_Pearl,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "acura/rsx/1",
       "name": "Acura RSX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/rsx/g_2001_3099/"
+      "source": "https://www.drom.ru/catalog/acura/rsx/g_2001_3099/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/02-04_Acura_RSX_coupe.jpg/330px-02-04_Acura_RSX_coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:02-04_Acura_RSX_coupe.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/slx/1",
       "name": "Acura SLX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/slx/g_1995_16819/"
+      "source": "https://www.drom.ru/catalog/acura/slx/g_1995_16819/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/1997_Acura_SLX_in_Cream_White-Light_Silver_Metallic%2C_front_left%2C_08-15-2022.jpg/330px-1997_Acura_SLX_in_Cream_White-Light_Silver_Metallic%2C_front_left%2C_08-15-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Acura_SLX_in_Cream_White-Light_Silver_Metallic,_front_left,_08-15-2022.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "acura/tl/1",
       "name": "Acura TL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tl/g_1996_3100/"
+      "source": "https://www.drom.ru/catalog/acura/tl/g_1996_3100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/1st_Acura_TL_--_04-10-2011.jpg/330px-1st_Acura_TL_--_04-10-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Acura_TL_--_04-10-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/tl/2",
       "name": "Acura TL, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tl/g_1998_3775/"
+      "source": "https://www.drom.ru/catalog/acura/tl/g_1998_3775/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1999-2001_Acura_TL_--_03-20-2012.JPG/330px-1999-2001_Acura_TL_--_03-20-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2001_Acura_TL_--_03-20-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/tl/3",
       "name": "Acura TL, 3 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tl/g_2003_3776/"
+      "source": "https://www.drom.ru/catalog/acura/tl/g_2003_3776/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2006-TL-Front-LeftQ.jpg/330px-2006-TL-Front-LeftQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-TL-Front-LeftQ.jpg",
+      "license": "CC BY 3.0",
+      "author": "Jsh139",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "acura/tl/4",
       "name": "Acura TL, 4 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tl/g_2008_21714/"
+      "source": "https://www.drom.ru/catalog/acura/tl/g_2008_21714/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Acura_TL_UA8-9_01_China_2015-04-14.jpg/330px-Acura_TL_UA8-9_01_China_2015-04-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura_TL_UA8-9_01_China_2015-04-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/tlx/1",
       "name": "Acura TLX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tlx/g_2014_2259/"
+      "source": "https://www.drom.ru/catalog/acura/tlx/g_2014_2259/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2015_Acura_TLX_%28front_left%29.jpg/330px-2015_Acura_TLX_%28front_left%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Acura_TLX_(front_left).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "acura/tlx/2",
       "name": "Acura TLX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tlx/g_2020_16810/"
+      "source": "https://www.drom.ru/catalog/acura/tlx/g_2020_16810/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2021_Acura_TLX_Advance%2C_front_7.8.22.jpg/330px-2021_Acura_TLX_Advance%2C_front_7.8.22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Acura_TLX_Advance,_front_7.8.22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "acura/tsx/1",
       "name": "Acura TSX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tsx/g_2003_3778/"
+      "source": "https://www.drom.ru/catalog/acura/tsx/g_2003_3778/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2005_Acura_TSX%2C_front_left_%28Mineola%29.jpg/330px-2005_Acura_TSX%2C_front_left_%28Mineola%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Acura_TSX,_front_left_(Mineola).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "acura/tsx/2",
       "name": "Acura TSX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/tsx/g_2008_3779/"
+      "source": "https://www.drom.ru/catalog/acura/tsx/g_2008_3779/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2nd_Acura_TSX_--_08-28-2009.jpg/330px-2nd_Acura_TSX_--_08-28-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Acura_TSX_--_08-28-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/vigor/1",
       "name": "Acura Vigor, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/vigor/g_1991_16825/"
+      "source": "https://www.drom.ru/catalog/acura/vigor/g_1991_16825/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Acura_Vigor_--_03-21-2012.JPG/330px-Acura_Vigor_--_03-21-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura_Vigor_--_03-21-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "acura/zdx/1",
       "name": "Acura ZDX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/acura/zdx/g_2009_21716/"
+      "source": "https://www.drom.ru/catalog/acura/zdx/g_2009_21716/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Acura_ZDX.jpg/330px-Acura_ZDX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Acura_ZDX.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "acura/zdx/2",
       "name": "Acura ZDX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/acura/zdx/g_2024_23305/"
+      "source": "https://www.drom.ru/catalog/acura/zdx/g_2024_23305/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2024_Acura_ZDX_Type_S_in_Cosmic_Black_Metallic%2C_front_right%2C_2024-11-06.jpg/330px-2024_Acura_ZDX_Type_S_in_Cosmic_Black_Metallic%2C_front_right%2C_2024-11-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Acura_ZDX_Type_S_in_Cosmic_Black_Metallic,_front_right,_2024-11-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

@@ -4,117 +4,231 @@
     {
       "id": "alfa_romeo/33/1",
       "name": "Alfa Romeo 33, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/33/g_1983_10490/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/33/g_1983_10490/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/1985_Alfa_Romeo_33_Berlina_1.5.jpg/330px-1985_Alfa_Romeo_33_Berlina_1.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Alfa_Romeo_33_Berlina_1.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/33/2",
       "name": "Alfa Romeo 33, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/33/g_1990_10496/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/33/g_1990_10496/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alfaromeo_33_1.3cc_anno_1990.JPG/330px-Alfaromeo_33_1.3cc_anno_1990.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfaromeo_33_1.3cc_anno_1990.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Lelenightwave",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alfa_romeo/33_stradale/1",
       "name": "Alfa Romeo 33 Stradale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/33_stradale/g_2023_19240/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/33_stradale/g_2023_19240/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alfa_Romeo_33_Stradale_%28cropped%29.jpg/330px-Alfa_Romeo_33_Stradale_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_33_Stradale_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Original: Alexandre Prevot from Nancy, France / Derivative work: Danyele",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/145/1",
       "name": "Alfa Romeo 145, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/145/g_1994_2881/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/145/g_1994_2881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1998_Alfa_Romeo_145_BS_O24.jpg/330px-1998_Alfa_Romeo_145_BS_O24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Alfa_Romeo_145_BS_O24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/146/1",
       "name": "Alfa Romeo 146, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/146/g_1995_2887/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/146/g_1995_2887/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Alfa_Romeo_146_base_model_rear_%28Portugal%29.jpg/330px-Alfa_Romeo_146_base_model_rear_%28Portugal%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_146_base_model_rear_(Portugal).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alfa_romeo/147/1",
       "name": "Alfa Romeo 147, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/147/g_2000_2888/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/147/g_2000_2888/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2003_Alfa_Romeo_147_3-door_in_Africa_Grey%2C_front_right%2C_06-05-2025.jpg/330px-2003_Alfa_Romeo_147_3-door_in_Africa_Grey%2C_front_right%2C_06-05-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Alfa_Romeo_147_3-door_in_Africa_Grey,_front_right,_06-05-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "alfa_romeo/155/1",
       "name": "Alfa Romeo 155, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/155/g_1992_2889/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/155/g_1992_2889/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/1992_Alfa_Romeo_155_Cloverleaf_Q4.jpg/330px-1992_Alfa_Romeo_155_Cloverleaf_Q4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Alfa_Romeo_155_Cloverleaf_Q4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/156/1",
       "name": "Alfa Romeo 156, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/156/g_1997_2890/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/156/g_1997_2890/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Alfa_156_berlina_932.jpg/330px-Alfa_156_berlina_932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_156_berlina_932.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Salexx156",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/159/1",
       "name": "Alfa Romeo 159, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/159/g_2005_9044/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/159/g_2005_9044/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Alfa_159_grey.jpg/330px-Alfa_159_grey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_159_grey.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "David Villarreal Fernández",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "alfa_romeo/164/1",
       "name": "Alfa Romeo 164, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/164/g_1987_2892/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/164/g_1987_2892/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Alfa-Romeo_164_V6_%281988%29.jpg/330px-Alfa-Romeo_164_V6_%281988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa-Romeo_164_V6_(1988).jpg",
+      "license": "CC BY 2.0",
+      "author": "Andrew Bone",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alfa_romeo/166/1",
       "name": "Alfa Romeo 166, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/166/g_1998_9038/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/166/g_1998_9038/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Alfa_Romeo_166_pre-facelift.jpg/330px-Alfa_Romeo_166_pre-facelift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_166_pre-facelift.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alfa_romeo/4c/1",
       "name": "Alfa Romeo 4C, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/4c/g_2013_2896/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/4c/g_2013_2896/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Festival_automobile_international_2014_-_Alfa_Romeo_4C_-_009.jpg/330px-Festival_automobile_international_2014_-_Alfa_Romeo_4C_-_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2014_-_Alfa_Romeo_4C_-_009.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alfa_romeo/75/1",
       "name": "Alfa Romeo 75, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/75/g_1985_2897/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/75/g_1985_2897/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/75-Twinspark-1.jpg/330px-75-Twinspark-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:75-Twinspark-1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matthias v.d. Elbe",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/8c/1",
       "name": "Alfa Romeo 8C, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/8c/g_2007_10515/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/8c/g_2007_10515/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/AR8C-Competizione.jpg/330px-AR8C-Competizione.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AR8C-Competizione.jpg",
+      "license": "CC BY 2.0",
+      "author": "Keanan from Orlando, United States",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alfa_romeo/90/1",
       "name": "Alfa Romeo 90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/90/g_1984_24441/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/90/g_1984_24441/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Le_Bourget%2C_Seine-Saint-Denis_-_France_%285045341352%29.jpg/330px-Le_Bourget%2C_Seine-Saint-Denis_-_France_%285045341352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Le_Bourget,_Seine-Saint-Denis_-_France_(5045341352).jpg",
+      "license": "CC BY 2.0",
+      "author": "Mic from Reading - Berkshire, United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alfa_romeo/brera/1",
       "name": "Alfa Romeo Brera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/brera/g_2005_3499/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/brera/g_2005_3499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2007_Alfa_Romeo_Brera_V6_coupe_%2823416268426%29.jpg/330px-2007_Alfa_Romeo_Brera_V6_coupe_%2823416268426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Alfa_Romeo_Brera_V6_coupe_(23416268426).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alfa_romeo/giulia/1",
       "name": "Alfa Romeo Giulia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/giulia/g_1962_10514/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulia/g_1962_10514/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Alfa_Romeo_Giulia_Super_%28cropped%29.jpg/330px-Alfa_Romeo_Giulia_Super_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_Super_(cropped).jpg",
+      "license": "Public domain",
+      "author": "Kelebek"
     },
     {
       "id": "alfa_romeo/giulia/2",
       "name": "Alfa Romeo Giulia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/giulia/g_2017_25378/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulia/g_2017_25378/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Alfa_Romeo_GIULIA_2.0_TURBO_TI_%283BA-95220%29_front.jpg/330px-Alfa_Romeo_GIULIA_2.0_TURBO_TI_%283BA-95220%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_GIULIA_2.0_TURBO_TI_(3BA-95220)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/giulietta/1",
       "name": "Alfa Romeo Giulietta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_1954_10557/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_1954_10557/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1956_Alfa_Romeo_Giulietta_Sprint_Veloce_Alleggerita_1.jpg/330px-1956_Alfa_Romeo_Giulietta_Sprint_Veloce_Alleggerita_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1956_Alfa_Romeo_Giulietta_Sprint_Veloce_Alleggerita_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/giulietta/2",
       "name": "Alfa Romeo Giulietta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_1977_10560/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_1977_10560/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Alfa_Romeo_Giulietta_1984.jpg/330px-Alfa_Romeo_Giulietta_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulietta_1984.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alfa_romeo/giulietta/3",
       "name": "Alfa Romeo Giulietta, 3 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_2010_1962/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/giulietta/g_2010_1962/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2011_Alfa_Romeo_Giulietta_Veloce_JTDm-2_2.0_Front.jpg/330px-2011_Alfa_Romeo_Giulietta_Veloce_JTDm-2_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Alfa_Romeo_Giulietta_Veloce_JTDm-2_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/gt/1",
       "name": "Alfa Romeo GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/gt/g_2003_2901/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/gt/g_2003_2901/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Alfa_Romeo_GT_2.0_JTS_%2837281277565%29.jpg/330px-Alfa_Romeo_GT_2.0_JTS_%2837281277565%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_GT_2.0_JTS_(37281277565).jpg",
+      "license": "CC BY 2.0",
+      "author": "Dennis Elzinga",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alfa_romeo/gtv/1",
       "name": "Alfa Romeo GTV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/gtv/g_1995_2902/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/gtv/g_1995_2902/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Alfa_Romeo_Coup%C3%A8_Gtv_%2814393329595%29.jpg/330px-Alfa_Romeo_Coup%C3%A8_Gtv_%2814393329595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Coup%C3%A8_Gtv_(14393329595).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "photobeppus",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "alfa_romeo/junior/1",
@@ -124,37 +238,72 @@
     {
       "id": "alfa_romeo/junior/2",
       "name": "Alfa Romeo Junior, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/junior/g_2024_21903/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/junior/g_2024_21903/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Alfa_Romeo_Junior_Ibrida_DSC_7219.jpg/330px-Alfa_Romeo_Junior_Ibrida_DSC_7219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Junior_Ibrida_DSC_7219.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/milano/1",
       "name": "Alfa Romeo Milano, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/milano/g_1986_20374/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/milano/g_1986_20374/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Alfa_Romeo_Milano_in_red%2C_front_left.jpg/330px-Alfa_Romeo_Milano_in_red%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Milano_in_red,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "alfa_romeo/mi-to/1",
       "name": "Alfa Romeo MiTo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/mi-to/g_2008_1846/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/mi-to/g_2008_1846/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Alfa-Romeo_MiTO_%28Schaffhausen%2C_2021%29_%28cropped%29.jpg/330px-Alfa-Romeo_MiTO_%28Schaffhausen%2C_2021%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa-Romeo_MiTO_(Schaffhausen,_2021)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JoachimKohler-HB",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/spider/2",
       "name": "Alfa Romeo Spider, 2 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/spider/g_1995_2904/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/spider/g_1995_2904/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/1996_Alfa_Romeo_Spider_%2835228936336%29.jpg/330px-1996_Alfa_Romeo_Spider_%2835228936336%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Alfa_Romeo_Spider_(35228936336).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Hugh Llewelyn from Keynsham, UK",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "alfa_romeo/spider/3",
       "name": "Alfa Romeo Spider, 3 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/spider/g_2005_9040/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/spider/g_2005_9040/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Alfa_Romeo_Spider_%28Type_939%29.jpg/330px-Alfa_Romeo_Spider_%28Type_939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Spider_(Type_939).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Shu1188",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/stelvio/1",
       "name": "Alfa Romeo Stelvio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/stelvio/g_2016_7357/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/stelvio/g_2016_7357/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Alfa_Romeo_Stelvio_Suv_Free_Car_Picture_-_Give_Credit_Via_Link.%28cropped%29.jpg/330px-Alfa_Romeo_Stelvio_Suv_Free_Car_Picture_-_Give_Credit_Via_Link.%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Stelvio_Suv_Free_Car_Picture_-_Give_Credit_Via_Link.(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Motor Verso",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "alfa_romeo/tonale/1",
       "name": "Alfa Romeo Tonale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/tonale/g_2022_18008/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/tonale/g_2022_18008/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2023-AR-Tonale-01_%28bearb_Sp_2%29.jpg/330px-2023-AR-Tonale-01_%28bearb_Sp_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023-AR-Tonale-01_(bearb_Sp_2).jpg",
+      "license": "CC BY 4.0",
+      "author": "Matthias v.d. Elbe",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

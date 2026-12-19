@@ -4,592 +4,1172 @@
     {
       "id": "bmw/02_e10/1",
       "name": "BMW 02 (E10), 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/02_e10/g_1966_11915/"
+      "source": "https://www.drom.ru/catalog/bmw/02_e10/g_1966_11915/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Blackrock%2C_Co_Dublin_-_Ireland_%284799982672%29.jpg/330px-Blackrock%2C_Co_Dublin_-_Ireland_%284799982672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Blackrock,_Co_Dublin_-_Ireland_(4799982672).jpg",
+      "license": "CC BY 2.0",
+      "author": "Mic from Reading - Berkshire, United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/1-series/1",
       "name": "BMW 1-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2004_8022/"
+      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2004_8022/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/BMW_E87_front_20080417.jpg/330px-BMW_E87_front_20080417.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_E87_front_20080417.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "bmw/1-series/2",
       "name": "BMW 1-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2012_1965/"
+      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2012_1965/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/BMW_118i_Urban_Line_%28F20%29_%E2%80%93_Frontansicht%2C_10._M%C3%A4rz_2012%2C_D%C3%BCsseldorf.jpg/330px-BMW_118i_Urban_Line_%28F20%29_%E2%80%93_Frontansicht%2C_10._M%C3%A4rz_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_118i_Urban_Line_(F20)_%E2%80%93_Frontansicht,_10._M%C3%A4rz_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/1-series/3",
       "name": "BMW 1-Series, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2019_16782/"
+      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2019_16782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2019_BMW_118i_SE_1.5_Front.jpg/330px-2019_BMW_118i_SE_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BMW_118i_SE_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/1-series/4",
       "name": "BMW 1-Series, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2024_23280/"
+      "source": "https://www.drom.ru/catalog/bmw/1-series/g_2024_23280/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/BMW_120_%28F70%29_DSC_8216.jpg/330px-BMW_120_%28F70%29_DSC_8216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_120_(F70)_DSC_8216.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/1m/1",
       "name": "BMW 1M, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/1m/g_2010_11907/"
+      "source": "https://www.drom.ru/catalog/bmw/1m/g_2010_11907/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/BMW_1M_-_Flickr_-_Alexandre_Pr%C3%A9vot_%287%29_%28cropped%29.jpg/330px-BMW_1M_-_Flickr_-_Alexandre_Pr%C3%A9vot_%287%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_1M_-_Flickr_-_Alexandre_Pr%C3%A9vot_(7)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "bmw/2-series/1",
       "name": "BMW 2-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/2-series/g_2014_2138/"
+      "source": "https://www.drom.ru/catalog/bmw/2-series/g_2014_2138/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2014-2018_BMW_M235i_%28F22%29_coupe_%282018-07-30%29_01.jpg/330px-2014-2018_BMW_M235i_%28F22%29_coupe_%282018-07-30%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014-2018_BMW_M235i_(F22)_coupe_(2018-07-30)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/2-series/2",
       "name": "BMW 2-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/2-series/g_2021_13766/"
+      "source": "https://www.drom.ru/catalog/bmw/2-series/g_2021_13766/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/BMW_G42_1X7A0370.jpg/330px-BMW_G42_1X7A0370.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G42_1X7A0370.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/2-series_active_tourer/1",
       "name": "BMW 2-Series Active Tourer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/2-series_active_tourer/g_2014_7519/"
+      "source": "https://www.drom.ru/catalog/bmw/2-series_active_tourer/g_2014_7519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2016_BMW_218i_%28F45%29_Active_Tourer_hatchback_%282017-11-28%29_01.jpg/330px-2016_BMW_218i_%28F45%29_Active_Tourer_hatchback_%282017-11-28%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_BMW_218i_(F45)_Active_Tourer_hatchback_(2017-11-28)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/2-series_active_tourer/2",
       "name": "BMW 2-Series Active Tourer, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/2-series_active_tourer/g_2022_17431/"
+      "source": "https://www.drom.ru/catalog/bmw/2-series_active_tourer/g_2022_17431/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/BMW_U06_IMG_6802.jpg/330px-BMW_U06_IMG_6802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_U06_IMG_6802.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/2-series_gran_tourer/1",
       "name": "BMW 2-Series Gran Tourer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/2-series_gran_tourer/g_2015_17430/"
+      "source": "https://www.drom.ru/catalog/bmw/2-series_gran_tourer/g_2015_17430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/BMW_2_Gran_Tourer_071840.jpg/330px-BMW_2_Gran_Tourer_071840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_2_Gran_Tourer_071840.jpg",
+      "license": "CC0",
+      "author": "Trop86",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "bmw/3-series/1",
       "name": "BMW 3-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1975_8069/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1975_8069/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/E21_BMW_316.jpg/330px-E21_BMW_316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:E21_BMW_316.jpg",
+      "license": "CC0",
+      "author": "Jeroen Coebergh",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "bmw/3-series/2",
       "name": "BMW 3-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1981_6242/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1981_6242/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1986_BMW_325i_Automatic_2.5_Front.jpg/330px-1986_BMW_325i_Automatic_2.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_BMW_325i_Automatic_2.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/3-series/3",
       "name": "BMW 3-Series, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1992_15971/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1992_15971/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/1991-1996_BMW_318i_%28E36%29_sedan_%282011-04-02%29_01.jpg/330px-1991-1996_BMW_318i_%28E36%29_sedan_%282011-04-02%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991-1996_BMW_318i_(E36)_sedan_(2011-04-02)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/3-series/4",
       "name": "BMW 3-Series, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1998_5462/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_1998_5462/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/BMW_E46_front_20080328.jpg/330px-BMW_E46_front_20080328.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_E46_front_20080328.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "bmw/3-series/5",
       "name": "BMW 3-Series, 5 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2006_5391/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2006_5391/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2005-2008_BMW_320i_%28E90%29_sedan_%282011-07-17%29_01.jpg/330px-2005-2008_BMW_320i_%28E90%29_sedan_%282011-07-17%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2008_BMW_320i_(E90)_sedan_(2011-07-17)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/3-series/6",
       "name": "BMW 3-Series, 6 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2011_1809/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2011_1809/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2012_BMW_318d_Sport_Automatic_2.0.jpg/330px-2012_BMW_318d_Sport_Automatic_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_BMW_318d_Sport_Automatic_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/3-series/7",
       "name": "BMW 3-Series, 7 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2018_8972/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2018_8972/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2019_BMW_318d_SE_Automatic_2.0_Front.jpg/330px-2019_BMW_318d_SE_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BMW_318d_SE_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/3-series/8",
       "name": "BMW 3-Series, 8 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2026_25356/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series/g_2026_25356/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/BMW_M350_xDrive_Limousine_in_der_BMW_Welt_Bild_5_2026-10-18_%28cropped%29.jpg/330px-BMW_M350_xDrive_Limousine_in_der_BMW_Welt_Bild_5_2026-10-18_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M350_xDrive_Limousine_in_der_BMW_Welt_Bild_5_2026-10-18_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Strubbl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/3-series_gran_turismo/1",
       "name": "BMW 3-Series Gran Turismo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series_gran_turismo/g_2013_23596/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series_gran_turismo/g_2013_23596/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/BMW_320d_GT_Luxury_Line_%28F34%29_%E2%80%93_Frontansicht%2C_21._Dezember_2013%2C_D%C3%BCsseldorf.jpg/330px-BMW_320d_GT_Luxury_Line_%28F34%29_%E2%80%93_Frontansicht%2C_21._Dezember_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_320d_GT_Luxury_Line_(F34)_%E2%80%93_Frontansicht,_21._Dezember_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/3-series_gran_turismo/6",
       "name": "BMW 3-Series Gran Turismo, 6 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/3-series_gran_turismo/g_2013_2073/"
+      "source": "https://www.drom.ru/catalog/bmw/3-series_gran_turismo/g_2013_2073/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/BMW_318d_GT_Modern_Line_%28F34%29_%E2%80%93_Frontansicht%2C_31._August_2013%2C_M%C3%BCnster.jpg/330px-BMW_318d_GT_Modern_Line_%28F34%29_%E2%80%93_Frontansicht%2C_31._August_2013%2C_M%C3%BCnster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_318d_GT_Modern_Line_(F34)_%E2%80%93_Frontansicht,_31._August_2013,_M%C3%BCnster.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/321/1",
       "name": "BMW 321, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/321/g_1939_11958/"
+      "source": "https://www.drom.ru/catalog/bmw/321/g_1939_11958/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/BMW_321.JPG/330px-BMW_321.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_321.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Schwer13",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "bmw/326/1",
       "name": "BMW 326, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/326/g_1936_11961/"
+      "source": "https://www.drom.ru/catalog/bmw/326/g_1936_11961/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/BMW_326_limousine_1938_as_before_but_slightly_cropped.jpg/330px-BMW_326_limousine_1938_as_before_but_slightly_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_326_limousine_1938_as_before_but_slightly_cropped.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "BMW_326_Limousine_1938.jpg : Lars-Göran Lindgren Sweden derivative work: Charles01 ( talk )",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "bmw/340/1",
       "name": "BMW 340, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/340/g_1949_11962/"
+      "source": "https://www.drom.ru/catalog/bmw/340/g_1949_11962/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/EMW_340_-_2022.jpg/330px-EMW_340_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:EMW_340_-_2022.jpg",
+      "license": "CC0",
+      "author": "Kirchenfan",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "bmw/4-series/1",
       "name": "BMW 4-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/4-series/g_2013_2074/"
+      "source": "https://www.drom.ru/catalog/bmw/4-series/g_2013_2074/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2018_BMW_420i_M_Sport_Automatic_2.0_Front_%281%29.jpg/330px-2018_BMW_420i_M_Sport_Automatic_2.0_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_BMW_420i_M_Sport_Automatic_2.0_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/4-series/2",
       "name": "BMW 4-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/4-series/g_2020_11592/"
+      "source": "https://www.drom.ru/catalog/bmw/4-series/g_2020_11592/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2020_BMW_420i_Sport_Automatic_2.0.jpg/330px-2020_BMW_420i_Sport_Automatic_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_BMW_420i_Sport_Automatic_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/5-series/1",
       "name": "BMW 5-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1972_8060/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1972_8060/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/BMW_525_%283538948081%29.jpg/330px-BMW_525_%283538948081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_525_(3538948081).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/5-series/2",
       "name": "BMW 5-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1981_8062/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1981_8062/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/1983_BMW_528i_%28E28%29_sedan_%2821539857803%29.jpg/330px-1983_BMW_528i_%28E28%29_sedan_%2821539857803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_BMW_528i_(E28)_sedan_(21539857803).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/5-series/3",
       "name": "BMW 5-Series, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1988_15694/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1988_15694/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1989_BMW_525i_%28E34%29_sedan_%282015-11-13%29_01.jpg/330px-1989_BMW_525i_%28E34%29_sedan_%282015-11-13%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_BMW_525i_(E34)_sedan_(2015-11-13)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/5-series/4",
       "name": "BMW 5-Series, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1995_5129/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_1995_5129/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2000-2003_BMW_525i_%28E39%29_Executive_sedan_%282010-10-02%29_01.jpg/330px-2000-2003_BMW_525i_%28E39%29_Executive_sedan_%282010-10-02%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2003_BMW_525i_(E39)_Executive_sedan_(2010-10-02)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/5-series/5",
       "name": "BMW 5-Series, 5 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2003_5138/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2003_5138/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2003_BMW_520i_SE_2.2_Front.jpg/330px-2003_BMW_520i_SE_2.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_BMW_520i_SE_2.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/5-series/6",
       "name": "BMW 5-Series, 6 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2009_4652/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2009_4652/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/BMW_550i_%28F10%29_%E2%80%93_Frontansicht_%282%29%2C_17._Juli_2011%2C_Mettmann.jpg/330px-BMW_550i_%28F10%29_%E2%80%93_Frontansicht_%282%29%2C_17._Juli_2011%2C_Mettmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_550i_(F10)_%E2%80%93_Frontansicht_(2),_17._Juli_2011,_Mettmann.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/5-series/7",
       "name": "BMW 5-Series, 7 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2016_7380/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2016_7380/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2018_BMW_520d_M_Sport_Automatic_2.0_%281%29.jpg/330px-2018_BMW_520d_M_Sport_Automatic_2.0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_BMW_520d_M_Sport_Automatic_2.0_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/5-series/8",
       "name": "BMW 5-Series, 8 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2023_21052/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series/g_2023_21052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/BMW_G60_520i_1X7A2443.jpg/330px-BMW_G60_520i_1X7A2443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/5-series_gran_turismo/1",
       "name": "BMW 5-Series Gran Turismo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series_gran_turismo/g_2009_23177/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series_gran_turismo/g_2009_23177/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/BMW_5_SERIES_GRAN_TURISMO_%28F07%29_China_%2811%29.jpg/330px-BMW_5_SERIES_GRAN_TURISMO_%28F07%29_China_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_5_SERIES_GRAN_TURISMO_(F07)_China_(11).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/5-series_gran_turismo/6",
       "name": "BMW 5-Series Gran Turismo, 6 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/5-series_gran_turismo/g_2009_4655/"
+      "source": "https://www.drom.ru/catalog/bmw/5-series_gran_turismo/g_2009_4655/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2010_BMW_550i_Gran_Turismo_front_--_2010_DC.jpg/330px-2010_BMW_550i_Gran_Turismo_front_--_2010_DC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_BMW_550i_Gran_Turismo_front_--_2010_DC.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "bmw/503/1",
       "name": "BMW 503, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/503/g_1956_14599/"
+      "source": "https://www.drom.ru/catalog/bmw/503/g_1956_14599/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/BMW_503_Coup%C3%A9_%285746741521%29.jpg/330px-BMW_503_Coup%C3%A9_%285746741521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_503_Coup%C3%A9_(5746741521).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/6-series/1",
       "name": "BMW 6-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/6-series/g_1975_9122/"
+      "source": "https://www.drom.ru/catalog/bmw/6-series/g_1975_9122/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_633_CSi_Front-Side.JPG/330px-BMW_633_CSi_Front-Side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_633_CSi_Front-Side.JPG",
+      "license": "CC BY-SA 2.5",
+      "author": "galant",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
     },
     {
       "id": "bmw/6-series/2",
       "name": "BMW 6-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/6-series/g_2003_8456/"
+      "source": "https://www.drom.ru/catalog/bmw/6-series/g_2003_8456/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2008_BMW_650i_%28E63_MY08%29_coupe_%282015-07-16%29_01.jpg/330px-2008_BMW_650i_%28E63_MY08%29_coupe_%282015-07-16%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_BMW_650i_(E63_MY08)_coupe_(2015-07-16)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/6-series/3",
       "name": "BMW 6-Series, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/6-series/g_2011_1600/"
+      "source": "https://www.drom.ru/catalog/bmw/6-series/g_2011_1600/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BMW_6-Series_Coup%C3%A9_%28F13%29_640d_%282012%29_%2853326808963%29.jpg/330px-BMW_6-Series_Coup%C3%A9_%28F13%29_640d_%282012%29_%2853326808963%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_6-Series_Coup%C3%A9_(F13)_640d_(2012)_(53326808963).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/6-series_gran_turismo/1",
       "name": "BMW 6-Series Gran Turismo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/6-series_gran_turismo/g_2017_7671/"
+      "source": "https://www.drom.ru/catalog/bmw/6-series_gran_turismo/g_2017_7671/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/BMW_640d_GT_xDrive_1X7A0311.jpg/330px-BMW_640d_GT_xDrive_1X7A0311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_640d_GT_xDrive_1X7A0311.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/600/1",
       "name": "BMW 600, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/600/g_1957_24366/"
+      "source": "https://www.drom.ru/catalog/bmw/600/g_1957_24366/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/1958_BMW_600_in_White_over_Red%2C_front_left_%28Greenwich_2023%29.jpg/330px-1958_BMW_600_in_White_over_Red%2C_front_left_%28Greenwich_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1958_BMW_600_in_White_over_Red,_front_left_(Greenwich_2023).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bmw/7-series/1",
       "name": "BMW 7-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/7-series/g_1977_8133/"
+      "source": "https://www.drom.ru/catalog/bmw/7-series/g_1977_8133/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/1977_BMW_733i_%28E23%29_%2852830035314%29.jpg/330px-1977_BMW_733i_%28E23%29_%2852830035314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_BMW_733i_(E23)_(52830035314).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/7-series/2",
       "name": "BMW 7-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/7-series/g_1986_6249/"
+      "source": "https://www.drom.ru/catalog/bmw/7-series/g_1986_6249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/BMW_730i_%28E32%29_registered_August_1990_2986cc.jpg/330px-BMW_730i_%28E32%29_registered_August_1990_2986cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_730i_(E32)_registered_August_1990_2986cc.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/7-series/3",
       "name": "BMW 7-Series, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/7-series/g_1994_8996/"
+      "source": "https://www.drom.ru/catalog/bmw/7-series/g_1994_8996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/BMW_E38_750_IL_%281999%29_1X7A0278.jpg/330px-BMW_E38_750_IL_%281999%29_1X7A0278.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_E38_750_IL_(1999)_1X7A0278.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/7-series/4",
       "name": "BMW 7-Series, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2001_4666/"
+      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2001_4666/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/BMW_745i_E65_Black_Sapphire_Metallic_01.jpg/330px-BMW_745i_E65_Black_Sapphire_Metallic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_745i_E65_Black_Sapphire_Metallic_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/7-series/5",
       "name": "BMW 7-Series, 5 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2008_4152/"
+      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2008_4152/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2009_BMW_740i_%28F01%29_sedan_01.jpg/330px-2009_BMW_740i_%28F01%29_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_BMW_740i_(F01)_sedan_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/7-series/6",
       "name": "BMW 7-Series, 6 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2015_3720/"
+      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2015_3720/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2017_BMW_750i_%28G12%29_front_3.23.18.jpg/330px-2017_BMW_750i_%28G12%29_front_3.23.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_BMW_750i_(G12)_front_3.23.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/7-series/7",
       "name": "BMW 7-Series, 7 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2022_17083/"
+      "source": "https://www.drom.ru/catalog/bmw/7-series/g_2022_17083/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/BMW_G70_M760e_xDrive_DSC_7348.jpg/330px-BMW_G70_M760e_xDrive_DSC_7348.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G70_M760e_xDrive_DSC_7348.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/8-series/1",
       "name": "BMW 8-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/8-series/g_1989_2435/"
+      "source": "https://www.drom.ru/catalog/bmw/8-series/g_1989_2435/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/BMW_840_Ci_%287724204324%29_%28cropped%29.jpg/330px-BMW_840_Ci_%287724204324%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_840_Ci_(7724204324)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/8-series/2",
       "name": "BMW 8-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/8-series/g_2018_8405/"
+      "source": "https://www.drom.ru/catalog/bmw/8-series/g_2018_8405/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2019_BMW_8-Series_M850i_xDrive_Coup%C3%A9.jpg/330px-2019_BMW_8-Series_M850i_xDrive_Coup%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BMW_8-Series_M850i_xDrive_Coup%C3%A9.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/e3/1",
       "name": "BMW E3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/e3/g_1968_11968/"
+      "source": "https://www.drom.ru/catalog/bmw/e3/g_1968_11968/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2800frnt-weiss_Villa-Erba-2022-05-23_resized.jpg/330px-2800frnt-weiss_Villa-Erba-2022-05-23_resized.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2800frnt-weiss_Villa-Erba-2022-05-23_resized.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Wikisympathisant",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/e9/1",
       "name": "BMW E9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/e9/g_1968_11969/"
+      "source": "https://www.drom.ru/catalog/bmw/e9/g_1968_11969/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BMWE9CSc.jpg/330px-BMWE9CSc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMWE9CSc.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Olli1800",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bmw/i3/1",
       "name": "BMW i3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/i3/g_2013_2436/"
+      "source": "https://www.drom.ru/catalog/bmw/i3/g_2013_2436/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2018_BMW_i3_facelift_%281%29.jpg/330px-2018_BMW_i3_facelift_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_BMW_i3_facelift_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/i3/2",
       "name": "BMW i3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/i3/g_2022_15385/"
+      "source": "https://www.drom.ru/catalog/bmw/i3/g_2022_15385/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BMW_i3_%28G28%29_China.jpg/330px-BMW_i3_%28G28%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_i3_(G28)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/i3/3",
       "name": "BMW i3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/i3/g_2026_25418/"
+      "source": "https://www.drom.ru/catalog/bmw/i3/g_2026_25418/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/BMW_i3_%28NA8%29_China.jpg/330px-BMW_i3_%28NA8%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_i3_(NA8)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/i4/1",
       "name": "BMW i4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/i4/g_2021_13429/"
+      "source": "https://www.drom.ru/catalog/bmw/i4/g_2021_13429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/BMW_i4_IMG_6695.jpg/330px-BMW_i4_IMG_6695.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/i5/1",
       "name": "BMW i5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/i5/g_2023_21051/"
+      "source": "https://www.drom.ru/catalog/bmw/i5/g_2023_21051/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/BMW_i5_1X7A1826.jpg/330px-BMW_i5_1X7A1826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_i5_1X7A1826.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/i7/1",
       "name": "BMW i7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/i7/g_2022_17355/"
+      "source": "https://www.drom.ru/catalog/bmw/i7/g_2022_17355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/BMW_i7_xDrive60_1X7A7476.jpg/330px-BMW_i7_xDrive60_1X7A7476.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_i7_xDrive60_1X7A7476.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/i8/1",
       "name": "BMW i8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/i8/g_2014_2262/"
+      "source": "https://www.drom.ru/catalog/bmw/i8/g_2014_2262/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2016_BMW_i8.jpg/330px-2016_BMW_i8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_BMW_i8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/isetta/1",
       "name": "BMW Isetta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/isetta/g_1955_23717/"
+      "source": "https://www.drom.ru/catalog/bmw/isetta/g_1955_23717/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/BMW_Isetta_-_Flickr_-_mick_-_Lumix.jpg/330px-BMW_Isetta_-_Flickr_-_mick_-_Lumix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Isetta_-_Flickr_-_mick_-_Lumix.jpg",
+      "license": "CC BY 2.0",
+      "author": "Mick from Northamptonshire, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/ix/1",
       "name": "BMW iX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/ix/g_2020_13065/"
+      "source": "https://www.drom.ru/catalog/bmw/ix/g_2020_13065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/BMW_iX_IAA_2021_1X7A0204.jpg/330px-BMW_iX_IAA_2021_1X7A0204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/ix1/1",
       "name": "BMW iX1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/ix1/g_2023_17373/"
+      "source": "https://www.drom.ru/catalog/bmw/ix1/g_2023_17373/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/BMW_iX1_xDrive30_%28U11%29_%E2%80%93_f_05052024.jpg/330px-BMW_iX1_xDrive30_%28U11%29_%E2%80%93_f_05052024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX1_xDrive30_(U11)_%E2%80%93_f_05052024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/ix2/1",
       "name": "BMW iX2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/ix2/g_2023_21040/"
+      "source": "https://www.drom.ru/catalog/bmw/ix2/g_2023_21040/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/BMW_iX2_xDrive30_IMG_8425.jpg/330px-BMW_iX2_xDrive30_IMG_8425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX2_xDrive30_IMG_8425.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/ix3/1",
       "name": "BMW iX3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/ix3/g_2020_20690/"
+      "source": "https://www.drom.ru/catalog/bmw/ix3/g_2020_20690/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/BMW_iX3_G08_IMG_4895.jpg/330px-BMW_iX3_G08_IMG_4895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX3_G08_IMG_4895.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/ix3/2",
       "name": "BMW iX3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/ix3/g_2026_25245/"
+      "source": "https://www.drom.ru/catalog/bmw/ix3/g_2026_25245/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/BMW_iX3_50_xDrive_M_Sportpaket_Pro_%28NA5%29_%E2%80%93_f_17052026.jpg/330px-BMW_iX3_50_xDrive_M_Sportpaket_Pro_%28NA5%29_%E2%80%93_f_17052026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_M_Sportpaket_Pro_(NA5)_%E2%80%93_f_17052026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/ix4/1",
       "name": "BMW iX4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/ix4/g_2026_25309/"
+      "source": "https://www.drom.ru/catalog/bmw/ix4/g_2026_25309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BMW_iX4_M60_xDrive_in_der_BMW_Welt_Bild_2_2026-10-18_%28cropped%29.jpg/330px-BMW_iX4_M60_xDrive_in_der_BMW_Welt_Bild_2_2026-10-18_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX4_M60_xDrive_in_der_BMW_Welt_Bild_2_2026-10-18_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Strubbl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/ix5/1",
       "name": "BMW iX5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/ix5/g_2026_24756/"
+      "source": "https://www.drom.ru/catalog/bmw/ix5/g_2026_24756/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg/330px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m1/1",
       "name": "BMW M1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m1/g_1978_24249/"
+      "source": "https://www.drom.ru/catalog/bmw/m1/g_1978_24249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/BMW_M1%2C_front_right_%28Brooklyn%29.jpg/330px-BMW_M1%2C_front_right_%28Brooklyn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M1,_front_right_(Brooklyn).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bmw/m2/1",
       "name": "BMW M2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m2/g_2015_4006/"
+      "source": "https://www.drom.ru/catalog/bmw/m2/g_2015_4006/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2019_BMW_M2_Competition_Automatic_3.0_Front.jpg/330px-2019_BMW_M2_Competition_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BMW_M2_Competition_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m2/2",
       "name": "BMW M2, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m2/g_2023_17502/"
+      "source": "https://www.drom.ru/catalog/bmw/m2/g_2023_17502/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/BMW_G87_M2_Motorworld_Munich_1X7A0071.jpg/330px-BMW_G87_M2_Motorworld_Munich_1X7A0071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G87_M2_Motorworld_Munich_1X7A0071.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m3/1",
       "name": "BMW M3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m3/g_1986_8073/"
+      "source": "https://www.drom.ru/catalog/bmw/m3/g_1986_8073/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/1991_BMW_M3_Evo_II_BS_O24.jpg/330px-1991_BMW_M3_Evo_II_BS_O24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_BMW_M3_Evo_II_BS_O24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m3/2",
       "name": "BMW M3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m3/g_1992_8075/"
+      "source": "https://www.drom.ru/catalog/bmw/m3/g_1992_8075/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/1998_BMW_M3_Coupe_3.2.jpg/330px-1998_BMW_M3_Coupe_3.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_BMW_M3_Coupe_3.2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m3/3",
       "name": "BMW M3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m3/g_2000_8492/"
+      "source": "https://www.drom.ru/catalog/bmw/m3/g_2000_8492/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/BMW_E46_M3_Phoenix_Yellow_%281%29.jpg/330px-BMW_E46_M3_Phoenix_Yellow_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_E46_M3_Phoenix_Yellow_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m3/4",
       "name": "BMW M3, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m3/g_2006_1604/"
+      "source": "https://www.drom.ru/catalog/bmw/m3/g_2006_1604/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2008-2010_BMW_M3_%28E90%29_sedan_04.jpg/330px-2008-2010_BMW_M3_%28E90%29_sedan_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2010_BMW_M3_(E90)_sedan_04.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/m3/5",
       "name": "BMW M3, 5 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m3/g_2013_2192/"
+      "source": "https://www.drom.ru/catalog/bmw/m3/g_2013_2192/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2017_BMW_M3_%28F80%29_sedan_%282018-08-31%29_01.jpg/330px-2017_BMW_M3_%28F80%29_sedan_%282018-08-31%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_BMW_M3_(F80)_sedan_(2018-08-31)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m3/6",
       "name": "BMW M3, 6 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m3/g_2020_12166/"
+      "source": "https://www.drom.ru/catalog/bmw/m3/g_2020_12166/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2021_BMW_M3_Competition_Automatic_3.0_Front.jpg/330px-2021_BMW_M3_Competition_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_BMW_M3_Competition_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m4/1",
       "name": "BMW M4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m4/g_2013_2237/"
+      "source": "https://www.drom.ru/catalog/bmw/m4/g_2013_2237/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2016_BMW_M4_%28UK%29_front_view.jpg/330px-2016_BMW_M4_%28UK%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_BMW_M4_(UK)_front_view.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Hugh Llewelyn",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "bmw/m4/2",
       "name": "BMW M4, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m4/g_2020_12173/"
+      "source": "https://www.drom.ru/catalog/bmw/m4/g_2020_12173/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/BMW_M4_%28G82%29_1X7A0155.jpg/330px-BMW_M4_%28G82%29_1X7A0155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M4_(G82)_1X7A0155.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m5/1",
       "name": "BMW M5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m5/g_1985_8063/"
+      "source": "https://www.drom.ru/catalog/bmw/m5/g_1985_8063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Techno-Classica_2018%2C_Essen_%28IMG_8969%29_%28cropped%29.jpg/330px-Techno-Classica_2018%2C_Essen_%28IMG_8969%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Techno-Classica_2018,_Essen_(IMG_8969)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m5/2",
       "name": "BMW M5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m5/g_1988_8049/"
+      "source": "https://www.drom.ru/catalog/bmw/m5/g_1988_8049/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/BMW_M5_%2816249758041%29.jpg/330px-BMW_M5_%2816249758041%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M5_(16249758041).jpg",
+      "license": "CC BY 2.0",
+      "author": "FotoSleuth",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/m5/3",
       "name": "BMW M5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m5/g_1998_8997/"
+      "source": "https://www.drom.ru/catalog/bmw/m5/g_1998_8997/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/BMW_M5_E39_twins_%28cropped%29.jpg/330px-BMW_M5_E39_twins_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M5_E39_twins_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Neef - 2",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bmw/m5/4",
       "name": "BMW M5, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m5/g_2005_8065/"
+      "source": "https://www.drom.ru/catalog/bmw/m5/g_2005_8065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2007_BMW_M5_E60.jpg/330px-2007_BMW_M5_E60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_BMW_M5_E60.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m5/5",
       "name": "BMW M5, 5 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m5/g_2011_1607/"
+      "source": "https://www.drom.ru/catalog/bmw/m5/g_2011_1607/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BMW_M5_F10_%288694398487%29.jpg/330px-BMW_M5_F10_%288694398487%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M5_F10_(8694398487).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "bmw/m5/6",
       "name": "BMW M5, 6 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m5/g_2017_7649/"
+      "source": "https://www.drom.ru/catalog/bmw/m5/g_2017_7649/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2018_BMW_M5_Automatic_4.4.jpg/330px-2018_BMW_M5_Automatic_4.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_BMW_M5_Automatic_4.4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m5/7",
       "name": "BMW M5, 7 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m5/g_2024_23160/"
+      "source": "https://www.drom.ru/catalog/bmw/m5/g_2024_23160/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BMW_M5_%28G90%29_MYLE_Festival_2025_DSC_9648.jpg/330px-BMW_M5_%28G90%29_MYLE_Festival_2025_DSC_9648.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_MYLE_Festival_2025_DSC_9648.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m6/1",
       "name": "BMW M6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m6/g_1986_9342/"
+      "source": "https://www.drom.ru/catalog/bmw/m6/g_1986_9342/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1987_BMW_M6.jpg/330px-1987_BMW_M6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_BMW_M6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Justin Lippolis",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m6/2",
       "name": "BMW M6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m6/g_2005_8495/"
+      "source": "https://www.drom.ru/catalog/bmw/m6/g_2005_8495/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BMW_M6_E63_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2815%29.jpg/330px-BMW_M6_E63_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M6_E63_-_Flickr_-_Alexandre_Pr%C3%A9vot_(15).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "bmw/m6/3",
       "name": "BMW M6, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m6/g_2012_1814/"
+      "source": "https://www.drom.ru/catalog/bmw/m6/g_2012_1814/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2012_BMW_M6_%28F13%29_coupe_%282018-11-27%29_01.jpg/330px-2012_BMW_M6_%28F13%29_coupe_%282018-11-27%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_BMW_M6_(F13)_coupe_(2018-11-27)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/m8/1",
       "name": "BMW M8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/m8/g_2019_9905/"
+      "source": "https://www.drom.ru/catalog/bmw/m8/g_2019_9905/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BMW_M8_Competition_IMG_3364.jpg/330px-BMW_M8_Competition_IMG_3364.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M8_Competition_IMG_3364.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/neue_klasse/1",
       "name": "BMW Neue Klasse, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/neue_klasse/g_1967_19988/"
+      "source": "https://www.drom.ru/catalog/bmw/neue_klasse/g_1967_19988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/BMW_2000_CS_1.jpg/330px-BMW_2000_CS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_2000_CS_1.jpg",
+      "license": "Public domain",
+      "author": "Rudolf Stricker"
     },
     {
       "id": "bmw/x1/1",
       "name": "BMW X1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x1/g_2009_4535/"
+      "source": "https://www.drom.ru/catalog/bmw/x1/g_2009_4535/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/BMW_X1_%28US%2C_first_gen%29_%28cropped%29.jpg/330px-BMW_X1_%28US%2C_first_gen%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_X1_(US,_first_gen)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jason Lawrence",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/x1/2",
       "name": "BMW X1, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x1/g_2015_3712/"
+      "source": "https://www.drom.ru/catalog/bmw/x1/g_2015_3712/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BMW_X1_xDrive25d_%28F48%29_-_Frontansicht_%28cropped%29.jpg/330px-BMW_X1_xDrive25d_%28F48%29_-_Frontansicht_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_X1_xDrive25d_(F48)_-_Frontansicht_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "ThomasGigold",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x1/3",
       "name": "BMW X1, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x1/g_2023_17372/"
+      "source": "https://www.drom.ru/catalog/bmw/x1/g_2023_17372/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg/330px-2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_BMW_X1_sDrive18d_M_Sport_MHEV_Automatic_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x2/1",
       "name": "BMW X2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x2/g_2017_7937/"
+      "source": "https://www.drom.ru/catalog/bmw/x2/g_2017_7937/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2023_BMW_X2_sDrive18i_in_Missano_Blue%2C_front_right%2C_06-08-2025.jpg/330px-2023_BMW_X2_sDrive18i_in_Missano_Blue%2C_front_right%2C_06-08-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_BMW_X2_sDrive18i_in_Missano_Blue,_front_right,_06-08-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "bmw/x2/2",
       "name": "BMW X2, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x2/g_2023_21039/"
+      "source": "https://www.drom.ru/catalog/bmw/x2/g_2023_21039/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BMW_U10_IMG_9111.jpg/330px-BMW_U10_IMG_9111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_U10_IMG_9111.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x3/1",
       "name": "BMW X3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x3/g_2003_5576/"
+      "source": "https://www.drom.ru/catalog/bmw/x3/g_2003_5576/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2010_BMW_X3_SE_xDrive20d_-_1995cc_2.0_%28176PS%29_Diesel_-_Montego_Blue_-_05-2024%2C_Front.jpg/330px-2010_BMW_X3_SE_xDrive20d_-_1995cc_2.0_%28176PS%29_Diesel_-_Montego_Blue_-_05-2024%2C_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_BMW_X3_SE_xDrive20d_-_1995cc_2.0_(176PS)_Diesel_-_Montego_Blue_-_05-2024,_Front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Harvey Bold",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "bmw/x3/2",
       "name": "BMW X3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x3/g_2010_4017/"
+      "source": "https://www.drom.ru/catalog/bmw/x3/g_2010_4017/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2012_BMW_X3_%28F25%29_xDrive30d_wagon_%282018-11-22%29_01.jpg/330px-2012_BMW_X3_%28F25%29_xDrive30d_wagon_%282018-11-22%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_BMW_X3_(F25)_xDrive30d_wagon_(2018-11-22)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x3/3",
       "name": "BMW X3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x3/g_2017_7685/"
+      "source": "https://www.drom.ru/catalog/bmw/x3/g_2017_7685/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2018_BMW_X3_xDrive20d_M_Sport_Automatic_2.0_Front.jpg/330px-2018_BMW_X3_xDrive20d_M_Sport_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_BMW_X3_xDrive20d_M_Sport_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x3/4",
       "name": "BMW X3, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x3/g_2024_23211/"
+      "source": "https://www.drom.ru/catalog/bmw/x3/g_2024_23211/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/BMW_G45_20_DSC_7119.jpg/330px-BMW_G45_20_DSC_7119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_DSC_7119.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x4/1",
       "name": "BMW X4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x4/g_2014_2233/"
+      "source": "https://www.drom.ru/catalog/bmw/x4/g_2014_2233/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/BMW_X4_xDrive35d_M-Sportpaket_%28F26%29_%E2%80%93_Frontansicht%2C_11._April_2015%2C_D%C3%BCsseldorf.jpg/330px-BMW_X4_xDrive35d_M-Sportpaket_%28F26%29_%E2%80%93_Frontansicht%2C_11._April_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_X4_xDrive35d_M-Sportpaket_(F26)_%E2%80%93_Frontansicht,_11._April_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/x4/2",
       "name": "BMW X4, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x4/g_2018_8166/"
+      "source": "https://www.drom.ru/catalog/bmw/x4/g_2018_8166/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/BMW_X4_G02_Shishi_01_2022-04-23.jpg/330px-BMW_X4_G02_Shishi_01_2022-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_X4_G02_Shishi_01_2022-04-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x5/1",
       "name": "BMW X5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x5/g_1999_5122/"
+      "source": "https://www.drom.ru/catalog/bmw/x5/g_1999_5122/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2002_BMW_X5_Sport_Automatic_4.4_Front.jpg/330px-2002_BMW_X5_Sport_Automatic_4.4_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_BMW_X5_Sport_Automatic_4.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x5/2",
       "name": "BMW X5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x5/g_2006_5120/"
+      "source": "https://www.drom.ru/catalog/bmw/x5/g_2006_5120/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wiki_edit_x5.jpg/330px-Wiki_edit_x5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wiki_edit_x5.jpg",
+      "license": "CC BY 3.0",
+      "author": "Bikingshaun Shaun Cupp",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "bmw/x5/3",
       "name": "BMW X5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x5/g_2013_2087/"
+      "source": "https://www.drom.ru/catalog/bmw/x5/g_2013_2087/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2016_BMW_X5_xDrive40d_M_Sport_Automatic_3.0_Front.jpg/330px-2016_BMW_X5_xDrive40d_M_Sport_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_BMW_X5_xDrive40d_M_Sport_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x5/4",
       "name": "BMW X5, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x5/g_2018_8395/"
+      "source": "https://www.drom.ru/catalog/bmw/x5/g_2018_8395/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/BMW_G05_45e_IMG_3714.jpg/330px-BMW_G05_45e_IMG_3714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G05_45e_IMG_3714.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x5/5",
       "name": "BMW X5, 5 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x5/g_2026_24755/"
+      "source": "https://www.drom.ru/catalog/bmw/x5/g_2026_24755/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2026_BMW_X5_50e_xDrive_M_Sport.jpg/330px-2026_BMW_X5_50e_xDrive_M_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_BMW_X5_50e_xDrive_M_Sport.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x6/1",
       "name": "BMW X6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x6/g_2008_1611/"
+      "source": "https://www.drom.ru/catalog/bmw/x6/g_2008_1611/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2008-2010_BMW_X6_%28E71%29_xDrive35d_wagon_%282011-11-04%29.jpg/330px-2008-2010_BMW_X6_%28E71%29_xDrive35d_wagon_%282011-11-04%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2010_BMW_X6_(E71)_xDrive35d_wagon_(2011-11-04).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "bmw/x6/2",
       "name": "BMW X6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x6/g_2014_2229/"
+      "source": "https://www.drom.ru/catalog/bmw/x6/g_2014_2229/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2018_BMW_X6_%28F16%29_xDrive35i_wagon_%282018-10-30%29_01.jpg/330px-2018_BMW_X6_%28F16%29_xDrive35i_wagon_%282018-10-30%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_BMW_X6_(F16)_xDrive35i_wagon_(2018-10-30)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x6/3",
       "name": "BMW X6, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x6/g_2019_10021/"
+      "source": "https://www.drom.ru/catalog/bmw/x6/g_2019_10021/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/BMW_G06_IMG_3715.jpg/330px-BMW_G06_IMG_3715.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G06_IMG_3715.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/x7/1",
       "name": "BMW X7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/x7/g_2018_9048/"
+      "source": "https://www.drom.ru/catalog/bmw/x7/g_2018_9048/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BMW_G07_1X7A1696.jpg/330px-BMW_G07_1X7A1696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G07_1X7A1696.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/xm/1",
       "name": "BMW XM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/xm/g_2023_21750/"
+      "source": "https://www.drom.ru/catalog/bmw/xm/g_2023_21750/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/BMW_XM_%28G09%29_IMG_7778.jpg/330px-BMW_XM_%28G09%29_IMG_7778.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_IMG_7778.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/z1/1",
       "name": "BMW Z1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/z1/g_1988_2428/"
+      "source": "https://www.drom.ru/catalog/bmw/z1/g_1988_2428/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Red_BMW_Z1_HCC21.jpg/330px-Red_BMW_Z1_HCC21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red_BMW_Z1_HCC21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/z3/1",
       "name": "BMW Z3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/z3/g_1998_2432/"
+      "source": "https://www.drom.ru/catalog/bmw/z3/g_1998_2432/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/BMW_Z3_Coup%C3%A9_2.8i_%28E36%29.jpg/330px-BMW_Z3_Coup%C3%A9_2.8i_%28E36%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Z3_Coup%C3%A9_2.8i_(E36).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bmw/z4/1",
       "name": "BMW Z4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/z4/g_2002_8470/"
+      "source": "https://www.drom.ru/catalog/bmw/z4/g_2002_8470/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/BMW_Z4_2.2i_%28E85%29_%E2%80%93_Frontansicht_%282%29%2C_26._Juni_2011%2C_Mettmann.jpg/330px-BMW_Z4_2.2i_%28E85%29_%E2%80%93_Frontansicht_%282%29%2C_26._Juni_2011%2C_Mettmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_Z4_2.2i_(E85)_%E2%80%93_Frontansicht_(2),_26._Juni_2011,_Mettmann.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bmw/z4/2",
       "name": "BMW Z4, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/z4/g_2009_8477/"
+      "source": "https://www.drom.ru/catalog/bmw/z4/g_2009_8477/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2011_BMW_Z4_sDrive23i_M_Sport_Highline_2.5.jpg/330px-2011_BMW_Z4_sDrive23i_M_Sport_Highline_2.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_BMW_Z4_sDrive23i_M_Sport_Highline_2.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/z4/3",
       "name": "BMW Z4, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/z4/g_2018_8795/"
+      "source": "https://www.drom.ru/catalog/bmw/z4/g_2018_8795/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2019_BMW_Z4_M40i_Front.jpg/330px-2019_BMW_Z4_M40i_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BMW_Z4_M40i_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bmw/z8/1",
       "name": "BMW Z8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bmw/z8/g_2000_2433/"
+      "source": "https://www.drom.ru/catalog/bmw/z8/g_2000_2433/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2002_BMW_Z8_4.jpg/330px-2002_BMW_Z8_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_BMW_Z8_4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

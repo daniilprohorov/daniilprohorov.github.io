@@ -29,7 +29,12 @@
     {
       "id": "mitsubishi/asx/1",
       "name": "Mitsubishi ASX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/asx/g_2010_4373/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/asx/g_2010_4373/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2012_Mitsubishi_ASX_4_DI-D_4X4_1.8.jpg/330px-2012_Mitsubishi_ASX_4_DI-D_4X4_1.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Mitsubishi_ASX_4_DI-D_4X4_1.8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/asx/2",
@@ -49,7 +54,12 @@
     {
       "id": "mitsubishi/bravo/2",
       "name": "Mitsubishi Bravo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/bravo/g_1991_324/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/bravo/g_1991_324/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mitsubishi_Bravo_001.JPG/330px-Mitsubishi_Bravo_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Bravo_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/carisma/1",
@@ -59,22 +69,39 @@
     {
       "id": "mitsubishi/celeste/1",
       "name": "Mitsubishi Celeste, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/celeste/g_1975_18090/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/celeste/g_1975_18090/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1978_Mitsubishi_Celeste_%288956544123%29.jpg/330px-1978_Mitsubishi_Celeste_%288956544123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Mitsubishi_Celeste_(8956544123).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/challenger/1",
       "name": "Mitsubishi Challenger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/challenger/g_1996_4917/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/challenger/g_1996_4917/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1998-2000_Mitsubishi_Challenger_%28PA%29_wagon_02.jpg/330px-1998-2000_Mitsubishi_Challenger_%28PA%29_wagon_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2000_Mitsubishi_Challenger_(PA)_wagon_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/chariot/1",
       "name": "Mitsubishi Chariot, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/chariot/g_1983_20081/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/chariot/g_1983_20081/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1990_Mitsubishi_Nimbus_%28UC%29_GLX_van_%282015-07-16%29_01.jpg/330px-1990_Mitsubishi_Nimbus_%28UC%29_GLX_van_%282015-07-16%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Mitsubishi_Nimbus_(UC)_GLX_van_(2015-07-16)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/chariot/2",
       "name": "Mitsubishi Chariot, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/chariot/g_1991_4719/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/chariot/g_1991_4719/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1991-1994_Mitsubishi_Chariot.jpg/330px-1991-1994_Mitsubishi_Chariot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991-1994_Mitsubishi_Chariot.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsubishi/chariot_grandis/1",
@@ -84,117 +111,231 @@
     {
       "id": "mitsubishi/colt/1",
       "name": "Mitsubishi Colt, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1978_9612/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1978_9612/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mitsubishi_Colt_%281983%29_at_Schaffen-Diest_%282015%29.JPG/330px-Mitsubishi_Colt_%281983%29_at_Schaffen-Diest_%282015%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_(1983)_at_Schaffen-Diest_(2015).JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/colt/2",
       "name": "Mitsubishi Colt, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1984_9615/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1984_9615/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/1988_Mitsubishi_Colt_1.5_GLX_Automatic_%28cropped%29.jpg/330px-1988_Mitsubishi_Colt_1.5_GLX_Automatic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mitsubishi_Colt_1.5_GLX_Automatic_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/colt/3",
       "name": "Mitsubishi Colt, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1988_9617/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1988_9617/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Mitsubishi_Colt_%2846370303924%29.jpg/330px-Mitsubishi_Colt_%2846370303924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_(46370303924).jpg",
+      "license": "CC0",
+      "author": "Guillaume Vachey from Chalon sur Saone, France",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/colt/4",
       "name": "Mitsubishi Colt, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1992_9620/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1992_9620/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/1995_Mitsubishi_Colt_1.5_GLi_Automatic_%282%29_%28cropped%29.jpg/330px-1995_Mitsubishi_Colt_1.5_GLi_Automatic_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mitsubishi_Colt_1.5_GLi_Automatic_(2)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/colt/5",
       "name": "Mitsubishi Colt, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1995_8993/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_1995_8993/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mitsubishi_Colt_%28CE%29_%28cropped%29.jpg/330px-Mitsubishi_Colt_%28CE%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_(CE)_(cropped).jpg",
+      "license": "CC0",
+      "author": "crash71100",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/colt/6",
       "name": "Mitsubishi Colt, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_2002_955/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_2002_955/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Z30_Mitsubishi_Colt.jpg/330px-Z30_Mitsubishi_Colt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Z30_Mitsubishi_Colt.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/colt/7",
       "name": "Mitsubishi Colt, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_2023_18596/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt/g_2023_18596/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mitsubishi_Colt_%282023%29_1X7A1809.jpg/330px-Mitsubishi_Colt_%282023%29_1X7A1809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_(2023)_1X7A1809.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/colt_plus/6",
       "name": "Mitsubishi Colt Plus, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/colt_plus/g_2004_4833/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/colt_plus/g_2004_4833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Coltplus.jpg/330px-Coltplus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Coltplus.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Comyu",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/cordia/1",
       "name": "Mitsubishi Cordia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/cordia/g_1982_20196/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/cordia/g_1982_20196/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/1985_Mitsubishi_Cordia_%28AB%29_GSL_hatchback_%282009-09-17%29.jpg/330px-1985_Mitsubishi_Cordia_%28AB%29_GSL_hatchback_%282009-09-17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Mitsubishi_Cordia_(AB)_GSL_hatchback_(2009-09-17).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/debonair/1",
       "name": "Mitsubishi Debonair, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1964_16496/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1964_16496/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mitsubishi-DebonairExecutive.JPG/330px-Mitsubishi-DebonairExecutive.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi-DebonairExecutive.JPG",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/debonair/2",
       "name": "Mitsubishi Debonair, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1986_14436/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1986_14436/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mitsubishi_Debonair_V_001.JPG/330px-Mitsubishi_Debonair_V_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Debonair_V_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/debonair/3",
       "name": "Mitsubishi Debonair, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1992_306/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/debonair/g_1992_306/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Mitsubishi_Debonair_Executive_I_%28S22A%29_front.jpg/330px-Mitsubishi_Debonair_Executive_I_%28S22A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Debonair_Executive_I_(S22A)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/delica/1",
       "name": "Mitsubishi Delica, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1969_18020/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1969_18020/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Osaka_Auto_Messe_2018_%28437%29_-_Mitsubishi_DELICA_75_VAN_mid-year_1973.jpg/330px-Osaka_Auto_Messe_2018_%28437%29_-_Mitsubishi_DELICA_75_VAN_mid-year_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2018_(437)_-_Mitsubishi_DELICA_75_VAN_mid-year_1973.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/delica/2",
       "name": "Mitsubishi Delica, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1979_12573/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1979_12573/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1984_Mitsubishi_L300_campervan.jpg/330px-1984_Mitsubishi_L300_campervan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Mitsubishi_L300_campervan.jpg",
+      "license": "CC BY 2.0",
+      "author": "Charlie from United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/delica/3",
       "name": "Mitsubishi Delica, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1986_4291/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1986_4291/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mitsubishi_Delica_Van_003.JPG/330px-Mitsubishi_Delica_Van_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_Van_003.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/delica/4",
       "name": "Mitsubishi Delica, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1994_4293/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica/g_1994_4293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Mitsubishi_Delica_Cargo_001.JPG/330px-Mitsubishi_Delica_Cargo_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_Cargo_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/delica_d_2/1",
       "name": "Mitsubishi Delica D:2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2011_1387/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2011_1387/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mitsubishi_Delica_D-2_S.JPG/330px-Mitsubishi_Delica_D-2_S.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_D-2_S.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/delica_d_2/2",
       "name": "Mitsubishi Delica D:2, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2015_3969/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2015_3969/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Delica_D_2_MZ_NPG_FRONT.jpg/330px-Delica_D_2_MZ_NPG_FRONT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Delica_D_2_MZ_NPG_FRONT.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mee-san",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/delica_d_2/3",
       "name": "Mitsubishi Delica D:2, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2020_12681/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_2/g_2020_12681/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Mitsubishi_DELICA_D-2_HYBRID_MZ_Omnidirectional_Camera_Package_4WD.jpg/330px-Mitsubishi_DELICA_D-2_HYBRID_MZ_Omnidirectional_Camera_Package_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_DELICA_D-2_HYBRID_MZ_Omnidirectional_Camera_Package_4WD.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/delica_d_3/1",
       "name": "Mitsubishi Delica D:3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_3/g_2011_1467/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_3/g_2011_1467/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mitsubishi_DELICA_D3_G_%28BM20%29_front.JPG/330px-Mitsubishi_DELICA_D3_G_%28BM20%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_DELICA_D3_G_(BM20)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/delica_d_5/1",
       "name": "Mitsubishi Delica D:5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_5/g_2007_1139/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_d_5/g_2007_1139/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mitsubishi_Delica_D%E2%88%B65_M_in_Warm_White_Pearl%2C_front_right.jpg/330px-Mitsubishi_Delica_D%E2%88%B65_M_in_Warm_White_Pearl%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_D%E2%88%B65_M_in_Warm_White_Pearl,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/delica_mini/1",
       "name": "Mitsubishi Delica Mini, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica_mini/g_2022_17105/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_mini/g_2022_17105/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mitsubishi_DELICA_MINI_T_Premium_2WD_%284AA-B35A-HXTTZ%29.jpg/330px-Mitsubishi_DELICA_MINI_T_Premium_2WD_%284AA-B35A-HXTTZ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_DELICA_MINI_T_Premium_2WD_(4AA-B35A-HXTTZ).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/delica_mini/2",
       "name": "Mitsubishi Delica Mini, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/delica_mini/g_2025_23268/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/delica_mini/g_2025_23268/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mitsubishi_Delica_Mini_T_%28BA%29_%2726_%281%29.jpg/330px-Mitsubishi_Delica_Mini_T_%28BA%29_%2726_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_Mini_T_(BA)_%2726_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/destinator/1",
@@ -204,32 +345,60 @@
     {
       "id": "mitsubishi/diamante/1",
       "name": "Mitsubishi Diamante, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/diamante/g_1990_299/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/diamante/g_1990_299/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Early_Diamante.jpg/330px-Early_Diamante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Early_Diamante.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "mitsubishi/diamante/2",
       "name": "Mitsubishi Diamante, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/diamante/g_1995_4430/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/diamante/g_1995_4430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2nd-Mitsubishi-Diamante.jpg/330px-2nd-Mitsubishi-Diamante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd-Mitsubishi-Diamante.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mitsubishi/dignity/1",
       "name": "Mitsubishi Dignity, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/dignity/g_1999_304/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/dignity/g_1999_304/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mitsubishi_Dignity_front.jpg/330px-Mitsubishi_Dignity_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Dignity_front.jpg",
+      "license": "CC0",
+      "author": "Loadbeta",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/dignity/2",
       "name": "Mitsubishi Dignity, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/dignity/g_2012_1722/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/dignity/g_2012_1722/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mitsubishi_DIGNITY_VIP_%28BHGY51%29_front.JPG/330px-Mitsubishi_DIGNITY_VIP_%28BHGY51%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_DIGNITY_VIP_(BHGY51)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/dion/1",
       "name": "Mitsubishi Dion, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/dion/g_2000_4790/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/dion/g_2000_4790/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mitsubishi_Dion_001.JPG/330px-Mitsubishi_Dion_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Dion_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/eclipse/1",
       "name": "Mitsubishi Eclipse, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_1989_272/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_1989_272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mitsubishi_Eclipse_front_20080214.jpg/330px-Mitsubishi_Eclipse_front_20080214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_front_20080214.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/eclipse/2",
@@ -239,17 +408,32 @@
     {
       "id": "mitsubishi/eclipse/3",
       "name": "Mitsubishi Eclipse, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_1999_859/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_1999_859/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Mitsubishi_Eclipse_front_20080303.jpg/330px-Mitsubishi_Eclipse_front_20080303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_front_20080303.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/eclipse/4",
       "name": "Mitsubishi Eclipse, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_2005_8807/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse/g_2005_8807/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mitsubishi_Eclipse_DK4A_3.8_GT_V6_Quick_Silver_Pearl_-_front.jpg/330px-Mitsubishi_Eclipse_DK4A_3.8_GT_V6_Quick_Silver_Pearl_-_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_DK4A_3.8_GT_V6_Quick_Silver_Pearl_-_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/eclipse_cross/1",
       "name": "Mitsubishi Eclipse Cross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse_cross/g_2017_7948/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/eclipse_cross/g_2017_7948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2018_Mitsubishi_Eclipse_Cross%2C_front_2.29.20.jpg/330px-2018_Mitsubishi_Eclipse_Cross%2C_front_2.29.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Mitsubishi_Eclipse_Cross,_front_2.29.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/eclipse_cross/2",
@@ -264,72 +448,139 @@
     {
       "id": "mitsubishi/ek-active/1",
       "name": "Mitsubishi eK Active, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-active/g_2004_266/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-active/g_2004_266/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mitsubishi_eK_active.JPG/330px-Mitsubishi_eK_active.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_active.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/ek-classy/1",
       "name": "Mitsubishi eK classy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-classy/g_2003_267/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-classy/g_2003_267/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2004-2005_Mitsubishi_eK_Classy.jpg/330px-2004-2005_Mitsubishi_eK_Classy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2005_Mitsubishi_eK_Classy.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsubishi/ek-custom/1",
       "name": "Mitsubishi ek Custom, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-custom/g_2013_2026/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-custom/g_2013_2026/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mitsubishi_eK_custom_%28B11W%29_front.JPG/330px-Mitsubishi_eK_custom_%28B11W%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_custom_(B11W)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/ek_space/1",
       "name": "Mitsubishi eK Space, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2014_2122/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2014_2122/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mitsubishi_eK_SPACE_G_e-ASSIST_%28B11A%29_front.JPG/330px-Mitsubishi_eK_SPACE_G_e-ASSIST_%28B11A%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_SPACE_G_e-ASSIST_(B11A)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/ek_space/2",
       "name": "Mitsubishi eK Space, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2020_10698/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2020_10698/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mitsubishi_eK_space_G_2WD_%285AA-B34A-HXTDG%29.jpg/330px-Mitsubishi_eK_space_G_2WD_%285AA-B34A-HXTDG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_space_G_2WD_(5AA-B34A-HXTDG).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/ek_space/3",
       "name": "Mitsubishi eK Space, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2025_23269/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_space/g_2025_23269/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mitsubishi_eK_Space_G_2025_JAPAN_Front.jpg/330px-Mitsubishi_eK_Space_G_2025_JAPAN_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_Space_G_2025_JAPAN_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Suzuki-Ham",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/ek-sport/1",
       "name": "Mitsubishi eK Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-sport/g_2002_268/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-sport/g_2002_268/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/1st_generation_Mitsubishi_eK_Sport.jpg/330px-1st_generation_Mitsubishi_eK_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_generation_Mitsubishi_eK_Sport.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsubishi/ek-sport/2",
       "name": "Mitsubishi eK Sport, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-sport/g_2006_1100/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-sport/g_2006_1100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2nd_Mitsubishi_eK.JPG/330px-2nd_Mitsubishi_eK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Mitsubishi_eK.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/ek-wagon/1",
       "name": "Mitsubishi eK Wagon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2001_4761/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2001_4761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mitsubishi_ek_%E3%83%BBWagon_-_ja-a.jpg/330px-Mitsubishi_ek_%E3%83%BBWagon_-_ja-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_ek_%E3%83%BBWagon_-_ja-a.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "S-8500",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/ek-wagon/2",
       "name": "Mitsubishi eK Wagon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2006_4764/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2006_4764/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2006-2008_Mitsubishi_eK.jpg/330px-2006-2008_Mitsubishi_eK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2008_Mitsubishi_eK.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsubishi/ek-wagon/3",
       "name": "Mitsubishi eK Wagon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2013_4765/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2013_4765/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mitsubishi_eK_Wagon_M_B11W_0025.JPG/330px-Mitsubishi_eK_Wagon_M_B11W_0025.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_Wagon_M_B11W_0025.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/ek-wagon/4",
       "name": "Mitsubishi eK Wagon, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2019_9706/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek-wagon/g_2019_9706/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mitsubishi_eK_wagon_G_%285BA-B33W-LTCE%29_front.jpg/330px-Mitsubishi_eK_wagon_G_%285BA-B33W-LTCE%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_wagon_G_(5BA-B33W-LTCE)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/ek_x_ev/1",
       "name": "Mitsubishi eK X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ek_x_ev/g_2019_15561/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ek_x_ev/g_2019_15561/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mitsubishi_eK_X.jpg/330px-Mitsubishi_eK_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_X.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/ekxev/1",
       "name": "Mitsubishi eK X EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/ekxev/g_2022_24686/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/ekxev/g_2022_24686/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Mitsubishi_eK_X_EV_P_%28ZAA-B5AW-LDEB%29_front.jpg/330px-Mitsubishi_eK_X_EV_P_%28ZAA-B5AW-LDEB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_X_EV_P_(ZAA-B5AW-LDEB)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/emeraude/1",
@@ -339,7 +590,11 @@
     {
       "id": "mitsubishi/endeavor/1",
       "name": "Mitsubishi Endeavor, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/endeavor/g_2003_9625/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/endeavor/g_2003_9625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2004-2005_Mitsubishi_Endeavor_--_03-11-2011.jpg/330px-2004-2005_Mitsubishi_Endeavor_--_03-11-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2005_Mitsubishi_Endeavor_--_03-11-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mitsubishi/eterna/1",
@@ -374,67 +629,130 @@
     {
       "id": "mitsubishi/freeca/1",
       "name": "Mitsubishi Freeca, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/freeca/g_1997_2932/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/freeca/g_1997_2932/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mitsubishi_Freeca_of_USTV_DJ-3427_20100618a.jpg/330px-Mitsubishi_Freeca_of_USTV_DJ-3427_20100618a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Freeca_of_USTV_DJ-3427_20100618a.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Solomon203",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/fto/1",
       "name": "Mitsubishi FTO, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/fto/g_1994_4930/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/fto/g_1994_4930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/1994_fto_gpx_mivec.jpg/330px-1994_fto_gpx_mivec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_fto_gpx_mivec.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:DeLarge",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/galant/1",
       "name": "Mitsubishi Galant, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1970_18047/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1970_18047/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/1972_Mitsubishi_Galant_Colt_16L_%2830526675374%29.jpg/330px-1972_Mitsubishi_Galant_Colt_16L_%2830526675374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1972_Mitsubishi_Galant_Colt_16L_(30526675374).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/galant/2",
       "name": "Mitsubishi Galant, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1973_18043/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1973_18043/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/1974_Chrysler_Valiant_Galant_%28GC%29_GL_sedan_%2817856017705%29.jpg/330px-1974_Chrysler_Valiant_Galant_%28GC%29_GL_sedan_%2817856017705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Chrysler_Valiant_Galant_(GC)_GL_sedan_(17856017705).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/galant/3",
       "name": "Mitsubishi Galant, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1976_18038/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1976_18038/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1978_Mitsubishi_Galant_Sigma_1600SL_Super_A131A.jpg/330px-1978_Mitsubishi_Galant_Sigma_1600SL_Super_A131A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Mitsubishi_Galant_Sigma_1600SL_Super_A131A.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/galant/4",
       "name": "Mitsubishi Galant, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1980_18037/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1980_18037/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2nd_generation_Mitsubishi_Galant_%CE%A3_Turbo.jpg/330px-2nd_generation_Mitsubishi_Galant_%CE%A3_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_generation_Mitsubishi_Galant_%CE%A3_Turbo.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/galant/5",
       "name": "Mitsubishi Galant, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1984_12554/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1984_12554/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mitsubishi_Galant_%281%29.jpg/330px-Mitsubishi_Galant_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Galant_(1).jpg",
+      "license": "CC BY 2.0",
+      "author": "Joost J. Bakker from IJmuiden",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/galant/6",
       "name": "Mitsubishi Galant, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1987_6573/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1987_6573/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1989_Mitsubishi_Galant_in_red%2C_front_left.jpg/330px-1989_Mitsubishi_Galant_in_red%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Mitsubishi_Galant_in_red,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/galant/7",
       "name": "Mitsubishi Galant, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1992_4260/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1992_4260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/1994_Mitsubishi_Galant_GLSi_Automatic_2.0_Front_%281%29.jpg/330px-1994_Mitsubishi_Galant_GLSi_Automatic_2.0_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Mitsubishi_Galant_GLSi_Automatic_2.0_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/galant/8",
       "name": "Mitsubishi Galant, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1996_4261/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_1996_4261/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/96-99_Mitsubishi_Galant_2.5-V6_%28EA5A%29_01_%28cropped%29.jpg/330px-96-99_Mitsubishi_Galant_2.5-V6_%28EA5A%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:96-99_Mitsubishi_Galant_2.5-V6_(EA5A)_01_(cropped).jpg",
+      "license": "CC0",
+      "author": "crash71100",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/galant/9",
       "name": "Mitsubishi Galant, 9 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_2003_6124/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant/g_2003_6124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mitsubishi_Galant_--_02-23-2012.jpg/330px-Mitsubishi_Galant_--_02-23-2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Galant_--_02-23-2012.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mitsubishi/galant_fortis/1",
       "name": "Mitsubishi Galant Fortis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/galant_fortis/g_2007_1134/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/galant_fortis/g_2007_1134/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2013_Mitsubishi_Lancer_%28CJ_MY14%29_LX_sedan_%282015-07-24%29_01_%28cropped%29.jpg/330px-2013_Mitsubishi_Lancer_%28CJ_MY14%29_LX_sedan_%282015-07-24%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Mitsubishi_Lancer_(CJ_MY14)_LX_sedan_(2015-07-24)_01_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/grandis/1",
       "name": "Mitsubishi Grandis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/grandis/g_2003_956/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/grandis/g_2003_956/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2003-2005_Mitsubishi_Grandis_Elegance.jpg/330px-2003-2005_Mitsubishi_Grandis_Elegance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2005_Mitsubishi_Grandis_Elegance.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/grandis/2",
@@ -454,7 +772,11 @@
     {
       "id": "mitsubishi/i/1",
       "name": "Mitsubishi i, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/i/g_2006_1072/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/i/g_2006_1072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mitsubishi_i.jpg/330px-Mitsubishi_i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_i.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsubishi/i-miev/1",
@@ -469,32 +791,61 @@
     {
       "id": "mitsubishi/l200/1",
       "name": "Mitsubishi L200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1978_8003/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1978_8003/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1984_Mitsubishi_L200_Express_%28MC%29_2.3_Diesel_4WD_utility_%2822551245861%29_%28cropped%29.jpg/330px-1984_Mitsubishi_L200_Express_%28MC%29_2.3_Diesel_4WD_utility_%2822551245861%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Mitsubishi_L200_Express_(MC)_2.3_Diesel_4WD_utility_(22551245861)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/l200/2",
       "name": "Mitsubishi L200, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1986_8005/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1986_8005/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mitsubishi_L200_4WD.JPG/330px-Mitsubishi_L200_4WD.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L200_4WD.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/l200/3",
       "name": "Mitsubishi L200, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1996_963/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_1996_963/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Mitsubishi_Strada_201.JPG/330px-Mitsubishi_Strada_201.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Strada_201.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "天然ガス",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/l200/4",
       "name": "Mitsubishi L200, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2006_4354/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2006_4354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2007_Mitsubishi_Triton_%28MN%29_GLX-R_4-door_utility_%282007-10-12%29_01.jpg/330px-2007_Mitsubishi_Triton_%28MN%29_GLX-R_4-door_utility_%282007-10-12%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Mitsubishi_Triton_(MN)_GLX-R_4-door_utility_(2007-10-12)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/l200/5",
       "name": "Mitsubishi L200, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2015_3803/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2015_3803/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2017_Mitsubishi_Triton_%28MQ_MY18%29_GLS_Double_Cab_4x4_utility_%282018-08-27%29_01.jpg/330px-2017_Mitsubishi_Triton_%28MQ_MY18%29_GLS_Double_Cab_4x4_utility_%282018-08-27%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Mitsubishi_Triton_(MQ_MY18)_GLS_Double_Cab_4x4_utility_(2018-08-27)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/l200/6",
       "name": "Mitsubishi L200, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2023_20489/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l200/g_2023_20489/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mitsubishi_Triton_Double_Cab_GSR_%2724_%281%29.jpg/330px-Mitsubishi_Triton_Double_Cab_GSR_%2724_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Triton_Double_Cab_GSR_%2724_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/l300/2",
@@ -509,22 +860,42 @@
     {
       "id": "mitsubishi/lancer/1",
       "name": "Mitsubishi Lancer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1973_6353/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1973_6353/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1976_Mitsubishi_Lancer_%2813619709533%29.jpg/330px-1976_Mitsubishi_Lancer_%2813619709533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1976_Mitsubishi_Lancer_(13619709533).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/lancer/2",
       "name": "Mitsubishi Lancer, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1976_6355/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1976_6355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/1979_Mitsubishi_Lancer_GL_%2815233593655%29.jpg/330px-1979_Mitsubishi_Lancer_GL_%2815233593655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Mitsubishi_Lancer_GL_(15233593655).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/lancer/3",
       "name": "Mitsubishi Lancer, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1979_6360/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1979_6360/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/1980_Mitsubishi_Lancer_1.2_Saloon_%287786492708%29.jpg/330px-1980_Mitsubishi_Lancer_1.2_Saloon_%287786492708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Mitsubishi_Lancer_1.2_Saloon_(7786492708).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/lancer/4",
       "name": "Mitsubishi Lancer, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1982_6446/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1982_6446/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/1986_Mitsubishi_Colt_%28RC%29_GL_sedan_%282012-07-09%29_01_%28cropped%29.jpg/330px-1986_Mitsubishi_Colt_%28RC%29_GL_sedan_%282012-07-09%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Mitsubishi_Colt_(RC)_GL_sedan_(2012-07-09)_01_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "FotoSleuth",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/lancer/5",
@@ -534,92 +905,177 @@
     {
       "id": "mitsubishi/lancer/6",
       "name": "Mitsubishi Lancer, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1988_6454/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1988_6454/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mitsubishi_Lancer_front_20071220.jpg/330px-Mitsubishi_Lancer_front_20071220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_front_20071220.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/lancer/7",
       "name": "Mitsubishi Lancer, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1991_24008/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1991_24008/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/1993-1996_Mitsubishi_Lancer_%28CC%29_Executive_sedan_01.jpg/330px-1993-1996_Mitsubishi_Lancer_%28CC%29_Executive_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-1996_Mitsubishi_Lancer_(CC)_Executive_sedan_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/lancer/8",
       "name": "Mitsubishi Lancer, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1996_8591/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_1996_8591/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mitsubishi_E-CK2A_Lancer_MX_TOURING.jpg/330px-Mitsubishi_E-CK2A_Lancer_MX_TOURING.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_E-CK2A_Lancer_MX_TOURING.jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/lancer/9",
       "name": "Mitsubishi Lancer, 9 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_2002_1209/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_2002_1209/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2002-2003_Mitsubishi_Lancer_%28CG%29_Exceed_sedan_01.jpg/330px-2002-2003_Mitsubishi_Lancer_%28CG%29_Exceed_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2003_Mitsubishi_Lancer_(CG)_Exceed_sedan_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/lancer/10",
       "name": "Mitsubishi Lancer, 10 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_2007_5004/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer/g_2007_5004/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2013_Mitsubishi_Lancer_%28CJ_MY14%29_LX_sedan_%282015-07-24%29_01_%28cropped%29.jpg/330px-2013_Mitsubishi_Lancer_%28CJ_MY14%29_LX_sedan_%282015-07-24%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Mitsubishi_Lancer_(CJ_MY14)_LX_sedan_(2015-07-24)_01_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/lancer_cedia/9",
       "name": "Mitsubishi Lancer Cedia, 9 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_cedia/g_2000_358/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_cedia/g_2000_358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mitsubishi_lancercediawagon_cs5w_touringsportinteriorpackage_1_r_%28cropped%29.jpg/330px-Mitsubishi_lancercediawagon_cs5w_touringsportinteriorpackage_1_r_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_lancercediawagon_cs5w_touringsportinteriorpackage_1_r_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/lancer_evolution/1",
       "name": "Mitsubishi Lancer Evolution, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1992_349/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1992_349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1992_Mitsubishi_Lancer_GSR_Evolution.jpg/330px-1992_Mitsubishi_Lancer_GSR_Evolution.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Mitsubishi_Lancer_GSR_Evolution.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/lancer_evolution/2",
       "name": "Mitsubishi Lancer Evolution, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1994_350/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1994_350/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Mitsubishi_E-CE9A_Lancer_GSR_Evolution_%E2%85%A1_%2825081019285%29_%28cropped%29.jpg/330px-Mitsubishi_E-CE9A_Lancer_GSR_Evolution_%E2%85%A1_%2825081019285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_E-CE9A_Lancer_GSR_Evolution_%E2%85%A1_(25081019285)_(cropped).jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/lancer_evolution/3",
       "name": "Mitsubishi Lancer Evolution, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1995_351/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1995_351/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1995_Mitsubishi_Lancer_Evolution_III_%282%29.jpg/330px-1995_Mitsubishi_Lancer_Evolution_III_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mitsubishi_Lancer_Evolution_III_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kabu Sawsaw",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/lancer_evolution/4",
       "name": "Mitsubishi Lancer Evolution, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1996_352/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1996_352/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/MITSUBISHI_LANCER_EVOLUTION_IV_HONG_KONG.jpg/330px-MITSUBISHI_LANCER_EVOLUTION_IV_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MITSUBISHI_LANCER_EVOLUTION_IV_HONG_KONG.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/lancer_evolution/5",
       "name": "Mitsubishi Lancer Evolution, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1998_353/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1998_353/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mitsubishi_Lancer_Evolution_V_%2840158408922%29_%28cropped%29.jpg/330px-Mitsubishi_Lancer_Evolution_V_%2840158408922%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_V_(40158408922)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "FotoSleuth",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/lancer_evolution/6",
       "name": "Mitsubishi Lancer Evolution, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1999_354/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_1999_354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1999_Mitsubishi_Evo_VI_%282%29.jpg/330px-1999_Mitsubishi_Evo_VI_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mitsubishi_Evo_VI_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/lancer_evolution/7",
       "name": "Mitsubishi Lancer Evolution, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2001_355/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2001_355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mitsubishi_Lancer_Evolution_VII_GSR_in_Amethyst_Black%2C_front_right.jpg/330px-Mitsubishi_Lancer_Evolution_VII_GSR_in_Amethyst_Black%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_VII_GSR_in_Amethyst_Black,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/lancer_evolution/8",
       "name": "Mitsubishi Lancer Evolution, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2003_959/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2003_959/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2003_Mitsubishi_Lancer_Evolution_VIII_FQ-300_1_%28cropped%29.jpg/330px-2003_Mitsubishi_Lancer_Evolution_VIII_FQ-300_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Mitsubishi_Lancer_Evolution_VIII_FQ-300_1_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/lancer_evolution/9",
       "name": "Mitsubishi Lancer Evolution, 9 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2006_978/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2006_978/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mitsubishi-Lancer-Evolution.jpg/330px-Mitsubishi-Lancer-Evolution.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi-Lancer-Evolution.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mitsubishi/lancer_evolution/10",
       "name": "Mitsubishi Lancer Evolution, 10 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2008_1619/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_evolution/g_2008_1619/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mitsubishi_Lancer_Evolution_X_front_view_%28United_States%29_%282%29.jpg/330px-Mitsubishi_Lancer_Evolution_X_front_view_%28United_States%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_X_front_view_(United_States)_(2).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/lancer_ex/1",
       "name": "Mitsubishi Lancer EX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_ex/g_2009_17980/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_ex/g_2009_17980/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/LancerGTS2009.jpg/330px-LancerGTS2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LancerGTS2009.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "86mlal",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/lancer_fortis/1",
       "name": "Mitsubishi Lancer Fortis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_fortis/g_2013_17979/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/lancer_fortis/g_2013_17979/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TWLancerFortisStyle01.jpg/330px-TWLancerFortisStyle01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TWLancerFortisStyle01.jpg",
+      "license": "Public domain",
+      "author": "Johnson.Wang"
     },
     {
       "id": "mitsubishi/legnum/1",
@@ -634,152 +1090,298 @@
     {
       "id": "mitsubishi/minica/1",
       "name": "Mitsubishi Minica, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1962_18063/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1962_18063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Mitsubishi_Minica_LA_Front_JPN.jpg/330px-Mitsubishi_Minica_LA_Front_JPN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minica_LA_Front_JPN.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ignis",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/minica/2",
       "name": "Mitsubishi Minica, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1971_18056/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1971_18056/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/1970_Mitsubishi_Minica_70_GSS.jpg/330px-1970_Mitsubishi_Minica_70_GSS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Mitsubishi_Minica_70_GSS.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/minica/3",
       "name": "Mitsubishi Minica, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1972_18052/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1972_18052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/MinicaF4.jpg/330px-MinicaF4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MinicaF4.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "mitsubishi/minica/4",
       "name": "Mitsubishi Minica, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1977_18051/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1977_18051/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Mitsubishi_Minica_Ami_55_XL.jpg/330px-Mitsubishi_Minica_Ami_55_XL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minica_Ami_55_XL.jpg",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/minica/5",
       "name": "Mitsubishi Minica, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1984_13030/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1984_13030/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Mitsubishi_Minica_501.JPG/330px-Mitsubishi_Minica_501.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minica_501.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/minica/6",
       "name": "Mitsubishi Minica, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1989_4923/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1989_4923/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mitsubishi_Minica_1989.JPG/330px-Mitsubishi_Minica_1989.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minica_1989.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/minica/7",
       "name": "Mitsubishi Minica, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1993_327/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1993_327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Mitsubishi_Minica_701.JPG/330px-Mitsubishi_Minica_701.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minica_701.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/minica/8",
       "name": "Mitsubishi Minica, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1998_9630/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica/g_1998_9630/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2006-2011_Mitsubishi_Minica_Van.jpg/330px-2006-2011_Mitsubishi_Minica_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2011_Mitsubishi_Minica_Van.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/minica_toppo/1",
       "name": "Mitsubishi Minica Toppo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica_toppo/g_1990_330/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica_toppo/g_1990_330/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mitsubishi_Minica_Toppo_1990.JPG/330px-Mitsubishi_Minica_Toppo_1990.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minica_Toppo_1990.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/minica_toppo/2",
       "name": "Mitsubishi Minica Toppo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minica_toppo/g_1993_331/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minica_toppo/g_1993_331/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mitsubishi_Minica_Toppo_001.JPG/330px-Mitsubishi_Minica_Toppo_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minica_Toppo_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/minicab/1",
       "name": "Mitsubishi Minicab, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1968_18088/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1968_18088/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mitsubishi-Minicab1st.JPG/330px-Mitsubishi-Minicab1st.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi-Minicab1st.JPG",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/minicab/3",
       "name": "Mitsubishi Minicab, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1976_18076/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1976_18076/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mitsubishi_L100_Marcoleta.JPG/330px-Mitsubishi_L100_Marcoleta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_L100_Marcoleta.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Viva Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/minicab/4",
       "name": "Mitsubishi Minicab, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1984_337/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1984_337/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mitsubishi_Minicab_U11T_truck_Super_Deluxe_3-way_bed.jpg/330px-Mitsubishi_Minicab_U11T_truck_Super_Deluxe_3-way_bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minicab_U11T_truck_Super_Deluxe_3-way_bed.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/minicab/5",
       "name": "Mitsubishi Minicab, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1994_5025/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1994_5025/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1995_Mitsubishi_Minicab_TS_4WD_in_Calgary_White%2C_front_left.jpg/330px-1995_Mitsubishi_Minicab_TS_4WD_in_Calgary_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mitsubishi_Minicab_TS_4WD_in_Calgary_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/minicab/6",
       "name": "Mitsubishi Minicab, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1999_4944/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_1999_4944/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/1999-2000_Mitsubishi_Minicab_Truck_Mighty.jpg/330px-1999-2000_Mitsubishi_Minicab_Truck_Mighty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2000_Mitsubishi_Minicab_Truck_Mighty.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/minicab/7",
       "name": "Mitsubishi Minicab, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_2014_2131/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_2014_2131/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Mitsubishi_Minicab-Van_Bravo_4WD_03100.jpg/330px-Mitsubishi_Minicab-Van_Bravo_4WD_03100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minicab-Van_Bravo_4WD_03100.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/minicab/8",
       "name": "Mitsubishi Minicab, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_2015_3597/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab/g_2015_3597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Mitsubishi_Minicab-Van_Bravo_Turbo_4WD_DS17V_0724.JPG/330px-Mitsubishi_Minicab-Van_Bravo_Turbo_4WD_DS17V_0724.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minicab-Van_Bravo_Turbo_4WD_DS17V_0724.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/minicab_miev/1",
       "name": "Mitsubishi Minicab MiEV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/minicab_miev/g_2011_1512/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/minicab_miev/g_2011_1512/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mitsubishi_Minicab_MiEV_0161.JPG/330px-Mitsubishi_Minicab_MiEV_0161.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Minicab_MiEV_0161.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/mirage/1",
       "name": "Mitsubishi Mirage, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1978_18104/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1978_18104/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/1979_Mitsubishi_Colt_1200_GL_%282%29_%28cropped%29.jpg/330px-1979_Mitsubishi_Colt_1200_GL_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Mitsubishi_Colt_1200_GL_(2)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/mirage/2",
       "name": "Mitsubishi Mirage, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1983_18098/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1983_18098/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/1988_Mitsubishi_Colt_1.5_GLX_Automatic_%28cropped%29.jpg/330px-1988_Mitsubishi_Colt_1.5_GLX_Automatic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mitsubishi_Colt_1.5_GLX_Automatic_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/mirage/3",
       "name": "Mitsubishi Mirage, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1988_8223/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1988_8223/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mitsubishi_Lancer_%28ca_1990%29_at_Schaffen-Diest_%282018%29.jpg/330px-Mitsubishi_Lancer_%28ca_1990%29_at_Schaffen-Diest_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_(ca_1990)_at_Schaffen-Diest_(2018).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/mirage/4",
       "name": "Mitsubishi Mirage, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1993_4710/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1993_4710/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/1995_Mitsubishi_Colt_1.5_GLi_Automatic_%282%29_%28cropped%29.jpg/330px-1995_Mitsubishi_Colt_1.5_GLi_Automatic_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mitsubishi_Colt_1.5_GLi_Automatic_(2)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/mirage/5",
       "name": "Mitsubishi Mirage, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1995_4712/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_1995_4712/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/5th_Mirage_Sedan_1.jpg/330px-5th_Mirage_Sedan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:5th_Mirage_Sedan_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/mirage/6",
       "name": "Mitsubishi Mirage, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_2012_4705/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/mirage/g_2012_4705/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2013_Mitsubishi_Mirage_2_1.2_Front.jpg/330px-2013_Mitsubishi_Mirage_2_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Mitsubishi_Mirage_2_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/dingo/1",
       "name": "Mitsubishi Mirage Dingo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/dingo/g_1998_4718/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/dingo/g_1998_4718/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mitsubishi-miragedingo_1st_zenki-front.jpg/330px-Mitsubishi-miragedingo_1st_zenki-front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi-miragedingo_1st_zenki-front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "TaitaFkm",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/montero/1",
       "name": "Mitsubishi Montero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_1982_6301/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_1982_6301/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/1984_Mitsubishi_Pajero_%28NA%29_hardtop_%282015-07-03%29.jpg/330px-1984_Mitsubishi_Pajero_%28NA%29_hardtop_%282015-07-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Mitsubishi_Pajero_(NA)_hardtop_(2015-07-03).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/montero/2",
       "name": "Mitsubishi Montero, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_1991_13146/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_1991_13146/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mitsubishi_Pajero_007.JPG/330px-Mitsubishi_Pajero_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_007.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/montero/3",
       "name": "Mitsubishi Montero, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_2000_6303/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_2000_6303/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2001_Mitsubishi_Pajero_%28NM_MY01%29_Exceed_5-door_wagon_%282015-08-07%29_01.jpg/330px-2001_Mitsubishi_Pajero_%28NM_MY01%29_Exceed_5-door_wagon_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Mitsubishi_Pajero_(NM_MY01)_Exceed_5-door_wagon_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/montero/4",
       "name": "Mitsubishi Montero, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_2006_9642/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero/g_2006_9642/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mitsubishi_Pajero_V98_3.2_GLS_Di-D_Cool_Silver_Metallic_01.jpg/330px-Mitsubishi_Pajero_V98_3.2_GLS_Di-D_Cool_Silver_Metallic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_V98_3.2_GLS_Di-D_Cool_Silver_Metallic_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/montero_sport/1",
       "name": "Mitsubishi Montero Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/montero_sport/g_1996_12303/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/montero_sport/g_1996_12303/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1998-2000_Mitsubishi_Challenger_%28PA%29_wagon_02.jpg/330px-1998-2000_Mitsubishi_Challenger_%28PA%29_wagon_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2000_Mitsubishi_Challenger_(PA)_wagon_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/montero_sport/3",
@@ -789,52 +1391,99 @@
     {
       "id": "mitsubishi/outlander/1",
       "name": "Mitsubishi Outlander, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2003_960/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2003_960/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2003_Mitsubishi_Outlander_Sport_SE_Automatic_2.4_Front.jpg/330px-2003_Mitsubishi_Outlander_Sport_SE_Automatic_2.4_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Mitsubishi_Outlander_Sport_SE_Automatic_2.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/outlander/2",
       "name": "Mitsubishi Outlander, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2007_5140/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2007_5140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2nd_Mitsubishi_Outlander.jpg/330px-2nd_Mitsubishi_Outlander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Mitsubishi_Outlander.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mitsubishi/outlander/3",
       "name": "Mitsubishi Outlander, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2012_4108/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2012_4108/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2014_Mitsubishi_Outlander_%28ZJ_MY14%29_LS_2WD_wagon_%282016-07-07%29_01.jpg/330px-2014_Mitsubishi_Outlander_%28ZJ_MY14%29_LS_2WD_wagon_%282016-07-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Mitsubishi_Outlander_(ZJ_MY14)_LS_2WD_wagon_(2016-07-07)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/outlander/4",
       "name": "Mitsubishi Outlander, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2021_14339/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander/g_2021_14339/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022_Mitsubishi_Outlander_SEL_2.5_in_Alloy_Silver%2C_front_left.jpg/330px-2022_Mitsubishi_Outlander_SEL_2.5_in_Alloy_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Outlander_SEL_2.5_in_Alloy_Silver,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/outlander_sport/1",
       "name": "Mitsubishi Outlander Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/outlander_sport/g_2010_12040/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/outlander_sport/g_2010_12040/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2012_Mitsubishi_ASX_4_DI-D_4X4_1.8.jpg/330px-2012_Mitsubishi_ASX_4_DI-D_4X4_1.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Mitsubishi_ASX_4_DI-D_4X4_1.8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/pajero/1",
       "name": "Mitsubishi Pajero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1981_311/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1981_311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/1984_Mitsubishi_Pajero_%28NA%29_hardtop_%282015-07-03%29.jpg/330px-1984_Mitsubishi_Pajero_%28NA%29_hardtop_%282015-07-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Mitsubishi_Pajero_(NA)_hardtop_(2015-07-03).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/pajero/2",
       "name": "Mitsubishi Pajero, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1991_4203/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1991_4203/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mitsubishi_Pajero_007.JPG/330px-Mitsubishi_Pajero_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_007.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/pajero/3",
       "name": "Mitsubishi Pajero, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1999_5948/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_1999_5948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2001_Mitsubishi_Pajero_%28NM_MY01%29_Exceed_5-door_wagon_%282015-08-07%29_01.jpg/330px-2001_Mitsubishi_Pajero_%28NM_MY01%29_Exceed_5-door_wagon_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Mitsubishi_Pajero_(NM_MY01)_Exceed_5-door_wagon_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/pajero/4",
       "name": "Mitsubishi Pajero, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_2006_4985/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_2006_4985/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mitsubishi_Pajero_V98_3.2_GLS_Di-D_Cool_Silver_Metallic_01.jpg/330px-Mitsubishi_Pajero_V98_3.2_GLS_Di-D_Cool_Silver_Metallic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_V98_3.2_GLS_Di-D_Cool_Silver_Metallic_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/pajero/5",
       "name": "Mitsubishi Pajero, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_2026_25054/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero/g_2026_25054/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mitsubishi_PAJERO_Super_Exceed_Classic_Modern_Style_%283DA-LH3W%29_%282%29.jpg/330px-Mitsubishi_PAJERO_Super_Exceed_Classic_Modern_Style_%283DA-LH3W%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_PAJERO_Super_Exceed_Classic_Modern_Style_(3DA-LH3W)_(2).jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/pajero_io/1",
@@ -844,17 +1493,31 @@
     {
       "id": "mitsubishi/pajero_junior/1",
       "name": "Mitsubishi Pajero Junior, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_junior/g_1995_319/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_junior/g_1995_319/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mitsubishi_Pajero_Jr.jpg/330px-Mitsubishi_Pajero_Jr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_Jr.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsubishi/pajero_mini/1",
       "name": "Mitsubishi Pajero Mini, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_mini/g_1994_320/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_mini/g_1994_320/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mitsubishi_Pajero_Mini_001.JPG/330px-Mitsubishi_Pajero_Mini_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pajero_Mini_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/pajero_mini/2",
       "name": "Mitsubishi Pajero Mini, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_mini/g_1998_4380/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_mini/g_1998_4380/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_front.jpg/330px-Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_PAJERO_MINI_Limited_(ABA-H53A)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/pajero_pinin/1",
@@ -864,37 +1527,70 @@
     {
       "id": "mitsubishi/pajero_sport/1",
       "name": "Mitsubishi Pajero Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_1996_24383/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_1996_24383/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1998-2000_Mitsubishi_Challenger_%28PA%29_wagon_02.jpg/330px-1998-2000_Mitsubishi_Challenger_%28PA%29_wagon_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2000_Mitsubishi_Challenger_(PA)_wagon_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/pajero_sport/2",
       "name": "Mitsubishi Pajero Sport, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_2008_5203/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_2008_5203/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Jamaica_-_Mitsubishi_Pajero_Sport_%28cropped%29.jpg/330px-Jamaica_-_Mitsubishi_Pajero_Sport_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jamaica_-_Mitsubishi_Pajero_Sport_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jason Lawrence",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/pajero_sport/3",
       "name": "Mitsubishi Pajero Sport, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_2016_3790/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pajero_sport/g_2016_3790/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2017_Mitsubishi_Pajero_Sport_%28QE%29_GLS_wagon_%282018-08-06%29_01.jpg/330px-2017_Mitsubishi_Pajero_Sport_%28QE%29_GLS_wagon_%282018-08-06%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Mitsubishi_Pajero_Sport_(QE)_GLS_wagon_(2018-08-06)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/pistachio/1",
       "name": "Mitsubishi Pistachio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/pistachio/g_1999_322/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/pistachio/g_1999_322/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mitsubishi_Pistachio.jpg/330px-Mitsubishi_Pistachio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Pistachio.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/proudia/1",
       "name": "Mitsubishi Proudia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/proudia/g_1999_325/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/proudia/g_1999_325/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mitsubishi_proudia_s33a_cspec_1_f.jpg/330px-Mitsubishi_proudia_s33a_cspec_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_proudia_s33a_cspec_1_f.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/proudia/2",
       "name": "Mitsubishi Proudia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/proudia/g_2012_1715/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/proudia/g_2012_1715/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/MITSUBISHI_PROUDIA_BY51_01.png/330px-MITSUBISHI_PROUDIA_BY51_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MITSUBISHI_PROUDIA_BY51_01.png",
+      "license": "CC BY-SA 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/raider/1",
       "name": "Mitsubishi Raider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/raider/g_2006_2952/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/raider/g_2006_2952/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mitsubishi_Raider_crew_cab.jpg/330px-Mitsubishi_Raider_crew_cab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Raider_crew_cab.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mitsubishi/rvr/1",
@@ -904,12 +1600,22 @@
     {
       "id": "mitsubishi/rvr/2",
       "name": "Mitsubishi RVR, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_1997_4321/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_1997_4321/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mitsubishi_RVR_011.JPG/330px-Mitsubishi_RVR_011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_RVR_011.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/rvr/3",
       "name": "Mitsubishi RVR, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_2010_4324/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_2010_4324/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mitsubishi_RVR_GA3W.jpg/330px-Mitsubishi_RVR_GA3W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_RVR_GA3W.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/sapporo/1",
@@ -924,12 +1630,22 @@
     {
       "id": "mitsubishi/savrin/1",
       "name": "Mitsubishi Savrin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/savrin/g_2001_9725/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/savrin/g_2001_9725/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2004_Mitsubishi_Savrin_%28pre-facelift%29.jpg/330px-2004_Mitsubishi_Savrin_%28pre-facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Mitsubishi_Savrin_(pre-facelift).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/savrin/2",
       "name": "Mitsubishi Savrin, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/savrin/g_2004_2937/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/savrin/g_2004_2937/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mitsubishi_Savrin_II_%28front%29.jpg/330px-Mitsubishi_Savrin_II_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Savrin_II_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/sigma/1",
@@ -944,17 +1660,32 @@
     {
       "id": "mitsubishi/space_runner/1",
       "name": "Mitsubishi Space Runner, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/space_runner/g_1991_9733/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_runner/g_1991_9733/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/1992_Mitsubishi_Space_runner_GLXI_%288102854967%29.jpg/330px-1992_Mitsubishi_Space_runner_GLXI_%288102854967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Mitsubishi_Space_runner_GLXI_(8102854967).jpg",
+      "license": "CC BY 2.0",
+      "author": "free photos & art",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/space_runner/2",
       "name": "Mitsubishi Space Runner, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/space_runner/g_1999_2939/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_runner/g_1999_2939/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mitsubishi_RVR_011.JPG/330px-Mitsubishi_RVR_011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_RVR_011.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/space_star/1",
       "name": "Mitsubishi Space Star, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/space_star/g_1998_9756/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_star/g_1998_9756/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Mitsubishi_Space_Star_front_20080228.jpg/330px-Mitsubishi_Space_Star_front_20080228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Space_Star_front_20080228.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/space_star/2",
@@ -964,22 +1695,39 @@
     {
       "id": "mitsubishi/space_wagon/1",
       "name": "Mitsubishi Space Wagon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1983_9804/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1983_9804/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1990_Mitsubishi_Nimbus_%28UC%29_GLX_van_%282015-07-16%29_01.jpg/330px-1990_Mitsubishi_Nimbus_%28UC%29_GLX_van_%282015-07-16%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Mitsubishi_Nimbus_(UC)_GLX_van_(2015-07-16)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/space_wagon/2",
       "name": "Mitsubishi Space Wagon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1991_9805/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1991_9805/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1991-1994_Mitsubishi_Chariot.jpg/330px-1991-1994_Mitsubishi_Chariot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991-1994_Mitsubishi_Chariot.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsubishi/space_wagon/3",
       "name": "Mitsubishi Space Wagon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1997_2929/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/space_wagon/g_1997_2929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1999_Mitsubishi_Nimbus_%28UG%29_GLX_van_%282015-11-13%29_01.jpg/330px-1999_Mitsubishi_Nimbus_%28UG%29_GLX_van_%282015-11-13%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mitsubishi_Nimbus_(UG)_GLX_van_(2015-11-13)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/starion/1",
       "name": "Mitsubishi Starion, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/starion/g_1982_13047/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/starion/g_1982_13047/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/1988_Mitsubishi_Starion_Turbo_2.0_Front_%281%29.jpg/330px-1988_Mitsubishi_Starion_Turbo_2.0_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mitsubishi_Starion_Turbo_2.0_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/strada/1",
@@ -994,47 +1742,90 @@
     {
       "id": "mitsubishi/toppo/1",
       "name": "Mitsubishi Toppo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/toppo/g_2008_1186/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/toppo/g_2008_1186/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2008_Mitsubishi_Toppo_01.JPG/330px-2008_Mitsubishi_Toppo_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Mitsubishi_Toppo_01.JPG",
+      "license": "Public domain",
+      "author": "Hatsukari715"
     },
     {
       "id": "mitsubishi/toppo_bj/1",
       "name": "Mitsubishi Toppo BJ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/toppo_bj/g_1998_309/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/toppo_bj/g_1998_309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mitsubishi_toppo_BJ_001.JPG/330px-Mitsubishi_toppo_BJ_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_toppo_BJ_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsubishi/toppo_bj_wide/1",
       "name": "Mitsubishi Toppo BJ Wide, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/toppo_bj_wide/g_1999_310/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/toppo_bj_wide/g_1999_310/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mitsubishi_Toppo_BJ_WIDE_%28GF-H43A%29_front.jpg/330px-Mitsubishi_Toppo_BJ_WIDE_%28GF-H43A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Toppo_BJ_WIDE_(GF-H43A)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/town_box/1",
       "name": "Mitsubishi Town Box, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_1999_296/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_1999_296/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mitsubishi_Town_Box_101.JPG/330px-Mitsubishi_Town_Box_101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Town_Box_101.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "天然ガス",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/town_box/2",
       "name": "Mitsubishi Town Box, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_2014_2130/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_2014_2130/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mitsubishi_TOWNBOX_G_Special_%28ABA-DS64W%29_front.jpg/330px-Mitsubishi_TOWNBOX_G_Special_%28ABA-DS64W%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_TOWNBOX_G_Special_(ABA-DS64W)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/town_box/3",
       "name": "Mitsubishi Town Box, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_2015_3588/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box/g_2015_3588/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mitsubishi_TOWN_BOX_G_Special_%28ABA-DS17W%29_front.jpg/330px-Mitsubishi_TOWN_BOX_G_Special_%28ABA-DS17W%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_TOWN_BOX_G_Special_(ABA-DS17W)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/town_box_wide/1",
       "name": "Mitsubishi Town Box Wide, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/town_box_wide/g_1999_297/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/town_box_wide/g_1999_297/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Mitsubishi_Townboxwide.JPG/330px-Mitsubishi_Townboxwide.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Townboxwide.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/tredia/1",
       "name": "Mitsubishi Tredia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/tredia/g_1982_20188/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/tredia/g_1982_20188/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/1983_Mitsubishi_Tredia_1.6_GLS_%288153098021%29.jpg/330px-1983_Mitsubishi_Tredia_1.6_GLS_%288153098021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Mitsubishi_Tredia_1.6_GLS_(8153098021).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/triton/4",
       "name": "Mitsubishi Triton, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/triton/g_2006_1101/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/triton/g_2006_1101/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2007_Mitsubishi_Triton_%28MN%29_GLX-R_4-door_utility_%282007-10-12%29_01.jpg/330px-2007_Mitsubishi_Triton_%28MN%29_GLX-R_4-door_utility_%282007-10-12%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Mitsubishi_Triton_(MN)_GLX-R_4-door_utility_(2007-10-12)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mitsubishi/triton/5",
@@ -1044,17 +1835,32 @@
     {
       "id": "mitsubishi/triton/6",
       "name": "Mitsubishi Triton, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/triton/g_2023_19655/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/triton/g_2023_19655/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mitsubishi_Triton_Double_Cab_GSR_%2724_%281%29.jpg/330px-Mitsubishi_Triton_Double_Cab_GSR_%2724_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Triton_Double_Cab_GSR_%2724_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsubishi/xforce/1",
       "name": "Mitsubishi Xforce, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/xforce/g_2023_22253/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/xforce/g_2023_22253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2024_Mitsubishi_Xforce_Ultimate_%28front%29.jpg/330px-2024_Mitsubishi_Xforce_Ultimate_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Xforce_Ultimate_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alex Neman",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/xpander/1",
       "name": "Mitsubishi Xpander, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/xpander/g_2017_15429/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/xpander/g_2017_15429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2018_Mitsubishi_Xpander_Ultimate_1.5_NC1W_%2820190623%29.jpg/330px-2018_Mitsubishi_Xpander_Ultimate_1.5_NC1W_%2820190623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Mitsubishi_Xpander_Ultimate_1.5_NC1W_(20190623).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "オーバードライブ83",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/xpander_cross/1",

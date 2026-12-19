@@ -4,167 +4,328 @@
     {
       "id": "daewoo/alpheon/1",
       "name": "Daewoo Alpheon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/alpheon/g_2010_3274/"
+      "source": "https://www.drom.ru/catalog/daewoo/alpheon/g_2010_3274/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/ALPHEON_Ext.jpg/330px-ALPHEON_Ext.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ALPHEON_Ext.jpg",
+      "license": "CC BY 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "daewoo/cielo/1",
       "name": "Daewoo Cielo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/cielo/g_1994_3278/"
+      "source": "https://www.drom.ru/catalog/daewoo/cielo/g_1994_3278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/1995_Daewoo_Cielo_GLX_3-door_hatchback_%2822352445050%29.jpg/330px-1995_Daewoo_Cielo_GLX_3-door_hatchback_%2822352445050%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Daewoo_Cielo_GLX_3-door_hatchback_(22352445050).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daewoo/damas/1",
       "name": "Daewoo Damas, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/damas/g_1991_9002/"
+      "source": "https://www.drom.ru/catalog/daewoo/damas/g_1991_9002/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/00_daewoo_damas_1.jpg/330px-00_daewoo_damas_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:00_daewoo_damas_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benespit",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/damas/2",
       "name": "Daewoo Damas, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/damas/g_2003_3272/"
+      "source": "https://www.drom.ru/catalog/daewoo/damas/g_2003_3272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Damas_Deluxe_van_in_Seoul_02.jpg/330px-Damas_Deluxe_van_in_Seoul_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Damas_Deluxe_van_in_Seoul_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ilya Plekhanov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/espero/1",
       "name": "Daewoo Espero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/espero/g_1990_5916/"
+      "source": "https://www.drom.ru/catalog/daewoo/espero/g_1990_5916/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1995_Daewoo_Espero_CDXi_2.0_Front.jpg/330px-1995_Daewoo_Espero_CDXi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Daewoo_Espero_CDXi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/evanda/1",
       "name": "Daewoo Evanda, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/evanda/g_2002_3271/"
+      "source": "https://www.drom.ru/catalog/daewoo/evanda/g_2002_3271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Daewoo_Evanda_CDX_%2821781507964%29.jpg/330px-Daewoo_Evanda_CDX_%2821781507964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Evanda_CDX_(21781507964).jpg",
+      "license": "CC BY 2.0",
+      "author": "TuRbO_J from Adelaide, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daewoo/g2x/1",
       "name": "Daewoo G2X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/g2x/g_2007_3270/"
+      "source": "https://www.drom.ru/catalog/daewoo/g2x/g_2007_3270/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20110528_daewoo_g2x_01.jpg/330px-20110528_daewoo_g2x_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20110528_daewoo_g2x_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/gentra/1",
       "name": "Daewoo Gentra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/gentra/g_2005_5922/"
+      "source": "https://www.drom.ru/catalog/daewoo/gentra/g_2005_5922/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/20100801_daewoo_gentra_001.jpg/330px-20100801_daewoo_gentra_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100801_daewoo_gentra_001.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/gentra/2",
       "name": "Daewoo Gentra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/gentra/g_2013_2085/"
+      "source": "https://www.drom.ru/catalog/daewoo/gentra/g_2013_2085/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Daewoo_gentra_2013.JPG/330px-Daewoo_gentra_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_gentra_2013.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Timuraxunov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/kalos/1",
       "name": "Daewoo Kalos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/kalos/g_2002_3268/"
+      "source": "https://www.drom.ru/catalog/daewoo/kalos/g_2002_3268/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2003-2004_Daewoo_Kalos_%28T200%29_SE_5-door_hatchback_%282011-01-12%29.jpg/330px-2003-2004_Daewoo_Kalos_%28T200%29_SE_5-door_hatchback_%282011-01-12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2004_Daewoo_Kalos_(T200)_SE_5-door_hatchback_(2011-01-12).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "daewoo/korando/1",
       "name": "Daewoo Korando, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/korando/g_1999_3267/"
+      "source": "https://www.drom.ru/catalog/daewoo/korando/g_1999_3267/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Daewoo_Korando_%2844062680400%29.jpg/330px-Daewoo_Korando_%2844062680400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Korando_(44062680400).jpg",
+      "license": "CC0",
+      "author": "Guillaume Vachey from Chalon sur Saone, France",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daewoo/lacetti/1",
       "name": "Daewoo Lacetti, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/lacetti/g_2002_7157/"
+      "source": "https://www.drom.ru/catalog/daewoo/lacetti/g_2002_7157/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/20100801_daewoo_lacetti_01.jpg/330px-20100801_daewoo_lacetti_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100801_daewoo_lacetti_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/lacetti/2",
       "name": "Daewoo Lacetti, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/lacetti/g_2008_7160/"
+      "source": "https://www.drom.ru/catalog/daewoo/lacetti/g_2008_7160/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Daewoo_Lacetti_Premiere_CDX_sedan_01.jpg/330px-Daewoo_Lacetti_Premiere_CDX_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Lacetti_Premiere_CDX_sedan_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/lanos/1",
       "name": "Daewoo Lanos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/lanos/g_1997_5934/"
+      "source": "https://www.drom.ru/catalog/daewoo/lanos/g_1997_5934/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Daewoo_Lanos_hatchback_--_04-22-2011_front.jpg/330px-Daewoo_Lanos_hatchback_--_04-22-2011_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Lanos_hatchback_--_04-22-2011_front.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "daewoo/leganza/1",
       "name": "Daewoo Leganza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/leganza/g_1997_3264/"
+      "source": "https://www.drom.ru/catalog/daewoo/leganza/g_1997_3264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/DaewooLeganza.png/330px-DaewooLeganza.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DaewooLeganza.png",
+      "license": "CC0",
+      "author": "LordMMX",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daewoo/lemans/1",
       "name": "Daewoo LeMans, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/lemans/g_1986_3263/"
+      "source": "https://www.drom.ru/catalog/daewoo/lemans/g_1986_3263/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/20101003_daewoo_lemans_1.jpg/330px-20101003_daewoo_lemans_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20101003_daewoo_lemans_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/lublin_3/1",
       "name": "Daewoo Lublin 3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/lublin_3/g_1997_11617/"
+      "source": "https://www.drom.ru/catalog/daewoo/lublin_3/g_1997_11617/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Daewoo_Lublin_3-zielony.jpg/330px-Daewoo_Lublin_3-zielony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Lublin_3-zielony.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LechitaPL",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/magnus/1",
       "name": "Daewoo Magnus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/magnus/g_1999_5929/"
+      "source": "https://www.drom.ru/catalog/daewoo/magnus/g_1999_5929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Daewoo_Magnus_V200_Black_%281%29_%28cropped%29.jpg/330px-Daewoo_Magnus_V200_Black_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Magnus_V200_Black_(1)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/matiz/1",
       "name": "Daewoo Matiz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_1998_15547/"
+      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_1998_15547/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2000_Daewoo_Matiz_SE_Plus_800cc_Front_%281%29.jpg/330px-2000_Daewoo_Matiz_SE_Plus_800cc_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Daewoo_Matiz_SE_Plus_800cc_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/matiz/2",
       "name": "Daewoo Matiz, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_2005_15546/"
+      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_2005_15546/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/20100812_daewoo_matiz_0001.jpg/330px-20100812_daewoo_matiz_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100812_daewoo_matiz_0001.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/matiz/3",
       "name": "Daewoo Matiz, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_2009_12477/"
+      "source": "https://www.drom.ru/catalog/daewoo/matiz/g_2009_12477/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/00_Daewoo_Matiz_%28M300%29_1.jpg/330px-00_Daewoo_Matiz_%28M300%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:00_Daewoo_Matiz_(M300)_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benespit",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/nexia/1",
       "name": "Daewoo Nexia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/nexia/g_1994_5392/"
+      "source": "https://www.drom.ru/catalog/daewoo/nexia/g_1994_5392/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/1995_Daewoo_Nexia_sedan_1.5i_GLX_%2853010455403%29.jpg/330px-1995_Daewoo_Nexia_sedan_1.5i_GLX_%2853010455403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Daewoo_Nexia_sedan_1.5i_GLX_(53010455403).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daewoo/nubira/1",
       "name": "Daewoo Nubira, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/nubira/g_1997_7132/"
+      "source": "https://www.drom.ru/catalog/daewoo/nubira/g_1997_7132/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/1999_Daewoo_Nubira_%28J100%29_SE_sedan_%282015-07-03%29_01.jpg/330px-1999_Daewoo_Nubira_%28J100%29_SE_sedan_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Daewoo_Nubira_(J100)_SE_sedan_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "daewoo/nubira/2",
       "name": "Daewoo Nubira, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/nubira/g_2002_7330/"
+      "source": "https://www.drom.ru/catalog/daewoo/nubira/g_2002_7330/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Daewoo_Nubira_Sedan_rear.jpg/330px-Daewoo_Nubira_Sedan_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Nubira_Sedan_rear.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/prince/1",
       "name": "Daewoo Prince, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/prince/g_1991_3259/"
+      "source": "https://www.drom.ru/catalog/daewoo/prince/g_1991_3259/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/20100728_daewoo_prince_01.jpg/330px-20100728_daewoo_prince_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100728_daewoo_prince_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/racer/1",
       "name": "Daewoo Racer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/racer/g_1986_3258/"
+      "source": "https://www.drom.ru/catalog/daewoo/racer/g_1986_3258/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Daewoo_Racer_1.5_GLi_1992_%2841814674492%29.jpg/330px-Daewoo_Racer_1.5_GLi_1992_%2841814674492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Racer_1.5_GLi_1992_(41814674492).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "daewoo/rezzo/1",
       "name": "Daewoo Rezzo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/rezzo/g_2000_12081/"
+      "source": "https://www.drom.ru/catalog/daewoo/rezzo/g_2000_12081/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Daewoo_Rezzo_U100_Silver_%281%29.jpg/330px-Daewoo_Rezzo_U100_Silver_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Rezzo_U100_Silver_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/royale/1",
       "name": "Daewoo Royale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/royale/g_1983_13401/"
+      "source": "https://www.drom.ru/catalog/daewoo/royale/g_1983_13401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Daewoo_royale_salon-front.jpg/330px-Daewoo_royale_salon-front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_royale_salon-front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Sim1992",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/sens/1",
       "name": "Daewoo Sens, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/sens/g_2002_3280/"
+      "source": "https://www.drom.ru/catalog/daewoo/sens/g_2002_3280/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sens.jpg/330px-Sens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sens.jpg",
+      "license": "Public domain",
+      "author": "MrShurik"
     },
     {
       "id": "daewoo/tacuma/1",
       "name": "Daewoo Tacuma, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/tacuma/g_2000_9879/"
+      "source": "https://www.drom.ru/catalog/daewoo/tacuma/g_2000_9879/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2002_Daewoo_Tacuma_SE_1.6_Front.jpg/330px-2002_Daewoo_Tacuma_SE_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Daewoo_Tacuma_SE_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daewoo/tico/1",
       "name": "Daewoo Tico, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/tico/g_1996_3256/"
+      "source": "https://www.drom.ru/catalog/daewoo/tico/g_1996_3256/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Daewoo_Tico_vl_%28cropped%29.png/330px-Daewoo_Tico_vl_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daewoo_Tico_vl_(cropped).png",
+      "license": "CC BY 4.0",
+      "author": "Stahlkocher",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "daewoo/tosca/1",
       "name": "Daewoo Tosca, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/tosca/g_2006_9862/"
+      "source": "https://www.drom.ru/catalog/daewoo/tosca/g_2006_9862/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20101023_daewoo_tosca_01.jpg/330px-20101023_daewoo_tosca_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20101023_daewoo_tosca_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daewoo/winstorm/1",
       "name": "Daewoo Winstorm, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daewoo/winstorm/g_2006_1807/"
+      "source": "https://www.drom.ru/catalog/daewoo/winstorm/g_2006_1807/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/20100731_daewoo_winstorm_01.jpg/330px-20100731_daewoo_winstorm_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100731_daewoo_winstorm_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   ]
 }

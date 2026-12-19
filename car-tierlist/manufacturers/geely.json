@@ -4,207 +4,412 @@
     {
       "id": "geely/atlas/1",
       "name": "Geely Atlas, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/atlas/g_2016_8216/"
+      "source": "https://www.drom.ru/catalog/geely/atlas/g_2016_8216/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Geely_Boyue_01_China_2016-04-07.jpg/330px-Geely_Boyue_01_China_2016-04-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Boyue_01_China_2016-04-07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/atlas/2",
       "name": "Geely Atlas (Boyue L), 2 поколение",
-      "source": "https://www.drom.ru/catalog/geely/atlas/g_2023_19839/"
+      "source": "https://www.drom.ru/catalog/geely/atlas/g_2023_19839/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Geely_Boyue_L_01_China_2023-04-10.jpg/330px-Geely_Boyue_L_01_China_2023-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Boyue_L_01_China_2023-04-10.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/atlas/3",
       "name": "Geely Atlas (Boyue L), 3 поколение",
-      "source": "https://www.drom.ru/catalog/geely/atlas/g_2025_23697/"
+      "source": "https://www.drom.ru/catalog/geely/atlas/g_2025_23697/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Geely_Boyue_L_IV_005.jpg/330px-Geely_Boyue_L_IV_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Boyue_L_IV_005.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/atlas_pro/1",
       "name": "Geely Atlas Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/atlas_pro/g_2019_14890/"
+      "source": "https://www.drom.ru/catalog/geely/atlas_pro/g_2019_14890/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2019_Geely_Boyue_Pro_%28front%29.jpg/330px-2019_Geely_Boyue_Pro_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Geely_Boyue_Pro_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/azkarra/1",
       "name": "Geely Azkarra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/azkarra/g_2020_19936/"
+      "source": "https://www.drom.ru/catalog/geely/azkarra/g_2020_19936/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2019_Geely_Boyue_Pro_%28front%29.jpg/330px-2019_Geely_Boyue_Pro_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Geely_Boyue_Pro_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/binrui/1",
       "name": "Geely Binrui, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/binrui/g_2018_18948/"
+      "source": "https://www.drom.ru/catalog/geely/binrui/g_2018_18948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Geely_Binrui_China_2019-04-02.jpg/330px-Geely_Binrui_China_2019-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Binrui_China_2019-04-02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/binrui_cool/1",
       "name": "Geely Binrui Cool, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/binrui_cool/g_2022_18947/"
+      "source": "https://www.drom.ru/catalog/geely/binrui_cool/g_2022_18947/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Geely_Binrui_Cool_IMG01_%28cropped%29.jpg/330px-Geely_Binrui_Cool_IMG01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Binrui_Cool_IMG01_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/borui/1",
       "name": "Geely Borui, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/borui/g_2014_18952/"
+      "source": "https://www.drom.ru/catalog/geely/borui/g_2014_18952/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Geely_Borui_%28cropped%29.jpg/330px-Geely_Borui_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Borui_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "geely/borui_ge/1",
       "name": "Geely Borui GE, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/borui_ge/g_2018_18950/"
+      "source": "https://www.drom.ru/catalog/geely/borui_ge/g_2018_18950/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Geely_Borui_GE_2_China_2019-03-14.jpg/330px-Geely_Borui_GE_2_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Borui_GE_2_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/boyue/1",
       "name": "Geely Boyue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/boyue/g_2016_18580/"
+      "source": "https://www.drom.ru/catalog/geely/boyue/g_2016_18580/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Geely_Boyue_01_China_2016-04-07.jpg/330px-Geely_Boyue_01_China_2016-04-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Boyue_01_China_2016-04-07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/boyue/2",
       "name": "Geely Boyue, 2 поколение",
-      "source": "https://www.drom.ru/catalog/geely/boyue/g_2025_23696/"
+      "source": "https://www.drom.ru/catalog/geely/boyue/g_2025_23696/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Geely_Boyue_III_facelift_001.jpg/330px-Geely_Boyue_III_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Boyue_III_facelift_001.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/boyue_pro/1",
       "name": "Geely Boyue Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/boyue_pro/g_2019_18582/"
+      "source": "https://www.drom.ru/catalog/geely/boyue_pro/g_2019_18582/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2019_Geely_Boyue_Pro_%28front%29.jpg/330px-2019_Geely_Boyue_Pro_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Geely_Boyue_Pro_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/boyue_x/1",
       "name": "Geely Boyue X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/boyue_x/g_2021_19595/"
+      "source": "https://www.drom.ru/catalog/geely/boyue_x/g_2021_19595/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Geely_Boyue_X_IMG006.jpg/330px-Geely_Boyue_X_IMG006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Boyue_X_IMG006.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/cityray/1",
       "name": "Geely Cityray (Boyue Cool), 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/cityray/g_2024_21119/"
+      "source": "https://www.drom.ru/catalog/geely/cityray/g_2024_21119/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Geely_Boyue_Cool_005.jpg/330px-Geely_Boyue_Cool_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Boyue_Cool_005.jpg",
+      "license": "CC0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/ck/1",
       "name": "Geely CK Otaka, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/ck/g_2007_2344/"
+      "source": "https://www.drom.ru/catalog/geely/ck/g_2007_2344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Geely_CKII.jpg/330px-Geely_CKII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_CKII.jpg",
+      "license": "CC BY 3.0",
+      "author": "Graeme Bray ; Cropped and otherwise modified by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "geely/sx11/1",
       "name": "Geely Coolray (Binyue, Binyue Cool, Binyue L), 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/sx11/g_2018_11050/"
+      "source": "https://www.drom.ru/catalog/geely/sx11/g_2018_11050/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2018_Geely_Binyue.jpg/330px-2018_Geely_Binyue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Geely_Binyue.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/sx11/2",
       "name": "Geely Coolray (Binyue, Binyue Cool, Binyue L), 2 поколение",
-      "source": "https://www.drom.ru/catalog/geely/sx11/g_2024_24486/"
+      "source": "https://www.drom.ru/catalog/geely/sx11/g_2024_24486/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Geely_Binyue_L_001.jpg/330px-Geely_Binyue_L_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Binyue_L_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/cowboy/1",
       "name": "Geely Cowboy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/cowboy/g_2024_21678/"
+      "source": "https://www.drom.ru/catalog/geely/cowboy/g_2024_21678/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Geely_Cowboy_001.jpg/330px-Geely_Cowboy_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Cowboy_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/emgrand_iv/4",
       "name": "Geely Emgrand, 4 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_iv/g_2021_19511/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_iv/g_2021_19511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Geely_Emgrand_IV_004_%28cropped%29.jpg/330px-Geely_Emgrand_IV_004_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Emgrand_IV_004_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/emgrand_iv/5",
       "name": "Geely Emgrand, 5 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_iv/g_2025_23569/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_iv/g_2025_23569/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Geely_Emgrand_V_003.jpg/330px-Geely_Emgrand_V_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Emgrand_V_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/emgrand/1",
       "name": "Geely Emgrand EC7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand/g_2009_1872/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand/g_2009_1872/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Emgrand_EC7_01_China_2012-06-02.jpg/330px-Emgrand_EC7_01_China_2012-06-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Emgrand_EC7_01_China_2012-06-02.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "geely/emgrand_ec8/1",
       "name": "Geely Emgrand EC8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_ec8/g_2010_3463/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_ec8/g_2010_3463/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Emgrand_EC8_Auto_Chongqing_2012-06-07.JPG/330px-Emgrand_EC8_Auto_Chongqing_2012-06-07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Emgrand_EC8_Auto_Chongqing_2012-06-07.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "geely/emgrand_ev/1",
       "name": "Geely Emgrand EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_ev/g_2021_24939/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_ev/g_2021_24939/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Geely_Emgrand_EV_Pro_taxi_001.jpg/330px-Geely_Emgrand_EV_Pro_taxi_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Emgrand_EV_Pro_taxi_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/emgrand_gl/1",
       "name": "Geely Emgrand GL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_gl/g_2016_18961/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_gl/g_2016_18961/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Geely_Emgrand_GL_facelift_Shishi_01_2022-05-18.jpg/330px-Geely_Emgrand_GL_facelift_Shishi_01_2022-05-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Emgrand_GL_facelift_Shishi_01_2022-05-18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/emgrand_gt/1",
       "name": "Geely Emgrand GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_gt/g_2015_7444/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_gt/g_2015_7444/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Geely_Borui_%28cropped%29.jpg/330px-Geely_Borui_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Borui_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "geely/emgrand_l/1",
       "name": "Geely Emgrand L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_l/g_2021_18965/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_l/g_2021_18965/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Geely_Emgrand_L_011.jpg/330px-Geely_Emgrand_L_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Emgrand_L_011.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/emgrand_s/1",
       "name": "Geely Emgrand S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/emgrand_s/g_2021_18943/"
+      "source": "https://www.drom.ru/catalog/geely/emgrand_s/g_2021_18943/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Geely_Emgrand_S_IMG01.jpg/330px-Geely_Emgrand_S_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Emgrand_S_IMG01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Hangzhou car freak",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/ex7/1",
       "name": "Geely Emgrand X7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/ex7/g_2013_2109/"
+      "source": "https://www.drom.ru/catalog/geely/ex7/g_2013_2109/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Geely_GX7_China_2016-04-06.jpg/330px-Geely_GX7_China_2016-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_GX7_China_2016-04-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/ex5/1",
       "name": "Geely EX5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/ex5/g_2024_21990/"
+      "source": "https://www.drom.ru/catalog/geely/ex5/g_2024_21990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Geely_Galaxy_E5_003_%28cropped%29.jpg/330px-Geely_Galaxy_E5_003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_E5_003_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/ex5_em-i/1",
       "name": "Geely EX5 Hybrid, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/ex5_em-i/g_2025_23720/"
+      "source": "https://www.drom.ru/catalog/geely/ex5_em-i/g_2025_23720/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Geely_EX5_EM-i_Max_Cloudveil_Silver_01.jpg/330px-Geely_EX5_EM-i_Max_Cloudveil_Silver_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_EX5_EM-i_Max_Cloudveil_Silver_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/farizon_fx/1",
       "name": "Geely Farizon FX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/farizon_fx/g_2020_18942/"
+      "source": "https://www.drom.ru/catalog/geely/farizon_fx/g_2020_18942/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Farizon_FX_006.jpg/330px-Farizon_FX_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Farizon_FX_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/farizon_star_v/1",
       "name": "Geely Farizon Star V, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/farizon_star_v/g_2022_24931/"
+      "source": "https://www.drom.ru/catalog/geely/farizon_star_v/g_2022_24931/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Farizon_Xingxiang_V6E_001.jpg/330px-Farizon_Xingxiang_V6E_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Farizon_Xingxiang_V6E_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/farizon_star_v/2",
       "name": "Geely Farizon Star V, 2 поколение",
-      "source": "https://www.drom.ru/catalog/geely/farizon_star_v/g_2025_24933/"
+      "source": "https://www.drom.ru/catalog/geely/farizon_star_v/g_2025_24933/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Farizon_Xingxiang_V7E_II_001.jpg/330px-Farizon_Xingxiang_V7E_II_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Farizon_Xingxiang_V7E_II_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_a7/1",
       "name": "Geely Galaxy A7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_a7/g_2025_23287/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_a7/g_2025_23287/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Geely_Galaxy_A7_003.jpg/330px-Geely_Galaxy_A7_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_A7_003.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_cruiser/1",
       "name": "Geely Galaxy Cruiser 700, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_cruiser/g_2026_24697/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_cruiser/g_2026_24697/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Geely_Galaxy_Cruiser_700.jpg/330px-Geely_Galaxy_Cruiser_700.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_Cruiser_700.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigli890",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/galaxy_e5/1",
       "name": "Geely Galaxy E5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_e5/g_2024_21729/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_e5/g_2024_21729/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Geely_Galaxy_E5_003_%28cropped%29.jpg/330px-Geely_Galaxy_E5_003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_E5_003_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_e8/1",
       "name": "Geely Galaxy E8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_e8/g_2024_22798/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_e8/g_2024_22798/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Geely_Galaxy_E8_20231120_%28cropped%29.jpg/330px-Geely_Galaxy_E8_20231120_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_E8_20231120_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nissangeniss",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/galaxy_l380/1",
       "name": "Geely Galaxy L380, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_l380/g_2024_23519/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_l380/g_2024_23519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/LEVC_L380_001.jpg/330px-LEVC_L380_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LEVC_L380_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_l6/1",
       "name": "Geely Galaxy L6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_l6/g_2023_21277/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_l6/g_2023_21277/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2023_Geely_Galaxy_L6_%28front%29.jpg/330px-2023_Geely_Galaxy_L6_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Geely_Galaxy_L6_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/galaxy_l7/1",
       "name": "Geely Galaxy L7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_l7/g_2023_18667/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_l7/g_2023_18667/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Geely_Galaxy_L7_010_%28cropped%29.jpg/330px-Geely_Galaxy_L7_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_L7_010_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/galaxy_m7/1",
       "name": "Geely Galaxy M7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_m7/g_2026_24615/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_m7/g_2026_24615/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Geely_Galaxy_M7_001.jpg/330px-Geely_Galaxy_M7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_M7_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_m8/1",
@@ -214,217 +419,432 @@
     {
       "id": "geely/galaxy_m9/1",
       "name": "Geely Galaxy M9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_m9/g_2024_23318/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_m9/g_2024_23318/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Geely_Galaxy_M9_006.jpg/330px-Geely_Galaxy_M9_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_M9_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_star_6/1",
       "name": "Geely Galaxy Starshine 6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_star_6/g_2025_23289/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_star_6/g_2025_23289/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Geely_Galaxy_Starshine_6_006.jpg/330px-Geely_Galaxy_Starshine_6_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_Starshine_6_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_star_7/1",
       "name": "Geely Galaxy Starshine 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_star_7/g_2026_24744/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_star_7/g_2026_24744/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Geely_Galaxy_Starshine_7_001.jpg/330px-Geely_Galaxy_Starshine_7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_Starshine_7_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_starshine_8/1",
       "name": "Geely Galaxy Starshine 8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_starshine_8/g_2025_23502/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_starshine_8/g_2025_23502/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Geely_Galaxy_Starshine_8_001.jpg/330px-Geely_Galaxy_Starshine_8_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_Starshine_8_001.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_starship_7/1",
       "name": "Geely Galaxy Starship 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_starship_7/g_2024_21666/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_starship_7/g_2024_21666/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Geely_Galaxy_Starship_7_005.jpg/330px-Geely_Galaxy_Starship_7_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_Starship_7_005.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_tt/1",
       "name": "Geely Galaxy TT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_tt/g_2026_24683/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_tt/g_2026_24683/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Geely_Galaxy_TT_001.jpg/330px-Geely_Galaxy_TT_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_TT_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/galaxy_v900/1",
       "name": "Geely Galaxy V900, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/galaxy_v900/g_2026_25303/"
+      "source": "https://www.drom.ru/catalog/geely/galaxy_v900/g_2026_25303/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Geely_Galaxy_V900_003.jpg/330px-Geely_Galaxy_V900_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_V900_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/gc6/1",
       "name": "Geely GC6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/gc6/g_2014_2219/"
+      "source": "https://www.drom.ru/catalog/geely/gc6/g_2014_2219/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Geely_GC6.jpg/330px-Geely_GC6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_GC6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Max071086",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/xingyuan/1",
       "name": "Geely Geome Xingyuan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/xingyuan/g_2024_22000/"
+      "source": "https://www.drom.ru/catalog/geely/xingyuan/g_2024_22000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2025_Geely_Xingyuan%2C_front_7.28.25.jpg/330px-2025_Geely_Xingyuan%2C_front_7.28.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Geely_Xingyuan,_front_7.28.25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/ge11/1",
       "name": "Geely Geometry A, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/ge11/g_2019_9662/"
+      "source": "https://www.drom.ru/catalog/geely/ge11/g_2019_9662/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2019_Geely_Geometry_A_%28front%29.jpg/330px-2019_Geely_Geometry_A_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Geely_Geometry_A_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/ge11_pro/1",
       "name": "Geely Geometry A Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/ge11_pro/g_2021_18941/"
+      "source": "https://www.drom.ru/catalog/geely/ge11_pro/g_2021_18941/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Geometry_A_Pro_001.jpg/330px-Geometry_A_Pro_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geometry_A_Pro_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/geometry_c/1",
       "name": "Geely Geometry C, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/geometry_c/g_2019_16239/"
+      "source": "https://www.drom.ru/catalog/geely/geometry_c/g_2019_16239/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Geometry_C_012.jpg/330px-Geometry_C_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geometry_C_012.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elizbeth smith",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/geometry_e/1",
       "name": "Geely Geometry E, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/geometry_e/g_2022_18930/"
+      "source": "https://www.drom.ru/catalog/geely/geometry_e/g_2022_18930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2022_Geely_Geometry_E_%28front%29.jpg/330px-2022_Geely_Geometry_E_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Geely_Geometry_E_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/geometry_g6/1",
       "name": "Geely Geometry G6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/geometry_g6/g_2022_19709/"
+      "source": "https://www.drom.ru/catalog/geely/geometry_g6/g_2022_19709/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Geometry_G6_001.jpg/330px-Geometry_G6_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geometry_G6_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/geometry_m6/1",
       "name": "Geely Geometry M6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/geometry_m6/g_2022_19703/"
+      "source": "https://www.drom.ru/catalog/geely/geometry_m6/g_2022_19703/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2022_Geely_Geometry_M6_%28front%29.jpg/330px-2022_Geely_Geometry_M6_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Geely_Geometry_M6_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/geometry_panda_mini/1",
       "name": "Geely Geometry Panda Mini, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/geometry_panda_mini/g_2022_19708/"
+      "source": "https://www.drom.ru/catalog/geely/geometry_panda_mini/g_2022_19708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Geely_Panda_Mini_EV_facelift_001.jpg/330px-Geely_Panda_Mini_EV_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Panda_Mini_EV_facelift_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/gs/2",
       "name": "Geely GS, 2 поколение",
-      "source": "https://www.drom.ru/catalog/geely/gs/g_2016_10311/"
+      "source": "https://www.drom.ru/catalog/geely/gs/g_2016_10311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Geely_Emgrand_GS_facelift_II_Shishi_01_2022-05-27.jpg/330px-Geely_Emgrand_GS_facelift_II_Shishi_01_2022-05-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Emgrand_GS_facelift_II_Shishi_01_2022-05-27.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/haoyue_pro/1",
       "name": "Geely Haoyue Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/haoyue_pro/g_2024_23712/"
+      "source": "https://www.drom.ru/catalog/geely/haoyue_pro/g_2024_23712/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Geely_Haoyue_Pro_China_2024-03-28_%28cropped%29.jpg/330px-Geely_Haoyue_Pro_China_2024-03-28_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Haoyue_Pro_China_2024-03-28_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/icon/1",
       "name": "Geely ICON, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/icon/g_2020_18245/"
+      "source": "https://www.drom.ru/catalog/geely/icon/g_2020_18245/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Geely_Icon_007.jpg/330px-Geely_Icon_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Icon_007.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/jiaji/1",
       "name": "Geely Jiaji, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/jiaji/g_2017_17055/"
+      "source": "https://www.drom.ru/catalog/geely/jiaji/g_2017_17055/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Geely_Jiaji_L_001.jpg/330px-Geely_Jiaji_L_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Jiaji_L_001.jpg",
+      "license": "CC0",
+      "author": "Jengtingchen",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/ji_yue_01/1",
       "name": "Geely Jiyue Robo 01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/ji_yue_01/g_2023_19761/"
+      "source": "https://www.drom.ru/catalog/geely/ji_yue_01/g_2023_19761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ji_Yue_01_at_Auto_Guangzhou_2023_20231126-D.jpg/330px-Ji_Yue_01_at_Auto_Guangzhou_2023_20231126-D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ji_Yue_01_at_Auto_Guangzhou_2023_20231126-D.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/jiyue_robo_07/1",
       "name": "Geely Jiyue Robo 07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/jiyue_robo_07/g_2023_21708/"
+      "source": "https://www.drom.ru/catalog/geely/jiyue_robo_07/g_2023_21708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ji_Yue_07_in_Guangzhou%2C_China_20241214-A.jpg/330px-Ji_Yue_07_in_Guangzhou%2C_China_20241214-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ji_Yue_07_in_Guangzhou,_China_20241214-A.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/lc_cross/1",
       "name": "Geely LC Cross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/lc_cross/g_2011_13999/"
+      "source": "https://www.drom.ru/catalog/geely/lc_cross/g_2011_13999/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Geely_LC_1.3_Cross_2014_%2816552897611%29.jpg/330px-Geely_LC_1.3_Cross_2014_%2816552897611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_LC_1.3_Cross_2014_(16552897611).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "geely/mk/1",
       "name": "Geely MK, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/mk/g_2008_5879/"
+      "source": "https://www.drom.ru/catalog/geely/mk/g_2008_5879/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2009-2013_Geely_MK_GL_sedan_%282018-10-18%29.jpg/330px-2009-2013_Geely_MK_GL_sedan_%282018-10-18%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009-2013_Geely_MK_GL_sedan_(2018-10-18).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/mk_cross/1",
       "name": "Geely MK Cross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/mk_cross/g_2011_1875/"
+      "source": "https://www.drom.ru/catalog/geely/mk_cross/g_2011_1875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Geely_MK_Cross.JPG/330px-Geely_MK_Cross.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_MK_Cross.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "geely/monjaro/1",
       "name": "Geely Monjaro (Xingyue L), 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/monjaro/g_2022_14967/"
+      "source": "https://www.drom.ru/catalog/geely/monjaro/g_2022_14967/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Geely_Monjaro_%28cropped%29.jpg/330px-Geely_Monjaro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Monjaro_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/okavango/1",
       "name": "Geely Okavango (Haoyue, Haoyue L), 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/okavango/g_2020_23208/"
+      "source": "https://www.drom.ru/catalog/geely/okavango/g_2020_23208/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2022_Geely_Haoyue.jpg/330px-2022_Geely_Haoyue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Geely_Haoyue.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/okavango/2",
       "name": "Geely Okavango (Haoyue, Haoyue L), 2 поколение",
-      "source": "https://www.drom.ru/catalog/geely/okavango/g_2022_23206/"
+      "source": "https://www.drom.ru/catalog/geely/okavango/g_2022_23206/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Geely_Haoyue_L_facelift_001.jpg/330px-Geely_Haoyue_L_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Haoyue_L_facelift_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/preface/1",
       "name": "Geely Preface (Xingrui), 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/preface/g_2020_17733/"
+      "source": "https://www.drom.ru/catalog/geely/preface/g_2020_17733/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2021_Geely_Preface_2.0T_%28front%29.jpg/330px-2021_Geely_Preface_2.0T_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Geely_Preface_2.0T_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/sc7/1",
       "name": "Geely SC7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/sc7/g_2010_20586/"
+      "source": "https://www.drom.ru/catalog/geely/sc7/g_2010_20586/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shanghai_Englon_SC7_Haijing_01_China_2012-07-23.jpg/330px-Shanghai_Englon_SC7_Haijing_01_China_2012-07-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shanghai_Englon_SC7_Haijing_01_China_2012-07-23.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "geely/sl/1",
       "name": "Geely SL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/sl/g_2011_13906/"
+      "source": "https://www.drom.ru/catalog/geely/sl/g_2011_13906/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shanghai_Englon_SC7_Haijing_01_China_2012-07-23.jpg/330px-Shanghai_Englon_SC7_Haijing_01_China_2012-07-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shanghai_Englon_SC7_Haijing_01_China_2012-07-23.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "geely/tugella/1",
       "name": "Geely Tugella (Xingyue, Xingyue S), 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/tugella/g_2019_11883/"
+      "source": "https://www.drom.ru/catalog/geely/tugella/g_2019_11883/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2019_Geely_Xingyue_%28front%29.jpg/330px-2019_Geely_Xingyue_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Geely_Xingyue_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/tx4/1",
       "name": "Geely TX4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/tx4/g_2009_22835/"
+      "source": "https://www.drom.ru/catalog/geely/tx4/g_2009_22835/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Shanghai_Englon_TX4_Taxi_in_movement_8.18.18.jpg/330px-Shanghai_Englon_TX4_Taxi_in_movement_8.18.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shanghai_Englon_TX4_Taxi_in_movement_8.18.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision/1",
       "name": "Geely Vision FC, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision/g_2006_19665/"
+      "source": "https://www.drom.ru/catalog/geely/vision/g_2006_19665/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Geely_Yuanjing_China_2012-04-15.jpg/330px-Geely_Yuanjing_China_2012-04-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Yuanjing_China_2012-04-15.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "geely/vision/2",
       "name": "Geely Vision FC, 2 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision/g_2014_18970/"
+      "source": "https://www.drom.ru/catalog/geely/vision/g_2014_18970/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Geely_Yuanjing_II_001_%28cropped%29.jpg/330px-Geely_Yuanjing_II_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Yuanjing_II_001_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision/3",
       "name": "Geely Vision FC, 3 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision/g_2017_18972/"
+      "source": "https://www.drom.ru/catalog/geely/vision/g_2017_18972/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2018_Geely_Yuanjing_%28Vision%29%2C_front_8.5.18.jpg/330px-2018_Geely_Yuanjing_%28Vision%29%2C_front_8.5.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Geely_Yuanjing_(Vision),_front_8.5.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision_s1/1",
       "name": "Geely Vision S1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision_s1/g_2017_18931/"
+      "source": "https://www.drom.ru/catalog/geely/vision_s1/g_2017_18931/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2017_Geely_Yuanjing_S1_%28front%29.jpg/330px-2017_Geely_Yuanjing_S1_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Geely_Yuanjing_S1_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision_x1/1",
       "name": "Geely Vision X1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision_x1/g_2017_18926/"
+      "source": "https://www.drom.ru/catalog/geely/vision_x1/g_2017_18926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2018_Geely_Yuanjing_%28Vision%29_X1_front_8.9.18.jpg/330px-2018_Geely_Yuanjing_%28Vision%29_X1_front_8.9.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Geely_Yuanjing_(Vision)_X1_front_8.9.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision_x3/1",
       "name": "Geely Vision X3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision_x3/g_2017_18496/"
+      "source": "https://www.drom.ru/catalog/geely/vision_x3/g_2017_18496/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2017_Geely_Yuanjing_X3_%28front%29.jpg/330px-2017_Geely_Yuanjing_X3_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Geely_Yuanjing_X3_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision_x3_pro/1",
       "name": "Geely Vision X3 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision_x3_pro/g_2021_18495/"
+      "source": "https://www.drom.ru/catalog/geely/vision_x3_pro/g_2021_18495/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Geely_Vision_X3_Pro_IMG001.jpg/330px-Geely_Vision_X3_Pro_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Vision_X3_Pro_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision_x6/1",
       "name": "Geely Vision X6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision_x6/g_2016_18925/"
+      "source": "https://www.drom.ru/catalog/geely/vision_x6/g_2016_18925/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Geely_Yuanjing_X6_China_2017-03-25.jpg/330px-Geely_Yuanjing_X6_China_2017-03-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Yuanjing_X6_China_2017-03-25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "geely/vision_x6_pro/1",
       "name": "Geely Vision X6 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/vision_x6_pro/g_2021_18921/"
+      "source": "https://www.drom.ru/catalog/geely/vision_x6_pro/g_2021_18921/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Geely_Vision_X6_Pro_001.jpg/330px-Geely_Vision_X6_Pro_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Vision_X6_Pro_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/xingrui_l_plus/1",
       "name": "Geely Xingrui L+, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geely/xingrui_l_plus/g_2026_24946/"
+      "source": "https://www.drom.ru/catalog/geely/xingrui_l_plus/g_2026_24946/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Geely_Preface_L_Plus_001.jpg/330px-Geely_Preface_L_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geely_Preface_L_Plus_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "geely/xingyue_l_plus/1",

@@ -4,337 +4,670 @@
     {
       "id": "peugeot/104/1",
       "name": "Peugeot 104, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/104/g_1974_15887/"
+      "source": "https://www.drom.ru/catalog/peugeot/104/g_1974_15887/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Peugeot_104S_1979.jpg/330px-Peugeot_104S_1979.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_104S_1979.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "unknown, affiliated with Garage de l'Est, digitally modified and uploaded by User:Wikiwayman",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "peugeot/106/1",
       "name": "Peugeot 106, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/106/g_1991_3136/"
+      "source": "https://www.drom.ru/catalog/peugeot/106/g_1991_3136/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2001_Peugeot_106_XN_Zest_2_1.1_Front.jpg/330px-2001_Peugeot_106_XN_Zest_2_1.1_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Peugeot_106_XN_Zest_2_1.1_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/107/1",
       "name": "Peugeot 107, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/107/g_2005_9163/"
+      "source": "https://www.drom.ru/catalog/peugeot/107/g_2005_9163/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2007_Peugeot_107_Urban_1.0_Front.jpg/330px-2007_Peugeot_107_Urban_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Peugeot_107_Urban_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/108/1",
       "name": "Peugeot 108, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/108/g_2014_9175/"
+      "source": "https://www.drom.ru/catalog/peugeot/108/g_2014_9175/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2017_Peugeot_108_in_Aardenburg%2C_front_right.jpg/330px-2017_Peugeot_108_in_Aardenburg%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Peugeot_108_in_Aardenburg,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/1007/1",
       "name": "Peugeot 1007, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/1007/g_2005_3135/"
+      "source": "https://www.drom.ru/catalog/peugeot/1007/g_2005_3135/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Peugeot_1007_%E2%80%93_Frontansicht%2C_31._M%C3%A4rz_2012%2C_Hilden.jpg/330px-Peugeot_1007_%E2%80%93_Frontansicht%2C_31._M%C3%A4rz_2012%2C_Hilden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_1007_%E2%80%93_Frontansicht,_31._M%C3%A4rz_2012,_Hilden.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/201/1",
       "name": "Peugeot 201, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/201/g_1929_15930/"
+      "source": "https://www.drom.ru/catalog/peugeot/201/g_1929_15930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Peugeot_201_C_18-59-ZE_pic7.JPG/330px-Peugeot_201_C_18-59-ZE_pic7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_201_C_18-59-ZE_pic7.JPG",
+      "license": "CC0",
+      "author": "AlfvanBeem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "peugeot/202/1",
       "name": "Peugeot 202, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/202/g_1938_15935/"
+      "source": "https://www.drom.ru/catalog/peugeot/202/g_1938_15935/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Peugeot_202_BW_1.JPG/330px-Peugeot_202_BW_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_202_BW_1.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Berthold Werner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "peugeot/203/1",
       "name": "Peugeot 203, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/203/g_1952_16014/"
+      "source": "https://www.drom.ru/catalog/peugeot/203/g_1952_16014/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/1950_Peugeot_203_-_fvr-1_%284637117617%29.jpg/330px-1950_Peugeot_203_-_fvr-1_%284637117617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1950_Peugeot_203_-_fvr-1_(4637117617).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rex Gray from Southern California",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "peugeot/204/1",
       "name": "Peugeot 204, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/204/g_1966_15875/"
+      "source": "https://www.drom.ru/catalog/peugeot/204/g_1966_15875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Peugeot_204_%2823673112355%29_%28cropped%29.jpg/330px-Peugeot_204_%2823673112355%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_204_(23673112355)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "TuRbO_J from Adelaide, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "peugeot/205/1",
       "name": "Peugeot 205, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/205/g_1984_22107/"
+      "source": "https://www.drom.ru/catalog/peugeot/205/g_1984_22107/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Peugeot_205_front_20080121.jpg/330px-Peugeot_205_front_20080121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_205_front_20080121.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "peugeot/206/1",
       "name": "Peugeot 206, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/206/g_2000_3130/"
+      "source": "https://www.drom.ru/catalog/peugeot/206/g_2000_3130/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2002_Peugeot_206_LX_1.4_Front.jpg/330px-2002_Peugeot_206_LX_1.4_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Peugeot_206_LX_1.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/207/1",
       "name": "Peugeot 207, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/207/g_2007_3112/"
+      "source": "https://www.drom.ru/catalog/peugeot/207/g_2007_3112/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Peugeot_207_75_Forever_%28Facelift%29_%E2%80%93_Frontansicht%2C_5._Mai_2012%2C_Ratingen_%28cropped%29.jpg/330px-Peugeot_207_75_Forever_%28Facelift%29_%E2%80%93_Frontansicht%2C_5._Mai_2012%2C_Ratingen_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_207_75_Forever_(Facelift)_%E2%80%93_Frontansicht,_5._Mai_2012,_Ratingen_(cropped).jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/208/1",
       "name": "Peugeot 208, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/208/g_2012_9187/"
+      "source": "https://www.drom.ru/catalog/peugeot/208/g_2012_9187/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Peugeot_208_95_VTi_Active_%E2%80%93_Frontansicht%2C_5._Mai_2012%2C_D%C3%BCsseldorf.jpg/330px-Peugeot_208_95_VTi_Active_%E2%80%93_Frontansicht%2C_5._Mai_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_208_95_VTi_Active_%E2%80%93_Frontansicht,_5._Mai_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/208/2",
       "name": "Peugeot 208, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/208/g_2019_23623/"
+      "source": "https://www.drom.ru/catalog/peugeot/208/g_2019_23623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2020_Peugeot_e-208_GT_Front.jpg/330px-2020_Peugeot_e-208_GT_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_e-208_GT_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/2008/1",
       "name": "Peugeot 2008, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/2008/g_2013_2124/"
+      "source": "https://www.drom.ru/catalog/peugeot/2008/g_2013_2124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2015_Peugeot_2008_in_Bianca_White%2C_front_right%2C_06-08-2025.jpg/330px-2015_Peugeot_2008_in_Bianca_White%2C_front_right%2C_06-08-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Peugeot_2008_in_Bianca_White,_front_right,_06-08-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "peugeot/2008/2",
       "name": "Peugeot 2008, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/2008/g_2019_12479/"
+      "source": "https://www.drom.ru/catalog/peugeot/2008/g_2019_12479/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2020_Peugeot_2008_Allure_Front.jpg/330px-2020_Peugeot_2008_Allure_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Peugeot_2008_Allure_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/207i/1",
       "name": "Peugeot 207i, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/207i/g_2016_19570/"
+      "source": "https://www.drom.ru/catalog/peugeot/207i/g_2016_19570/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Peugeot_207i_01_2023-06-18.jpg/330px-Peugeot_207i_01_2023-06-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_207i_01_2023-06-18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "قندون",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/301/0",
       "name": "Peugeot 301, 0 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/301/g_1932_15902/"
+      "source": "https://www.drom.ru/catalog/peugeot/301/g_1932_15902/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Peugeot_301_C.jpg/330px-Peugeot_301_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_301_C.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "seblinux78",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "peugeot/301/1",
       "name": "Peugeot 301, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/301/g_2013_1995/"
+      "source": "https://www.drom.ru/catalog/peugeot/301/g_2013_1995/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Peugeot_301_%282012%29_IMG_8110.jpg/330px-Peugeot_301_%282012%29_IMG_8110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_301_(2012)_IMG_8110.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/304/1",
       "name": "Peugeot 304, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/304/g_1970_15851/"
+      "source": "https://www.drom.ru/catalog/peugeot/304/g_1970_15851/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Peugeot_304_S_1974.jpg/330px-Peugeot_304_S_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_304_S_1974.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "unknown, affiliated with Garage de l'Est, digitally modified and uploaded by User:328cia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "peugeot/305/1",
       "name": "Peugeot 305, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/305/g_1977_12019/"
+      "source": "https://www.drom.ru/catalog/peugeot/305/g_1977_12019/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Peugeot_305_GR_1981.jpg/330px-Peugeot_305_GR_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_305_GR_1981.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "unknown, affiliated with Garage de l'Est, digitally modified and uploaded by User:328cia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "peugeot/306/1",
       "name": "Peugeot 306, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/306/g_1994_9215/"
+      "source": "https://www.drom.ru/catalog/peugeot/306/g_1994_9215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Peugeot_306_016_%28cropped%29.JPG/330px-Peugeot_306_016_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_306_016_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "The original uploader was Maisflocke at German Wikipedia .",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "peugeot/307/1",
       "name": "Peugeot 307, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/307/g_2003_5942/"
+      "source": "https://www.drom.ru/catalog/peugeot/307/g_2003_5942/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2002_Peugeot_307_Rapier_16V_1.6_Front.jpg/330px-2002_Peugeot_307_Rapier_16V_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Peugeot_307_Rapier_16V_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/308/1",
       "name": "Peugeot 308, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/308/g_2009_5144/"
+      "source": "https://www.drom.ru/catalog/peugeot/308/g_2009_5144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2008_Peugeot_308_%28T7%29_XS_HDi_5-door_hatchback_%282015-07-03%29_01.jpg/330px-2008_Peugeot_308_%28T7%29_XS_HDi_5-door_hatchback_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Peugeot_308_(T7)_XS_HDi_5-door_hatchback_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "peugeot/308/2",
       "name": "Peugeot 308, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/308/g_2014_2280/"
+      "source": "https://www.drom.ru/catalog/peugeot/308/g_2014_2280/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Peugeot_308_82_VTi_Active_%28II%29_%E2%80%93_Frontansicht%2C_4._Januar_2014%2C_D%C3%BCsseldorf.jpg/330px-Peugeot_308_82_VTi_Active_%28II%29_%E2%80%93_Frontansicht%2C_4._Januar_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_308_82_VTi_Active_(II)_%E2%80%93_Frontansicht,_4._Januar_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/308/3",
       "name": "Peugeot 308, 3 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/308/g_2022_16622/"
+      "source": "https://www.drom.ru/catalog/peugeot/308/g_2022_16622/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2022_-_Peugeot_308_III_%28C%29_-_081.jpg/330px-2022_-_Peugeot_308_III_%28C%29_-_081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_-_Peugeot_308_III_(C)_-_081.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "A.BourgeoisP",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/309/1",
       "name": "Peugeot 309, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/309/g_1985_3138/"
+      "source": "https://www.drom.ru/catalog/peugeot/309/g_1985_3138/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/1988_Peugeot_309_XL_%286858743438%29_%28cropped%29.jpg/330px-1988_Peugeot_309_XL_%286858743438%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Peugeot_309_XL_(6858743438)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "peugeot/3008/1",
       "name": "Peugeot 3008, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2010_4608/"
+      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2010_4608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Peugeot_3008_HDi_FAP_110_Allure_%E2%80%93_Frontansicht%2C_17._M%C3%A4rz_2012%2C_Ratingen.jpg/330px-Peugeot_3008_HDi_FAP_110_Allure_%E2%80%93_Frontansicht%2C_17._M%C3%A4rz_2012%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_HDi_FAP_110_Allure_%E2%80%93_Frontansicht,_17._M%C3%A4rz_2012,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/3008/2",
       "name": "Peugeot 3008, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2016_7613/"
+      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2016_7613/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Peugeot_3008_BlueHDi_180_EAT8_GT_%28II%29_%E2%80%93_Frontansicht%2C_25._November_2018%2C_D%C3%BCsseldorf.jpg/330px-Peugeot_3008_BlueHDi_180_EAT8_GT_%28II%29_%E2%80%93_Frontansicht%2C_25._November_2018%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_BlueHDi_180_EAT8_GT_(II)_%E2%80%93_Frontansicht,_25._November_2018,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/3008/3",
       "name": "Peugeot 3008, 3 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2025_23729/"
+      "source": "https://www.drom.ru/catalog/peugeot/3008/g_2025_23729/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Peugeot_3008_Hybrid_136_e-DSC6_Allure_%28III%29_%E2%80%93_f_09022025.jpg/330px-Peugeot_3008_Hybrid_136_e-DSC6_Allure_%28III%29_%E2%80%93_f_09022025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_3008_Hybrid_136_e-DSC6_Allure_(III)_%E2%80%93_f_09022025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/403/1",
       "name": "Peugeot 403, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/403/g_1956_15996/"
+      "source": "https://www.drom.ru/catalog/peugeot/403/g_1956_15996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Peugeot_403_berline_01.jpg/330px-Peugeot_403_berline_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_403_berline_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kev22",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/404/1",
       "name": "Peugeot 404, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/404/g_1963_15858/"
+      "source": "https://www.drom.ru/catalog/peugeot/404/g_1963_15858/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/1963_Peugeot_404_sedan_%2828868386855%29.jpg/330px-1963_Peugeot_404_sedan_%2828868386855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_Peugeot_404_sedan_(28868386855).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "peugeot/405/1",
       "name": "Peugeot 405, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/405/g_1987_8496/"
+      "source": "https://www.drom.ru/catalog/peugeot/405/g_1987_8496/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Peugeot_405_SRI_1992_%28cropped%29.jpg/330px-Peugeot_405_SRI_1992_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_405_SRI_1992_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nrike darklighter",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/406/1",
       "name": "Peugeot 406, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/406/g_1997_9251/"
+      "source": "https://www.drom.ru/catalog/peugeot/406/g_1997_9251/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/1998_Peugeot_406_%28LHD_Import%29_2.1_Rear.jpg/330px-1998_Peugeot_406_%28LHD_Import%29_2.1_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Peugeot_406_(LHD_Import)_2.1_Rear.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/407/1",
       "name": "Peugeot 407, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/407/g_2005_3120/"
+      "source": "https://www.drom.ru/catalog/peugeot/407/g_2005_3120/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2008_Peugeot_407_Sport_HDi_2.0_Front.jpg/330px-2008_Peugeot_407_Sport_HDi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Peugeot_407_Sport_HDi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/408/1",
       "name": "Peugeot 408, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/408/g_2012_1689/"
+      "source": "https://www.drom.ru/catalog/peugeot/408/g_2012_1689/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Peugeot_408_2_China_2012-05-01.JPG/330px-Peugeot_408_2_China_2012-05-01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_408_2_China_2012-05-01.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "peugeot/408/2",
       "name": "Peugeot 408, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/408/g_2023_24421/"
+      "source": "https://www.drom.ru/catalog/peugeot/408/g_2023_24421/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Peugeot_408X_01_China_2023-04-26.jpg/330px-Peugeot_408X_01_China_2023-04-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_408X_01_China_2023-04-26.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/408/3",
       "name": "Peugeot 408, 3 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/408/g_2022_15670/"
+      "source": "https://www.drom.ru/catalog/peugeot/408/g_2022_15670/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Peugeot_408_Hybrid_136_e-DSC6_Allure_%E2%80%93_f_09022025.jpg/330px-Peugeot_408_Hybrid_136_e-DSC6_Allure_%E2%80%93_f_09022025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_408_Hybrid_136_e-DSC6_Allure_%E2%80%93_f_09022025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/4007/1",
       "name": "Peugeot 4007, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/4007/g_2007_1672/"
+      "source": "https://www.drom.ru/catalog/peugeot/4007/g_2007_1672/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Peugeot_4007_HDi_FAP_155_Platinum_%E2%80%93_Frontansicht%2C_15._Juni_2011%2C_W%C3%BClfrath.jpg/330px-Peugeot_4007_HDi_FAP_155_Platinum_%E2%80%93_Frontansicht%2C_15._Juni_2011%2C_W%C3%BClfrath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_4007_HDi_FAP_155_Platinum_%E2%80%93_Frontansicht,_15._Juni_2011,_W%C3%BClfrath.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/4008/1",
       "name": "Peugeot 4008, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/4008/g_2012_1673/"
+      "source": "https://www.drom.ru/catalog/peugeot/4008/g_2012_1673/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Peugeot_4008_HDi_FAP_150_Stop_%26_Start_Allure_%E2%80%93_Frontansicht%2C_8._Juli_2012%2C_D%C3%BCsseldorf.jpg/330px-Peugeot_4008_HDi_FAP_150_Stop_%26_Start_Allure_%E2%80%93_Frontansicht%2C_8._Juli_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_4008_HDi_FAP_150_Stop_%26_Start_Allure_%E2%80%93_Frontansicht,_8._Juli_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/4008/2",
       "name": "Peugeot 4008, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/4008/g_2020_15798/"
+      "source": "https://www.drom.ru/catalog/peugeot/4008/g_2020_15798/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/PEUGEOT_4008_%28SECOND_GENERATION%29_%283%29.jpg/330px-PEUGEOT_4008_%28SECOND_GENERATION%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PEUGEOT_4008_(SECOND_GENERATION)_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/504/1",
       "name": "Peugeot 504, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/504/g_1969_3124/"
+      "source": "https://www.drom.ru/catalog/peugeot/504/g_1969_3124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1978_Peugeot_504_Ti_Automatic_2.0_Front.jpg/330px-1978_Peugeot_504_Ti_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Peugeot_504_Ti_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/505/1",
       "name": "Peugeot 505, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/505/g_1979_13219/"
+      "source": "https://www.drom.ru/catalog/peugeot/505/g_1979_13219/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Peugeot_505_SR_Automatique_%281979%29%2C_Dutch_licence_registration_71-ZL-PS_pic2.JPG/330px-Peugeot_505_SR_Automatique_%281979%29%2C_Dutch_licence_registration_71-ZL-PS_pic2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_505_SR_Automatique_(1979),_Dutch_licence_registration_71-ZL-PS_pic2.JPG",
+      "license": "CC0",
+      "author": "AlfvanBeem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "peugeot/508/1",
       "name": "Peugeot 508, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/508/g_2011_4896/"
+      "source": "https://www.drom.ru/catalog/peugeot/508/g_2011_4896/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2014_Peugeot_508_Allure_HDi_Automatic_2.0_Front.jpg/330px-2014_Peugeot_508_Allure_HDi_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Peugeot_508_Allure_HDi_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/508/2",
       "name": "Peugeot 508, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/508/g_2018_20321/"
+      "source": "https://www.drom.ru/catalog/peugeot/508/g_2018_20321/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2019_Peugeot_508_GT-Line_BlueHDi_1.5_%28130_PS%29_Front_%281%29.jpg/330px-2019_Peugeot_508_GT-Line_BlueHDi_1.5_%28130_PS%29_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_508_GT-Line_BlueHDi_1.5_(130_PS)_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/5008/1",
       "name": "Peugeot 5008, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2009_9263/"
+      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2009_9263/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2014_Peugeot_5008_Allure_HDi_1.6_Front.jpg/330px-2014_Peugeot_5008_Allure_HDi_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Peugeot_5008_Allure_HDi_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/5008/2",
       "name": "Peugeot 5008, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2016_8008/"
+      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2016_8008/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2018_Peugeot_5008_Allure_Automatic_1.2_Front.jpg/330px-2018_Peugeot_5008_Allure_Automatic_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Peugeot_5008_Allure_Automatic_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/5008/3",
       "name": "Peugeot 5008, 3 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2026_24429/"
+      "source": "https://www.drom.ru/catalog/peugeot/5008/g_2026_24429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Peugeot_5008_C_Leonberg_2024_IMG_0827.jpg/330px-Peugeot_5008_C_Leonberg_2024_IMG_0827.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_5008_C_Leonberg_2024_IMG_0827.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/604/1",
       "name": "Peugeot 604, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/604/g_1978_15800/"
+      "source": "https://www.drom.ru/catalog/peugeot/604/g_1978_15800/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Peugeot_604_near_Schaffen-Diest_2015.JPG/330px-Peugeot_604_near_Schaffen-Diest_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_604_near_Schaffen-Diest_2015.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/605/1",
       "name": "Peugeot 605, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/605/g_1989_9264/"
+      "source": "https://www.drom.ru/catalog/peugeot/605/g_1989_9264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/1994_Peugeot_605_SLi_2.0_Front.jpg/330px-1994_Peugeot_605_SLi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Peugeot_605_SLi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/607/1",
       "name": "Peugeot 607, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/607/g_1999_3128/"
+      "source": "https://www.drom.ru/catalog/peugeot/607/g_1999_3128/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2008_Peugeot_607_front.JPG/330px-2008_Peugeot_607_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Peugeot_607_front.JPG",
+      "license": "Public domain",
+      "author": "Corvettec6r"
     },
     {
       "id": "peugeot/806/1",
       "name": "Peugeot 806, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/806/g_1994_3143/"
+      "source": "https://www.drom.ru/catalog/peugeot/806/g_1994_3143/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Peugeot_806_1994-2002.jpg/330px-Peugeot_806_1994-2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_806_1994-2002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Daniel Games DG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/807/1",
       "name": "Peugeot 807, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/807/g_2002_9020/"
+      "source": "https://www.drom.ru/catalog/peugeot/807/g_2002_9020/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2006_Peugeot_807_SE_HDi_2.0_Front.jpg/330px-2006_Peugeot_807_SE_HDi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Peugeot_807_SE_HDi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/bipper/1",
       "name": "Peugeot Bipper, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/bipper/g_2008_10921/"
+      "source": "https://www.drom.ru/catalog/peugeot/bipper/g_2008_10921/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2010_Peugeot_Bipper_Professional_HDi_1.4_Front.jpg/330px-2010_Peugeot_Bipper_Professional_HDi_1.4_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Peugeot_Bipper_Professional_HDi_1.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/expert/1",
       "name": "Peugeot Expert, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/expert/g_1995_9367/"
+      "source": "https://www.drom.ru/catalog/peugeot/expert/g_1995_9367/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Peugeot_Expert_white_front.jpg/330px-Peugeot_Expert_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_Expert_white_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "burts",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "peugeot/expert/2",
       "name": "Peugeot Expert, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/expert/g_2007_9370/"
+      "source": "https://www.drom.ru/catalog/peugeot/expert/g_2007_9370/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Peugeot_Expert_front_20080326.jpg/330px-Peugeot_Expert_front_20080326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_Expert_front_20080326.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "peugeot/expert/3",
       "name": "Peugeot Expert, 3 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/expert/g_2016_9799/"
+      "source": "https://www.drom.ru/catalog/peugeot/expert/g_2016_9799/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2018_Peugeot_Expert_Pro%2B_Standard_Blu_2.0_Front.jpg/330px-2018_Peugeot_Expert_Pro%2B_Standard_Blu_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Peugeot_Expert_Pro%2B_Standard_Blu_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/hoggar/1",
       "name": "Peugeot Hoggar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/hoggar/g_2010_21918/"
+      "source": "https://www.drom.ru/catalog/peugeot/hoggar/g_2010_21918/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Peugeot_Hoggar_2012.jpg/330px-Peugeot_Hoggar_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_Hoggar_2012.jpg",
+      "license": "CC BY 2.0",
+      "author": "Marcos Agosta",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "peugeot/ion/1",
       "name": "Peugeot iOn, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/ion/g_2010_9506/"
+      "source": "https://www.drom.ru/catalog/peugeot/ion/g_2010_9506/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Peugeot_iOn_%E2%80%93_Frontansicht%2C_5._April_2012%2C_D%C3%BCsseldorf.jpg/330px-Peugeot_iOn_%E2%80%93_Frontansicht%2C_5._April_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_iOn_%E2%80%93_Frontansicht,_5._April_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/partner/1",
       "name": "Peugeot Partner, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/partner/g_1996_9015/"
+      "source": "https://www.drom.ru/catalog/peugeot/partner/g_1996_9015/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Peugeot_Partner_front_20080104.jpg/330px-Peugeot_Partner_front_20080104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_Partner_front_20080104.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "peugeot/partner/2",
       "name": "Peugeot Partner, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/partner/g_2015_13060/"
+      "source": "https://www.drom.ru/catalog/peugeot/partner/g_2015_13060/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2017_Peugeot_Partner_S_L1_BlueHDi_1.6_Front.jpg/330px-2017_Peugeot_Partner_S_L1_BlueHDi_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Peugeot_Partner_S_L1_BlueHDi_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/partner_origin/1",
       "name": "Peugeot Partner Origin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/partner_origin/g_2008_3134/"
+      "source": "https://www.drom.ru/catalog/peugeot/partner_origin/g_2008_3134/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2009_Peugeot_Partner_Origin_1.6_%28Front%29.jpg/330px-2009_Peugeot_Partner_Origin_1.6_%28Front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Peugeot_Partner_Origin_1.6_(Front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "DieselFordMondeo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/partner_tepee/1",
       "name": "Peugeot Partner Tepee, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/partner_tepee/g_2002_6292/"
+      "source": "https://www.drom.ru/catalog/peugeot/partner_tepee/g_2002_6292/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Peugeot_Partner_1.6_HDI_Indiana_%2849212987341%29.jpg/330px-Peugeot_Partner_1.6_HDI_Indiana_%2849212987341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_Partner_1.6_HDI_Indiana_(49212987341).jpg",
+      "license": "CC BY 2.0",
+      "author": "Dennis Elzinga",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "peugeot/partner_tepee/2",
       "name": "Peugeot Partner Tepee, 2 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/partner_tepee/g_2008_6293/"
+      "source": "https://www.drom.ru/catalog/peugeot/partner_tepee/g_2008_6293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Peugeot_Partner_Tepee_Outdoor_%28II%29_%E2%80%93_Frontansicht%2C_17._Juli_2011%2C_Ratingen.jpg/330px-Peugeot_Partner_Tepee_Outdoor_%28II%29_%E2%80%93_Frontansicht%2C_17._Juli_2011%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_Partner_Tepee_Outdoor_(II)_%E2%80%93_Frontansicht,_17._Juli_2011,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/rcz/1",
       "name": "Peugeot RCZ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/rcz/g_2010_1675/"
+      "source": "https://www.drom.ru/catalog/peugeot/rcz/g_2010_1675/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Peugeot_RCZ_%28Facelift%29_%E2%80%93_Frontansicht%2C_7._Dezember_2014%2C_Ratingen.jpg/330px-Peugeot_RCZ_%28Facelift%29_%E2%80%93_Frontansicht%2C_7._Dezember_2014%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_RCZ_(Facelift)_%E2%80%93_Frontansicht,_7._Dezember_2014,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "peugeot/rifter/1",
       "name": "Peugeot Rifter, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/rifter/g_2018_12724/"
+      "source": "https://www.drom.ru/catalog/peugeot/rifter/g_2018_12724/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2018_Peugeot_Rifter_Allure_BlueHDi_1.6_Front.jpg/330px-2018_Peugeot_Rifter_Allure_BlueHDi_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Peugeot_Rifter_Allure_BlueHDi_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "peugeot/traveller/1",
       "name": "Peugeot Traveller, 1 поколение",
-      "source": "https://www.drom.ru/catalog/peugeot/traveller/g_2017_7699/"
+      "source": "https://www.drom.ru/catalog/peugeot/traveller/g_2017_7699/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Peugeot_Traveller_L2_BlueHDi_95_Active_%E2%80%93_Frontansicht%2C_3._Juni_2017%2C_D%C3%BCsseldorf.jpg/330px-Peugeot_Traveller_L2_BlueHDi_95_Active_%E2%80%93_Frontansicht%2C_3._Juni_2017%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Peugeot_Traveller_L2_BlueHDi_95_Active_%E2%80%93_Frontansicht,_3._Juni_2017,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     }
   ]
 }

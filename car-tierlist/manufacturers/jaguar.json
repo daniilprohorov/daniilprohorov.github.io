@@ -4,157 +4,307 @@
     {
       "id": "jaguar/240/1",
       "name": "Jaguar 240, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/240/g_1967_21041/"
+      "source": "https://www.drom.ru/catalog/jaguar/240/g_1967_21041/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jaguar_240_Mark_II_%281968%29_front_left.jpg/330px-Jaguar_240_Mark_II_%281968%29_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_240_Mark_II_(1968)_front_left.jpg",
+      "license": "Public domain",
+      "author": "Magnus Bäck"
     },
     {
       "id": "jaguar/340/1",
       "name": "Jaguar 340, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/340/g_1967_21042/"
+      "source": "https://www.drom.ru/catalog/jaguar/340/g_1967_21042/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jaguar_340_first_reg_UK_November_1967_3442cc_Schaffen-Diest_2012.jpg/330px-Jaguar_340_first_reg_UK_November_1967_3442cc_Schaffen-Diest_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_340_first_reg_UK_November_1967_3442cc_Schaffen-Diest_2012.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jaguar/e-pace/1",
       "name": "Jaguar E-Pace, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/e-pace/g_2017_7707/"
+      "source": "https://www.drom.ru/catalog/jaguar/e-pace/g_2017_7707/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Jaguar_E-Pace_D180_AWD_S_%E2%80%93_Frontansicht%2C_24._Juni_2018_D%C3%BCsseldorf.jpg/330px-Jaguar_E-Pace_D180_AWD_S_%E2%80%93_Frontansicht%2C_24._Juni_2018_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Pace_D180_AWD_S_%E2%80%93_Frontansicht,_24._Juni_2018_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "jaguar/f-pace/1",
       "name": "Jaguar F-Pace, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/f-pace/g_2015_3872/"
+      "source": "https://www.drom.ru/catalog/jaguar/f-pace/g_2015_3872/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jaguar_F-Pace_AWD_20d_registered_March_2019_1999cc_01_%28cropped%29.jpg/330px-Jaguar_F-Pace_AWD_20d_registered_March_2019_1999cc_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_F-Pace_AWD_20d_registered_March_2019_1999cc_01_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/f-type/1",
       "name": "Jaguar F-Type, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/f-type/g_2013_2030/"
+      "source": "https://www.drom.ru/catalog/jaguar/f-type/g_2013_2030/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2013_Jaguar_F-Type_Convertible_3.0_V6_Supercharged_%2846711543364%29.jpg/330px-2013_Jaguar_F-Type_Convertible_3.0_V6_Supercharged_%2846711543364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Jaguar_F-Type_Convertible_3.0_V6_Supercharged_(46711543364).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/i-pace/1",
       "name": "Jaguar I-Pace, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/i-pace/g_2018_8224/"
+      "source": "https://www.drom.ru/catalog/jaguar/i-pace/g_2018_8224/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2018_Jaguar_I-Pace_EV400_AWD_Front.jpg/330px-2018_Jaguar_I-Pace_EV400_AWD_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Jaguar_I-Pace_EV400_AWD_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/mark_i/1",
       "name": "Jaguar Mark I, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/mark_i/g_1955_21045/"
+      "source": "https://www.drom.ru/catalog/jaguar/mark_i/g_1955_21045/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/1957_Jaguar_-_Flickr_-_111_Emergency.jpg/330px-1957_Jaguar_-_Flickr_-_111_Emergency.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1957_Jaguar_-_Flickr_-_111_Emergency.jpg",
+      "license": "CC BY 2.0",
+      "author": "111 Emergency from New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/mark_ii/1",
       "name": "Jaguar Mark II, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/mark_ii/g_1959_21043/"
+      "source": "https://www.drom.ru/catalog/jaguar/mark_ii/g_1959_21043/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Jaguar_Mk_2_3.4_%281964%29_-_14938353694.jpg/330px-Jaguar_Mk_2_3.4_%281964%29_-_14938353694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_Mk_2_3.4_(1964)_-_14938353694.jpg",
+      "license": "CC BY 2.0",
+      "author": "SG2012",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/mark_ix/1",
       "name": "Jaguar Mark IX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/mark_ix/g_1959_23503/"
+      "source": "https://www.drom.ru/catalog/jaguar/mark_ix/g_1959_23503/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Jaguar_Mk_IX_%281960%29_%288999143979%29.jpg/330px-Jaguar_Mk_IX_%281960%29_%288999143979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_Mk_IX_(1960)_(8999143979).jpg",
+      "license": "CC BY 2.0",
+      "author": "Steve Glover from Bolton, Lancs., England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/s-type/0",
       "name": "Jaguar S-type, 0 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/s-type/g_1963_21046/"
+      "source": "https://www.drom.ru/catalog/jaguar/s-type/g_1963_21046/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jaguar_S-Type_registered_February_1968_3442cc.jpg/330px-Jaguar_S-Type_registered_February_1968_3442cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_S-Type_registered_February_1968_3442cc.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/s-type/1",
       "name": "Jaguar S-type, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/s-type/g_1999_9004/"
+      "source": "https://www.drom.ru/catalog/jaguar/s-type/g_1999_9004/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2001_Jaguar_S-Type_V6_SE_Automatic_3.0_Front.jpg/330px-2001_Jaguar_S-Type_V6_SE_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Jaguar_S-Type_V6_SE_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/sovereign/1",
       "name": "Jaguar Sovereign, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1983_3050/"
+      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1983_3050/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/198x_9x_Jaguar_Sovereign_%28Series_III%29_4-door_saloon_%2801%29_%2833630024842%29.jpg/330px-198x_9x_Jaguar_Sovereign_%28Series_III%29_4-door_saloon_%2801%29_%2833630024842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:198x_9x_Jaguar_Sovereign_(Series_III)_4-door_saloon_(01)_(33630024842).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Manoj Prasad from Kuala Lumpur, Malaysia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "jaguar/sovereign/2",
       "name": "Jaguar Sovereign, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1986_3051/"
+      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1986_3051/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1989_Jaguar_Sovereign_XJ40_Saloon_%2826437501874%29.jpg/330px-1989_Jaguar_Sovereign_XJ40_Saloon_%2826437501874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Jaguar_Sovereign_XJ40_Saloon_(26437501874).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/sovereign/3",
       "name": "Jaguar Sovereign, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1994_14996/"
+      "source": "https://www.drom.ru/catalog/jaguar/sovereign/g_1994_14996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/1995_Jaguar_Sovereign_4.0.jpg/330px-1995_Jaguar_Sovereign_4.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Jaguar_Sovereign_4.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/type_01/1",
       "name": "Jaguar Type 01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/type_01/g_2026_25177/"
+      "source": "https://www.drom.ru/catalog/jaguar/type_01/g_2026_25177/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jaguar_Type_01_003_%28cropped%29.jpg/330px-Jaguar_Type_01_003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_Type_01_003_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jaguar/x-type/1",
       "name": "Jaguar X-Type, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/x-type/g_2001_9003/"
+      "source": "https://www.drom.ru/catalog/jaguar/x-type/g_2001_9003/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jaguar_X-TYPE.jpg/330px-Jaguar_X-TYPE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_X-TYPE.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "jaguar/xe/1",
       "name": "Jaguar XE, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xe/g_2014_3492/"
+      "source": "https://www.drom.ru/catalog/jaguar/xe/g_2014_3492/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2019_Jaguar_XE_S_Automatic_2.0.jpg/330px-2019_Jaguar_XE_S_Automatic_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Jaguar_XE_S_Automatic_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/xf/1",
       "name": "Jaguar XF, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xf/g_2007_6828/"
+      "source": "https://www.drom.ru/catalog/jaguar/xf/g_2007_6828/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Jaguar_XF_X250_Ebony_%281%29.jpg/330px-Jaguar_XF_X250_Ebony_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_XF_X250_Ebony_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/xf/2",
       "name": "Jaguar XF, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xf/g_2015_3601/"
+      "source": "https://www.drom.ru/catalog/jaguar/xf/g_2015_3601/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jaguar_XF_%28X260%29_Washington_DC_Metro_Area%2C_USA.jpg/330px-Jaguar_XF_%28X260%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_XF_(X260)_Washington_DC_Metro_Area,_USA.jpg",
+      "license": "CC BY 4.0",
+      "author": "OWS Photography",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "jaguar/xj/1",
       "name": "Jaguar XJ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1968_10341/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1968_10341/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1971-1973_Jaguar_XJ6_2.8%2C_front_left_%28Hamburg%29.jpg/330px-1971-1973_Jaguar_XJ6_2.8%2C_front_left_%28Hamburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1971-1973_Jaguar_XJ6_2.8,_front_left_(Hamburg).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jaguar/xj/2",
       "name": "Jaguar XJ, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1973_10342/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1973_10342/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/1974_Jaguar_XJ6_%288268331136%29.jpg/330px-1974_Jaguar_XJ6_%288268331136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Jaguar_XJ6_(8268331136).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/xj/3",
       "name": "Jaguar XJ, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1979_10343/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1979_10343/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/1981_Jaguar_XJ_Series_III_%2850989229292%29.jpg/330px-1981_Jaguar_XJ_Series_III_%2850989229292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1981_Jaguar_XJ_Series_III_(50989229292).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jones028 from Hong Kong",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/xj/4",
       "name": "Jaguar XJ, 4 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1986_10344/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1986_10344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/1992_Jaguar_XJ6_%285065582932%29_%28cropped%29.jpg/330px-1992_Jaguar_XJ6_%285065582932%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Jaguar_XJ6_(5065582932)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Spanish Coches",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/xj/5",
       "name": "Jaguar XJ, 5 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1994_10346/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1994_10346/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/1996_Jaguar_XJ6_3.2_Front.jpg/330px-1996_Jaguar_XJ6_3.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Jaguar_XJ6_3.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jaguar/xj/6",
       "name": "Jaguar XJ, 6 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1997_10347/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_1997_10347/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/1998.jaguar.xj8.arp.jpg/330px-1998.jaguar.xj8.arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998.jaguar.xj8.arp.jpg",
+      "license": "Public domain",
+      "author": "Arpingstone at English Wikipedia"
     },
     {
       "id": "jaguar/xj/7",
       "name": "Jaguar XJ, 7 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_2003_9012/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_2003_9012/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Jaguar-XJ8-X350.jpg/330px-Jaguar-XJ8-X350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar-XJ8-X350.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jaguar/xj/8",
       "name": "Jaguar XJ, 8 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj/g_2010_4895/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj/g_2010_4895/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Jaguar_XJ_3.0_Kompressor_AWD_Premium_Luxury_%28X351%29_%E2%80%93_Frontansicht%2C_17._Mai_2013%2C_M%C3%BCnster.jpg/330px-Jaguar_XJ_3.0_Kompressor_AWD_Premium_Luxury_%28X351%29_%E2%80%93_Frontansicht%2C_17._Mai_2013%2C_M%C3%BCnster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_XJ_3.0_Kompressor_AWD_Premium_Luxury_(X351)_%E2%80%93_Frontansicht,_17._Mai_2013,_M%C3%BCnster.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "jaguar/xj220/1",
       "name": "Jaguar XJ220, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xj220/g_1992_10524/"
+      "source": "https://www.drom.ru/catalog/jaguar/xj220/g_1992_10524/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/JaguarXJ220.jpg/330px-JaguarXJ220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JaguarXJ220.jpg",
+      "license": "CC BY 2.0",
+      "author": "Brian Snelson",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jaguar/xgs/1",
       "name": "Jaguar XJS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xgs/g_1975_3046/"
+      "source": "https://www.drom.ru/catalog/jaguar/xgs/g_1975_3046/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Jaguar_XJS_registered_January_1978_5343cc.JPG/330px-Jaguar_XJS_registered_January_1978_5343cc.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_XJS_registered_January_1978_5343cc.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jaguar/xk/1",
       "name": "Jaguar XK, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xk/g_1996_9009/"
+      "source": "https://www.drom.ru/catalog/jaguar/xk/g_1996_9009/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Jaguar.xk8.car.750pix.jpg/330px-Jaguar.xk8.car.750pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar.xk8.car.750pix.jpg",
+      "license": "Public domain",
+      "author": "User Arpingstone on en.wikipedia"
     },
     {
       "id": "jaguar/xk/2",
       "name": "Jaguar XK, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jaguar/xk/g_2005_10550/"
+      "source": "https://www.drom.ru/catalog/jaguar/xk/g_2005_10550/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Jaguar_XK_%2846839781505%29.jpg/330px-Jaguar_XK_%2846839781505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jaguar_XK_(46839781505).jpg",
+      "license": "CC0",
+      "author": "crash71100",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

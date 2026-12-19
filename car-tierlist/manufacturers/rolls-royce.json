@@ -4,27 +4,52 @@
     {
       "id": "rolls-royce/20-25/1",
       "name": "Rolls-Royce 20/25, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/20-25/g_1929_11858/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/20-25/g_1929_11858/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rolls_Royce_20-25_Rippon_6_light_limousine_%285904821068%29.jpg/330px-Rolls_Royce_20-25_Rippon_6_light_limousine_%285904821068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_20-25_Rippon_6_light_limousine_(5904821068).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "homer----simpson",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "rolls-royce/corniche/1",
       "name": "Rolls-Royce Corniche, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/corniche/g_1971_11815/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/corniche/g_1971_11815/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MTH384P_1976_Rolls_Royce_Corniche.jpg/330px-MTH384P_1976_Rolls_Royce_Corniche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MTH384P_1976_Rolls_Royce_Corniche.jpg",
+      "license": "CC BY 2.0",
+      "author": "kitmasterbloke",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "rolls-royce/corniche/2",
       "name": "Rolls-Royce Corniche, 2 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/corniche/g_2000_3192/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/corniche/g_2000_3192/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2000_Rolls-Royce_Corniche_V_in_White%2C_front_left.jpg/330px-2000_Rolls-Royce_Corniche_V_in_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Rolls-Royce_Corniche_V_in_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/cullinan/1",
       "name": "Rolls-Royce Cullinan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/cullinan/g_2018_8378/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/cullinan/g_2018_8378/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg/330px-2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/dawn/1",
       "name": "Rolls-Royce Dawn, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/dawn/g_2015_7623/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/dawn/g_2015_7623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2019_Rolls-Royce_Dawn_V12_Automatic_6.6.jpg/330px-2019_Rolls-Royce_Dawn_V12_Automatic_6.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Dawn_V12_Automatic_6.6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/flying_spur/1",
@@ -34,92 +59,181 @@
     {
       "id": "rolls-royce/ghost/1",
       "name": "Rolls-Royce Ghost, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/ghost/g_2009_9272/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/ghost/g_2009_9272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Rolls-Royce_Ghost_%28MSP16%29.jpg/330px-Rolls-Royce_Ghost_%28MSP16%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_(MSP16).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jakub \"Flyz1\" Maciejewski",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/ghost/2",
       "name": "Rolls-Royce Ghost, 2 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/ghost/g_2020_12000/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/ghost/g_2020_12000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rolls-Royce_Ghost_II_Midnight_Sapphire_%288%29_%28cropped%29.jpg/330px-Rolls-Royce_Ghost_II_Midnight_Sapphire_%288%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Ghost_II_Midnight_Sapphire_(8)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/park_ward/1",
       "name": "Rolls-Royce Park Ward, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/park_ward/g_2000_3187/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/park_ward/g_2000_3187/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2002_Rolls_Royce_Park_Ward_Auto.jpg/330px-2002_Rolls_Royce_Park_Ward_Auto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Rolls_Royce_Park_Ward_Auto.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/phantom/1",
       "name": "Rolls-Royce Phantom, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1925_11832/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1925_11832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/1929_Rolls-Royce_Ascot_Tourer_Brewster_-_svr_%284609637506%29.jpg/330px-1929_Rolls-Royce_Ascot_Tourer_Brewster_-_svr_%284609637506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1929_Rolls-Royce_Ascot_Tourer_Brewster_-_svr_(4609637506).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rex Gray",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "rolls-royce/phantom/2",
       "name": "Rolls-Royce Phantom, 2 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1929_11833/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1929_11833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/D%C3%BClmen%2C_Rolls-Royce_Phantom_II_--_2024_--_5829_%28cinematic%29.jpg/330px-D%C3%BClmen%2C_Rolls-Royce_Phantom_II_--_2024_--_5829_%28cinematic%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rolls-Royce_Phantom_II_--_2024_--_5829_(cinematic).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dietmar Rabich",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/phantom/3",
       "name": "Rolls-Royce Phantom, 3 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1936_11834/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1936_11834/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/RollsRoycePhantomCirca1936.jpg/330px-RollsRoycePhantomCirca1936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RollsRoycePhantomCirca1936.jpg",
+      "license": "CC BY-SA 2.5",
+      "author": "No machine-readable author provided. Matilda assumed (based on copyright claims).",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
     },
     {
       "id": "rolls-royce/phantom/4",
       "name": "Rolls-Royce Phantom, 4 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1950_11835/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1950_11835/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Rolls-Royce_Phantom_IV_0006.JPG/330px-Rolls-Royce_Phantom_IV_0006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_IV_0006.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Arnaud 25",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/phantom/5",
       "name": "Rolls-Royce Phantom, 5 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1959_11854/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1959_11854/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/RR_Phantom_V_James_Young_Sedanca_de_Ville.jpg/330px-RR_Phantom_V_James_Young_Sedanca_de_Ville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RR_Phantom_V_James_Young_Sedanca_de_Ville.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rex Gray from Southern California",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "rolls-royce/phantom/6",
       "name": "Rolls-Royce Phantom, 6 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1968_11855/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_1968_11855/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rolls-Royce_Phantom_VI_2009_State_Limousine_Windsor_Castle.jpg/330px-Rolls-Royce_Phantom_VI_2009_State_Limousine_Windsor_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_VI_2009_State_Limousine_Windsor_Castle.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Efarestv",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/phantom/7",
       "name": "Rolls-Royce Phantom, 7 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_2003_9271/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_2003_9271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Rolls_Royce_Phantom_-_Flickr_-_Alexandre_Pr%C3%A9vot_%285%29_%28cropped%29.jpg/330px-Rolls_Royce_Phantom_-_Flickr_-_Alexandre_Pr%C3%A9vot_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Phantom_-_Flickr_-_Alexandre_Pr%C3%A9vot_(5)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "rolls-royce/phantom/8",
       "name": "Rolls-Royce Phantom, 8 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_2017_7716/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/phantom/g_2017_7716/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg/330px-2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/silver_cloud/1",
       "name": "Rolls-Royce Silver Cloud, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1955_11864/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1955_11864/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rolls_Royce_Silver_Cloud_I_1956_licence_plate_1963_Castle_Hedingham_2008.JPG/330px-Rolls_Royce_Silver_Cloud_I_1956_licence_plate_1963_Castle_Hedingham_2008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Silver_Cloud_I_1956_licence_plate_1963_Castle_Hedingham_2008.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/silver_cloud/2",
       "name": "Rolls-Royce Silver Cloud, 2 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1959_11865/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1959_11865/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rolls_Royce_Silver_Cloud_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_%283%29_%28cropped%29.jpg/330px-Rolls_Royce_Silver_Cloud_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Silver_Cloud_II_-_Flickr_-_Alexandre_Pr%C3%A9vot_(3)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "rolls-royce/silver_cloud/3",
       "name": "Rolls-Royce Silver Cloud, 3 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1962_11866/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_cloud/g_1962_11866/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rolls_Royce_Silver_Cloud_III_%281965%29_-_9000328992.jpg/330px-Rolls_Royce_Silver_Cloud_III_%281965%29_-_9000328992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Silver_Cloud_III_(1965)_-_9000328992.jpg",
+      "license": "CC BY 2.0",
+      "author": "SG2012",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "rolls-royce/silver_seraph/1",
       "name": "Rolls-Royce Silver Seraph, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_seraph/g_1998_3188/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_seraph/g_1998_3188/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Rolls-Royce_Silver_Seraph_1999.jpg/330px-Rolls-Royce_Silver_Seraph_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Silver_Seraph_1999.jpg",
+      "license": "Public domain",
+      "author": "Jagvar"
     },
     {
       "id": "rolls-royce/silver_spirit/1",
       "name": "Rolls-Royce Silver Spirit, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1980_11822/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1980_11822/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/1986_Rolls-Royce_Silver_Spirit_%28cropped%29.jpg/330px-1986_Rolls-Royce_Silver_Spirit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Rolls-Royce_Silver_Spirit_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Lesfield",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/silver_spirit/2",
       "name": "Rolls-Royce Silver Spirit, 2 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1989_11823/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1989_11823/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/1992_Rolls_Royce_Silver_Spirit_II.jpg/330px-1992_Rolls_Royce_Silver_Spirit_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Rolls_Royce_Silver_Spirit_II.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/silver_spirit/3",
       "name": "Rolls-Royce Silver Spirit, 3 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1993_3189/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spirit/g_1993_3189/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/1994_Rolls-Royce_Silver_Spirit_III_6.8.jpg/330px-1994_Rolls-Royce_Silver_Spirit_III_6.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Rolls-Royce_Silver_Spirit_III_6.8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "rolls-royce/silver_spirit/4",
@@ -129,32 +243,62 @@
     {
       "id": "rolls-royce/silver_spur/1",
       "name": "Rolls-Royce Silver Spur, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1980_12713/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1980_12713/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1982_Rolls-Royce_Silver_Spur_US_model%2C_front_left_%28Lime_Rock%29.jpg/330px-1982_Rolls-Royce_Silver_Spur_US_model%2C_front_left_%28Lime_Rock%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Rolls-Royce_Silver_Spur_US_model,_front_left_(Lime_Rock).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/silver_spur/2",
       "name": "Rolls-Royce Silver Spur, 2 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1990_12714/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1990_12714/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/1990_Rolls-Royce_Silver_Spur_II_%28federalized%29%2C_Lime_Rock.jpg/330px-1990_Rolls-Royce_Silver_Spur_II_%28federalized%29%2C_Lime_Rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Rolls-Royce_Silver_Spur_II_(federalized),_Lime_Rock.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/silver_spur/3",
       "name": "Rolls-Royce Silver Spur, 3 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1993_12715/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1993_12715/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/1994_Rolls-Royce_Silver_Spur_III_%28US%29%2C_front_left_side.jpg/330px-1994_Rolls-Royce_Silver_Spur_III_%28US%29%2C_front_left_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Rolls-Royce_Silver_Spur_III_(US),_front_left_side.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/silver_spur/4",
       "name": "Rolls-Royce Silver Spur, 4 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1995_3190/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/silver_spur/g_1995_3190/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/1999_Rolls-Royce_Silver_Spur%2C_fL%2C_Lime_Rock.jpg/330px-1999_Rolls-Royce_Silver_Spur%2C_fL%2C_Lime_Rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Rolls-Royce_Silver_Spur,_fL,_Lime_Rock.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/spectre/1",
       "name": "Rolls-Royce Spectre, 1 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/spectre/g_2022_19804/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/spectre/g_2022_19804/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_front_left.jpg/330px-2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Rolls-Royce_Spectre_in_Midnight_Sapphire_over_Silver,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "rolls-royce/wraith/2",
       "name": "Rolls-Royce Wraith, 2 поколение",
-      "source": "https://www.drom.ru/catalog/rolls-royce/wraith/g_2013_3191/"
+      "source": "https://www.drom.ru/catalog/rolls-royce/wraith/g_2013_3191/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2019_Rolls-Royce_Wraith_V12_Automatic_6.6.jpg/330px-2019_Rolls-Royce_Wraith_V12_Automatic_6.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Wraith_V12_Automatic_6.6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

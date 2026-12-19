@@ -4,7 +4,12 @@
     {
       "id": "daihatsu/altis/1",
       "name": "Daihatsu Altis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2000_4611/"
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2000_4611/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Daihatsu_altis_sxv20n_sxpaxkage_2_f_%28cropped%29.jpg/330px-Daihatsu_altis_sxv20n_sxpaxkage_2_f_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_altis_sxv20n_sxpaxkage_2_f_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/altis/2",
@@ -14,347 +19,680 @@
     {
       "id": "daihatsu/altis/3",
       "name": "Daihatsu Altis, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2006_1076/"
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2006_1076/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/DAIHATSU-ALTIS1.jpg/330px-DAIHATSU-ALTIS1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DAIHATSU-ALTIS1.jpg",
+      "license": "Public domain",
+      "author": "Mee-san at Japanese Wikipedia"
     },
     {
       "id": "daihatsu/altis/4",
       "name": "Daihatsu Altis, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2012_1642/"
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2012_1642/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/DAIHATSU_ALTIS_HYBRID_FRONT.png/330px-DAIHATSU_ALTIS_HYBRID_FRONT.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DAIHATSU_ALTIS_HYBRID_FRONT.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Kalmarle",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/altis/5",
       "name": "Daihatsu Altis, 5 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2017_7705/"
+      "source": "https://www.drom.ru/catalog/daihatsu/altis/g_2017_7705/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2017_Daihatsu_Altis.jpg/330px-2017_Daihatsu_Altis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Daihatsu_Altis.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kalmarle",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/applause/1",
       "name": "Daihatsu Applause, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/applause/g_1989_9/"
+      "source": "https://www.drom.ru/catalog/daihatsu/applause/g_1989_9/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Daihatsu_Applause_QR-90_A101S.jpg/330px-Daihatsu_Applause_QR-90_A101S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Applause_QR-90_A101S.jpg",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/atrai/1",
       "name": "Daihatsu Atrai, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1981_17768/"
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1981_17768/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Daihatsu_atrai_lx.jpg/330px-Daihatsu_atrai_lx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_atrai_lx.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "S65V",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/atrai/2",
       "name": "Daihatsu Atrai, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1986_17769/"
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1986_17769/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Daihatsu_Atrai_Cruise_4WD.jpg/330px-Daihatsu_Atrai_Cruise_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Atrai_Cruise_4WD.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/atrai/3",
       "name": "Daihatsu Atrai, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1994_5/"
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1994_5/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Daihatsu_Atrai_Appare_%28V-S120V%29_front.jpg/330px-Daihatsu_Atrai_Appare_%28V-S120V%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Atrai_Appare_(V-S120V)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/atrai/4",
       "name": "Daihatsu Atrai, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1999_17770/"
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_1999_17770/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Daihatsu_Atrai_Wagon_CX_230G_0271.JPG/330px-Daihatsu_Atrai_Wagon_CX_230G_0271.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Atrai_Wagon_CX_230G_0271.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/atrai/5",
       "name": "Daihatsu Atrai, 5 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_2005_845/"
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_2005_845/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Daihatsu_Atrai_Wagon_RS_330G_0273.JPG/330px-Daihatsu_Atrai_Wagon_RS_330G_0273.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Atrai_Wagon_RS_330G_0273.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/atrai/6",
       "name": "Daihatsu Atrai, 6 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_2021_14690/"
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai/g_2021_14690/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Daihatsu_ATRAI_RS_2WD_%283BA-S700V-ZBXZ%29_front.jpg/330px-Daihatsu_ATRAI_RS_2WD_%283BA-S700V-ZBXZ%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_ATRAI_RS_2WD_(3BA-S700V-ZBXZ)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/atrai7/1",
       "name": "Daihatsu Atrai7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/atrai7/g_2000_7/"
+      "source": "https://www.drom.ru/catalog/daihatsu/atrai7/g_2000_7/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Daihatsu_Atrai_7_003.JPG/330px-Daihatsu_Atrai_7_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Atrai_7_003.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/be-go/1",
       "name": "Daihatsu Be-Go, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/be-go/g_2006_1073/"
+      "source": "https://www.drom.ru/catalog/daihatsu/be-go/g_2006_1073/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2006_Daihatsu_Be-go_01.jpg/330px-2006_Daihatsu_Be-go_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Daihatsu_Be-go_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/boon/1",
       "name": "Daihatsu Boon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2004_33/"
+      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2004_33/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Daihatsu_BOON_1.3CX_%28DBA-M301S%29_front.jpg/330px-Daihatsu_BOON_1.3CX_%28DBA-M301S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_BOON_1.3CX_(DBA-M301S)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/boon/2",
       "name": "Daihatsu Boon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2010_1248/"
+      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2010_1248/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Daihatsu_BOON_CL_%28M600S%29_front.JPG/330px-Daihatsu_BOON_CL_%28M600S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_BOON_CL_(M600S)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/boon/3",
       "name": "Daihatsu Boon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2016_4673/"
+      "source": "https://www.drom.ru/catalog/daihatsu/boon/g_2016_4673/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Daihatsu_Boon_X%22L_Package_SA_II%22_%28DBA-M700S%29_front.JPG/330px-Daihatsu_Boon_X%22L_Package_SA_II%22_%28DBA-M700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Boon_X%22L_Package_SA_II%22_(DBA-M700S)_front.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/boon_luminas/1",
       "name": "Daihatsu Boon Luminas, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/boon_luminas/g_2008_1204/"
+      "source": "https://www.drom.ru/catalog/daihatsu/boon_luminas/g_2008_1204/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Daihatsu_BOON_Luminas_CX_AERO_%28CBA-M502G%29_front.jpg/330px-Daihatsu_BOON_Luminas_CX_AERO_%28CBA-M502G%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_BOON_Luminas_CX_AERO_(CBA-M502G)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/cast/1",
       "name": "Daihatsu Cast, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/cast/g_2015_3842/"
+      "source": "https://www.drom.ru/catalog/daihatsu/cast/g_2015_3842/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2015-2017_Daihatsu_Cast_Style_G.jpg/330px-2015-2017_Daihatsu_Cast_Style_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015-2017_Daihatsu_Cast_Style_G.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/charade/1",
       "name": "Daihatsu Charade, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1978_17778/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1978_17778/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Daihatsu_Charade_G10_at_Japan_Mobility_Show_2023.jpg/330px-Daihatsu_Charade_G10_at_Japan_Mobility_Show_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Charade_G10_at_Japan_Mobility_Show_2023.jpg",
+      "license": "CC0",
+      "author": "SuFlyer",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/charade/2",
       "name": "Daihatsu Charade, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1983_17786/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1983_17786/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Daihatsu_Charade_CX_G11.jpg/330px-Daihatsu_Charade_CX_G11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Charade_CX_G11.jpg",
+      "license": "CC BY 2.0",
+      "author": "FotoSleuth ; cropped and plates blurred by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daihatsu/charade/3",
       "name": "Daihatsu Charade, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1987_15/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1987_15/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1988_Daihatsu_Charade_Will_S.jpg/330px-1988_Daihatsu_Charade_Will_S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Daihatsu_Charade_Will_S.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/charade/4",
       "name": "Daihatsu Charade, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1993_16/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_1993_16/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/1993-1996_Daihatsu_Charade_%28G200RS%29_CS_5-door_hatchback_01.jpg/330px-1993-1996_Daihatsu_Charade_%28G200RS%29_CS_5-door_hatchback_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-1996_Daihatsu_Charade_(G200RS)_CS_5-door_hatchback_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "daihatsu/charade/7",
       "name": "Daihatsu Charade, 7 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_2011_7271/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charade/g_2011_7271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2012_Daihatsu_Charade_1.3.jpg/330px-2012_Daihatsu_Charade_1.3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Daihatsu_Charade_1.3.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daihatsu/charade_social/3",
       "name": "Daihatsu Charade Social, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charade_social/g_1989_17/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charade_social/g_1989_17/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/1991_Daihatsu_Charade_SG_Sedan_cropped.JPG/330px-1991_Daihatsu_Charade_SG_Sedan_cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Daihatsu_Charade_SG_Sedan_cropped.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tommi Nummelin",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/charade_social/4",
       "name": "Daihatsu Charade Social, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charade_social/g_1994_18/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charade_social/g_1994_18/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/1995_Daihatsu_Charade_Social.jpg/330px-1995_Daihatsu_Charade_Social.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Daihatsu_Charade_Social.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/charmant/1",
       "name": "Daihatsu Charmant, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charmant/g_1974_17788/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charmant/g_1974_17788/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1979_Daihatsu_Charmant_1400_%2849340252342%29.jpg/330px-1979_Daihatsu_Charmant_1400_%2849340252342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Daihatsu_Charmant_1400_(49340252342).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daihatsu/charmant/2",
       "name": "Daihatsu Charmant, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/charmant/g_1981_17787/"
+      "source": "https://www.drom.ru/catalog/daihatsu/charmant/g_1981_17787/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/1985_Daihatsu_Charmant_Altair_G.jpg/330px-1985_Daihatsu_Charmant_Altair_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Daihatsu_Charmant_Altair_G.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/coo/1",
       "name": "Daihatsu Coo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/coo/g_2006_1087/"
+      "source": "https://www.drom.ru/catalog/daihatsu/coo/g_2006_1087/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Daihatsu_DBA-M402S_Coo_1.5CX_%2823102910511%29.jpg/330px-Daihatsu_DBA-M402S_Coo_1.5CX_%2823102910511%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_DBA-M402S_Coo_1.5CX_(23102910511).jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/copen/1",
       "name": "Daihatsu Copen, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/copen/g_2002_14/"
+      "source": "https://www.drom.ru/catalog/daihatsu/copen/g_2002_14/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Daihatsu_Copen_007.JPG/330px-Daihatsu_Copen_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Copen_007.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/copen/2",
       "name": "Daihatsu Copen, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/copen/g_2018_9360/"
+      "source": "https://www.drom.ru/catalog/daihatsu/copen/g_2018_9360/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Daihatsu_COPEN_Robe_%283BA-LA400K-KBPZ%29_front.jpg/330px-Daihatsu_COPEN_Robe_%283BA-LA400K-KBPZ%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_COPEN_Robe_(3BA-LA400K-KBPZ)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/cuore/5",
       "name": "Daihatsu Cuore, 5 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_1999_13045/"
+      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_1999_13045/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/1999_Daihatsu_Cuore_1.0_L701_5-door.jpg/330px-1999_Daihatsu_Cuore_1.0_L701_5-door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Daihatsu_Cuore_1.0_L701_5-door.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/cuore/6",
       "name": "Daihatsu Cuore, 6 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_2003_13036/"
+      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_2003_13036/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Daihatsu_Cuore_front_20071002.jpg/330px-Daihatsu_Cuore_front_20071002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Cuore_front_20071002.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/cuore/7",
       "name": "Daihatsu Cuore, 7 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_2007_13018/"
+      "source": "https://www.drom.ru/catalog/daihatsu/cuore/g_2007_13018/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Cuore_2007_%287%29.jpg/330px-Cuore_2007_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cuore_2007_(7).jpg",
+      "license": "Public domain",
+      "author": "Loklüfter at German Wikipedia ( Original text: ich (Marco Dyga) )"
     },
     {
       "id": "daihatsu/delta/1",
       "name": "Daihatsu Delta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1976_17793/"
+      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1976_17793/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Daihatsu_Delta_Widewagon.jpg/330px-Daihatsu_Delta_Widewagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Delta_Widewagon.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Muraoka1117",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/delta/2",
       "name": "Daihatsu Delta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1982_17794/"
+      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1982_17794/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Daihatsu_DELTA_WIDE_WAGON_SE_HIGHROOF_%28E-YB21G%29_front.jpg/330px-Daihatsu_DELTA_WIDE_WAGON_SE_HIGHROOF_%28E-YB21G%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_DELTA_WIDE_WAGON_SE_HIGHROOF_(E-YB21G)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/delta/3",
       "name": "Daihatsu Delta, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1996_25/"
+      "source": "https://www.drom.ru/catalog/daihatsu/delta/g_1996_25/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Daihatsu_Delta_Van.jpg/330px-Daihatsu_Delta_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Delta_Van.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/esse/1",
       "name": "Daihatsu Esse, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/esse/g_2005_1115/"
+      "source": "https://www.drom.ru/catalog/daihatsu/esse/g_2005_1115/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Daihatsu_Esse_2005_1.jpg/330px-Daihatsu_Esse_2005_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Esse_2005_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/feroza/1",
       "name": "Daihatsu Feroza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/feroza/g_1990_25173/"
+      "source": "https://www.drom.ru/catalog/daihatsu/feroza/g_1990_25173/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/1990_Daihatsu_Feroza_1.6_EL-II_%28F300%29.jpg/330px-1990_Daihatsu_Feroza_1.6_EL-II_%28F300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Daihatsu_Feroza_1.6_EL-II_(F300).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/gran_max/1",
       "name": "Daihatsu Gran Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/gran_max/g_2007_11390/"
+      "source": "https://www.drom.ru/catalog/daihatsu/gran_max/g_2007_11390/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2015_Daihatsu_Gran_Max_1.3_D_S401RV_%2820191219%29.jpg/330px-2015_Daihatsu_Gran_Max_1.3_D_S401RV_%2820191219%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Daihatsu_Gran_Max_1.3_D_S401RV_(20191219).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "オーバードライブ83",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/hijet/1",
       "name": "Daihatsu Hijet, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1961_17802/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1961_17802/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Daihatsu_L35_Hijet_%2823110313581%29.jpg/330px-Daihatsu_L35_Hijet_%2823110313581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_L35_Hijet_(23110313581).jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/hijet/2",
       "name": "Daihatsu Hijet, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1965_17801/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1965_17801/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Osaka_Auto_Messe_2022_%28107%29_-_Daihatsu_Hijet_Cab_Truck_%28S35P%29.jpg/330px-Osaka_Auto_Messe_2022_%28107%29_-_Daihatsu_Hijet_Cab_Truck_%28S35P%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(107)_-_Daihatsu_Hijet_Cab_Truck_(S35P).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/hijet/3",
       "name": "Daihatsu Hijet, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1968_17800/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1968_17800/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Osaka_Auto_Messe_2022_%28105%29_-_Daihatsu_HIJET_TRUCK_%28S37P%29.jpg/330px-Osaka_Auto_Messe_2022_%28105%29_-_Daihatsu_HIJET_TRUCK_%28S37P%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(105)_-_Daihatsu_HIJET_TRUCK_(S37P).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/hijet/4",
       "name": "Daihatsu Hijet, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1972_17799/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1972_17799/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Daihatsu_Hijet_S40_Van.jpg/330px-Daihatsu_Hijet_S40_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Hijet_S40_Van.jpg",
+      "license": "Public domain",
+      "author": "Jimbo 2006 at Japanese Wikipedia"
     },
     {
       "id": "daihatsu/hijet/5",
       "name": "Daihatsu Hijet, 5 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1977_17798/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1977_17798/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Osaka_Auto_Messe_2022_%28101%29_-_Daihatsu_HIJET_55_WIDE_TRUCK_%28S60P%29.jpg/330px-Osaka_Auto_Messe_2022_%28101%29_-_Daihatsu_HIJET_55_WIDE_TRUCK_%28S60P%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(101)_-_Daihatsu_HIJET_55_WIDE_TRUCK_(S60P).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/hijet/6",
       "name": "Daihatsu Hijet, 6 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1981_17797/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1981_17797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Daihatsu_Hijet_601.jpg/330px-Daihatsu_Hijet_601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Hijet_601.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "天然ガス",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/hijet/7",
       "name": "Daihatsu Hijet, 7 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1986_17796/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1986_17796/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Daihatsu_Hijet.jpg/330px-Daihatsu_Hijet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Hijet.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "daihatsu/hijet/8",
       "name": "Daihatsu Hijet, 8 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1994_7046/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1994_7046/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1994_Daihatsu_Hijet_Climber_truck_in_Blue%2C_front_left.jpg/330px-1994_Daihatsu_Hijet_Climber_truck_in_Blue%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Daihatsu_Hijet_Climber_truck_in_Blue,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/hijet/9",
       "name": "Daihatsu Hijet, 9 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1999_30/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_1999_30/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Daihatsu_Hijet_Truck_Extra_210P.JPG/330px-Daihatsu_Hijet_Truck_Extra_210P.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Hijet_Truck_Extra_210P.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/hijet/10",
       "name": "Daihatsu Hijet, 10 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_2004_6987/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_2004_6987/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2007_Daihatsu_Hijet_front.jpg/330px-2007_Daihatsu_Hijet_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Daihatsu_Hijet_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/hijet/11",
       "name": "Daihatsu Hijet, 11 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_2021_14691/"
+      "source": "https://www.drom.ru/catalog/daihatsu/hijet/g_2021_14691/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Daihatsu_HIJET_CARGO_Deluxe_%283BD-S700V-ZBDF%29_front.jpg/330px-Daihatsu_HIJET_CARGO_Deluxe_%283BD-S700V-ZBDF%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_HIJET_CARGO_Deluxe_(3BD-S700V-ZBDF)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/caddie/1",
       "name": "Daihatsu Hijet Caddie, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/caddie/g_2016_9254/"
+      "source": "https://www.drom.ru/catalog/daihatsu/caddie/g_2016_9254/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Daihatsu_Hijet_Caddie_103.jpg/330px-Daihatsu_Hijet_Caddie_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Hijet_Caddie_103.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "天然ガス",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/leeza/1",
       "name": "Daihatsu Leeza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/leeza/g_1991_48/"
+      "source": "https://www.drom.ru/catalog/daihatsu/leeza/g_1991_48/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Daihatsu_Leeza.JPG/330px-Daihatsu_Leeza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Leeza.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "The original uploader was Kuha455405 at Japanese Wikipedia .",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/materia/1",
       "name": "Daihatsu Materia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/materia/g_2007_12582/"
+      "source": "https://www.drom.ru/catalog/daihatsu/materia/g_2007_12582/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2008_Daihatsu_Materia_1.5_Front.jpg/330px-2008_Daihatsu_Materia_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Daihatsu_Materia_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/max/1",
       "name": "Daihatsu Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/max/g_2001_1/"
+      "source": "https://www.drom.ru/catalog/daihatsu/max/g_2001_1/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2001_Daihatsu_MAX_01.jpg/330px-2001_Daihatsu_MAX_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Daihatsu_MAX_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/mebius/1",
       "name": "Daihatsu Mebius, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mebius/g_2013_1994/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mebius/g_2013_1994/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/DAIHATSU_MEBIUS_ZVW41N_01.JPG/330px-DAIHATSU_MEBIUS_ZVW41N_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DAIHATSU_MEBIUS_ZVW41N_01.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/midget_ii/2",
       "name": "Daihatsu Midget II, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/midget_ii/g_1996_34/"
+      "source": "https://www.drom.ru/catalog/daihatsu/midget_ii/g_1996_34/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Daihatsu_Midget_II_Cargo_001.JPG/330px-Daihatsu_Midget_II_Cargo_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Midget_II_Cargo_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/mira/1",
       "name": "Daihatsu Mira, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1980_17812/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1980_17812/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mira_L55V.jpg/330px-Mira_L55V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mira_L55V.jpg",
+      "license": "Public domain",
+      "author": "CYS02663 at Japanese Wikipedia"
     },
     {
       "id": "daihatsu/mira/2",
       "name": "Daihatsu Mira, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1985_17810/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1985_17810/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Daihatsu_Mira_Parco_90.jpg/330px-Daihatsu_Mira_Parco_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_Parco_90.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/mira/3",
       "name": "Daihatsu Mira, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1990_10293/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1990_10293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1991_Daihatsu_Mira_%28L201%29_van_%282011-11-08%29_01.jpg/330px-1991_Daihatsu_Mira_%28L201%29_van_%282011-11-08%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Daihatsu_Mira_(L201)_van_(2011-11-08)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "daihatsu/mira/4",
       "name": "Daihatsu Mira, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1994_10291/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1994_10291/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/4th_generation_Daihatsu_Mira.jpg/330px-4th_generation_Daihatsu_Mira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:4th_generation_Daihatsu_Mira.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/mira/5",
       "name": "Daihatsu Mira, 5 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1998_10281/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_1998_10281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/1999_Daihatsu_Mira_LS_%28New_Zealand%29.jpg/330px-1999_Daihatsu_Mira_LS_%28New_Zealand%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Daihatsu_Mira_LS_(New_Zealand).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "NZ Car Freak",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/mira/6",
       "name": "Daihatsu Mira, 6 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_2002_10279/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_2002_10279/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Daihatsu_Mira_601.JPG/330px-Daihatsu_Mira_601.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_601.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/mira/7",
       "name": "Daihatsu Mira, 7 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_2007_10277/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira/g_2007_10277/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/7th_generation_Daihatsu_Mira.jpg/330px-7th_generation_Daihatsu_Mira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:7th_generation_Daihatsu_Mira.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/mira_avy/1",
       "name": "Daihatsu Mira Avy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_avy/g_2002_1402/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_avy/g_2002_1402/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Daihatsu_Mira_Avy.jpg/330px-Daihatsu_Mira_Avy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_Avy.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/mira_cocoa/1",
       "name": "Daihatsu Mira Cocoa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_cocoa/g_2009_1205/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_cocoa/g_2009_1205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Daihatsu_Mira_Cocoa_L_L685S.JPG/330px-Daihatsu_Mira_Cocoa_L_L685S.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_Cocoa_L_L685S.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/mira_e-s/1",
       "name": "Daihatsu Mira e:S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_e-s/g_2011_1450/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_e-s/g_2011_1450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2012_Daihatsu_Mira_e%E2%88%B6S_G_in_Bright_Silver_Metallic%2C_front_left.jpg/330px-2012_Daihatsu_Mira_e%E2%88%B6S_G_in_Bright_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Daihatsu_Mira_e%E2%88%B6S_G_in_Bright_Silver_Metallic,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/mira_e-s/2",
       "name": "Daihatsu Mira e:S, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_e-s/g_2017_7611/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_e-s/g_2017_7611/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2nd_generation_Daihatsu_Mira_e-S_X.jpg/330px-2nd_generation_Daihatsu_Mira_e-S_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_generation_Daihatsu_Mira_e-S_X.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/mira_gino/1",
       "name": "Daihatsu Mira Gino, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino/g_2000_10295/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino/g_2000_10295/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1st_generation_Daihatsu_Mira_Gino.jpg/330px-1st_generation_Daihatsu_Mira_Gino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_generation_Daihatsu_Mira_Gino.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/mira_gino/2",
       "name": "Daihatsu Mira Gino, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino/g_2004_1102/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino/g_2004_1102/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Daihatsu_Mira_Gino.jpg/330px-Daihatsu_Mira_Gino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_Gino.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Original uploader was Pattio at ja.wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/mira_gino_1000/1",
       "name": "Daihatsu Mira Gino 1000, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino_1000/g_2002_40/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_gino_1000/g_2002_40/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Daihatsu_Miragino1000.JPG/330px-Daihatsu_Miragino1000.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Miragino1000.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/mira_moderno/1",
@@ -364,207 +702,404 @@
     {
       "id": "daihatsu/mira_moderno/2",
       "name": "Daihatsu Mira Moderno, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_moderno/g_1995_10297/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_moderno/g_1995_10297/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Daihatsu_Mira_015.JPG/330px-Daihatsu_Mira_015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_015.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/mira_tocot/1",
       "name": "Daihatsu Mira Tocot, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/mira_tocot/g_2018_8429/"
+      "source": "https://www.drom.ru/catalog/daihatsu/mira_tocot/g_2018_8429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Daihatsu_Mira_Tocot_L%22SA_III%22_%2718_%281%29.jpg/330px-Daihatsu_Mira_Tocot_L%22SA_III%22_%2718_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_Tocot_L%22SA_III%22_%2718_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/move/1",
       "name": "Daihatsu Move, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move/g_1995_41/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_1995_41/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Daihatsu_Move_003.JPG/330px-Daihatsu_Move_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Move_003.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/move/2",
       "name": "Daihatsu Move, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move/g_1998_42/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_1998_42/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Daihatsu_Move_Sr-xx_1998.jpg/330px-Daihatsu_Move_Sr-xx_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Move_Sr-xx_1998.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/move/3",
       "name": "Daihatsu Move, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2002_43/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2002_43/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2002-2004_Daihatsu_Move_02.jpg/330px-2002-2004_Daihatsu_Move_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2004_Daihatsu_Move_02.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/move/4",
       "name": "Daihatsu Move, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2006_1108/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2006_1108/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Daihatsu_MOVE_L_%28DBA-L175S%29_front.jpg/330px-Daihatsu_MOVE_L_%28DBA-L175S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_MOVE_L_(DBA-L175S)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/move/5",
       "name": "Daihatsu Move, 5 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2010_1376/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2010_1376/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Daihatsu_Move_X_Limited_LA110S_0192.JPG/330px-Daihatsu_Move_X_Limited_LA110S_0192.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Move_X_Limited_LA110S_0192.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/move/6",
       "name": "Daihatsu Move, 6 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2014_3523/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2014_3523/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2014-2017_Daihatsu_Move_X.jpg/330px-2014-2017_Daihatsu_Move_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014-2017_Daihatsu_Move_X.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/move/7",
       "name": "Daihatsu Move, 7 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2025_22490/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move/g_2025_22490/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daihatsu_MOVE_RS_2WD_%285BA-LA850S-GBVZ%29_front.jpg/330px-Daihatsu_MOVE_RS_2WD_%285BA-LA850S-GBVZ%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_MOVE_RS_2WD_(5BA-LA850S-GBVZ)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/move_canbus/1",
       "name": "Daihatsu Move Canbus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move_canbus/g_2016_7014/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move_canbus/g_2016_7014/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Daihatsu_Move_Canbus_103.JPG/330px-Daihatsu_Move_Canbus_103.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Move_Canbus_103.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Ten-nen Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/move_canbus/2",
       "name": "Daihatsu Move Canbus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move_canbus/g_2022_15750/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move_canbus/g_2022_15750/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Daihatsu_Move_Canbus_Stripes_G_with_front_icon_emblem.jpg/330px-Daihatsu_Move_Canbus_Stripes_G_with_front_icon_emblem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Move_Canbus_Stripes_G_with_front_icon_emblem.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/move_conte/1",
       "name": "Daihatsu Move Conte, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move_conte/g_2008_1216/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move_conte/g_2008_1216/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Daihatsu_Move_Conte_101.JPG/330px-Daihatsu_Move_Conte_101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Move_Conte_101.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/move_latte/1",
       "name": "Daihatsu Move Latte, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/move_latte/g_2004_44/"
+      "source": "https://www.drom.ru/catalog/daihatsu/move_latte/g_2004_44/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Daihatsu_Move_Latte_001.JPG/330px-Daihatsu_Move_Latte_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Move_Latte_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/naked/1",
       "name": "Daihatsu Naked, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/naked/g_1999_26/"
+      "source": "https://www.drom.ru/catalog/daihatsu/naked/g_1999_26/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Daihatsu_Naked_009.JPG/330px-Daihatsu_Naked_009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Naked_009.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/opti/1",
       "name": "Daihatsu Opti, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/opti/g_1992_11/"
+      "source": "https://www.drom.ru/catalog/daihatsu/opti/g_1992_11/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Daihatsu_Opti_001.JPG/330px-Daihatsu_Opti_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Opti_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/opti/2",
       "name": "Daihatsu Opti, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/opti/g_1998_12/"
+      "source": "https://www.drom.ru/catalog/daihatsu/opti/g_1998_12/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Daihatsu_Opti_003.JPG/330px-Daihatsu_Opti_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Opti_003.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "daihatsu/pyzar/1",
       "name": "Daihatsu Pyzar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/pyzar/g_1996_32/"
+      "source": "https://www.drom.ru/catalog/daihatsu/pyzar/g_1996_32/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Daihatsu_Pyzar_original_model_%2896-98%29_01.jpg/330px-Daihatsu_Pyzar_original_model_%2896-98%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Pyzar_original_model_(96-98)_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/rocky/1",
       "name": "Daihatsu Rocky, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/rocky/g_1990_49/"
+      "source": "https://www.drom.ru/catalog/daihatsu/rocky/g_1990_49/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Daihatsu_Rocky.jpg/330px-Daihatsu_Rocky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Rocky.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "daihatsu/rocky/2",
       "name": "Daihatsu Rocky, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/rocky/g_2019_10502/"
+      "source": "https://www.drom.ru/catalog/daihatsu/rocky/g_2019_10502/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Daihatsu_Rocky_205.jpg/330px-Daihatsu_Rocky_205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Rocky_205.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "天然ガス",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/rugger/1",
       "name": "Daihatsu Rugger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/rugger/g_1984_17815/"
+      "source": "https://www.drom.ru/catalog/daihatsu/rugger/g_1984_17815/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1989_Daihatsu_Rocky_2.0_DX_Wagon.jpg/330px-1989_Daihatsu_Rocky_2.0_DX_Wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Daihatsu_Rocky_2.0_DX_Wagon.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "raul ; Cropped and minor alterations by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "daihatsu/sirion/1",
       "name": "Daihatsu Sirion, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/sirion/g_1998_5974/"
+      "source": "https://www.drom.ru/catalog/daihatsu/sirion/g_1998_5974/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/1998-2001_Daihatsu_Sirion_%28M100%29_hatchback_%282008-09-19%29.jpg/330px-1998-2001_Daihatsu_Sirion_%28M100%29_hatchback_%282008-09-19%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2001_Daihatsu_Sirion_(M100)_hatchback_(2008-09-19).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "daihatsu/sirion/2",
       "name": "Daihatsu Sirion, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/sirion/g_2004_23281/"
+      "source": "https://www.drom.ru/catalog/daihatsu/sirion/g_2004_23281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2008_Daihatsu_Sirion_SE_1.0_Front.jpg/330px-2008_Daihatsu_Sirion_SE_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Daihatsu_Sirion_SE_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/sonica/1",
       "name": "Daihatsu Sonica, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/sonica/g_2006_1091/"
+      "source": "https://www.drom.ru/catalog/daihatsu/sonica/g_2006_1091/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Daihatsu_SONICA.jpg/330px-Daihatsu_SONICA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_SONICA.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/storia/1",
       "name": "Daihatsu Storia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/storia/g_1998_19/"
+      "source": "https://www.drom.ru/catalog/daihatsu/storia/g_1998_19/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2000-2001_Daihatsu_Storia.jpg/330px-2000-2001_Daihatsu_Storia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2001_Daihatsu_Storia.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/taft/1",
       "name": "Daihatsu Taft, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/taft/g_1974_17816/"
+      "source": "https://www.drom.ru/catalog/daihatsu/taft/g_1974_17816/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/1978_Daihatsu_F20_%28F20LV%29_hardtop_%2826520936714%29.jpg/330px-1978_Daihatsu_F20_%28F20LV%29_hardtop_%2826520936714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Daihatsu_F20_(F20LV)_hardtop_(26520936714).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daihatsu/taft/2",
       "name": "Daihatsu Taft, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/taft/g_2020_11652/"
+      "source": "https://www.drom.ru/catalog/daihatsu/taft/g_2020_11652/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Daihatsu_TAFT_G_2WD_%286BA-LA900S-GBGF%29_front.jpg/330px-Daihatsu_TAFT_G_2WD_%286BA-LA900S-GBGF%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_TAFT_G_2WD_(6BA-LA900S-GBGF)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/tanto/1",
       "name": "Daihatsu Tanto, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2003_20/"
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2003_20/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Daihatsu_Tanto_103.JPG/330px-Daihatsu_Tanto_103.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Tanto_103.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/tanto/2",
       "name": "Daihatsu Tanto, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2007_1052/"
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2007_1052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2nd_generation_Daihatsu_Tanto.jpg/330px-2nd_generation_Daihatsu_Tanto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_generation_Daihatsu_Tanto.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/tanto/3",
       "name": "Daihatsu Tanto, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2013_2055/"
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2013_2055/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2013-2019_Daihatsu_Tanto.jpg/330px-2013-2019_Daihatsu_Tanto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013-2019_Daihatsu_Tanto.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/tanto/4",
       "name": "Daihatsu Tanto, 4 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2019_10060/"
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto/g_2019_10060/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/4th_generation_Daihatsu_Tanto_X.jpg/330px-4th_generation_Daihatsu_Tanto_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:4th_generation_Daihatsu_Tanto_X.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/tanto_exe/1",
       "name": "Daihatsu Tanto Exe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/tanto_exe/g_2009_1211/"
+      "source": "https://www.drom.ru/catalog/daihatsu/tanto_exe/g_2009_1211/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Daihatsu_Tanto_Exe.jpg/330px-Daihatsu_Tanto_Exe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Tanto_Exe.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/terios/1",
       "name": "Daihatsu Terios, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/terios/g_1997_21/"
+      "source": "https://www.drom.ru/catalog/daihatsu/terios/g_1997_21/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Daihatsu_Terios_%28pre-facelift%29.jpg/330px-Daihatsu_Terios_%28pre-facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Terios_(pre-facelift).jpg",
+      "license": "CC BY 2.0",
+      "author": "Mick from Northamptonshire, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "daihatsu/terios/2",
       "name": "Daihatsu Terios, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/terios/g_2006_5961/"
+      "source": "https://www.drom.ru/catalog/daihatsu/terios/g_2006_5961/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2008_Daihatsu_Terios_SE_1.5_Front.jpg/330px-2008_Daihatsu_Terios_SE_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Daihatsu_Terios_SE_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/terios_kid/1",
       "name": "Daihatsu Terios Kid, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/terios_kid/g_1998_22/"
+      "source": "https://www.drom.ru/catalog/daihatsu/terios_kid/g_1998_22/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Daihatsu_Terios_Kid_Aerodown.jpg/330px-Daihatsu_Terios_Kid_Aerodown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Terios_Kid_Aerodown.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "daihatsu/terios_lucia/1",
       "name": "Daihatsu Terios Lucia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/terios_lucia/g_2002_23/"
+      "source": "https://www.drom.ru/catalog/daihatsu/terios_lucia/g_2002_23/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2002_Daihatsu_Terios-Lucia_01.jpg/330px-2002_Daihatsu_Terios-Lucia_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Daihatsu_Terios-Lucia_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "daihatsu/thor/1",
       "name": "Daihatsu Thor, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/thor/g_2016_7334/"
+      "source": "https://www.drom.ru/catalog/daihatsu/thor/g_2016_7334/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Daihatsu_THOR_G%22SA_II%22_%28DBA-M900S%29_front.jpg/330px-Daihatsu_THOR_G%22SA_II%22_%28DBA-M900S%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_THOR_G%22SA_II%22_(DBA-M900S)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/wake/1",
       "name": "Daihatsu Wake, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/wake/g_2014_3327/"
+      "source": "https://www.drom.ru/catalog/daihatsu/wake/g_2014_3327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Daihatsu_Wake_103.jpg/330px-Daihatsu_Wake_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_Wake_103.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "天然ガス",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/xenia/1",
       "name": "Daihatsu Xenia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2004_23930/"
+      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2004_23930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Daihatsu-Xenia-1st-generation-pre-facelift-front.jpg/330px-Daihatsu-Xenia-1st-generation-pre-facelift-front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu-Xenia-1st-generation-pre-facelift-front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ahadika9054",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/xenia/2",
       "name": "Daihatsu Xenia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2011_23926/"
+      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2011_23926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2015_Daihatsu_Xenia_1.3_X%2C_South_Surabaya.jpg/330px-2015_Daihatsu_Xenia_1.3_X%2C_South_Surabaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Daihatsu_Xenia_1.3_X,_South_Surabaya.jpg",
+      "license": "CC0",
+      "author": "Alex Neman",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "daihatsu/xenia/3",
       "name": "Daihatsu Xenia, 3 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2021_23928/"
+      "source": "https://www.drom.ru/catalog/daihatsu/xenia/g_2021_23928/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2022_Daihatsu_Xenia_1.3_R_W100RG_%2820220506%29.jpg/330px-2022_Daihatsu_Xenia_1.3_R_W100RG_%2820220506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Daihatsu_Xenia_1.3_R_W100RG_(20220506).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "オーバードライブ83",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "daihatsu/yrv/1",
       "name": "Daihatsu YRV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/daihatsu/yrv/g_2000_2/"
+      "source": "https://www.drom.ru/catalog/daihatsu/yrv/g_2000_2/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Daihatsu_YRV_001.JPG/330px-Daihatsu_YRV_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Daihatsu_YRV_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     }
   ]
 }

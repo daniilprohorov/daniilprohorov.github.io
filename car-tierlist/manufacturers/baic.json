@@ -4,27 +4,52 @@
     {
       "id": "baic/beijing_bj30/1",
       "name": "BAIC BJ30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_bj30/g_2020_16834/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj30/g_2020_16834/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Beijing_BJ30%2C_front_1.jpg/330px-Beijing_BJ30%2C_front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ30,_front_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nortoncc1",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/beijing_bj30/2",
       "name": "BAIC BJ30, 2 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_bj30/g_2024_23632/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj30/g_2024_23632/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Beijing_BJ30_II_001.jpg/330px-Beijing_BJ30_II_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ30_II_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baic/beijing_bj40/1",
       "name": "BAIC BJ40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_bj40/g_2013_16037/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj40/g_2013_16037/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Beijing_BJ40_China_2014-04-28.jpg/330px-Beijing_BJ40_China_2014-04-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ40_China_2014-04-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/beijing_bj40/2",
       "name": "BAIC BJ40, 2 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_bj40/g_2023_20929/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj40/g_2023_20929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Beijing_BJ40_II_001.jpg/330px-Beijing_BJ40_II_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ40_II_001.jpg",
+      "license": "CC0",
+      "author": "Zoerides",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baic/bj40_plus/1",
       "name": "BAIC BJ40 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/bj40_plus/g_2018_17955/"
+      "source": "https://www.drom.ru/catalog/baic/bj40_plus/g_2018_17955/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Beijing_BJ40_Plus_IMG002.jpg/330px-Beijing_BJ40_Plus_IMG002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ40_Plus_IMG002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/bj41/1",
@@ -34,17 +59,32 @@
     {
       "id": "baic/beijing_bj60/1",
       "name": "BAIC BJ60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_bj60/g_2022_21946/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj60/g_2022_21946/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Beijing_BJ60_011.jpg/330px-Beijing_BJ60_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ60_011.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baic/bj60_thunder/1",
       "name": "BAIC BJ60 Thunder, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/bj60_thunder/g_2024_21596/"
+      "source": "https://www.drom.ru/catalog/baic/bj60_thunder/g_2024_21596/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Beijing_BJ60_Thunder_001.jpg/330px-Beijing_BJ60_Thunder_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ60_Thunder_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baic/beijing_bj80/1",
       "name": "BAIC BJ80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_bj80/g_2016_16845/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj80/g_2016_16845/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Beijing_BJ80_001_China_2017-03-30.jpg/330px-Beijing_BJ80_001_China_2017-03-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ80_001_China_2017-03-30.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/bj81/1",
@@ -54,27 +94,52 @@
     {
       "id": "baic/beijing_bj90/1",
       "name": "BAIC BJ90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_bj90/g_2017_16844/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_bj90/g_2017_16844/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Beijing_BJ90_IMG004.jpg/330px-Beijing_BJ90_IMG004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_BJ90_IMG004.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/bjev_ex5/1",
       "name": "BAIC BJEV EX5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/bjev_ex5/g_2019_13952/"
+      "source": "https://www.drom.ru/catalog/baic/bjev_ex5/g_2019_13952/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/BJEV_EX5_01_China_2019-03-29.jpg/330px-BJEV_EX5_01_China_2019-03-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BJEV_EX5_01_China_2019-03-29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/eu5/1",
       "name": "BAIC EU5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/eu5/g_2018_12039/"
+      "source": "https://www.drom.ru/catalog/baic/eu5/g_2018_12039/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/BAIC_EU5.jpg/330px-BAIC_EU5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BAIC_EU5.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "최병찬루카스",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "baic/beijing_eu5_plus/1",
       "name": "BAIC EU5 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_eu5_plus/g_2021_17158/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_eu5_plus/g_2021_17158/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Beijing_EU5_Plus_004.jpg/330px-Beijing_EU5_Plus_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_EU5_Plus_004.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/beijing_eu7/1",
       "name": "BAIC EU7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_eu7/g_2019_17159/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_eu7/g_2019_17159/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Beijing_EU7_IMG003.jpg/330px-Beijing_EU7_IMG003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_EU7_IMG003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/eu8/1",
@@ -84,42 +149,82 @@
     {
       "id": "baic/ex3/1",
       "name": "BAIC EX3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/ex3/g_2019_22853/"
+      "source": "https://www.drom.ru/catalog/baic/ex3/g_2019_22853/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Beijing_EX3_IMG001.jpg/330px-Beijing_EX3_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_EX3_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/huansu_s6/1",
       "name": "BAIC Huansu S6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/huansu_s6/g_2015_22819/"
+      "source": "https://www.drom.ru/catalog/baic/huansu_s6/g_2015_22819/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Huansu_S6_001_China_2016-04-05.jpg/330px-Huansu_S6_001_China_2016-04-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Huansu_S6_001_China_2016-04-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/jeep_2500/1",
       "name": "BAIC Jeep 2500, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/jeep_2500/g_2003_24215/"
+      "source": "https://www.drom.ru/catalog/baic/jeep_2500/g_2003_24215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2005_BJC_%28Beijing%29_Jeep_2500_2.5E%2C_front_8.5.18.jpg/330px-2005_BJC_%28Beijing%29_Jeep_2500_2.5E%2C_front_8.5.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_BJC_(Beijing)_Jeep_2500_2.5E,_front_8.5.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/beijing_rubics_cube/1",
       "name": "BAIC Rubics Cube, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_rubics_cube/g_2022_18808/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_rubics_cube/g_2022_18808/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2022_Beijing_X6_%28front%29.jpg/330px-2022_Beijing_X6_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Beijing_X6_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/ruixiang_x3/1",
       "name": "BAIC Ruixiang X3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/ruixiang_x3/g_2022_18831/"
+      "source": "https://www.drom.ru/catalog/baic/ruixiang_x3/g_2022_18831/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ruixiang_X3_at_the_newly_opened_Ruixiang_showroom.jpg/330px-Ruixiang_X3_at_the_newly_opened_Ruixiang_showroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ruixiang_X3_at_the_newly_opened_Ruixiang_showroom.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Randolph1981",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/ruixiang_x5/1",
       "name": "BAIC Ruixiang X5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/ruixiang_x5/g_2021_18832/"
+      "source": "https://www.drom.ru/catalog/baic/ruixiang_x5/g_2021_18832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ruixiang_X5_on_display%EF%BC%88front%EF%BC%89.jpg/330px-Ruixiang_X5_on_display%EF%BC%88front%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ruixiang_X5_on_display%EF%BC%88front%EF%BC%89.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "GZrex",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/senova_e_series/1",
       "name": "BAIC Senova E-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/senova_e_series/g_2013_22987/"
+      "source": "https://www.drom.ru/catalog/baic/senova_e_series/g_2013_22987/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Beijing_Auto_E-Series_sedan_01_China_2014-04-16.jpg/330px-Beijing_Auto_E-Series_sedan_01_China_2014-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_Auto_E-Series_sedan_01_China_2014-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/senova_x55/1",
       "name": "BAIC Senova X55, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/senova_x55/g_2015_18833/"
+      "source": "https://www.drom.ru/catalog/baic/senova_x55/g_2015_18833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Senova_X55_01_China_2016-04-13.jpg/330px-Senova_X55_01_China_2016-04-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Senova_X55_01_China_2016-04-13.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/senova_x55/2",
@@ -129,7 +234,12 @@
     {
       "id": "baic/senova_zhixing/1",
       "name": "BAIC Senova Zhixing, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/senova_zhixing/g_2018_18835/"
+      "source": "https://www.drom.ru/catalog/baic/senova_zhixing/g_2018_18835/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Senova_Zhixing_01_China_2019-03-14.jpg/330px-Senova_Zhixing_01_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Senova_Zhixing_01_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/taitan_700/1",
@@ -144,22 +254,42 @@
     {
       "id": "baic/u5_plus/1",
       "name": "BAIC U5 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/u5_plus/g_2021_17953/"
+      "source": "https://www.drom.ru/catalog/baic/u5_plus/g_2021_17953/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Beijing_U5_Plus_003.jpg/330px-Beijing_U5_Plus_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_U5_Plus_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/u7/1",
       "name": "BAIC U7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/u7/g_2018_22854/"
+      "source": "https://www.drom.ru/catalog/baic/u7/g_2018_22854/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Senova_Zhidao_01_China_2019-03-14.jpg/330px-Senova_Zhidao_01_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Senova_Zhidao_01_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/beijing_x3/1",
       "name": "BAIC X3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_x3/g_2019_17169/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_x3/g_2019_17169/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Beijing_X3_IMG001.jpg/330px-Beijing_X3_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_X3_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/x35/1",
       "name": "BAIC X35, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/x35/g_2023_17956/"
+      "source": "https://www.drom.ru/catalog/baic/x35/g_2023_17956/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Baic_X35_Automesse_Ludwigsburg_2023_1X7A0072.jpg/330px-Baic_X35_Automesse_Ludwigsburg_2023_1X7A0072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baic_X35_Automesse_Ludwigsburg_2023_1X7A0072.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/beijing_x5/1",
@@ -169,17 +299,32 @@
     {
       "id": "baic/x55/1",
       "name": "BAIC X55, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/x55/g_2022_18809/"
+      "source": "https://www.drom.ru/catalog/baic/x55/g_2022_18809/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Beijing_X6_001.jpg/330px-Beijing_X6_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_X6_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zoerides",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/beijing_x7/1",
       "name": "BAIC X7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/beijing_x7/g_2020_19682/"
+      "source": "https://www.drom.ru/catalog/baic/beijing_x7/g_2020_19682/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Beijing_X7_IMG001.jpg/330px-Beijing_X7_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Beijing_X7_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baic/x75/1",
       "name": "BAIC X75, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baic/x75/g_2024_20156/"
+      "source": "https://www.drom.ru/catalog/baic/x75/g_2024_20156/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Moscow%2C_BAIC_X75_grey%2C_Sept_2025_01.jpg/330px-Moscow%2C_BAIC_X75_grey%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_BAIC_X75_grey,_Sept_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baic/xingtan_5x/1",

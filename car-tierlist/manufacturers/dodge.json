@@ -4,352 +4,671 @@
     {
       "id": "dodge/aries/1",
       "name": "Dodge Aries, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/aries/g_1980_18979/"
+      "source": "https://www.drom.ru/catalog/dodge/aries/g_1980_18979/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1981_Dodge_Aries_cp.jpg/330px-1981_Dodge_Aries_cp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1981_Dodge_Aries_cp.jpg",
+      "license": "CC BY 2.0",
+      "author": "dave_7 from Lethbridge, Canada; cropped and levels adjusted by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/avenger/1",
       "name": "Dodge Avenger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/avenger/g_1994_10521/"
+      "source": "https://www.drom.ru/catalog/dodge/avenger/g_1994_10521/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/1998_Dodge_Avenger.jpg/330px-1998_Dodge_Avenger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Dodge_Avenger.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Nick Ares",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "dodge/avenger/2",
       "name": "Dodge Avenger, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/avenger/g_2007_2981/"
+      "source": "https://www.drom.ru/catalog/dodge/avenger/g_2007_2981/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Dodge_Avenger_SXT_sedan_1.jpg/330px-Dodge_Avenger_SXT_sedan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Avenger_SXT_sedan_1.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/caliber/1",
       "name": "Dodge Caliber, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/caliber/g_2006_6749/"
+      "source": "https://www.drom.ru/catalog/dodge/caliber/g_2006_6749/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dodge_Caliber_--_09-07-2009.jpg/330px-Dodge_Caliber_--_09-07-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Caliber_--_09-07-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/caravan/1",
       "name": "Dodge Caravan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1983_11111/"
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1983_11111/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/1984_Dodge_Caravan_LE_%2831402563930%29_%28cropped%29.jpg/330px-1984_Dodge_Caravan_LE_%2831402563930%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Dodge_Caravan_LE_(31402563930)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/caravan/2",
       "name": "Dodge Caravan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1990_5989/"
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1990_5989/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2nd-Dodge-Caravan.jpg/330px-2nd-Dodge-Caravan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd-Dodge-Caravan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/caravan/3",
       "name": "Dodge Caravan, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1995_5990/"
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_1995_5990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Dodge-Caravan.jpg/330px-Dodge-Caravan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge-Caravan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/caravan/4",
       "name": "Dodge Caravan, 4 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/caravan/g_2000_5991/"
+      "source": "https://www.drom.ru/catalog/dodge/caravan/g_2000_5991/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2007_Dodge_Caravan_Base_in_Inferno_Red_Crystal_Pearl%2C_Front_Right%2C_11-12-2022.jpg/330px-2007_Dodge_Caravan_Base_in_Inferno_Red_Crystal_Pearl%2C_Front_Right%2C_11-12-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Dodge_Caravan_Base_in_Inferno_Red_Crystal_Pearl,_Front_Right,_11-12-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/challenger/1",
       "name": "Dodge Challenger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/challenger/g_1969_12539/"
+      "source": "https://www.drom.ru/catalog/dodge/challenger/g_1969_12539/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/1970_Dodge_Challenger_RT_440_Magnum_%2813440447413%29.jpg/330px-1970_Dodge_Challenger_RT_440_Magnum_%2813440447413%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Dodge_Challenger_RT_440_Magnum_(13440447413).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/challenger/2",
       "name": "Dodge Challenger, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/challenger/g_1977_12541/"
+      "source": "https://www.drom.ru/catalog/dodge/challenger/g_1977_12541/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1981_Dodge_Challenger_X%2C_front_left.jpg/330px-1981_Dodge_Challenger_X%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1981_Dodge_Challenger_X,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/challenger/3",
       "name": "Dodge Challenger, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/challenger/g_2008_2982/"
+      "source": "https://www.drom.ru/catalog/dodge/challenger/g_2008_2982/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2009_Dodge_Challenger_SRT-8_NY.jpg/330px-2009_Dodge_Challenger_SRT-8_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Dodge_Challenger_SRT-8_NY.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/charger/1",
       "name": "Dodge Charger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_1965_10544/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1965_10544/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/1966_Dodge_Charger_383_%28cropped%29.jpg/330px-1966_Dodge_Charger_383_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1966_Dodge_Charger_383_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/charger/2",
       "name": "Dodge Charger, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_1967_10554/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1967_10554/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/68_Dodge_Charger_R_T_%2813174754105%29_%28cropped%29.jpg/330px-68_Dodge_Charger_R_T_%2813174754105%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:68_Dodge_Charger_R_T_(13174754105)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/charger/3",
       "name": "Dodge Charger, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_1970_10563/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1970_10563/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/71_Dodge_Charger_R-T_%288931671292%29_%28cropped%29.jpg/330px-71_Dodge_Charger_R-T_%288931671292%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:71_Dodge_Charger_R-T_(8931671292)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/charger/4",
       "name": "Dodge Charger, 4 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_1974_10578/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1974_10578/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1975_Dodge_Charger_SE_%2828360396136%29_cropped.jpg/330px-1975_Dodge_Charger_SE_%2828360396136%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Dodge_Charger_SE_(28360396136)_cropped.jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/charger/5",
       "name": "Dodge Charger, 5 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_1981_10582/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_1981_10582/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/%2785_Dodge_Charger_%28Centropolis_Laval_%2710%29.jpg/330px-%2785_Dodge_Charger_%28Centropolis_Laval_%2710%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2785_Dodge_Charger_(Centropolis_Laval_%2710).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "dodge/charger/6",
       "name": "Dodge Charger, 6 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_2005_10583/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_2005_10583/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/06-07_Dodge_Charger_SXT.jpg/330px-06-07_Dodge_Charger_SXT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:06-07_Dodge_Charger_SXT.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/charger/7",
       "name": "Dodge Charger, 7 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_2011_10584/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_2011_10584/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2011_Dodge_Charger_%2834760431540%29_%28cropped%29.jpg/330px-2011_Dodge_Charger_%2834760431540%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Dodge_Charger_(34760431540)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/charger/8",
       "name": "Dodge Charger, 8 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/charger/g_2025_24846/"
+      "source": "https://www.drom.ru/catalog/dodge/charger/g_2025_24846/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/26_Dodge_Charger_Scat_Pack_Sedan.jpg/330px-26_Dodge_Charger_Scat_Pack_Sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:26_Dodge_Charger_Scat_Pack_Sedan.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "dodge/dakota/1",
       "name": "Dodge Dakota, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dakota/g_1986_15503/"
+      "source": "https://www.drom.ru/catalog/dodge/dakota/g_1986_15503/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1st_gen_Dodge_Dakota_V8_at_Radwood_Austin_%28cropped%29.jpg/330px-1st_gen_Dodge_Dakota_V8_at_Radwood_Austin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_gen_Dodge_Dakota_V8_at_Radwood_Austin_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "TKOIII",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/dakota/2",
       "name": "Dodge Dakota, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dakota/g_1996_15505/"
+      "source": "https://www.drom.ru/catalog/dodge/dakota/g_1996_15505/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2nd-Dodge-Dakota-extcab.jpg/330px-2nd-Dodge-Dakota-extcab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd-Dodge-Dakota-extcab.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/dakota/3",
       "name": "Dodge Dakota, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dakota/g_2004_2985/"
+      "source": "https://www.drom.ru/catalog/dodge/dakota/g_2004_2985/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dodge-Dakota-extended.jpg/330px-Dodge-Dakota-extended.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge-Dakota-extended.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/dart/1",
       "name": "Dodge Dart, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dart/g_1959_14832/"
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1959_14832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1960-Dodge-Dart-Seneca.jpg/330px-1960-Dodge-Dart-Seneca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1960-Dodge-Dart-Seneca.jpg",
+      "license": "CC BY 2.0",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/dart/2",
       "name": "Dodge Dart, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dart/g_1961_14841/"
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1961_14841/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/1962_Dodge_Dart_%2814512906133%29.jpg/330px-1962_Dodge_Dart_%2814512906133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Dodge_Dart_(14512906133).jpg",
+      "license": "CC BY 2.0",
+      "author": "JOHN LLOYD from Concrete, Washington, United States",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/dart/3",
       "name": "Dodge Dart, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dart/g_1962_14846/"
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1962_14846/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1964_Dodge_Dart_Convertible_%28cropped%29.jpg/330px-1964_Dodge_Dart_Convertible_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Dodge_Dart_Convertible_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/dart/4",
       "name": "Dodge Dart, 4 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dart/g_1966_14862/"
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1966_14862/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%2767_Dodge_Dart_Coupe_%28Auto_classique_Jukebox_Burgers_%2711%29.jpg/330px-%2767_Dodge_Dart_Coupe_%28Auto_classique_Jukebox_Burgers_%2711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2767_Dodge_Dart_Coupe_(Auto_classique_Jukebox_Burgers_%2711).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "dodge/dart/5",
       "name": "Dodge Dart, 5 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dart/g_1969_14882/"
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_1969_14882/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1970_Dodge_Dart_Swinger_%2815940943211%29_%28cropped%29.jpg/330px-1970_Dodge_Dart_Swinger_%2815940943211%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Dodge_Dart_Swinger_(15940943211)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/dart/6",
       "name": "Dodge Dart, 6 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dart/g_2012_2986/"
+      "source": "https://www.drom.ru/catalog/dodge/dart/g_2012_2986/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dodge_Dart_2.0_Rallye_2014_%2814217526095%29.jpg/330px-Dodge_Dart_2.0_Rallye_2014_%2814217526095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Dart_2.0_Rallye_2014_(14217526095).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "dodge/durango/1",
       "name": "Dodge Durango, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/durango/g_1997_7111/"
+      "source": "https://www.drom.ru/catalog/dodge/durango/g_1997_7111/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/98-03_Dodge_Durango.jpg/330px-98-03_Dodge_Durango.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:98-03_Dodge_Durango.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/durango/2",
       "name": "Dodge Durango, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/durango/g_2003_2988/"
+      "source": "https://www.drom.ru/catalog/dodge/durango/g_2003_2988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2nd-Dodge-Durango.jpg/330px-2nd-Dodge-Durango.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd-Dodge-Durango.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/durango/3",
       "name": "Dodge Durango, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/durango/g_2010_2987/"
+      "source": "https://www.drom.ru/catalog/dodge/durango/g_2010_2987/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2011_Dodge_Durango_Citadel_--_06-16-2011.jpg/330px-2011_Dodge_Durango_Citadel_--_06-16-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Dodge_Durango_Citadel_--_06-16-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/dynasty/1",
       "name": "Dodge Dynasty, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/dynasty/g_1987_2989/"
+      "source": "https://www.drom.ru/catalog/dodge/dynasty/g_1987_2989/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Dodge_Dynasty.jpg/330px-Dodge_Dynasty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Dynasty.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/grand_caravan/1",
       "name": "Dodge Grand Caravan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1987_6010/"
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1987_6010/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/87-90_Dodge_Grand_Caravan.jpg/330px-87-90_Dodge_Grand_Caravan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:87-90_Dodge_Grand_Caravan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/grand_caravan/2",
       "name": "Dodge Grand Caravan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1990_6009/"
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1990_6009/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dodge_Grand_Caravan_AWD.jpg/330px-Dodge_Grand_Caravan_AWD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_AWD.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/grand_caravan/3",
       "name": "Dodge Grand Caravan, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1995_6011/"
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_1995_6011/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dodge_Grand_Caravan_Sport_--_11-24-2009.jpg/330px-Dodge_Grand_Caravan_Sport_--_11-24-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_Sport_--_11-24-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/grand_caravan/4",
       "name": "Dodge Grand Caravan, 4 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_2000_6012/"
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_2000_6012/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2001-2004_Dodge_Grand_Caravan.jpg/330px-2001-2004_Dodge_Grand_Caravan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2004_Dodge_Grand_Caravan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/grand_caravan/5",
       "name": "Dodge Grand Caravan, 5 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_2007_2990/"
+      "source": "https://www.drom.ru/catalog/dodge/grand_caravan/g_2007_2990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Dodge_Grand_Caravan_SXT.jpg/330px-Dodge_Grand_Caravan_SXT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_SXT.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/hornet/1",
       "name": "Dodge Hornet, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/hornet/g_2022_18701/"
+      "source": "https://www.drom.ru/catalog/dodge/hornet/g_2022_18701/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2023_Dodge_Hornet_GT_in_Blu_Bayou%2C_Front_Left%2C_05-14-2023.jpg/330px-2023_Dodge_Hornet_GT_in_Blu_Bayou%2C_Front_Left%2C_05-14-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Dodge_Hornet_GT_in_Blu_Bayou,_Front_Left,_05-14-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/intrepid/1",
       "name": "Dodge Intrepid, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/intrepid/g_1992_7365/"
+      "source": "https://www.drom.ru/catalog/dodge/intrepid/g_1992_7365/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/1st_Dodge_Intrepid.jpg/330px-1st_Dodge_Intrepid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Dodge_Intrepid.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/intrepid/2",
       "name": "Dodge Intrepid, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/intrepid/g_1997_2991/"
+      "source": "https://www.drom.ru/catalog/dodge/intrepid/g_1997_2991/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/98-04_Dodge_Intrepid.jpg/330px-98-04_Dodge_Intrepid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:98-04_Dodge_Intrepid.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/jc/1",
       "name": "Dodge JC, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/jc/g_2009_24762/"
+      "source": "https://www.drom.ru/catalog/dodge/jc/g_2009_24762/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DODGE_JC_front.JPG/330px-DODGE_JC_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:DODGE_JC_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "dodge/jcuv/1",
       "name": "Dodge JCUV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/jcuv/g_2008_24779/"
+      "source": "https://www.drom.ru/catalog/dodge/jcuv/g_2008_24779/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dodge_JCUV_01_China_2012-04-29.JPG/330px-Dodge_JCUV_01_China_2012-04-29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_JCUV_01_China_2012-04-29.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/journey/1",
       "name": "Dodge Journey, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/journey/g_2007_9063/"
+      "source": "https://www.drom.ru/catalog/dodge/journey/g_2007_9063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2012_Dodge_Journey_--_NHTSA_3.jpg/330px-2012_Dodge_Journey_--_NHTSA_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Dodge_Journey_--_NHTSA_3.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "dodge/magnum/1",
       "name": "Dodge Magnum, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/magnum/g_1977_11093/"
+      "source": "https://www.drom.ru/catalog/dodge/magnum/g_1977_11093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/1978_Dodge_Magnum_XE_in_Red%2C_rear_left_%28Lime_Rock%29.jpg/330px-1978_Dodge_Magnum_XE_in_Red%2C_rear_left_%28Lime_Rock%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Dodge_Magnum_XE_in_Red,_rear_left_(Lime_Rock).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/magnum/2",
       "name": "Dodge Magnum, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/magnum/g_2004_2992/"
+      "source": "https://www.drom.ru/catalog/dodge/magnum/g_2004_2992/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/05_Dodge_Magnum_RT_%289467758925%29.jpg/330px-05_Dodge_Magnum_RT_%289467758925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:05_Dodge_Magnum_RT_(9467758925).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/mirada/1",
       "name": "Dodge Mirada, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/mirada/g_1979_22162/"
+      "source": "https://www.drom.ru/catalog/dodge/mirada/g_1979_22162/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Dodge-Mirada_1.1.jpg/330px-Dodge-Mirada_1.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge-Mirada_1.1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "EPei ( Diskussion )",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/neon/1",
       "name": "Dodge Neon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/neon/g_1994_2994/"
+      "source": "https://www.drom.ru/catalog/dodge/neon/g_1994_2994/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Dodge_Neon_coupe_--_03-31-2011_1.jpg/330px-Dodge_Neon_coupe_--_03-31-2011_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Neon_coupe_--_03-31-2011_1.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/neon/2",
       "name": "Dodge Neon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/neon/g_1999_7225/"
+      "source": "https://www.drom.ru/catalog/dodge/neon/g_1999_7225/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2000-2002_Dodge_Neon_--_06-20-2011.jpg/330px-2000-2002_Dodge_Neon_--_06-20-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2002_Dodge_Neon_--_06-20-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/neon/3",
       "name": "Dodge Neon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/neon/g_2016_18699/"
+      "source": "https://www.drom.ru/catalog/dodge/neon/g_2016_18699/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dodge_Neon_2018_1.6_16V_SXT_Automatic_AT6.jpg/330px-Dodge_Neon_2018_1.6_16V_SXT_Automatic_AT6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Neon_2018_1.6_16V_SXT_Automatic_AT6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "FilipoGarcìa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/nitro/1",
       "name": "Dodge Nitro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/nitro/g_2006_9061/"
+      "source": "https://www.drom.ru/catalog/dodge/nitro/g_2006_9061/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Dodge_Nitro_.jpg/330px-Dodge_Nitro_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Nitro_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/omni/1",
       "name": "Dodge Omni, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/omni/g_1979_22419/"
+      "source": "https://www.drom.ru/catalog/dodge/omni/g_1979_22419/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/1981_Dodge_Omni_1.7.jpg/330px-1981_Dodge_Omni_1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1981_Dodge_Omni_1.7.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/polara/4",
       "name": "Dodge Polara, 4 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/polara/g_1968_24750/"
+      "source": "https://www.drom.ru/catalog/dodge/polara/g_1968_24750/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/1970_Dodge_Polara_Convertible_%2829003638944%29.jpg/330px-1970_Dodge_Polara_Convertible_%2829003638944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Dodge_Polara_Convertible_(29003638944).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/raider/1",
       "name": "Dodge Raider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/raider/g_1986_2996/"
+      "source": "https://www.drom.ru/catalog/dodge/raider/g_1986_2996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/1988_Dodge_Raider%2C_front_left%2C_06-14-2025.jpg/330px-1988_Dodge_Raider%2C_front_left%2C_06-14-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Dodge_Raider,_front_left,_06-14-2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/ram/1",
       "name": "Dodge Ram, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/ram/g_1980_6032/"
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_1980_6032/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/89DodgeRam_F34.jpg/330px-89DodgeRam_F34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:89DodgeRam_F34.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Scheinwerfermann",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/ram/2",
       "name": "Dodge Ram, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/ram/g_1993_6038/"
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_1993_6038/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Truck09_%28cropped%29.jpg/330px-Truck09_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Truck09_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Brian Cantoni",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/ram/3",
       "name": "Dodge Ram, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/ram/g_2001_6040/"
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_2001_6040/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2002-2005_Dodge_Ram_regular_cab_--_12-14-2011.jpg/330px-2002-2005_Dodge_Ram_regular_cab_--_12-14-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2005_Dodge_Ram_regular_cab_--_12-14-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/ram/4",
       "name": "Dodge Ram, 4 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/ram/g_2008_2997/"
+      "source": "https://www.drom.ru/catalog/dodge/ram/g_2008_2997/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2009_silver_Dodge_Ram_Big_Horn_ed._front.JPG/330px-2009_silver_Dodge_Ram_Big_Horn_ed._front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_silver_Dodge_Ram_Big_Horn_ed._front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "BrokenSphere",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/ramcharger/1",
       "name": "Dodge Ramcharger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/ramcharger/g_1973_15162/"
+      "source": "https://www.drom.ru/catalog/dodge/ramcharger/g_1973_15162/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/1974_Dodge_Ramcharger_topless_SUV_at_2015_Macungie_show_2of2.jpg/330px-1974_Dodge_Ramcharger_topless_SUV_at_2015_Macungie_show_2of2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Dodge_Ramcharger_topless_SUV_at_2015_Macungie_show_2of2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "CZmarlin — Christopher Ziemnowicz — a photo credit is required if this image is used anywhere other than Wikipedia.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/ramcharger/2",
       "name": "Dodge Ramcharger, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/ramcharger/g_1980_15194/"
+      "source": "https://www.drom.ru/catalog/dodge/ramcharger/g_1980_15194/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/1990_Dodge_Ramcharger_%2827420347551%29.jpg/330px-1990_Dodge_Ramcharger_%2827420347551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Dodge_Ramcharger_(27420347551).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/shadow/1",
       "name": "Dodge Shadow, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/shadow/g_1986_18698/"
+      "source": "https://www.drom.ru/catalog/dodge/shadow/g_1986_18698/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Dodge-Shadow-Coupe.jpg/330px-Dodge-Shadow-Coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge-Shadow-Coupe.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/spirit/1",
       "name": "Dodge Spirit, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/spirit/g_1989_2998/"
+      "source": "https://www.drom.ru/catalog/dodge/spirit/g_1989_2998/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/91RT_1.jpg/330px-91RT_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:91RT_1.jpg",
+      "license": "Public domain",
+      "author": "Bawlzqqq"
     },
     {
       "id": "dodge/stealth/1",
       "name": "Dodge Stealth, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/stealth/g_1990_10590/"
+      "source": "https://www.drom.ru/catalog/dodge/stealth/g_1990_10590/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/1991_Dodge_Stealth_RT_front_left.jpg/330px-1991_Dodge_Stealth_RT_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Dodge_Stealth_RT_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/stealth/2",
       "name": "Dodge Stealth, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/stealth/g_1993_3000/"
+      "source": "https://www.drom.ru/catalog/dodge/stealth/g_1993_3000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1994_Dodge_Stealth.jpg/330px-1994_Dodge_Stealth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Dodge_Stealth.jpg",
+      "license": "CC BY 3.0",
+      "author": "K-LIDD",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "dodge/stratus/1",
       "name": "Dodge Stratus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/stratus/g_1995_6776/"
+      "source": "https://www.drom.ru/catalog/dodge/stratus/g_1995_6776/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/1st_Dodge_Stratus_ES_--_03-18-2011.jpg/330px-1st_Dodge_Stratus_ES_--_03-18-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Dodge_Stratus_ES_--_03-18-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/stratus/2",
       "name": "Dodge Stratus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/stratus/g_2000_1926/"
+      "source": "https://www.drom.ru/catalog/dodge/stratus/g_2000_1926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/01-03_Dodge_Stratus_sedan.jpg/330px-01-03_Dodge_Stratus_sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:01-03_Dodge_Stratus_sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/viper/1",
       "name": "Dodge Viper, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/viper/g_1991_14825/"
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_1991_14825/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dodge_Viper_RT-10_1X7A6634.jpg/330px-Dodge_Viper_RT-10_1X7A6634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Viper_RT-10_1X7A6634.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dodge/viper/2",
       "name": "Dodge Viper, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/viper/g_1995_14827/"
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_1995_14827/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Red_Dodge_Viper_GTS.jpg/330px-Red_Dodge_Viper_GTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red_Dodge_Viper_GTS.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "The original uploader was NineKnuckles at English Wikipedia .",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dodge/viper/3",
       "name": "Dodge Viper, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/viper/g_2002_10646/"
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_2002_10646/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Dodge-Viper-SRT10.jpg/330px-Dodge-Viper-SRT10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge-Viper-SRT10.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "dodge/viper/4",
       "name": "Dodge Viper, 4 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/viper/g_2007_13900/"
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_2007_13900/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Dodge_Viper_08-10_coupe.jpg/330px-Dodge_Viper_08-10_coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Viper_08-10_coupe.jpg",
+      "license": "CC BY 2.0",
+      "author": "priceman 141",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dodge/viper/5",
       "name": "Dodge Viper, 5 поколение",
-      "source": "https://www.drom.ru/catalog/dodge/viper/g_2012_3001/"
+      "source": "https://www.drom.ru/catalog/dodge/viper/g_2012_3001/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dodge_Viper_%2855242%29.jpg/330px-Dodge_Viper_%2855242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dodge_Viper_(55242).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

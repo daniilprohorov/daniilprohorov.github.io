@@ -4,497 +4,981 @@
     {
       "id": "volkswagen/amarok/1",
       "name": "Volkswagen Amarok, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/amarok/g_2010_2054/"
+      "source": "https://www.drom.ru/catalog/volkswagen/amarok/g_2010_2054/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2011_Volkswagen_Amarok_Highline_4MOTION_Diesel_2.0.jpg/330px-2011_Volkswagen_Amarok_Highline_4MOTION_Diesel_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Volkswagen_Amarok_Highline_4MOTION_Diesel_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/amarok/2",
       "name": "Volkswagen Amarok, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/amarok/g_2022_15762/"
+      "source": "https://www.drom.ru/catalog/volkswagen/amarok/g_2022_15762/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Volkswagen_Amarok_Mk2_1X7A0808.jpg/330px-Volkswagen_Amarok_Mk2_1X7A0808.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Amarok_Mk2_1X7A0808.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/arteon/1",
       "name": "Volkswagen Arteon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/arteon/g_2017_11628/"
+      "source": "https://www.drom.ru/catalog/volkswagen/arteon/g_2017_11628/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2018_Volkswagen_Arteon_2.0.jpg/330px-2018_Volkswagen_Arteon_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Arteon_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/atlas/1",
       "name": "Volkswagen Atlas, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/atlas/g_2016_20008/"
+      "source": "https://www.drom.ru/catalog/volkswagen/atlas/g_2016_20008/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2018_Volkswagen_Atlas_SE%2C_front_3.24.23.jpg/330px-2018_Volkswagen_Atlas_SE%2C_front_3.24.23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Atlas_SE,_front_3.24.23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/atlas_cross_sport/1",
       "name": "Volkswagen Atlas Cross Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/atlas_cross_sport/g_2019_20012/"
+      "source": "https://www.drom.ru/catalog/volkswagen/atlas_cross_sport/g_2019_20012/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2022_Volkswagen_Atlas_Cross_Sport_Trendline_in_Pure_White%2C_Front_Left%2C_01-16-2023.jpg/330px-2022_Volkswagen_Atlas_Cross_Sport_Trendline_in_Pure_White%2C_Front_Left%2C_01-16-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_Atlas_Cross_Sport_Trendline_in_Pure_White,_Front_Left,_01-16-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/beetle/1",
       "name": "Volkswagen Beetle, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/beetle/g_1997_9234/"
+      "source": "https://www.drom.ru/catalog/volkswagen/beetle/g_1997_9234/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2002_Volkswagen_New_Beetle_%289C_MY02.5%29_2.0_coupe_%282010-10-01%29_01.jpg/330px-2002_Volkswagen_New_Beetle_%289C_MY02.5%29_2.0_coupe_%282010-10-01%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/beetle/2",
       "name": "Volkswagen Beetle, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/beetle/g_2011_2063/"
+      "source": "https://www.drom.ru/catalog/volkswagen/beetle/g_2011_2063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/VW_Beetle_1.4_TSI_Sport_%E2%80%93_Frontansicht%2C_3._M%C3%A4rz_2013%2C_D%C3%BCsseldorf.jpg/330px-VW_Beetle_1.4_TSI_Sport_%E2%80%93_Frontansicht%2C_3._M%C3%A4rz_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Beetle_1.4_TSI_Sport_%E2%80%93_Frontansicht,_3._M%C3%A4rz_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/bora/1",
       "name": "Volkswagen Bora, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_1998_1909/"
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_1998_1909/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2003_Volkswagen_Bora_S_TDi_1.9_Front.jpg/330px-2003_Volkswagen_Bora_S_TDi_1.9_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Volkswagen_Bora_S_TDi_1.9_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/bora/2",
       "name": "Volkswagen Bora, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2006_14219/"
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2006_14219/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Volkswagen_Bora_I_facelift_China_001.jpg/330px-Volkswagen_Bora_I_facelift_China_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Bora_I_facelift_China_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/bora/3",
       "name": "Volkswagen Bora, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2008_14217/"
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2008_14217/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2010_FAW-Volkswagen_Bora_%28pre-facelift%2C_front%29.jpg/330px-2010_FAW-Volkswagen_Bora_%28pre-facelift%2C_front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_FAW-Volkswagen_Bora_(pre-facelift,_front).jpg",
+      "license": "CC BY 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "volkswagen/bora/4",
       "name": "Volkswagen Bora, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2016_14216/"
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2016_14216/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Volkswagen_Bora_CN_III_China_2016-04-13.jpg/330px-Volkswagen_Bora_CN_III_China_2016-04-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Bora_CN_III_China_2016-04-13.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/bora/5",
       "name": "Volkswagen Bora, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2018_14059/"
+      "source": "https://www.drom.ru/catalog/volkswagen/bora/g_2018_14059/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Volkswagen_Bora_CN_IV_Sanming_01_2022-08-07.jpg/330px-Volkswagen_Bora_CN_IV_Sanming_01_2022-08-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Bora_CN_IV_Sanming_01_2022-08-07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/c_trek/1",
       "name": "Volkswagen C-Trek, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/c_trek/g_2016_22211/"
+      "source": "https://www.drom.ru/catalog/volkswagen/c_trek/g_2016_22211/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2016_FAW-Volkswagen_C-Trek_%28front%29.jpg/330px-2016_FAW-Volkswagen_C-Trek_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_FAW-Volkswagen_C-Trek_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/caddy/1",
       "name": "Volkswagen Caddy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_1982_14228/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_1982_14228/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/1988_Volkswagen_Caddy_%28Type_148%29_utility_%2827473741605%29_%28cropped%29.jpg/330px-1988_Volkswagen_Caddy_%28Type_148%29_utility_%2827473741605%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Volkswagen_Caddy_(Type_148)_utility_(27473741605)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volkswagen/caddy/2",
       "name": "Volkswagen Caddy, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_1996_3788/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_1996_3788/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Reading%2C_Berkshire_-_England_%28UK%29_%2811528184644%29.jpg/330px-Reading%2C_Berkshire_-_England_%28UK%29_%2811528184644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reading,_Berkshire_-_England_(UK)_(11528184644).jpg",
+      "license": "CC BY 2.0",
+      "author": "Mic from Reading - Berkshire, United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volkswagen/caddy/3",
       "name": "Volkswagen Caddy, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2003_9236/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2003_9236/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2008-2010_Volkswagen_Caddy_Maxi_%282KN%29_1.6_van_%282011-11-18%29_01.jpg/330px-2008-2010_Volkswagen_Caddy_Maxi_%282KN%29_1.6_van_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2010_Volkswagen_Caddy_Maxi_(2KN)_1.6_van_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/caddy/4",
       "name": "Volkswagen Caddy, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2015_3759/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2015_3759/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Volkswagen_Caddy_Maxi_postfacelift_in_Deidesheim.jpg/330px-Volkswagen_Caddy_Maxi_postfacelift_in_Deidesheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Caddy_Maxi_postfacelift_in_Deidesheim.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/caddy/5",
       "name": "Volkswagen Caddy, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2020_10699/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caddy/g_2020_10699/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Volkswagen_Caddy_V_IMG_4136.jpg/330px-Volkswagen_Caddy_V_IMG_4136.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Caddy_V_IMG_4136.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/california/5",
       "name": "Volkswagen California, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/california/g_2003_3313/"
+      "source": "https://www.drom.ru/catalog/volkswagen/california/g_2003_3313/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Wolfsburg_Jun_2012_058_%28Autostadt_-_Volkswagen_California%29.JPG/330px-Wolfsburg_Jun_2012_058_%28Autostadt_-_Volkswagen_California%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wolfsburg_Jun_2012_058_(Autostadt_-_Volkswagen_California).JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Michael Barera",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/california/6",
       "name": "Volkswagen California, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/california/g_2015_3799/"
+      "source": "https://www.drom.ru/catalog/volkswagen/california/g_2015_3799/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Volkswagen_T6_California_Ocean_%281%29_ACC_Berlin_2017.JPG/330px-Volkswagen_T6_California_Ocean_%281%29_ACC_Berlin_2017.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_T6_California_Ocean_(1)_ACC_Berlin_2017.JPG",
+      "license": "CC BY-SA 3.0 pl",
+      "author": "Travelarz",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en"
     },
     {
       "id": "volkswagen/caravelle/3",
       "name": "Volkswagen Caravelle, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_1979_18678/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_1979_18678/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1984-1986_Volkswagen_Caravelle_%28253%29_CL_van_%282015-12-07%29_01.jpg/330px-1984-1986_Volkswagen_Caravelle_%28253%29_CL_van_%282015-12-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984-1986_Volkswagen_Caravelle_(253)_CL_van_(2015-12-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/caravelle/4",
       "name": "Volkswagen Caravelle, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_1990_10489/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_1990_10489/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Volkswagen_Caravelle_T4_1990-1995_front.jpg/330px-Volkswagen_Caravelle_T4_1990-1995_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Caravelle_T4_1990-1995_front.jpg",
+      "license": "Public domain",
+      "author": "Christian Giersing"
     },
     {
       "id": "volkswagen/caravelle/5",
       "name": "Volkswagen Caravelle, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2002_3312/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2002_3312/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2008_Volkswagen_Caravelle_%28T5%29_TDI_LWB_van_01.jpg/330px-2008_Volkswagen_Caravelle_%28T5%29_TDI_LWB_van_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Caravelle_(T5)_TDI_LWB_van_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/caravelle/6",
       "name": "Volkswagen Caravelle, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2015_3794/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2015_3794/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/VOLKSWAGEN_T6_CARAVELLE_China.jpg/330px-VOLKSWAGEN_T6_CARAVELLE_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_T6_CARAVELLE_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/caravelle/7",
       "name": "Volkswagen Caravelle, 7 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2024_23193/"
+      "source": "https://www.drom.ru/catalog/volkswagen/caravelle/g_2024_23193/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/VW_Caravelle%2C_IAA_2024%2C_Hanover_%28P1200186%29.jpg/330px-VW_Caravelle%2C_IAA_2024%2C_Hanover_%28P1200186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Caravelle,_IAA_2024,_Hanover_(P1200186).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
     },
     {
       "id": "volkswagen/corrado/1",
       "name": "Volkswagen Corrado, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/corrado/g_1988_12710/"
+      "source": "https://www.drom.ru/catalog/volkswagen/corrado/g_1988_12710/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1993_Volkswagen_Corrado_SLC_in_Black%2C_front_left.jpg/330px-1993_Volkswagen_Corrado_SLC_in_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "volkswagen/eos/1",
       "name": "Volkswagen Eos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/eos/g_2005_12785/"
+      "source": "https://www.drom.ru/catalog/volkswagen/eos/g_2005_12785/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2006_Volkswagen_EOS_Sport_TDi_2.0_Front.jpg/330px-2006_Volkswagen_EOS_Sport_TDi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Volkswagen_EOS_Sport_TDi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/fox/1",
       "name": "Volkswagen Fox, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_1987_14230/"
+      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_1987_14230/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/VW_Fox_Coupe.JPG/330px-VW_Fox_Coupe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Fox_Coupe.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "volkswagen/fox/2",
       "name": "Volkswagen Fox, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_2003_13325/"
+      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_2003_13325/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Volkswagen_Fox_1.6_2005.jpg/330px-Volkswagen_Fox_1.6_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Fox_1.6_2005.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "volkswagen/fox/3",
       "name": "Volkswagen Fox, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_2009_14234/"
+      "source": "https://www.drom.ru/catalog/volkswagen/fox/g_2009_14234/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2010_Volkswagen_Fox_1.4_Front.jpg/330px-2010_Volkswagen_Fox_1.4_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Volkswagen_Fox_1.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/golf/1",
       "name": "Volkswagen Golf, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1974_11502/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1974_11502/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Volkswagen_Golf_1-2_%28cropped%29.jpg/330px-Volkswagen_Golf_1-2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_1-2_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kazuyanagae",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/golf/2",
       "name": "Volkswagen Golf, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1983_7967/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1983_7967/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/VW_Golf_II_front_20080206.jpg/330px-VW_Golf_II_front_20080206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Golf_II_front_20080206.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/golf/3",
       "name": "Volkswagen Golf, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1994_15650/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1994_15650/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/1996-1998_Volkswagen_Golf_%281H%29_CL_5-door_hatchback_03.jpg/330px-1996-1998_Volkswagen_Golf_%281H%29_CL_5-door_hatchback_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996-1998_Volkswagen_Golf_(1H)_CL_5-door_hatchback_03.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/golf/4",
       "name": "Volkswagen Golf, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1999_8201/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_1999_8201/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2003_Volkswagen_Golf_Match_-_1390cc_1.4_%2875PS%29_Petrol_-_Reflex_Silver_-_02-2025%2C_Front.jpg/330px-2003_Volkswagen_Golf_Match_-_1390cc_1.4_%2875PS%29_Petrol_-_Reflex_Silver_-_02-2025%2C_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Volkswagen_Golf_Match_-_1390cc_1.4_(75PS)_Petrol_-_Reflex_Silver_-_02-2025,_Front.jpg",
+      "license": "CC0",
+      "author": "Harvey Bold",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/golf/5",
       "name": "Volkswagen Golf, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2003_8195/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2003_8195/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2007_Volkswagen_Golf_%281K_MY07%29_Sportline_2.0_TDI_5-door_hatchback_%282010-07-05%29.jpg/330px-2007_Volkswagen_Golf_%281K_MY07%29_Sportline_2.0_TDI_5-door_hatchback_%282010-07-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/golf/6",
       "name": "Volkswagen Golf, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2008_7337/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2008_7337/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2014_Volkswagen_Golf_TDI_SportWagen_Highline_Wolfsburg_Edition_in_Deep_Black_Pearl%2C_Front_Left%2C_04-24-2022.jpg/330px-2014_Volkswagen_Golf_TDI_SportWagen_Highline_Wolfsburg_Edition_in_Deep_Black_Pearl%2C_Front_Left%2C_04-24-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Volkswagen_Golf_TDI_SportWagen_Highline_Wolfsburg_Edition_in_Deep_Black_Pearl,_Front_Left,_04-24-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/golf/7",
       "name": "Volkswagen Golf, 7 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2012_7338/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2012_7338/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg/330px-2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/golf/8",
       "name": "Volkswagen Golf, 8 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2019_9858/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf/g_2019_9858/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2020_Volkswagen_Golf_Style_1.5_Front.jpg/330px-2020_Volkswagen_Golf_Style_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/country/1",
       "name": "Volkswagen Golf Country, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/country/g_1990_3334/"
+      "source": "https://www.drom.ru/catalog/volkswagen/country/g_1990_3334/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Volkswagen_Golf_Country_Classic-Days_2022_IMG_7165.jpg/330px-Volkswagen_Golf_Country_Classic-Days_2022_IMG_7165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Country_Classic-Days_2022_IMG_7165.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/golf_plus/5",
       "name": "Volkswagen Golf Plus, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf_plus/g_2004_1510/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf_plus/g_2004_1510/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2005_Volkswagen_Golf_Plus_SE_1.6.jpg/330px-2005_Volkswagen_Golf_Plus_SE_1.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Volkswagen_Golf_Plus_SE_1.6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/golf_sportsvan/1",
       "name": "Volkswagen Golf Sportsvan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/golf_sportsvan/g_2014_19765/"
+      "source": "https://www.drom.ru/catalog/volkswagen/golf_sportsvan/g_2014_19765/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/VW_Golf_Sportsvan_1.4_TSI_BlueMotion_Technology_Highline_%E2%80%93_Frontansicht%2C_16._August_2014%2C_Essen.jpg/330px-VW_Golf_Sportsvan_1.4_TSI_BlueMotion_Technology_Highline_%E2%80%93_Frontansicht%2C_16._August_2014%2C_Essen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Golf_Sportsvan_1.4_TSI_BlueMotion_Technology_Highline_%E2%80%93_Frontansicht,_16._August_2014,_Essen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/id3/1",
       "name": "Volkswagen ID.3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id3/g_2019_17934/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id3/g_2019_17934/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2020_Volkswagen_ID.3_1st_Rear.jpg/330px-2020_Volkswagen_ID.3_1st_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.3_1st_Rear.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id4/1",
       "name": "Volkswagen ID.4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id4/g_2022_18162/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id4/g_2022_18162/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Volkswagen_ID.4_GTX_1X7A0301.jpg/330px-Volkswagen_ID.4_GTX_1X7A0301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_GTX_1X7A0301.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id4_crozz/1",
       "name": "Volkswagen ID.4 Crozz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id4_crozz/g_2020_17194/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id4_crozz/g_2020_17194/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2021_SAIC-Volkswagen_ID.4_Crozz_%28front%29.jpg/330px-2021_SAIC-Volkswagen_ID.4_Crozz_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_SAIC-Volkswagen_ID.4_Crozz_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id4_x/1",
       "name": "Volkswagen ID.4 X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id4_x/g_2020_17199/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id4_x/g_2020_17199/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Volkswagen_ID.4_X_IMG001.jpg/330px-Volkswagen_ID.4_X_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_X_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id5/1",
       "name": "Volkswagen ID.5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id5/g_2021_14381/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id5/g_2021_14381/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Volkswagen_ID.5_Leonberg_2022_1X7A0459.jpg/330px-Volkswagen_ID.5_Leonberg_2022_1X7A0459.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.5_Leonberg_2022_1X7A0459.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id6_crozz/1",
       "name": "Volkswagen ID.6 Crozz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id6_crozz/g_2021_15336/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id6_crozz/g_2021_15336/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/VOLKSWAGEN_ID.6_CROZZ_China_%286%29.jpg/330px-VOLKSWAGEN_ID.6_CROZZ_China_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.6_CROZZ_China_(6).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id6_x/1",
       "name": "Volkswagen ID.6 X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id6_x/g_2021_15337/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id6_x/g_2021_15337/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2021_SAIC-Volkswagen_ID.6_X_%28rear%29.jpg/330px-2021_SAIC-Volkswagen_ID.6_X_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_SAIC-Volkswagen_ID.6_X_(rear).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id7/1",
       "name": "Volkswagen ID.7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id7/g_2023_20127/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id7/g_2023_20127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Volkswagen_ID.7_DSC_7879_%28cropped%29.jpg/330px-Volkswagen_ID.7_DSC_7879_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_DSC_7879_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id_aura_l5/1",
       "name": "Volkswagen ID.Aura L5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id_aura_l5/g_2026_25367/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id_aura_l5/g_2026_25367/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Volkswagen_ID._Aura_L5_001.jpg/330px-Volkswagen_ID._Aura_L5_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Aura_L5_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/idaura/1",
       "name": "Volkswagen ID.Aura T6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idaura/g_2026_24942/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idaura/g_2026_24942/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Volkswagen_ID._Aura_T6_001.jpg/330px-Volkswagen_ID._Aura_T6_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Aura_T6_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/idbuzz/1",
       "name": "Volkswagen ID.Buzz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idbuzz/g_2025_23730/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idbuzz/g_2025_23730/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2025_Volkswagen_ID.Buzz_1st_Edition_4MOTION_in_Candy_White_%26_Pomelo_Yellow_Metallic_two-tone%2C_front_left%2C_2025-03-14.jpg/330px-2025_Volkswagen_ID.Buzz_1st_Edition_4MOTION_in_Candy_White_%26_Pomelo_Yellow_Metallic_two-tone%2C_front_left%2C_2025-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Volkswagen_ID.Buzz_1st_Edition_4MOTION_in_Candy_White_%26_Pomelo_Yellow_Metallic_two-tone,_front_left,_2025-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/idcross/1",
       "name": "Volkswagen ID.Cross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idcross/g_2026_24858/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idcross/g_2026_24858/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Volkswagen_ID._Cross_Auto_Zuerich_2026_IMG_8599.jpg/330px-Volkswagen_ID._Cross_Auto_Zuerich_2026_IMG_8599.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Cross_Auto_Zuerich_2026_IMG_8599.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/idera_5s/1",
       "name": "Volkswagen ID.Era 5S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idera_5s/g_2026_25104/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_5s/g_2026_25104/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Volkswagen_ID._Era_5S_003.jpg/330px-Volkswagen_ID._Era_5S_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Era_5S_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/idera_5x/1",
       "name": "Volkswagen ID.Era 5X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idera_5x/g_2026_25355/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_5x/g_2026_25355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Volkswagen_ID._Era_5X_001.jpg/330px-Volkswagen_ID._Era_5X_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Era_5X_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/idera_8x/1",
       "name": "Volkswagen ID.Era 8X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idera_8x/g_2026_25417/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_8x/g_2026_25417/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Volkswagen_ID._Era_8X_007.jpg/330px-Volkswagen_ID._Era_8X_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Era_8X_007.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/idera_9x/1",
       "name": "Volkswagen ID.Era 9X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idera_9x/g_2026_23961/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idera_9x/g_2026_23961/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Volkswagen_ID._Era_9X_006.jpg/330px-Volkswagen_ID._Era_9X_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Era_9X_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/idpolo/1",
       "name": "Volkswagen ID.Polo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/idpolo/g_2025_25178/"
+      "source": "https://www.drom.ru/catalog/volkswagen/idpolo/g_2025_25178/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Volkswagen_ID.Polo_IMG_8361.jpg/330px-Volkswagen_ID.Polo_IMG_8361.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Polo_IMG_8361.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id_tiguan/1",
       "name": "Volkswagen ID.Tiguan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id_tiguan/g_2026_25446/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id_tiguan/g_2026_25446/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Volkswagen_ID.Tiguan_Auto_Zuerich_2026_IMG_8986.jpg/330px-Volkswagen_ID.Tiguan_Auto_Zuerich_2026_IMG_8986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Tiguan_Auto_Zuerich_2026_IMG_8986.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id_unix/1",
       "name": "Volkswagen ID.Unyx, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id_unix/g_2023_22571/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unix/g_2023_22571/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Volkswagen_ID.UNYX_001.jpg/330px-Volkswagen_ID.UNYX_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.UNYX_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/id_unyx_6/1",
       "name": "Volkswagen ID.Unyx 06, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_6/g_2025_25125/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_6/g_2025_25125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Volkswagen_ID._UNYX_06_2026_in_Jiading%2C_Shanghai_20260515.jpg/330px-Volkswagen_ID._UNYX_06_2026_in_Jiading%2C_Shanghai_20260515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._UNYX_06_2026_in_Jiading,_Shanghai_20260515.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id_unyx_07/1",
       "name": "Volkswagen ID.Unyx 07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_07/g_2026_25126/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_07/g_2026_25126/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Volkswagen_ID._UNYX_07_in_Jiading%2C_Shanghai_20260515-A.jpg/330px-Volkswagen_ID._UNYX_07_in_Jiading%2C_Shanghai_20260515-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._UNYX_07_in_Jiading,_Shanghai_20260515-A.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id_unyx_08/1",
       "name": "Volkswagen ID.Unyx 08, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_08/g_2025_23603/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_08/g_2025_23603/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Volkswagen_ID._UNYX_08_in_Tianhe%2C_Guangzhou_20250314.jpg/330px-Volkswagen_ID._UNYX_08_in_Tianhe%2C_Guangzhou_20250314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._UNYX_08_in_Tianhe,_Guangzhou_20250314.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/id_unyx_09/1",
       "name": "Volkswagen ID.Unyx 09, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_09/g_2026_25071/"
+      "source": "https://www.drom.ru/catalog/volkswagen/id_unyx_09/g_2026_25071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Volkswagen_ID._UNYX_09_in_Tianhe%2C_Guangzhou_20261016.jpg/330px-Volkswagen_ID._UNYX_09_in_Tianhe%2C_Guangzhou_20261016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._UNYX_09_in_Tianhe,_Guangzhou_20261016.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/jetta/1",
       "name": "Volkswagen Jetta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1979_12663/"
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1979_12663/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/1983_Volkswagen_Jetta_1.3_C_front.jpg/330px-1983_Volkswagen_Jetta_1.3_C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Volkswagen_Jetta_1.3_C_front.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volkswagen/jetta/2",
       "name": "Volkswagen Jetta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1983_12632/"
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1983_12632/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/JettaMkII.JPG/330px-JettaMkII.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JettaMkII.JPG",
+      "license": "CC BY 2.5",
+      "author": "User Bcirker on en.wikipedia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     },
     {
       "id": "volkswagen/jetta/3",
       "name": "Volkswagen Jetta, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1993_20117/"
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1993_20117/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tuned_Volkswagen_Jetta.jpg/330px-Tuned_Volkswagen_Jetta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tuned_Volkswagen_Jetta.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "volkswagen/jetta/4",
       "name": "Volkswagen Jetta, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1998_6166/"
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_1998_6166/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Volkswagen_Jetta_registered_March_2002_1984cc_02.jpg/330px-Volkswagen_Jetta_registered_March_2002_1984cc_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_registered_March_2002_1984cc_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/jetta/5",
       "name": "Volkswagen Jetta, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2005_5319/"
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2005_5319/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2007_Volkswagen_Jetta_SE_TDi_105_Automatic_1.9_%28K_29%29.jpg/330px-2007_Volkswagen_Jetta_SE_TDi_105_Automatic_1.9_%28K_29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Jetta_SE_TDi_105_Automatic_1.9_(K_29).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/jetta/6",
       "name": "Volkswagen Jetta, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2010_1488/"
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2010_1488/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2013_Volkswagen_Jetta_GLI_Autobahn_in_Deep_Black_Metallic%2C_Front_Right%2C_12-25-2021.jpg/330px-2013_Volkswagen_Jetta_GLI_Autobahn_in_Deep_Black_Metallic%2C_Front_Right%2C_12-25-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Jetta_GLI_Autobahn_in_Deep_Black_Metallic,_Front_Right,_12-25-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/jetta/7",
       "name": "Volkswagen Jetta, 7 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2018_8124/"
+      "source": "https://www.drom.ru/catalog/volkswagen/jetta/g_2018_8124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2019_Volkswagen_Jetta_1.4T_R-Line_in_Haba%C3%B1ero_Orange_Metallic%2C_front_right.jpg/330px-2019_Volkswagen_Jetta_1.4T_R-Line_in_Haba%C3%B1ero_Orange_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Jetta_1.4T_R-Line_in_Haba%C3%B1ero_Orange_Metallic,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "volkswagen/k70/1",
       "name": "Volkswagen K70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/k70/g_1969_20642/"
+      "source": "https://www.drom.ru/catalog/volkswagen/k70/g_1969_20642/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Volkswagen_K70_Classic-Gala_2021_1X7A0089.jpg/330px-Volkswagen_K70_Classic-Gala_2021_1X7A0089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_K70_Classic-Gala_2021_1X7A0089.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/kaefer/1",
       "name": "Volkswagen Kaefer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/kaefer/g_1938_14909/"
+      "source": "https://www.drom.ru/catalog/volkswagen/kaefer/g_1938_14909/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/VW_K%C3%A4fer_Baujahr_1966.jpg/330px-VW_K%C3%A4fer_Baujahr_1966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Vwexport1300",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "volkswagen/lamando/1",
       "name": "Volkswagen Lamando, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/lamando/g_2014_21189/"
+      "source": "https://www.drom.ru/catalog/volkswagen/lamando/g_2014_21189/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2017_Volkswagen_Lamando_GTS_01_in_Bengbu_Anhui_China_%28cropped%29.jpg/330px-2017_Volkswagen_Lamando_GTS_01_in_Bengbu_Anhui_China_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Lamando_GTS_01_in_Bengbu_Anhui_China_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "DKMcLaren",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/lamando_l/1",
       "name": "Volkswagen Lamando L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/lamando_l/g_2022_20698/"
+      "source": "https://www.drom.ru/catalog/volkswagen/lamando_l/g_2022_20698/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2022_SAIC-Volkswagen_Lamando_L_%28front%29.jpg/330px-2022_SAIC-Volkswagen_Lamando_L_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_SAIC-Volkswagen_Lamando_L_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/lavida/3",
       "name": "Volkswagen Lavida, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/lavida/g_2018_12038/"
+      "source": "https://www.drom.ru/catalog/volkswagen/lavida/g_2018_12038/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2018_SAIC-Volkswagen_Lavida_%28front%29.jpg/330px-2018_SAIC-Volkswagen_Lavida_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_SAIC-Volkswagen_Lavida_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/lavida/4",
       "name": "Volkswagen Lavida, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/lavida/g_2025_23975/"
+      "source": "https://www.drom.ru/catalog/volkswagen/lavida/g_2025_23975/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/VOLKSWAGEN_LAVIDA_PRO_China_%283%29.jpg/330px-VOLKSWAGEN_LAVIDA_PRO_China_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_LAVIDA_PRO_China_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/lavida_xr/1",
       "name": "Volkswagen Lavida XR, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/lavida_xr/g_2023_19311/"
+      "source": "https://www.drom.ru/catalog/volkswagen/lavida_xr/g_2023_19311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Volkswagen_Lavida_XR_IMG001.jpg/330px-Volkswagen_Lavida_XR_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Lavida_XR_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/lupo/1",
       "name": "Volkswagen Lupo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/lupo/g_1998_3294/"
+      "source": "https://www.drom.ru/catalog/volkswagen/lupo/g_1998_3294/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2002_Volkswagen_Lupo_E_1.0_Front_%281%29.jpg/330px-2002_Volkswagen_Lupo_E_1.0_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Lupo_E_1.0_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/magotan/2",
       "name": "Volkswagen Magotan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/magotan/g_2019_18769/"
+      "source": "https://www.drom.ru/catalog/volkswagen/magotan/g_2019_18769/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Volkswagen_Magotan_B8L_Facelift_Shishi_01_2022-09-16.jpg/330px-Volkswagen_Magotan_B8L_Facelift_Shishi_01_2022-09-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Magotan_B8L_Facelift_Shishi_01_2022-09-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/multivan/4",
       "name": "Volkswagen Multivan, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_1990_3824/"
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_1990_3824/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Vw_multivan.jpg/330px-Vw_multivan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vw_multivan.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Florian Schäffer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/multivan/5",
       "name": "Volkswagen Multivan, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2003_2609/"
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2003_2609/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2004-2010_Volkswagen_Multivan_TDI_van_01.jpg/330px-2004-2010_Volkswagen_Multivan_TDI_van_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2010_Volkswagen_Multivan_TDI_van_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/multivan/6",
       "name": "Volkswagen Multivan, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2015_3797/"
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2015_3797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2022_Volkswagen_Multivan_T6%2C_06-01-2024.jpg/330px-2022_Volkswagen_Multivan_T6%2C_06-01-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_Multivan_T6,_06-01-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/multivan/7",
       "name": "Volkswagen Multivan, 7 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2021_13548/"
+      "source": "https://www.drom.ru/catalog/volkswagen/multivan/g_2021_13548/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/VW_Multivan_2.0_TDI_Life_%28VII%29_%E2%80%93_f_22012023.jpg/330px-VW_Multivan_2.0_TDI_Life_%28VII%29_%E2%80%93_f_22012023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Multivan_2.0_TDI_Life_(VII)_%E2%80%93_f_22012023.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/passat/1",
       "name": "Volkswagen Passat, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1973_8869/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1973_8869/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Vw_passat_b1_v_sst.jpg/330px-Vw_passat_b1_v_sst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vw_passat_b1_v_sst.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Sven Storbeck",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/passat/2",
       "name": "Volkswagen Passat, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1985_8871/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1985_8871/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Volkswagen_Passat_Variant_GT_%28B2%29%2C_front_right.jpg/330px-Volkswagen_Passat_Variant_GT_%28B2%29%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_Variant_GT_(B2),_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "volkswagen/passat/3",
       "name": "Volkswagen Passat, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1988_8444/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1988_8444/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/VW_Passat_B3_front_20071205.jpg/330px-VW_Passat_B3_front_20071205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Passat_B3_front_20071205.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/passat/4",
       "name": "Volkswagen Passat, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1993_8442/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1993_8442/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/VW_Passat_front_20080313.jpg/330px-VW_Passat_front_20080313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Passat_front_20080313.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/passat/5",
       "name": "Volkswagen Passat, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1996_8144/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_1996_8144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/1998_Volkswagen_Passat_S_TDi_1.9_Front.jpg/330px-1998_Volkswagen_Passat_S_TDi_1.9_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Volkswagen_Passat_S_TDi_1.9_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/passat/6",
       "name": "Volkswagen Passat, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2005_8127/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2005_8127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2010_Volkswagen_Passat_Highline_TDi_140_2.0_Front.jpg/330px-2010_Volkswagen_Passat_Highline_TDi_140_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Volkswagen_Passat_Highline_TDi_140_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/passat/7",
       "name": "Volkswagen Passat, 7 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2010_1489/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2010_1489/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/VW_Passat_B7_2.0_TDI_DSG_Highline_Kaschmirbraun.JPG/330px-VW_Passat_B7_2.0_TDI_DSG_Highline_Kaschmirbraun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Passat_B7_2.0_TDI_DSG_Highline_Kaschmirbraun.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "volkswagen/passat/8",
       "name": "Volkswagen Passat, 8 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2014_3715/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2014_3715/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2017_Volkswagen_Passat_SE_Business_TDi_BM_2.0.jpg/330px-2017_Volkswagen_Passat_SE_Business_TDi_BM_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Passat_SE_Business_TDi_BM_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/passat/9",
       "name": "Volkswagen Passat, 9 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2024_23181/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat/g_2024_23181/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/VW_Passat_Variant_Elegance_%28B9%29_%E2%80%93_f_18052025.jpg/330px-VW_Passat_Variant_Elegance_%28B9%29_%E2%80%93_f_18052025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/passat_cc/1",
       "name": "Volkswagen Passat CC, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat_cc/g_2008_1490/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_cc/g_2008_1490/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/VW_Passat_CC_2.0_TDI_DSG_Reflexsilber.JPG/330px-VW_Passat_CC_2.0_TDI_DSG_Reflexsilber.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Passat_CC_2.0_TDI_DSG_Reflexsilber.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "volkswagen/passat_cc/2",
       "name": "Volkswagen Passat CC, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat_cc/g_2017_14300/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_cc/g_2017_14300/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Volkswagen_CC_II_01_China_2019-03-28.jpg/330px-Volkswagen_CC_II_01_China_2019-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_CC_II_01_China_2019-03-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/passat_epro/1",
       "name": "Volkswagen Passat ePro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat_epro/g_2026_25128/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_epro/g_2026_25128/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Volkswagen_Passat_ePro_MY2026_IMG02.jpg/330px-Volkswagen_Passat_ePro_MY2026_IMG02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_ePro_MY2026_IMG02.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/passat_pro/9",
       "name": "Volkswagen Passat Pro, 9 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/passat_pro/g_2024_24096/"
+      "source": "https://www.drom.ru/catalog/volkswagen/passat_pro/g_2024_24096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/VOLKSWAGEN_PASSAT_PRO_%28VOLKSWAGEN_PASSAT_B9%29_China.jpg/330px-VOLKSWAGEN_PASSAT_PRO_%28VOLKSWAGEN_PASSAT_B9%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_PASSAT_PRO_(VOLKSWAGEN_PASSAT_B9)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/phaeton/1",
       "name": "Volkswagen Phaeton, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/phaeton/g_2002_1491/"
+      "source": "https://www.drom.ru/catalog/volkswagen/phaeton/g_2002_1491/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2005_VW_Phaeton.jpg/330px-2005_VW_Phaeton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_VW_Phaeton.jpg",
+      "license": "Public domain",
+      "author": "Bewibble at English Wikipedia"
     },
     {
       "id": "volkswagen/phideon/1",
       "name": "Volkswagen Phideon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/phideon/g_2020_20699/"
+      "source": "https://www.drom.ru/catalog/volkswagen/phideon/g_2020_20699/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/VOLKSWAGEN_PHIDEON_China_%288%29.jpg/330px-VOLKSWAGEN_PHIDEON_China_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_PHIDEON_China_(8).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/pointer/1",
@@ -504,167 +988,329 @@
     {
       "id": "volkswagen/polo/1",
       "name": "Volkswagen Polo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1975_14698/"
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1975_14698/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Volkswagen_Polo_Mk1.jpg/330px-Volkswagen_Polo_Mk1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_Mk1.jpg",
+      "license": "CC BY 2.0",
+      "author": "Bruno Kussler Marques",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volkswagen/polo/2",
       "name": "Volkswagen Polo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1985_8749/"
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1985_8749/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1986_Volkswagen_Polo_C_Formel_E_1.3_Front.jpg/330px-1986_Volkswagen_Polo_C_Formel_E_1.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Volkswagen_Polo_C_Formel_E_1.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/polo/3",
       "name": "Volkswagen Polo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1996_14676/"
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_1996_14676/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/1997_Volkswagen_Polo_1.4_CL_Automatic.jpg/330px-1997_Volkswagen_Polo_1.4_CL_Automatic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Volkswagen_Polo_1.4_CL_Automatic.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/polo/4",
       "name": "Volkswagen Polo, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2001_8837/"
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2001_8837/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2005_Volkswagen_Polo_E_1.2_Front.jpg/330px-2005_Volkswagen_Polo_E_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Volkswagen_Polo_E_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/polo/5",
       "name": "Volkswagen Polo, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2010_1487/"
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2010_1487/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2011_Volkswagen_Polo_S_60_1.2_Front.jpg/330px-2011_Volkswagen_Polo_S_60_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Volkswagen_Polo_S_60_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/polo/6",
       "name": "Volkswagen Polo, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2020_10873/"
+      "source": "https://www.drom.ru/catalog/volkswagen/polo/g_2020_10873/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Volkswagen_Polo_sedan_2020_%28Russia%2C_front_view_3%29.png/330px-Volkswagen_Polo_sedan_2020_%28Russia%2C_front_view_3%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_sedan_2020_(Russia,_front_view_3).png",
+      "license": "CC BY 3.0",
+      "author": "Autolife",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "volkswagen/rabbit/2",
       "name": "Volkswagen Rabbit, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/rabbit/g_2005_15204/"
+      "source": "https://www.drom.ru/catalog/volkswagen/rabbit/g_2005_15204/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Volkswagen-Rabbit-3-door.jpg/330px-Volkswagen-Rabbit-3-door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen-Rabbit-3-door.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "volkswagen/routan/1",
       "name": "Volkswagen Routan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/routan/g_2008_3302/"
+      "source": "https://www.drom.ru/catalog/volkswagen/routan/g_2008_3302/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2009_Volkswagen_Routan_SE.jpg/330px-2009_Volkswagen_Routan_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Volkswagen_Routan_SE.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "volkswagen/sagitar/3",
       "name": "Volkswagen Sagitar, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/sagitar/g_2019_23376/"
+      "source": "https://www.drom.ru/catalog/volkswagen/sagitar/g_2019_23376/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/VOLKSWAGEN_JETTA_A7_China_%2822%29.jpg/330px-VOLKSWAGEN_JETTA_A7_China_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_JETTA_A7_China_(22).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/sagitar_l/1",
       "name": "Volkswagen Sagitar L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/sagitar_l/g_2025_23442/"
+      "source": "https://www.drom.ru/catalog/volkswagen/sagitar_l/g_2025_23442/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2026_FAW-Volkswagen_Sagitar_L.jpg/330px-2026_FAW-Volkswagen_Sagitar_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_FAW-Volkswagen_Sagitar_L.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/sagitar_s/1",
       "name": "Volkswagen Sagitar S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/sagitar_s/g_2026_24949/"
+      "source": "https://www.drom.ru/catalog/volkswagen/sagitar_s/g_2026_24949/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2026_FAW-Volkswagen_Sagitar_S_%28front%29.jpg/330px-2026_FAW-Volkswagen_Sagitar_S_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_FAW-Volkswagen_Sagitar_S_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/santana/1",
       "name": "Volkswagen Santana, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/santana/g_1981_24840/"
+      "source": "https://www.drom.ru/catalog/volkswagen/santana/g_1981_24840/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Volkswagen_Santana_GX_5._%2854979430139%29.jpg/330px-Volkswagen_Santana_GX_5._%2854979430139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Santana_GX_5._(54979430139).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Txemari. (Navarra). from Navarra, España",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/santana/7",
       "name": "Volkswagen Santana, 7 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/santana/g_2016_20697/"
+      "source": "https://www.drom.ru/catalog/volkswagen/santana/g_2016_20697/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Volkswagen_new_Santana_facelift_01_%28cropped%29.jpg/330px-Volkswagen_new_Santana_facelift_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_new_Santana_facelift_01_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/saveiro/1",
       "name": "Volkswagen Saveiro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_1983_14256/"
+      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_1983_14256/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Volkswagen_Saveiro_1.6_1987_%2816108616693%29.jpg/330px-Volkswagen_Saveiro_1.6_1987_%2816108616693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Saveiro_1.6_1987_(16108616693).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "volkswagen/saveiro/2",
       "name": "Volkswagen Saveiro, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_1996_14253/"
+      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_1996_14253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saveiro_G2_1998.png/330px-Saveiro_G2_1998.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saveiro_G2_1998.png",
+      "license": "CC BY 4.0",
+      "author": "IMBMI2",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "volkswagen/saveiro/3",
       "name": "Volkswagen Saveiro, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_2009_11812/"
+      "source": "https://www.drom.ru/catalog/volkswagen/saveiro/g_2009_11812/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Volkswagen_Saveiro_Mk5.jpg/330px-Volkswagen_Saveiro_Mk5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Saveiro_Mk5.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "volkswagen/scirocco/1",
       "name": "Volkswagen Scirocco, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_1973_14240/"
+      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_1973_14240/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/VW_Scirocco_1973.jpg/330px-VW_Scirocco_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Scirocco_1973.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Arcturus",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/scirocco/2",
       "name": "Volkswagen Scirocco, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_1981_14242/"
+      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_1981_14242/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/1993_Volkswagen_Scirocco_GT_II_in_Inkablau%2C_front_right.jpg/330px-1993_Volkswagen_Scirocco_GT_II_in_Inkablau%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Scirocco_GT_II_in_Inkablau,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "volkswagen/scirocco/3",
       "name": "Volkswagen Scirocco, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_2009_1486/"
+      "source": "https://www.drom.ru/catalog/volkswagen/scirocco/g_2009_1486/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/VW_Scirocco_III_2.0_TSI_DSG_Collectors_Edition_54_von_100_Oryxwei%C3%9F.JPG/330px-VW_Scirocco_III_2.0_TSI_DSG_Collectors_Edition_54_von_100_Oryxwei%C3%9F.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Scirocco_III_2.0_TSI_DSG_Collectors_Edition_54_von_100_Oryxwei%C3%9F.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "volkswagen/sharan/1",
       "name": "Volkswagen Sharan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/sharan/g_1997_16474/"
+      "source": "https://www.drom.ru/catalog/volkswagen/sharan/g_1997_16474/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/7M8_VW_Sharan.jpg/330px-7M8_VW_Sharan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:7M8_VW_Sharan.jpg",
+      "license": "CC BY-SA 2.5",
+      "author": "heb @ Wikimedia Commons ( mail )",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
     },
     {
       "id": "volkswagen/sharan/2",
       "name": "Volkswagen Sharan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/sharan/g_2010_16472/"
+      "source": "https://www.drom.ru/catalog/volkswagen/sharan/g_2010_16472/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/VW_Sharan_II_2.0_TDI_Reflexsilber.JPG/330px-VW_Sharan_II_2.0_TDI_Reflexsilber.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Sharan_II_2.0_TDI_Reflexsilber.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "volkswagen/t-cross/1",
       "name": "Volkswagen T-Cross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/t-cross/g_2019_18163/"
+      "source": "https://www.drom.ru/catalog/volkswagen/t-cross/g_2019_18163/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg/330px-VW_T-Cross_Style_%28Facelift%29_%E2%80%93_f_22022025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_T-Cross_Style_(Facelift)_%E2%80%93_f_22022025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/t-roc/1",
       "name": "Volkswagen T-Roc, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/t-roc/g_2020_18164/"
+      "source": "https://www.drom.ru/catalog/volkswagen/t-roc/g_2020_18164/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2018_Volkswagen_T-Roc_SE_TSi_EVO_1.5.jpg/330px-2018_Volkswagen_T-Roc_SE_TSi_EVO_1.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_T-Roc_SE_TSi_EVO_1.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/t-roc/2",
       "name": "Volkswagen T-Roc, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/t-roc/g_2025_23338/"
+      "source": "https://www.drom.ru/catalog/volkswagen/t-roc/g_2025_23338/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/VW_T-Roc_1.5_eTSI_Life_%28II%29_%E2%80%93_f_05052026.jpg/330px-VW_T-Roc_1.5_eTSI_Life_%28II%29_%E2%80%93_f_05052026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_T-Roc_1.5_eTSI_Life_(II)_%E2%80%93_f_05052026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/tacqua/1",
       "name": "Volkswagen Tacqua, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tacqua/g_2019_19188/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tacqua/g_2019_19188/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2020_FAW-Volkswagen_Tacqua_%28front%29.jpg/330px-2020_FAW-Volkswagen_Tacqua_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_FAW-Volkswagen_Tacqua_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/taigo/1",
       "name": "Volkswagen Taigo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/taigo/g_2021_24703/"
+      "source": "https://www.drom.ru/catalog/volkswagen/taigo/g_2021_24703/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Volkswagen_Taigo_1X7A0350.jpg/330px-Volkswagen_Taigo_1X7A0350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Taigo_1X7A0350.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/talagon/1",
       "name": "Volkswagen Talagon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/talagon/g_2021_17205/"
+      "source": "https://www.drom.ru/catalog/volkswagen/talagon/g_2021_17205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2021_FAW-Volkswagen_Talagon_%28front%29.jpg/330px-2021_FAW-Volkswagen_Talagon_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_FAW-Volkswagen_Talagon_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/taos/1",
       "name": "Volkswagen Taos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/taos/g_2020_13020/"
+      "source": "https://www.drom.ru/catalog/volkswagen/taos/g_2020_13020/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Volkswagen_Taos_1X7A6750.jpg/330px-Volkswagen_Taos_1X7A6750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Taos_1X7A6750.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tavendor/1",
       "name": "Volkswagen Tavendor, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tavendor/g_2022_17156/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tavendor/g_2022_17156/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/VOLKSWAGEN_TAVENDOR_%284%29.jpg/330px-VOLKSWAGEN_TAVENDOR_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TAVENDOR_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tayron/1",
       "name": "Volkswagen Tayron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tayron/g_2018_17385/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tayron/g_2018_17385/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Volkswagen_Tayron_Sanming_01_2022-08-26.jpg/330px-Volkswagen_Tayron_Sanming_01_2022-08-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tayron_Sanming_01_2022-08-26.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tayron_l/1",
       "name": "Volkswagen Tayron L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tayron_l/g_2024_21665/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tayron_l/g_2024_21665/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/VOLKSWAGEN_TAYRON_L_China.jpg/330px-VOLKSWAGEN_TAYRON_L_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TAYRON_L_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tayron_x/1",
       "name": "Volkswagen Tayron X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tayron_x/g_2020_17386/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tayron_x/g_2020_17386/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Volkswagen_Tayron_X_IMG001.jpg/330px-Volkswagen_Tayron_X_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tayron_X_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/teramont/1",
       "name": "Volkswagen Teramont, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/teramont/g_2016_7590/"
+      "source": "https://www.drom.ru/catalog/volkswagen/teramont/g_2016_7590/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2018_SAIC-Volkswagen_Teramont.jpg/330px-2018_SAIC-Volkswagen_Teramont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_SAIC-Volkswagen_Teramont.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/teramont/2",
@@ -674,147 +1320,289 @@
     {
       "id": "volkswagen/teramont_pro/1",
       "name": "Volkswagen Teramont Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/teramont_pro/g_2025_22129/"
+      "source": "https://www.drom.ru/catalog/volkswagen/teramont_pro/g_2025_22129/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Volkswagen_Teramont_Pro_001_%28cropped%29.jpg/330px-Volkswagen_Teramont_Pro_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Teramont_Pro_001_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/teramont_x/1",
       "name": "Volkswagen Teramont X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/teramont_x/g_2019_17244/"
+      "source": "https://www.drom.ru/catalog/volkswagen/teramont_x/g_2019_17244/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Volkswagen_Teramont_X_009.jpg/330px-Volkswagen_Teramont_X_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Teramont_X_009.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tharu/1",
       "name": "Volkswagen Tharu, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tharu/g_2018_9867/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tharu/g_2018_9867/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2020_SAI%D0%A1-Volkswagen_Tharu_%28front%29.jpg/330px-2020_SAI%D0%A1-Volkswagen_Tharu_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_SAI%D0%A1-Volkswagen_Tharu_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tharu_xr/1",
       "name": "Volkswagen Tharu XR, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tharu_xr/g_2024_21668/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tharu_xr/g_2024_21668/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Volkswagen_Tharu_XR_001.jpg/330px-Volkswagen_Tharu_XR_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tharu_XR_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volkswagen/tiguan/1",
       "name": "Volkswagen Tiguan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2006_1494/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2006_1494/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/VW_Tiguan_Sport_%26_Style_2.0_TDI_4MOTION_Team_%E2%80%93_Frontansicht%2C_12._Juni_2011%2C_D%C3%BCsseldorf.jpg/330px-VW_Tiguan_Sport_%26_Style_2.0_TDI_4MOTION_Team_%E2%80%93_Frontansicht%2C_12._Juni_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Tiguan_Sport_%26_Style_2.0_TDI_4MOTION_Team_%E2%80%93_Frontansicht,_12._Juni_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/tiguan/2",
       "name": "Volkswagen Tiguan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2016_6595/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2016_6595/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/VW_Tiguan_2.0_TSI_BlueMotion_Technology_4MOTION_Sound_%28II%29_%E2%80%93_Frontansicht%2C_24._Dezember_2017%2C_D%C3%BCsseldorf.jpg/330px-VW_Tiguan_2.0_TSI_BlueMotion_Technology_4MOTION_Sound_%28II%29_%E2%80%93_Frontansicht%2C_24._Dezember_2017%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Tiguan_2.0_TSI_BlueMotion_Technology_4MOTION_Sound_(II)_%E2%80%93_Frontansicht,_24._Dezember_2017,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/tiguan/3",
       "name": "Volkswagen Tiguan, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2024_21158/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan/g_2024_21158/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Volkswagen_Tiguan_III_DSC_7193_%28cropped%29.jpg/330px-Volkswagen_Tiguan_III_DSC_7193_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7193_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tiguan_allspace/1",
       "name": "Volkswagen Tiguan Allspace, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_allspace/g_2017_17984/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_allspace/g_2017_17984/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/VW_Tiguan_Allspace_Comfortline_4MOTION_%28II%29_%E2%80%93_Frontansicht%2C_10._Mai_2018%2C_D%C3%BCsseldorf.jpg/330px-VW_Tiguan_Allspace_Comfortline_4MOTION_%28II%29_%E2%80%93_Frontansicht%2C_10._Mai_2018%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Tiguan_Allspace_Comfortline_4MOTION_(II)_%E2%80%93_Frontansicht,_10._Mai_2018,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/tiguan_l/1",
       "name": "Volkswagen Tiguan L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l/g_2016_23803/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l/g_2016_23803/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/VOLKSWAGEN_TIGUAN_L_TIGUAN_ALLSPACE_%288%29.jpg/330px-VOLKSWAGEN_TIGUAN_L_TIGUAN_ALLSPACE_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TIGUAN_L_TIGUAN_ALLSPACE_(8).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tiguan_l/2",
       "name": "Volkswagen Tiguan L, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l/g_2024_20653/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l/g_2024_20653/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/VOLKSWAGEN_TIGUAN_L_PRO_China_%286%29.jpg/330px-VOLKSWAGEN_TIGUAN_L_PRO_China_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TIGUAN_L_PRO_China_(6).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tiguan_l_epro/1",
       "name": "Volkswagen Tiguan L ePro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l_epro/g_2026_24709/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_l_epro/g_2026_24709/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/VOLKSWAGEN_TIGUAN_L_ePRO_China_%283%29.jpg/330px-VOLKSWAGEN_TIGUAN_L_ePRO_China_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TIGUAN_L_ePRO_China_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/tiguan_x/1",
       "name": "Volkswagen Tiguan X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_x/g_2020_17246/"
+      "source": "https://www.drom.ru/catalog/volkswagen/tiguan_x/g_2020_17246/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Volkswagen_Tiguan_X_IMG001_%28cropped%29.jpg/330px-Volkswagen_Tiguan_X_IMG001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_X_IMG001_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/touareg/1",
       "name": "Volkswagen Touareg, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2002_3583/"
+      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2002_3583/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2005_Volkswagen_Touareg_V6_Sport_Automatic_3.2_Front.jpg/330px-2005_Volkswagen_Touareg_V6_Sport_Automatic_3.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Volkswagen_Touareg_V6_Sport_Automatic_3.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/touareg/2",
       "name": "Volkswagen Touareg, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2010_1495/"
+      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2010_1495/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/VW_Touareg_V8_TDI_%28II%29_%E2%80%93_Frontansicht_%281%29%2C_2._Juli_2011%2C_D%C3%BCsseldorf.jpg/330px-VW_Touareg_V8_TDI_%28II%29_%E2%80%93_Frontansicht_%281%29%2C_2._Juli_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Touareg_V8_TDI_(II)_%E2%80%93_Frontansicht_(1),_2._Juli_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volkswagen/touareg/3",
       "name": "Volkswagen Touareg, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2018_8221/"
+      "source": "https://www.drom.ru/catalog/volkswagen/touareg/g_2018_8221/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2019_Volkswagen_Touareg_V6_R-Line_Tech_TD_3.0_Front.jpg/330px-2019_Volkswagen_Touareg_V6_R-Line_Tech_TD_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Touareg_V6_R-Line_Tech_TD_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/touran/1",
       "name": "Volkswagen Touran, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/touran/g_2003_1492/"
+      "source": "https://www.drom.ru/catalog/volkswagen/touran/g_2003_1492/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Volkswagen_Golf_Touran_GLi.jpg/330px-Volkswagen_Golf_Touran_GLi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Touran_GLi.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "volkswagen/touran/2",
       "name": "Volkswagen Touran, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/touran/g_2015_16462/"
+      "source": "https://www.drom.ru/catalog/volkswagen/touran/g_2015_16462/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Volkswagen_Touran_diesel_registered_July_2017_1968cc.jpg/330px-Volkswagen_Touran_diesel_registered_July_2017_1968cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Touran_diesel_registered_July_2017_1968cc.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/touran_l/1",
       "name": "Volkswagen Touran L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/touran_l/g_2020_20715/"
+      "source": "https://www.drom.ru/catalog/volkswagen/touran_l/g_2020_20715/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Volkswagen_Touran_L_Sanming_01_2022-07-02.jpg/330px-Volkswagen_Touran_L_Sanming_01_2022-07-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volkswagen_Touran_L_Sanming_01_2022-07-02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/transporter/3",
       "name": "Volkswagen Transporter, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_1979_10974/"
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_1979_10974/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1982_Volkswagen_Transporter_%28T3%29.jpg/330px-1982_Volkswagen_Transporter_%28T3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Volkswagen_Transporter_(T3).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volkswagen/transporter/4",
       "name": "Volkswagen Transporter, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_1990_3877/"
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_1990_3877/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/1999_Volkswagen_Transporter_%2870%29_2.0_SWB_van_%282011-04-28%29_01.jpg/330px-1999_Volkswagen_Transporter_%2870%29_2.0_SWB_van_%282011-04-28%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Volkswagen_Transporter_(70)_2.0_SWB_van_(2011-04-28)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/transporter/5",
       "name": "Volkswagen Transporter, 5 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_2002_12470/"
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_2002_12470/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/VW_T5_front_20071215.jpg/330px-VW_T5_front_20071215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_T5_front_20071215.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/transporter/6",
       "name": "Volkswagen Transporter, 6 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_2015_3754/"
+      "source": "https://www.drom.ru/catalog/volkswagen/transporter/g_2015_3754/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2017_Volkswagen_Transporter_T28_Highline_TDi_2.0_Front.jpg/330px-2017_Volkswagen_Transporter_T28_Highline_TDi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Transporter_T28_Highline_TDi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/type_2/1",
       "name": "Volkswagen Type 2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/type_2/g_1950_10951/"
+      "source": "https://www.drom.ru/catalog/volkswagen/type_2/g_1950_10951/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/1961_Volkswagen_Type_2_Campervan.jpg/330px-1961_Volkswagen_Type_2_Campervan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1961_Volkswagen_Type_2_Campervan.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/type_2/2",
       "name": "Volkswagen Type 2, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/type_2/g_1967_10968/"
+      "source": "https://www.drom.ru/catalog/volkswagen/type_2/g_1967_10968/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/1973-1980_Volkswagen_Kombi_%28T2%29_van_01.jpg/330px-1973-1980_Volkswagen_Kombi_%28T2%29_van_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973-1980_Volkswagen_Kombi_(T2)_van_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volkswagen/up/1",
       "name": "Volkswagen up!, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/up/g_2012_16427/"
+      "source": "https://www.drom.ru/catalog/volkswagen/up/g_2012_16427/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2013_Volkswagen_Take_UP%21_1.0.jpg/330px-2013_Volkswagen_Take_UP%21_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Take_UP!_1.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/vento/1",
       "name": "Volkswagen Vento, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/vento/g_1992_12131/"
+      "source": "https://www.drom.ru/catalog/volkswagen/vento/g_1992_12131/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/VW_Vento_front_20080320.jpg/330px-VW_Vento_front_20080320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VW_Vento_front_20080320.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volkswagen/vento/2",
       "name": "Volkswagen Vento, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/vento/g_2010_3290/"
+      "source": "https://www.drom.ru/catalog/volkswagen/vento/g_2010_3290/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Vw_vento_polo_sedan.png/330px-Vw_vento_polo_sedan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vw_vento_polo_sedan.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Juanmbarba",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/viloran/1",
       "name": "Volkswagen Viloran, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/viloran/g_2019_17118/"
+      "source": "https://www.drom.ru/catalog/volkswagen/viloran/g_2019_17118/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2020_SAIC-Volkswagen_Viloran_330TSI_%28front%29.jpg/330px-2020_SAIC-Volkswagen_Viloran_330TSI_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_SAIC-Volkswagen_Viloran_330TSI_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volkswagen/xl1/1",
       "name": "Volkswagen XL1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volkswagen/xl1/g_2011_9518/"
+      "source": "https://www.drom.ru/catalog/volkswagen/xl1/g_2011_9518/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2013-03-05_Geneva_Motor_Show_7986_zoom_in.JPG/330px-2013-03-05_Geneva_Motor_Show_7986_zoom_in.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013-03-05_Geneva_Motor_Show_7986_zoom_in.JPG",
+      "license": "CC BY 3.0",
+      "author": "2013-03-05_Geneva_Motor_Show_7986.JPG : Norbert Aepli, Switzerland ( User:Noebu ) derivative work: Mariordo",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
   ]
 }

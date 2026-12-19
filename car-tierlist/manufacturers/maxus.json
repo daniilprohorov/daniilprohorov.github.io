@@ -4,27 +4,52 @@
     {
       "id": "maxus/d60/1",
       "name": "Maxus D60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/d60/g_2019_17532/"
+      "source": "https://www.drom.ru/catalog/maxus/d60/g_2019_17532/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Maxus_D60_001.jpg/330px-Maxus_D60_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_D60_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/d90/1",
       "name": "Maxus D90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/d90/g_2016_17533/"
+      "source": "https://www.drom.ru/catalog/maxus/d90/g_2016_17533/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Maxus_D90_01_China_2018-03-28.jpg/330px-Maxus_D90_01_China_2018-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_D90_01_China_2018-03-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/d90_pro/1",
       "name": "Maxus D90 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/d90_pro/g_2020_17535/"
+      "source": "https://www.drom.ru/catalog/maxus/d90_pro/g_2020_17535/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Maxus_D90_001.jpg/330px-Maxus_D90_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_D90_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/dana_m1/1",
       "name": "Maxus Dana M1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/dana_m1/g_2024_21722/"
+      "source": "https://www.drom.ru/catalog/maxus/dana_m1/g_2024_21722/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Maxus_Dana_M1_001.jpg/330px-Maxus_Dana_M1_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Dana_M1_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/dana_v1/1",
       "name": "Maxus Dana V1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/dana_v1/g_2024_21718/"
+      "source": "https://www.drom.ru/catalog/maxus/dana_v1/g_2024_21718/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Maxus_Dana_V1_004.jpg/330px-Maxus_Dana_V1_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Dana_V1_004.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/eg10/1",
@@ -34,42 +59,82 @@
     {
       "id": "maxus/euniq_5/1",
       "name": "Maxus EUNIQ 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/euniq_5/g_2019_17540/"
+      "source": "https://www.drom.ru/catalog/maxus/euniq_5/g_2019_17540/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Maxus_Euniq_5_001.jpg/330px-Maxus_Euniq_5_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Euniq_5_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/euniq_6/1",
       "name": "Maxus EUNIQ 6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/euniq_6/g_2020_17539/"
+      "source": "https://www.drom.ru/catalog/maxus/euniq_6/g_2020_17539/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Maxus_Euniq_6_Plug-in_01_China_2023-04-17.jpg/330px-Maxus_Euniq_6_Plug-in_01_China_2023-04-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Euniq_6_Plug-in_01_China_2023-04-17.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/g10/1",
       "name": "Maxus G10, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g10/g_2013_17542/"
+      "source": "https://www.drom.ru/catalog/maxus/g10/g_2013_17542/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Maxus_G10_001_China_2015-04-13.jpg/330px-Maxus_G10_001_China_2015-04-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_G10_001_China_2015-04-13.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/g10_max/1",
       "name": "Maxus G10 Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g10_max/g_2024_21706/"
+      "source": "https://www.drom.ru/catalog/maxus/g10_max/g_2024_21706/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Maxus_G10_Max_001.jpg/330px-Maxus_G10_Max_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_G10_Max_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/g20/1",
       "name": "Maxus G20, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g20/g_2019_17541/"
+      "source": "https://www.drom.ru/catalog/maxus/g20/g_2019_17541/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2019_SAIC_Maxus_G20.jpg/330px-2019_SAIC_Maxus_G20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_SAIC_Maxus_G20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/g20_plus/1",
       "name": "Maxus G20 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g20_plus/g_2020_17971/"
+      "source": "https://www.drom.ru/catalog/maxus/g20_plus/g_2020_17971/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Maxus_G20_2022-02-06-01.jpg/330px-Maxus_G20_2022-02-06-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_G20_2022-02-06-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Joraking9824",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/g50/1",
       "name": "Maxus G50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g50/g_2018_17402/"
+      "source": "https://www.drom.ru/catalog/maxus/g50/g_2018_17402/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Maxus_G50_01_China_2019-04-04.jpg/330px-Maxus_G50_01_China_2019-04-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_G50_01_China_2019-04-04.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/g50_max/1",
       "name": "Maxus G50 Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g50_max/g_2025_22185/"
+      "source": "https://www.drom.ru/catalog/maxus/g50_max/g_2025_22185/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Maxus_G50_Hybrid_001.jpg/330px-Maxus_G50_Hybrid_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_G50_Hybrid_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/g50_plus/1",
@@ -79,12 +144,22 @@
     {
       "id": "maxus/g70/1",
       "name": "Maxus G70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g70/g_2023_21717/"
+      "source": "https://www.drom.ru/catalog/maxus/g70/g_2023_21717/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Maxus_G70_003.jpg/330px-Maxus_G70_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_G70_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/g90/1",
       "name": "Maxus G90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/g90/g_2022_18017/"
+      "source": "https://www.drom.ru/catalog/maxus/g90/g_2022_18017/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Maxus_G90_IMG01.jpg/330px-Maxus_G90_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_G90_IMG01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Maxhdtenda",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/interstellar_ev/1",
@@ -94,32 +169,62 @@
     {
       "id": "maxus/interstellar_h/1",
       "name": "Maxus Interstellar H, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/interstellar_h/g_2023_21845/"
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_h/g_2023_21845/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Maxus_Interstellar_H_001.jpg/330px-Maxus_Interstellar_H_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Interstellar_H_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/interstellar_l/1",
       "name": "Maxus Interstellar L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/interstellar_l/g_2023_21846/"
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_l/g_2023_21846/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Maxus_Interstellar_L_003.jpg/330px-Maxus_Interstellar_L_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Interstellar_L_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/interstellar_r/1",
       "name": "Maxus Interstellar R, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/interstellar_r/g_2023_21844/"
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_r/g_2023_21844/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Maxus_Interstellar_R_police_ute_in_Shanghai.jpg/330px-Maxus_Interstellar_R_police_ute_in_Shanghai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Interstellar_R_police_ute_in_Shanghai.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benlisquare",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/interstellar_x/1",
       "name": "Maxus Interstellar X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/interstellar_x/g_2024_21848/"
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_x/g_2024_21848/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Maxus_Xingji_X_001.jpg/330px-Maxus_Xingji_X_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Xingji_X_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/interstellar_x_ev/1",
       "name": "Maxus Interstellar X EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/interstellar_x_ev/g_2024_21854/"
+      "source": "https://www.drom.ru/catalog/maxus/interstellar_x_ev/g_2024_21854/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Maxus_eTerron_9_IAA_Transportation_2024_%28DSC02709%29.jpg/330px-Maxus_eTerron_9_IAA_Transportation_2024_%28DSC02709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_eTerron_9_IAA_Transportation_2024_(DSC02709).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MarcelX42",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/mifa_5/1",
       "name": "Maxus MIFA 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/mifa_5/g_2022_18013/"
+      "source": "https://www.drom.ru/catalog/maxus/mifa_5/g_2022_18013/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Maxus_Mifa_5_001.jpg/330px-Maxus_Mifa_5_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Mifa_5_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/mifa_6/1",
@@ -129,37 +234,72 @@
     {
       "id": "maxus/mifa_7/1",
       "name": "Maxus MIFA 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/mifa_7/g_2023_21710/"
+      "source": "https://www.drom.ru/catalog/maxus/mifa_7/g_2023_21710/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Maxus_Mifa_7_2024010501.jpg/330px-Maxus_Mifa_7_2024010501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Mifa_7_2024010501.jpg",
+      "license": "CC0",
+      "author": "Evnerd",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/mifa_9/1",
       "name": "Maxus MIFA 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/mifa_9/g_2021_17305/"
+      "source": "https://www.drom.ru/catalog/maxus/mifa_9/g_2021_17305/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Maxus_Mifa_9_IMG001.jpg/330px-Maxus_Mifa_9_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Mifa_9_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/t60/1",
       "name": "Maxus T60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/t60/g_2016_17531/"
+      "source": "https://www.drom.ru/catalog/maxus/t60/g_2016_17531/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Maxus_T60_GLX_2018_%2830991213787%29.jpg/330px-Maxus_T60_GLX_2018_%2830991213787%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_T60_GLX_2018_(30991213787).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "maxus/t70/1",
       "name": "Maxus T70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/t70/g_2019_19825/"
+      "source": "https://www.drom.ru/catalog/maxus/t70/g_2019_19825/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2019_SAIC_Maxus_T70.jpg/330px-2019_SAIC_Maxus_T70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_SAIC_Maxus_T70.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/t90/1",
       "name": "Maxus T90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/t90/g_2021_17530/"
+      "source": "https://www.drom.ru/catalog/maxus/t90/g_2021_17530/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Maxus_T90_001.jpg/330px-Maxus_T90_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_T90_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maxus/territory/1",
       "name": "Maxus Territory, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/territory/g_2022_17326/"
+      "source": "https://www.drom.ru/catalog/maxus/territory/g_2022_17326/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Maxus_Lingdi_001.jpg/330px-Maxus_Lingdi_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_Lingdi_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maxus/v70/1",
       "name": "Maxus V70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maxus/v70/g_2023_18018/"
+      "source": "https://www.drom.ru/catalog/maxus/v70/g_2023_18018/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Maxus_V70_003.jpg/330px-Maxus_V70_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maxus_V70_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zoerides",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

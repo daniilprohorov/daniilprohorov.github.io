@@ -4,7 +4,11 @@
     {
       "id": "lexus/ct200h/1",
       "name": "Lexus CT200h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ct200h/g_2011_7812/"
+      "source": "https://www.drom.ru/catalog/lexus/ct200h/g_2011_7812/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2011_Lexus_CT_200h_%28ZWA10R%29_F_Sport_hatchback_%282015-07-03%29_01.jpg/330px-2011_Lexus_CT_200h_%28ZWA10R%29_F_Sport_hatchback_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Lexus_CT_200h_(ZWA10R)_F_Sport_hatchback_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/es200/6",
@@ -19,7 +23,12 @@
     {
       "id": "lexus/es250/1",
       "name": "Lexus ES250, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es250/g_1989_3625/"
+      "source": "https://www.drom.ru/catalog/lexus/es250/g_1989_3625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lexus_ES_250_VZV21.jpg/330px-Lexus_ES_250_VZV21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_ES_250_VZV21.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Altair78",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lexus/es250/2",
@@ -29,7 +38,12 @@
     {
       "id": "lexus/es250/6",
       "name": "Lexus ES250, 6 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es250/g_2012_6540/"
+      "source": "https://www.drom.ru/catalog/lexus/es250/g_2012_6540/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/201x_Lexus_ES_%28XV60%29_250_4-door_sedan_%2801%29_%2833832339030%29.jpg/330px-201x_Lexus_ES_%28XV60%29_250_4-door_sedan_%2801%29_%2833832339030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:201x_Lexus_ES_(XV60)_250_4-door_sedan_(01)_(33832339030).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Manoj Prasad from Kuala Lumpur, Malaysia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "lexus/es250/7",
@@ -44,27 +58,48 @@
     {
       "id": "lexus/es300/2",
       "name": "Lexus ES300, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es300/g_1991_3623/"
+      "source": "https://www.drom.ru/catalog/lexus/es300/g_1991_3623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1992-1994_Lexus_ES_300_%28VCV10R%29_sedan_%282010-06-17%29_01.jpg/330px-1992-1994_Lexus_ES_300_%28VCV10R%29_sedan_%282010-06-17%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1994_Lexus_ES_300_(VCV10R)_sedan_(2010-06-17)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/es300/3",
       "name": "Lexus ES300, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es300/g_1996_3622/"
+      "source": "https://www.drom.ru/catalog/lexus/es300/g_1996_3622/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/1996-1999_Lexus_ES_300_%28MCV20R%29_LXS_sedan_02.jpg/330px-1996-1999_Lexus_ES_300_%28MCV20R%29_LXS_sedan_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996-1999_Lexus_ES_300_(MCV20R)_LXS_sedan_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/es300/4",
       "name": "Lexus ES300, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es300/g_2001_3621/"
+      "source": "https://www.drom.ru/catalog/lexus/es300/g_2001_3621/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2001-2004_Lexus_ES_300_%28MCV30R%29_sedan_%282010-11-28%29.jpg/330px-2001-2004_Lexus_ES_300_%28MCV30R%29_sedan_%282010-11-28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2004_Lexus_ES_300_(MCV30R)_sedan_(2010-11-28).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/es300h/6",
       "name": "Lexus ES300h, 6 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es300h/g_2012_1833/"
+      "source": "https://www.drom.ru/catalog/lexus/es300h/g_2012_1833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2013_Lexus_ES_300h_%28AVV60R%29_Sports_Luxury_sedan_%282015-12-07%29_01.jpg/330px-2013_Lexus_ES_300h_%28AVV60R%29_Sports_Luxury_sedan_%282015-12-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Lexus_ES_300h_(AVV60R)_Sports_Luxury_sedan_(2015-12-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/es300h/7",
       "name": "Lexus ES300h, 7 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es300h/g_2018_9087/"
+      "source": "https://www.drom.ru/catalog/lexus/es300h/g_2018_9087/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Lexus_ES_300h_%28AXZH10%29_IMG_3881.jpg/330px-Lexus_ES_300h_%28AXZH10%29_IMG_3881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_ES_300h_(AXZH10)_IMG_3881.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/es300h/8",
@@ -74,32 +109,60 @@
     {
       "id": "lexus/es330/4",
       "name": "Lexus ES330, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es330/g_2004_3620/"
+      "source": "https://www.drom.ru/catalog/lexus/es330/g_2004_3620/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2006_Lexus_ES330_--_NHTSA.jpg/330px-2006_Lexus_ES330_--_NHTSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Lexus_ES330_--_NHTSA.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "lexus/es350/5",
       "name": "Lexus ES350, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es350/g_2006_3617/"
+      "source": "https://www.drom.ru/catalog/lexus/es350/g_2006_3617/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Lexus_ES350_%28cropped%29.jpg/330px-Lexus_ES350_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_ES350_(cropped).jpg",
+      "license": "Public domain",
+      "author": "User:IFCAR"
     },
     {
       "id": "lexus/es350/6",
       "name": "Lexus ES350, 6 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es350/g_2012_6781/"
+      "source": "https://www.drom.ru/catalog/lexus/es350/g_2012_6781/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/13_Lexus_ES_350_Base.jpg/330px-13_Lexus_ES_350_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:13_Lexus_ES_350_Base.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/es350/7",
       "name": "Lexus ES350, 7 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es350/g_2018_8365/"
+      "source": "https://www.drom.ru/catalog/lexus/es350/g_2018_8365/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg/330px-Lexus_ES_350_%28GSZ10%29_IMG_4332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_ES_350_(GSZ10)_IMG_4332.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/es350e/8",
       "name": "Lexus ES350e, 8 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es350e/g_2025_25262/"
+      "source": "https://www.drom.ru/catalog/lexus/es350e/g_2025_25262/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lexus_ES350e_2026_For_Guangzhou_Auto_Show_2025.jpg/330px-Lexus_ES350e_2026_For_Guangzhou_Auto_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_ES350e_2026_For_Guangzhou_Auto_Show_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nissangeniss",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/es350h/8",
       "name": "Lexus ES350h, 8 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/es350h/g_2025_25263/"
+      "source": "https://www.drom.ru/catalog/lexus/es350h/g_2025_25263/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Lexus_ES_350h_%28XZ20%29_Auto_Zuerich_2025_DSC_3469_%28cropped%29.jpg/330px-Lexus_ES_350h_%28XZ20%29_Auto_Zuerich_2025_DSC_3469_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_ES_350h_(XZ20)_Auto_Zuerich_2025_DSC_3469_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/es500e/8",
@@ -109,27 +172,50 @@
     {
       "id": "lexus/gs_f/1",
       "name": "Lexus GS F, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs_f/g_2016_4597/"
+      "source": "https://www.drom.ru/catalog/lexus/gs_f/g_2016_4597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2016_Lexus_GS-F_Fujiweiss_Frontalansicht.jpg/330px-2016_Lexus_GS-F_Fujiweiss_Frontalansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Lexus_GS-F_Fujiweiss_Frontalansicht.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kickaffe (Mario von Berg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/gs_f/4",
       "name": "Lexus GS F, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs_f/g_2015_3908/"
+      "source": "https://www.drom.ru/catalog/lexus/gs_f/g_2015_3908/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2016_Lexus_GS-F_Fujiweiss_Vorderansicht_links.jpg/330px-2016_Lexus_GS-F_Fujiweiss_Vorderansicht_links.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Lexus_GS-F_Fujiweiss_Vorderansicht_links.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kickaffe (Mario von Berg)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/gs200t/4",
       "name": "Lexus GS200t, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs200t/g_2016_7114/"
+      "source": "https://www.drom.ru/catalog/lexus/gs200t/g_2016_7114/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/17_Lexus_GS_200t_F_Sport.jpg/330px-17_Lexus_GS_200t_F_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:17_Lexus_GS_200t_F_Sport.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/gs250/4",
       "name": "Lexus GS250, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs250/g_2011_1624/"
+      "source": "https://www.drom.ru/catalog/lexus/gs250/g_2011_1624/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2012_Lexus_GS_250_%28GRL11R%29_Luxury_sedan_%282015-08-07%29_01.jpg/330px-2012_Lexus_GS_250_%28GRL11R%29_Luxury_sedan_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Lexus_GS_250_(GRL11R)_Luxury_sedan_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/gs300/1",
       "name": "Lexus GS300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs300/g_1993_12406/"
+      "source": "https://www.drom.ru/catalog/lexus/gs300/g_1993_12406/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/T1s_Lexus_GS.jpg/330px-T1s_Lexus_GS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:T1s_Lexus_GS.jpg",
+      "license": "Public domain",
+      "author": "1s_Lexus_GS.jpg : IFCAR Lexus RX 450h F Sport (III, Facelift) – Frontansicht, 26-Oktober 2012, Düsseldorf.jpg : M 93 derivative work: Altair78 ( talk )"
     },
     {
       "id": "lexus/gs300/2",
@@ -139,7 +225,11 @@
     {
       "id": "lexus/gs300/3",
       "name": "Lexus GS300, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs300/g_2005_940/"
+      "source": "https://www.drom.ru/catalog/lexus/gs300/g_2005_940/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lexus_GS_300_Matador_Red.jpg/330px-Lexus_GS_300_Matador_Red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_GS_300_Matador_Red.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lexus/gs300/4",
@@ -154,17 +244,32 @@
     {
       "id": "lexus/gs350/3",
       "name": "Lexus GS350, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs350/g_2005_6649/"
+      "source": "https://www.drom.ru/catalog/lexus/gs350/g_2005_6649/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2005_Lexus_GS350_01.jpg/330px-2005_Lexus_GS350_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Lexus_GS350_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "lexus/gs350/4",
       "name": "Lexus GS350, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs350/g_2011_1625/"
+      "source": "https://www.drom.ru/catalog/lexus/gs350/g_2011_1625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/15_Lexus_GS_350_F_Sport.jpg/330px-15_Lexus_GS_350_F_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:15_Lexus_GS_350_F_Sport.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/gs400/2",
       "name": "Lexus GS400, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs400/g_1997_3649/"
+      "source": "https://www.drom.ru/catalog/lexus/gs400/g_1997_3649/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1998_Lexus_GS400_in_Black_Onyx%2C_Front_Right%2C_06-17-2022_%282%29.jpg/330px-1998_Lexus_GS400_in_Black_Onyx%2C_Front_Right%2C_06-17-2022_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Lexus_GS400_in_Black_Onyx,_Front_Right,_06-17-2022_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/gs430/2",
@@ -174,37 +279,70 @@
     {
       "id": "lexus/gs430/3",
       "name": "Lexus GS430, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs430/g_2005_941/"
+      "source": "https://www.drom.ru/catalog/lexus/gs430/g_2005_941/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2005_Lexus_GS_430_%28UZS190R%29_Sports_Luxury_sedan_%282015-07-03%29_01.jpg/330px-2005_Lexus_GS_430_%28UZS190R%29_Sports_Luxury_sedan_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Lexus_GS_430_(UZS190R)_Sports_Luxury_sedan_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/gs450h/3",
       "name": "Lexus GS450h, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs450h/g_2005_6875/"
+      "source": "https://www.drom.ru/catalog/lexus/gs450h/g_2005_6875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Lexus_GS_450h_front.JPG/330px-Lexus_GS_450h_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_GS_450h_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Luftfahrrad",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lexus/gs450h/4",
       "name": "Lexus GS450h, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs450h/g_2011_1666/"
+      "source": "https://www.drom.ru/catalog/lexus/gs450h/g_2011_1666/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lexus_GS_450h_F_Sport_%E2%80%93_Frontansicht%2C_17._Juni_2012%2C_D%C3%BCsseldorf.jpg/330px-Lexus_GS_450h_F_Sport_%E2%80%93_Frontansicht%2C_17._Juni_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_GS_450h_F_Sport_%E2%80%93_Frontansicht,_17._Juni_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "Lexus_GS_450h_F_Sport_(IV)_–_Frontansicht,_17._Juni_2012,_Düsseldorf.jpg : M 93 derivative work: Altair78",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "lexus/gs460/3",
       "name": "Lexus GS460, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gs460/g_2008_1439/"
+      "source": "https://www.drom.ru/catalog/lexus/gs460/g_2008_1439/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lexus_GS460_Facelift_20090529_front.JPG/330px-Lexus_GS460_Facelift_20090529_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_GS460_Facelift_20090529_front.JPG",
+      "license": "Public domain",
+      "author": "M 93"
     },
     {
       "id": "lexus/gx460/2",
       "name": "Lexus GX460, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gx460/g_2009_5106/"
+      "source": "https://www.drom.ru/catalog/lexus/gx460/g_2009_5106/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2010_Lexus_GX_460%2C_front_5.1.23.jpg/330px-2010_Lexus_GX_460%2C_front_5.1.23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Lexus_GX_460,_front_5.1.23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/gx470/1",
       "name": "Lexus GX470, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gx470/g_2002_3677/"
+      "source": "https://www.drom.ru/catalog/lexus/gx470/g_2002_3677/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Lexus_GX_470_%28UZJ120%29_IMG_3345.jpg/330px-Lexus_GX_470_%28UZJ120%29_IMG_3345.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_GX_470_(UZJ120)_IMG_3345.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/gx550/3",
       "name": "Lexus GX550, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/gx550/g_2024_20426/"
+      "source": "https://www.drom.ru/catalog/lexus/gx550/g_2024_20426/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2024_Lexus_GX_550_Luxury%2B%2C_front_12.8.24.jpg/330px-2024_Lexus_GX_550_Luxury%2B%2C_front_12.8.24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Lexus_GX_550_Luxury%2B,_front_12.8.24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/gx550h/1",
@@ -214,17 +352,29 @@
     {
       "id": "lexus/hs250h/1",
       "name": "Lexus HS250h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/hs250h/g_2009_1036/"
+      "source": "https://www.drom.ru/catalog/lexus/hs250h/g_2009_1036/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lexus_HS250h.jpg/330px-Lexus_HS250h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_HS250h.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "lexus/is_f/2",
       "name": "Lexus IS F, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is_f/g_2008_1640/"
+      "source": "https://www.drom.ru/catalog/lexus/is_f/g_2008_1640/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2008-2010_Lexus_IS_F_%28USE20R%29_Sports_Luxury_sedan_01.jpg/330px-2008-2010_Lexus_IS_F_%28USE20R%29_Sports_Luxury_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2010_Lexus_IS_F_(USE20R)_Sports_Luxury_sedan_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/is200/1",
       "name": "Lexus IS200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is200/g_1998_3321/"
+      "source": "https://www.drom.ru/catalog/lexus/is200/g_1998_3321/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/1999-2005_Lexus_IS_200_%28GXE10R%29_sedan_03.jpg/330px-1999-2005_Lexus_IS_200_%28GXE10R%29_sedan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2005_Lexus_IS_200_(GXE10R)_sedan_03.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/is200d/2",
@@ -234,7 +384,12 @@
     {
       "id": "lexus/is200t/3",
       "name": "Lexus IS200t, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is200t/g_2015_3763/"
+      "source": "https://www.drom.ru/catalog/lexus/is200t/g_2015_3763/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/16_Lexus_IS_200t_Base.jpg/330px-16_Lexus_IS_200t_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:16_Lexus_IS_200t_Base.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/is220d/2",
@@ -244,32 +399,59 @@
     {
       "id": "lexus/is250/2",
       "name": "Lexus IS250, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is250/g_2005_1455/"
+      "source": "https://www.drom.ru/catalog/lexus/is250/g_2005_1455/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2005-2008_Lexus_IS_250_%28GSE20R%29_Sports_Luxury_sedan_03.jpg/330px-2005-2008_Lexus_IS_250_%28GSE20R%29_Sports_Luxury_sedan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2008_Lexus_IS_250_(GSE20R)_Sports_Luxury_sedan_03.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/is250/3",
       "name": "Lexus IS250, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is250/g_2013_2039/"
+      "source": "https://www.drom.ru/catalog/lexus/is250/g_2013_2039/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/3rd_generation_Lexus_IS250_front.JPG/330px-3rd_generation_Lexus_IS250_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd_generation_Lexus_IS250_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/is250c/2",
       "name": "Lexus IS250C, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is250c/g_2008_1639/"
+      "source": "https://www.drom.ru/catalog/lexus/is250c/g_2008_1639/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2009_Lexus_IS_250_C_%28GSE20R_MY10%29_Sports_convertible_%282011-03-10%29.jpg/330px-2009_Lexus_IS_250_C_%28GSE20R_MY10%29_Sports_convertible_%282011-03-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Lexus_IS_250_C_(GSE20R_MY10)_Sports_convertible_(2011-03-10).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/is300/1",
       "name": "Lexus IS300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is300/g_1999_3645/"
+      "source": "https://www.drom.ru/catalog/lexus/is300/g_1999_3645/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Lexus-IS-300.jpg/330px-Lexus-IS-300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus-IS-300.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lexus/is300/2",
       "name": "Lexus IS300, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is300/g_2006_12480/"
+      "source": "https://www.drom.ru/catalog/lexus/is300/g_2006_12480/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Lexus_IS_300_GSE22_front.jpg/330px-Lexus_IS_300_GSE22_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_IS_300_GSE22_front.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Tim Wang from Beijing, China",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "lexus/is300/3",
       "name": "Lexus IS300, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is300/g_2015_14487/"
+      "source": "https://www.drom.ru/catalog/lexus/is300/g_2015_14487/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2021_Lexus_IS_300_AWD%2C_front_3.26.21.jpg/330px-2021_Lexus_IS_300_AWD%2C_front_3.26.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Lexus_IS_300_AWD,_front_3.26.21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/is300c/2",
@@ -279,67 +461,130 @@
     {
       "id": "lexus/is300h/3",
       "name": "Lexus IS300h, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is300h/g_2013_2041/"
+      "source": "https://www.drom.ru/catalog/lexus/is300h/g_2013_2041/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lexus_IS_300h_F_Sport_%28III%29_%E2%80%93_Frontansicht%2C_3._M%C3%A4rz_2014%2C_D%C3%BCsseldorf.jpg/330px-Lexus_IS_300h_F_Sport_%28III%29_%E2%80%93_Frontansicht%2C_3._M%C3%A4rz_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_IS_300h_F_Sport_(III)_%E2%80%93_Frontansicht,_3._M%C3%A4rz_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "lexus/is350/2",
       "name": "Lexus IS350, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is350/g_2005_1094/"
+      "source": "https://www.drom.ru/catalog/lexus/is350/g_2005_1094/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lexus_IS350_01.JPG/330px-Lexus_IS350_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_IS350_01.JPG",
+      "license": "Public domain",
+      "author": "Hatsukari715"
     },
     {
       "id": "lexus/is350/3",
       "name": "Lexus IS350, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is350/g_2013_2015/"
+      "source": "https://www.drom.ru/catalog/lexus/is350/g_2013_2015/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%2714_Lexus_IS_350_%28MIAS_%2714%29.jpg/330px-%2714_Lexus_IS_350_%28MIAS_%2714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2714_Lexus_IS_350_(MIAS_%2714).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "lexus/is350c/2",
       "name": "Lexus IS350C, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is350c/g_2009_1317/"
+      "source": "https://www.drom.ru/catalog/lexus/is350c/g_2009_1317/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lexus_IS350C_%28GSE21%29_front.JPG/330px-Lexus_IS350C_%28GSE21%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_IS350C_(GSE21)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/is500/3",
       "name": "Lexus IS500, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/is500/g_2022_16160/"
+      "source": "https://www.drom.ru/catalog/lexus/is500/g_2022_16160/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lexus_IS_500%22F_SPORT_Performance%22_%285BA-USE30-BEZLH%29_front.jpg/330px-Lexus_IS_500%22F_SPORT_Performance%22_%285BA-USE30-BEZLH%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_IS_500%22F_SPORT_Performance%22_(5BA-USE30-BEZLH)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/lbx/1",
       "name": "Lexus LBX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lbx/g_2023_19568/"
+      "source": "https://www.drom.ru/catalog/lexus/lbx/g_2023_19568/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2024_Lexus_LBX_Relax_in_Sonic_Quartz%2C_front_right.jpg/330px-2024_Lexus_LBX_Relax_in_Sonic_Quartz%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Lexus_LBX_Relax_in_Sonic_Quartz,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/lc500/1",
       "name": "Lexus LC500, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lc500/g_2017_7499/"
+      "source": "https://www.drom.ru/catalog/lexus/lc500/g_2017_7499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2023_Lexus_LC500_in_Atomic_Silver%2C_front_left.jpg/330px-2023_Lexus_LC500_in_Atomic_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Lexus_LC500_in_Atomic_Silver,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lexus/lc500h/1",
       "name": "Lexus LC500h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lc500h/g_2017_7522/"
+      "source": "https://www.drom.ru/catalog/lexus/lc500h/g_2017_7522/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Lexus_LC_500h_%E2%80%93_f_24062018.jpg/330px-Lexus_LC_500h_%E2%80%93_f_24062018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LC_500h_%E2%80%93_f_24062018.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "lexus/lfa/1",
       "name": "Lexus LFA, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lfa/g_2010_2065/"
+      "source": "https://www.drom.ru/catalog/lexus/lfa/g_2010_2065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lexus_LFA_001.JPG/330px-Lexus_LFA_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lexus/lm300h/1",
       "name": "Lexus LM300h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lm300h/g_2019_9752/"
+      "source": "https://www.drom.ru/catalog/lexus/lm300h/g_2019_9752/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LEXUS_LM_300h_China_%284%29.jpg/330px-LEXUS_LM_300h_China_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LEXUS_LM_300h_China_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/lm350/1",
       "name": "Lexus LM350, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lm350/g_2019_18093/"
+      "source": "https://www.drom.ru/catalog/lexus/lm350/g_2019_18093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_01.jpg/330px-Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LM_350_GGH31_White_Pearl_Crystal_Shine_diplomatic_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/lm350h/2",
       "name": "Lexus LM350h, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lm350h/g_2023_18161/"
+      "source": "https://www.drom.ru/catalog/lexus/lm350h/g_2023_18161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Lexus_LM_350h_AWD_AAWH15_Sonic_Titanium.jpg/330px-Lexus_LM_350h_AWD_AAWH15_Sonic_Titanium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LM_350h_AWD_AAWH15_Sonic_Titanium.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/lm500h/2",
       "name": "Lexus LM500h, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lm500h/g_2023_19479/"
+      "source": "https://www.drom.ru/catalog/lexus/lm500h/g_2023_19479/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Lexus_LM500h_IMG01.jpg/330px-Lexus_LM500h_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LM500h_IMG01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Maxhdtenda",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/ls350/5",
@@ -349,52 +594,99 @@
     {
       "id": "lexus/ls400/1",
       "name": "Lexus LS400, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls400/g_1989_7236/"
+      "source": "https://www.drom.ru/catalog/lexus/ls400/g_1989_7236/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lexus_LS_400_UCF10_I.jpg/330px-Lexus_LS_400_UCF10_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LS_400_UCF10_I.jpg",
+      "license": "Public domain",
+      "author": "Enigma3542002 at English Wikipedia"
     },
     {
       "id": "lexus/ls400/2",
       "name": "Lexus LS400, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls400/g_1994_7238/"
+      "source": "https://www.drom.ru/catalog/lexus/ls400/g_1994_7238/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/1996_Lexus_LS_400_4.0_Front.jpg/330px-1996_Lexus_LS_400_4.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Lexus_LS_400_4.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/ls430/3",
       "name": "Lexus LS430, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls430/g_2000_6670/"
+      "source": "https://www.drom.ru/catalog/lexus/ls430/g_2000_6670/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2003_Lexus_LS430_Automatic_4.3_Front.jpg/330px-2003_Lexus_LS430_Automatic_4.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Lexus_LS430_Automatic_4.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/ls460/4",
       "name": "Lexus LS460, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls460/g_2006_991/"
+      "source": "https://www.drom.ru/catalog/lexus/ls460/g_2006_991/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2010-2011_Lexus_LS460_--_10-04-2011.jpg/330px-2010-2011_Lexus_LS460_--_10-04-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010-2011_Lexus_LS460_--_10-04-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lexus/ls460l/4",
       "name": "Lexus LS460L, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls460l/g_2006_8247/"
+      "source": "https://www.drom.ru/catalog/lexus/ls460l/g_2006_8247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2008_Lexus_LS_460_L.jpg/330px-2008_Lexus_LS_460_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Lexus_LS_460_L.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Altair78",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/ls500/5",
       "name": "Lexus LS500, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls500/g_2017_7979/"
+      "source": "https://www.drom.ru/catalog/lexus/ls500/g_2017_7979/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2019_Lexus_LS_500_AWD_white%2C_Hagerty_6.1.19.jpg/330px-2019_Lexus_LS_500_AWD_white%2C_Hagerty_6.1.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Lexus_LS_500_AWD_white,_Hagerty_6.1.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/ls500h/5",
       "name": "Lexus LS500h, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls500h/g_2017_7929/"
+      "source": "https://www.drom.ru/catalog/lexus/ls500h/g_2017_7929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/22_Lexus_LS_500h_Base.jpg/330px-22_Lexus_LS_500h_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:22_Lexus_LS_500h_Base.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/ls600h/4",
       "name": "Lexus LS600h, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls600h/g_2007_1127/"
+      "source": "https://www.drom.ru/catalog/lexus/ls600h/g_2007_1127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lexus_LS_600h_front.JPG/330px-Lexus_LS_600h_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LS_600h_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Luftfahrrad",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lexus/ls600hl/4",
       "name": "Lexus LS600hL, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ls600hl/g_2006_1445/"
+      "source": "https://www.drom.ru/catalog/lexus/ls600hl/g_2006_1445/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lexus-LS600h-L_forward_view.jpg/330px-Lexus-LS600h-L_forward_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus-LS600h-L_forward_view.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "derivative work: Altair78 ( talk ) Lexus-LS600h-L_asia_spec.jpg : Tim Wang from Beijing, China",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "lexus/lx450/1",
       "name": "Lexus LX450, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lx450/g_1995_3676/"
+      "source": "https://www.drom.ru/catalog/lexus/lx450/g_1995_3676/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lexus-LX-450_01.jpg/330px-Lexus-LX-450_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus-LX-450_01.jpg",
+      "license": "Public domain",
+      "author": "Lexus-LX-450.jpg : IFCAR derivative work: Altair78 ( talk )"
     },
     {
       "id": "lexus/lx450d/3",
@@ -404,7 +696,11 @@
     {
       "id": "lexus/lx470/2",
       "name": "Lexus LX470, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lx470/g_1998_3675/"
+      "source": "https://www.drom.ru/catalog/lexus/lx470/g_1998_3675/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Lexus_LX470_--_01-01-2012.jpg/330px-Lexus_LX470_--_01-01-2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LX470_--_01-01-2012.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lexus/lx500d/4",
@@ -414,17 +710,31 @@
     {
       "id": "lexus/lx570/3",
       "name": "Lexus LX570, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lx570/g_2007_1438/"
+      "source": "https://www.drom.ru/catalog/lexus/lx570/g_2007_1438/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2008-2011_Lexus_LX_570_%28URJ201R%29_Sports_Luxury_wagon_%282011-04-28%29_01.jpg/330px-2008-2011_Lexus_LX_570_%28URJ201R%29_Sports_Luxury_wagon_%282011-04-28%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2011_Lexus_LX_570_(URJ201R)_Sports_Luxury_wagon_(2011-04-28)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/lx600/4",
       "name": "Lexus LX600, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lx600/g_2021_14186/"
+      "source": "https://www.drom.ru/catalog/lexus/lx600/g_2021_14186/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2023_Lexus_LX_600%2C_front_6.13.24.jpg/330px-2023_Lexus_LX_600%2C_front_6.13.24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Lexus_LX_600,_front_6.13.24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/lx700h/4",
       "name": "Lexus LX700h, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/lx700h/g_2025_22192/"
+      "source": "https://www.drom.ru/catalog/lexus/lx700h/g_2025_22192/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Lexus_LX_700h_VJH310_Premier_Manganese_Luster_01.jpg/330px-Lexus_LX_700h_VJH310_Premier_Manganese_Luster_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_LX_700h_VJH310_Premier_Manganese_Luster_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/nx200/1",
@@ -439,37 +749,71 @@
     {
       "id": "lexus/nx200t/1",
       "name": "Lexus NX200t, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx200t/g_2014_2266/"
+      "source": "https://www.drom.ru/catalog/lexus/nx200t/g_2014_2266/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/LexusNX200tAGZ10FSport17FR.jpg/330px-LexusNX200tAGZ10FSport17FR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LexusNX200tAGZ10FSport17FR.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Celica21gtfour",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/nx250/2",
       "name": "Lexus NX250, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx250/g_2021_13558/"
+      "source": "https://www.drom.ru/catalog/lexus/nx250/g_2021_13558/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lexus_NX_250%22version_L%22_%285BA-AAZA20-AWZLB%28L%29%29_front.jpg/330px-Lexus_NX_250%22version_L%22_%285BA-AAZA20-AWZLB%28L%29%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_NX_250%22version_L%22_(5BA-AAZA20-AWZLB(L))_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/nx260/2",
       "name": "Lexus NX260, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx260/g_2021_21315/"
+      "source": "https://www.drom.ru/catalog/lexus/nx260/g_2021_21315/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/LEXUS_NX_250_%28NX_260%29_China_%2810%29.jpg/330px-LEXUS_NX_250_%28NX_260%29_China_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LEXUS_NX_250_(NX_260)_China_(10).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/nx300/1",
       "name": "Lexus NX300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx300/g_2017_7594/"
+      "source": "https://www.drom.ru/catalog/lexus/nx300/g_2017_7594/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Lexus_NX_300_%28AGZ10%29_IMG_4878.jpg/330px-Lexus_NX_300_%28AGZ10%29_IMG_4878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_NX_300_(AGZ10)_IMG_4878.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/nx300h/1",
       "name": "Lexus NX300h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx300h/g_2014_2267/"
+      "source": "https://www.drom.ru/catalog/lexus/nx300h/g_2014_2267/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2014_Lexus_NX_300h_%28AYZ15R%29_F_Sport_wagon_%282015-07-09%29_01.jpg/330px-2014_Lexus_NX_300h_%28AYZ15R%29_F_Sport_wagon_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Lexus_NX_300h_(AYZ15R)_F_Sport_wagon_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/nx350/2",
       "name": "Lexus NX350, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx350/g_2021_13556/"
+      "source": "https://www.drom.ru/catalog/lexus/nx350/g_2021_13556/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2022_Lexus_NX_350%2C_front_3.7.22.jpg/330px-2022_Lexus_NX_350%2C_front_3.7.22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Lexus_NX_350,_front_3.7.22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/nx350h/2",
       "name": "Lexus NX350h, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx350h/g_2021_14178/"
+      "source": "https://www.drom.ru/catalog/lexus/nx350h/g_2021_14178/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Lexus_NX_350h_F_SPORT_2WD_%286AA-AAZH20-AWXLB%28F%29%29_front.jpg/330px-Lexus_NX_350h_F_SPORT_2WD_%286AA-AAZH20-AWXLB%28F%29%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_NX_350h_F_SPORT_2WD_(6AA-AAZH20-AWXLB(F))_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/nx400hplus/2",
@@ -479,57 +823,111 @@
     {
       "id": "lexus/nx450hplus/2",
       "name": "Lexus NX450h+, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/nx450hplus/g_2021_14179/"
+      "source": "https://www.drom.ru/catalog/lexus/nx450hplus/g_2021_14179/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lexus_NX_450h%2B_AWD_F_Sport_AAZH26_Sonic_Chrome_%284%29.jpg/330px-Lexus_NX_450h%2B_AWD_F_Sport_AAZH26_Sonic_Chrome_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_NX_450h%2B_AWD_F_Sport_AAZH26_Sonic_Chrome_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rc_f/1",
       "name": "Lexus RC F, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rc_f/g_2015_3526/"
+      "source": "https://www.drom.ru/catalog/lexus/rc_f/g_2015_3526/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lexus_RC-F_Track_Edition_Genf_2019_1Y7A5055.jpg/330px-Lexus_RC-F_Track_Edition_Genf_2019_1Y7A5055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_RC-F_Track_Edition_Genf_2019_1Y7A5055.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rc200t/1",
       "name": "Lexus RC200t, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rc200t/g_2016_4027/"
+      "source": "https://www.drom.ru/catalog/lexus/rc200t/g_2016_4027/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/16_Lexus_RC_200t_Base.jpg/330px-16_Lexus_RC_200t_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:16_Lexus_RC_200t_Base.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/rc300/1",
       "name": "Lexus RC300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rc300/g_2017_8044/"
+      "source": "https://www.drom.ru/catalog/lexus/rc300/g_2017_8044/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/19_Lexus_RC_300_Base.jpg/330px-19_Lexus_RC_300_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:19_Lexus_RC_300_Base.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/rc300h/1",
       "name": "Lexus RC300h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rc300h/g_2014_2946/"
+      "source": "https://www.drom.ru/catalog/lexus/rc300h/g_2014_2946/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2018_Lexus_RC_300h_F_Sport_LSS%2B_CVT_2.5.jpg/330px-2018_Lexus_RC_300h_F_Sport_LSS%2B_CVT_2.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Lexus_RC_300h_F_Sport_LSS%2B_CVT_2.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rc350/1",
       "name": "Lexus RC350, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rc350/g_2014_2269/"
+      "source": "https://www.drom.ru/catalog/lexus/rc350/g_2014_2269/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/15_Lexus_RC_350_Base.jpg/330px-15_Lexus_RC_350_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:15_Lexus_RC_350_Base.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/rx200t/4",
       "name": "Lexus RX200t, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx200t/g_2015_3874/"
+      "source": "https://www.drom.ru/catalog/lexus/rx200t/g_2015_3874/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2016_Lexus_RX_200t_front_view.jpg/330px-2016_Lexus_RX_200t_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Lexus_RX_200t_front_view.jpg",
+      "license": "CC BY 2.0",
+      "author": "Kārlis Dambrāns",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lexus/rx270/3",
       "name": "Lexus RX270, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx270/g_2010_6640/"
+      "source": "https://www.drom.ru/catalog/lexus/rx270/g_2010_6640/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/LEXUS_RX_270_%28AL10%29_China_%282%29.jpg/330px-LEXUS_RX_270_%28AL10%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LEXUS_RX_270_(AL10)_China_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rx300/1",
       "name": "Lexus RX300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx300/g_1998_8099/"
+      "source": "https://www.drom.ru/catalog/lexus/rx300/g_1998_8099/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/1st.Lexus.RX.jpg/330px-1st.Lexus.RX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st.Lexus.RX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lexus/rx300/2",
       "name": "Lexus RX300, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx300/g_2003_945/"
+      "source": "https://www.drom.ru/catalog/lexus/rx300/g_2003_945/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Lexus_RX300_front_20071002.jpg/330px-Lexus_RX300_front_20071002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_RX300_front_20071002.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "lexus/rx300/4",
       "name": "Lexus RX300, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx300/g_2017_8043/"
+      "source": "https://www.drom.ru/catalog/lexus/rx300/g_2017_8043/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/LEXUS_RX_300_%28AL20%29_China_%284%29.jpg/330px-LEXUS_RX_300_%28AL20%29_China_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LEXUS_RX_300_(AL20)_China_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rx300/5",
@@ -539,27 +937,49 @@
     {
       "id": "lexus/rx330/2",
       "name": "Lexus RX330, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx330/g_2003_1748/"
+      "source": "https://www.drom.ru/catalog/lexus/rx330/g_2003_1748/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2004-2005_Lexus_RX_330_%28MCU38R%29_Sports_Luxury_wagon_%282011-04-02%29_01.jpg/330px-2004-2005_Lexus_RX_330_%28MCU38R%29_Sports_Luxury_wagon_%282011-04-02%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2005_Lexus_RX_330_(MCU38R)_Sports_Luxury_wagon_(2011-04-02)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/rx350/2",
       "name": "Lexus RX350, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2006_983/"
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2006_983/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2009_Lexus_RX350_Pebble_Beach.jpg/330px-2009_Lexus_RX350_Pebble_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Lexus_RX350_Pebble_Beach.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lexus/rx350/3",
       "name": "Lexus RX350, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2008_1419/"
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2008_1419/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2010-2011_Lexus_RX_350_%28GGL15R_MY11%29_Prestige_wagon_%282011-04-22%29_02.jpg/330px-2010-2011_Lexus_RX_350_%28GGL15R_MY11%29_Prestige_wagon_%282011-04-22%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010-2011_Lexus_RX_350_(GGL15R_MY11)_Prestige_wagon_(2011-04-22)_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lexus/rx350/4",
       "name": "Lexus RX350, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2015_3880/"
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2015_3880/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2018_Lexus_RX350%2C_Front_Right%2C_10-22-2020.jpg/330px-2018_Lexus_RX350%2C_Front_Right%2C_10-22-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Lexus_RX350,_Front_Right,_10-22-2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SsmIntrigue",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rx350/5",
       "name": "Lexus RX350, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2022_16721/"
+      "source": "https://www.drom.ru/catalog/lexus/rx350/g_2022_16721/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2023_Lexus_RX_350_Premium_Plus_in_Matador_Red_Mica%2C_front_left.jpg/330px-2023_Lexus_RX_350_Premium_Plus_in_Matador_Red_Mica%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Lexus_RX_350_Premium_Plus_in_Matador_Red_Mica,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lexus/rx350h/5",
@@ -569,47 +989,92 @@
     {
       "id": "lexus/rx350l/1",
       "name": "Lexus RX350L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx350l/g_2017_8045/"
+      "source": "https://www.drom.ru/catalog/lexus/rx350l/g_2017_8045/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2018_Lexus_RX_350L_3.5L_front_3.24.19.jpg/330px-2018_Lexus_RX_350L_3.5L_front_3.24.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Lexus_RX_350L_3.5L_front_3.24.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rx400h/2",
       "name": "Lexus RX400h, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx400h/g_2005_944/"
+      "source": "https://www.drom.ru/catalog/lexus/rx400h/g_2005_944/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/07_Lexus_RX_400h_Base.jpg/330px-07_Lexus_RX_400h_Base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:07_Lexus_RX_400h_Base.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/rx450h/3",
       "name": "Lexus RX450h, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx450h/g_2009_6641/"
+      "source": "https://www.drom.ru/catalog/lexus/rx450h/g_2009_6641/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2013_Lexus_RX_450h_F_Sport_CVT_3.5_Front.jpg/330px-2013_Lexus_RX_450h_F_Sport_CVT_3.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Lexus_RX_450h_F_Sport_CVT_3.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rx450h/4",
       "name": "Lexus RX450h, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx450h/g_2015_3881/"
+      "source": "https://www.drom.ru/catalog/lexus/rx450h/g_2015_3881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2018_Lexus_RX_450h_Luxury_CVT_3.5_Front.jpg/330px-2018_Lexus_RX_450h_Luxury_CVT_3.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Lexus_RX_450h_Luxury_CVT_3.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rx450hplus/5",
       "name": "Lexus RX450h+, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx450hplus/g_2022_16722/"
+      "source": "https://www.drom.ru/catalog/lexus/rx450hplus/g_2022_16722/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lexus_RX_450h%2B_%28AALH16%29_1X7A7074.jpg/330px-Lexus_RX_450h%2B_%28AALH16%29_1X7A7074.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_RX_450h%2B_(AALH16)_1X7A7074.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rx450hl/1",
       "name": "Lexus RX450hL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx450hl/g_2017_16907/"
+      "source": "https://www.drom.ru/catalog/lexus/rx450hl/g_2017_16907/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/19_Lexus_RX_450hL_Luxury.jpg/330px-19_Lexus_RX_450hL_Luxury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:19_Lexus_RX_450hL_Luxury.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/rx450hl/4",
       "name": "Lexus RX450hL, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx450hl/g_2017_8053/"
+      "source": "https://www.drom.ru/catalog/lexus/rx450hl/g_2017_8053/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/19_Lexus_RX_450hL_Luxury.jpg/330px-19_Lexus_RX_450hL_Luxury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:19_Lexus_RX_450hL_Luxury.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/rx500h/5",
       "name": "Lexus RX500h, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rx500h/g_2022_16720/"
+      "source": "https://www.drom.ru/catalog/lexus/rx500h/g_2022_16720/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lexus_RX_500h_F_Sport_Performance_%28TALH17%29_1X7A7076.jpg/330px-Lexus_RX_500h_F_Sport_Performance_%28TALH17%29_1X7A7076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_RX_500h_F_Sport_Performance_(TALH17)_1X7A7076.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rz300e/1",
       "name": "Lexus RZ300e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rz300e/g_2023_19700/"
+      "source": "https://www.drom.ru/catalog/lexus/rz300e/g_2023_19700/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Lexus_RZ_300e_%28XEBM10%29_IMG_6622.jpg/330px-Lexus_RZ_300e_%28XEBM10%29_IMG_6622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_RZ_300e_(XEBM10)_IMG_6622.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rz350e/1",
@@ -619,7 +1084,12 @@
     {
       "id": "lexus/rz450e/1",
       "name": "Lexus RZ450e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rz450e/g_2023_17925/"
+      "source": "https://www.drom.ru/catalog/lexus/rz450e/g_2023_17925/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Osaka_Auto_Messe_2024_%2873%29_-_Lexus_RZ_450e%22F_SPORT_Performance%22.jpg/330px-Osaka_Auto_Messe_2024_%2873%29_-_Lexus_RZ_450e%22F_SPORT_Performance%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2024_(73)_-_Lexus_RZ_450e%22F_SPORT_Performance%22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rz500e/1",
@@ -629,37 +1099,71 @@
     {
       "id": "lexus/rz550e/1",
       "name": "Lexus RZ550e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rz550e/g_2025_23894/"
+      "source": "https://www.drom.ru/catalog/lexus/rz550e/g_2025_23894/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lexus_RZ_550e_%28XEBM25%29_Auto_Zuerich_2025_DSC_3058.jpg/330px-Lexus_RZ_550e_%28XEBM25%29_Auto_Zuerich_2025_DSC_3058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_RZ_550e_(XEBM25)_Auto_Zuerich_2025_DSC_3058.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/rz600e/1",
       "name": "Lexus RZ600e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/rz600e/g_2025_23898/"
+      "source": "https://www.drom.ru/catalog/lexus/rz600e/g_2025_23898/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lexus_RZ600e_F_Sport_Performance.jpg/330px-Lexus_RZ600e_F_Sport_Performance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_RZ600e_F_Sport_Performance.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/sc300/1",
       "name": "Lexus SC300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/sc300/g_1991_12709/"
+      "source": "https://www.drom.ru/catalog/lexus/sc300/g_1991_12709/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/1996_Lexus_SC_300_3.0L_rear_6.13.18.jpg/330px-1996_Lexus_SC_300_3.0L_rear_6.13.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Lexus_SC_300_3.0L_rear_6.13.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/sc400/1",
       "name": "Lexus SC400, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/sc400/g_1991_12708/"
+      "source": "https://www.drom.ru/catalog/lexus/sc400/g_1991_12708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/1992_Lexus_SC400_in_Royal_Jade_Pearl%2C_Front_Right%2C_05-21-2022.jpg/330px-1992_Lexus_SC400_in_Royal_Jade_Pearl%2C_Front_Right%2C_05-21-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Lexus_SC400_in_Royal_Jade_Pearl,_Front_Right,_05-21-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/sc430/2",
       "name": "Lexus SC430, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/sc430/g_2001_946/"
+      "source": "https://www.drom.ru/catalog/lexus/sc430/g_2001_946/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2001-2005_Lexus_SC430_--_03-16-2012.JPG/330px-2001-2005_Lexus_SC430_--_03-16-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2005_Lexus_SC430_--_03-16-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lexus/tx350/1",
       "name": "Lexus TX350, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/tx350/g_2023_18597/"
+      "source": "https://www.drom.ru/catalog/lexus/tx350/g_2023_18597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2024_Lexus_TX350_in_Wind_Chill_Pearl%2C_front_right.jpg/330px-2024_Lexus_TX350_in_Wind_Chill_Pearl%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Lexus_TX350_in_Wind_Chill_Pearl,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lexus/tx500h/1",
       "name": "Lexus TX500h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/tx500h/g_2023_18598/"
+      "source": "https://www.drom.ru/catalog/lexus/tx500h/g_2023_18598/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/25_Lexus_TX_500h_F_Sport_Performance_Premium.jpg/330px-25_Lexus_TX_500h_F_Sport_Performance_Premium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:25_Lexus_TX_500h_F_Sport_Performance_Premium.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lexus/tx550hplus/1",
@@ -674,7 +1178,12 @@
     {
       "id": "lexus/ux250h/1",
       "name": "Lexus UX250h, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ux250h/g_2018_8723/"
+      "source": "https://www.drom.ru/catalog/lexus/ux250h/g_2018_8723/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Lexus_UX_250h_IMG_2810.jpg/330px-Lexus_UX_250h_IMG_2810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_UX_250h_IMG_2810.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/ux260h/1",
@@ -684,7 +1193,12 @@
     {
       "id": "lexus/ux300e/1",
       "name": "Lexus UX300e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lexus/ux300e/g_2020_12344/"
+      "source": "https://www.drom.ru/catalog/lexus/ux300e/g_2020_12344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Lexus_UX_300e_%28KMA10%29_IMG_4018.jpg/330px-Lexus_UX_300e_%28KMA10%29_IMG_4018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lexus_UX_300e_(KMA10)_IMG_4018.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lexus/ux300h/1",

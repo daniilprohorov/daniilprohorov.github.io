@@ -4,282 +4,553 @@
     {
       "id": "audi/50/1",
       "name": "Audi 50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/50/g_1974_16124/"
+      "source": "https://www.drom.ru/catalog/audi/50/g_1974_16124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Audi-50-GL.jpg/330px-Audi-50-GL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi-50-GL.jpg",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Michael Höcker - 58636 Iserlohn",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "audi/80/1",
       "name": "Audi 80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/80/g_1972_10633/"
+      "source": "https://www.drom.ru/catalog/audi/80/g_1972_10633/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Audi_80L_2-door_%28ca_1975%29_B1.JPG/330px-Audi_80L_2-door_%28ca_1975%29_B1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_80L_2-door_(ca_1975)_B1.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "audi/80/2",
       "name": "Audi 80, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/80/g_1978_10629/"
+      "source": "https://www.drom.ru/catalog/audi/80/g_1978_10629/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mint_1983_Audi_80_1.8_GL_%289901585426%29.jpg/330px-Mint_1983_Audi_80_1.8_GL_%289901585426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mint_1983_Audi_80_1.8_GL_(9901585426).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charlie from United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/80/3",
       "name": "Audi 80, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/80/g_1986_5520/"
+      "source": "https://www.drom.ru/catalog/audi/80/g_1986_5520/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/1987_Audi_80_%288098067988%29.jpg/330px-1987_Audi_80_%288098067988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_Audi_80_(8098067988).jpg",
+      "license": "CC BY 2.0",
+      "author": "free photos & art",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/80/4",
       "name": "Audi 80, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/80/g_1991_1754/"
+      "source": "https://www.drom.ru/catalog/audi/80/g_1991_1754/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/1992-1995_Audi_80_%288C%29_2.0_E_sedan_%282018-08-06%29_01.jpg/330px-1992-1995_Audi_80_%288C%29_2.0_E_sedan_%282018-08-06%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1995_Audi_80_(8C)_2.0_E_sedan_(2018-08-06)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/90/2",
       "name": "Audi 90, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/90/g_1984_2307/"
+      "source": "https://www.drom.ru/catalog/audi/90/g_1984_2307/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Audi_90_v_sst.jpg/330px-Audi_90_v_sst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_90_v_sst.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "audi/90/3",
       "name": "Audi 90, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/90/g_1986_7067/"
+      "source": "https://www.drom.ru/catalog/audi/90/g_1986_7067/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Audi_90q20v.jpg/330px-Audi_90q20v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_90q20v.jpg",
+      "license": "Public domain",
+      "author": "Chelling at English Wikipedia"
     },
     {
       "id": "audi/90/4",
       "name": "Audi 90, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/90/g_1991_10635/"
+      "source": "https://www.drom.ru/catalog/audi/90/g_1991_10635/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Audi-90-sedan.jpg/330px-Audi-90-sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi-90-sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "audi/100/1",
       "name": "Audi 100, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/100/g_1969_10609/"
+      "source": "https://www.drom.ru/catalog/audi/100/g_1969_10609/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Audi_100_-_20110617.jpg/330px-Audi_100_-_20110617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_100_-_20110617.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JoachimKohler-HB",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/100/2",
       "name": "Audi 100, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/100/g_1977_10613/"
+      "source": "https://www.drom.ru/catalog/audi/100/g_1977_10613/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Audi_100_2_door_Belgian_Coast.jpg/330px-Audi_100_2_door_Belgian_Coast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_100_2_door_Belgian_Coast.jpg",
+      "license": "Public domain",
+      "author": "Charles01"
     },
     {
       "id": "audi/100/3",
       "name": "Audi 100, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/100/g_1982_5536/"
+      "source": "https://www.drom.ru/catalog/audi/100/g_1982_5536/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Audi_100_C3_%281988%E2%80%931991%29_%2810629216834%29.jpg/330px-Audi_100_C3_%281988%E2%80%931991%29_%2810629216834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_100_C3_(1988%E2%80%931991)_(10629216834).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charlie from United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/100/4",
       "name": "Audi 100, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/100/g_1990_1756/"
+      "source": "https://www.drom.ru/catalog/audi/100/g_1990_1756/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audi_100_C4_front_20071007.jpg/330px-Audi_100_C4_front_20071007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_100_C4_front_20071007.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "audi/200/2",
       "name": "Audi 200, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/200/g_1979_7069/"
+      "source": "https://www.drom.ru/catalog/audi/200/g_1979_7069/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Audi_200_5E_%28C2%29_v_sst.jpg/330px-Audi_200_5E_%28C2%29_v_sst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_200_5E_(C2)_v_sst.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Sven Storbeck",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "audi/200/3",
       "name": "Audi 200, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/200/g_1983_10614/"
+      "source": "https://www.drom.ru/catalog/audi/200/g_1983_10614/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/1985_Audi_200_Turbo_%287608388220%29.jpg/330px-1985_Audi_200_Turbo_%287608388220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Audi_200_Turbo_(7608388220).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/a1/1",
       "name": "Audi A1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a1/g_2010_1261/"
+      "source": "https://www.drom.ru/catalog/audi/a1/g_2010_1261/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Audi_A1_1.4_TFSI_Ambition_%E2%80%93_Frontansicht%2C_26._Februar_2012%2C_Velbert.jpg/330px-Audi_A1_1.4_TFSI_Ambition_%E2%80%93_Frontansicht%2C_26._Februar_2012%2C_Velbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A1_1.4_TFSI_Ambition_%E2%80%93_Frontansicht,_26._Februar_2012,_Velbert.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/a1/2",
       "name": "Audi A1, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a1/g_2019_14681/"
+      "source": "https://www.drom.ru/catalog/audi/a1/g_2019_14681/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2019_Audi_A1_S_Line_30_TFSi_1.0_Front.jpg/330px-2019_Audi_A1_S_Line_30_TFSi_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Audi_A1_S_Line_30_TFSi_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a2/1",
       "name": "Audi A2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a2/g_1999_2916/"
+      "source": "https://www.drom.ru/catalog/audi/a2/g_1999_2916/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Audi_A2_Diesel_1390cc_registered_April_2003_02.jpg/330px-Audi_A2_Diesel_1390cc_registered_April_2003_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A2_Diesel_1390cc_registered_April_2003_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a2/2",
       "name": "Audi A2, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a2/g_2026_25074/"
+      "source": "https://www.drom.ru/catalog/audi/a2/g_2026_25074/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Audi_A2_e-tron_Auto_Zuerich_2026_IMG_8601.jpg/330px-Audi_A2_e-tron_Auto_Zuerich_2026_IMG_8601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A2_e-tron_Auto_Zuerich_2026_IMG_8601.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a3/1",
       "name": "Audi A3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a3/g_1996_9966/"
+      "source": "https://www.drom.ru/catalog/audi/a3/g_1996_9966/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/1998_Audi_A3_Automatic_1.6_Front.jpg/330px-1998_Audi_A3_Automatic_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Audi_A3_Automatic_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a3/2",
       "name": "Audi A3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a3/g_2003_5692/"
+      "source": "https://www.drom.ru/catalog/audi/a3/g_2003_5692/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2008_Audi_A3_Sport_TDi_1.9_Front.jpg/330px-2008_Audi_A3_Sport_TDi_1.9_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Audi_A3_Sport_TDi_1.9_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a3/3",
       "name": "Audi A3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a3/g_2014_2133/"
+      "source": "https://www.drom.ru/catalog/audi/a3/g_2014_2133/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Audi_A3_Sportback_1.6_TDI_Ambition_%288V%29_%E2%80%93_Frontansicht%2C_6._April_2014%2C_D%C3%BCsseldorf.jpg/330px-Audi_A3_Sportback_1.6_TDI_Ambition_%288V%29_%E2%80%93_Frontansicht%2C_6._April_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A3_Sportback_1.6_TDI_Ambition_(8V)_%E2%80%93_Frontansicht,_6._April_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/a3/4",
       "name": "Audi A3, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a3/g_2020_13188/"
+      "source": "https://www.drom.ru/catalog/audi/a3/g_2020_13188/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2020_Audi_A3_S_Line_Edition_1_35_TD_2.0.jpg/330px-2020_Audi_A3_S_Line_Edition_1_35_TD_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Audi_A3_S_Line_Edition_1_35_TD_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a4/1",
       "name": "Audi A4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a4/g_1995_16251/"
+      "source": "https://www.drom.ru/catalog/audi/a4/g_1995_16251/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1996_Audi_A4_SE_1.8_Front_%281%29.jpg/330px-1996_Audi_A4_SE_1.8_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Audi_A4_SE_1.8_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a4/2",
       "name": "Audi A4, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a4/g_2000_5257/"
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2000_5257/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Audi_A4_B6_Avant_black.JPG/330px-Audi_A4_B6_Avant_black.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A4_B6_Avant_black.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "audi/a4/3",
       "name": "Audi A4, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a4/g_2006_2380/"
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2006_2380/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2005_Audi_A4_T_S_Line_1.8_Front.jpg/330px-2005_Audi_A4_T_S_Line_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Audi_A4_T_S_Line_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a4/4",
       "name": "Audi A4, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a4/g_2007_7278/"
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2007_7278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2009_Audi_A4_%288K_MY10%29_2.0_TDI_sedan_%282015-07-09%29_01.jpg/330px-2009_Audi_A4_%288K_MY10%29_2.0_TDI_sedan_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Audi_A4_(8K_MY10)_2.0_TDI_sedan_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "audi/a4/5",
       "name": "Audi A4, 5 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a4/g_2015_3875/"
+      "source": "https://www.drom.ru/catalog/audi/a4/g_2015_3875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2017_Audi_A4_%288W%29_sport_quattro_sedan_%282018-10-19%29_01.jpg/330px-2017_Audi_A4_%288W%29_sport_quattro_sedan_%282018-10-19%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Audi_A4_(8W)_sport_quattro_sedan_(2018-10-19)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a4_allroad_quattro/1",
       "name": "Audi A4 allroad quattro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a4_allroad_quattro/g_2009_1312/"
+      "source": "https://www.drom.ru/catalog/audi/a4_allroad_quattro/g_2009_1312/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Audi_A4_allroad_quattro_Phantomschwarz.JPG/330px-Audi_A4_allroad_quattro_Phantomschwarz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A4_allroad_quattro_Phantomschwarz.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "audi/a4_allroad_quattro/2",
       "name": "Audi A4 allroad quattro, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a4_allroad_quattro/g_2015_5438/"
+      "source": "https://www.drom.ru/catalog/audi/a4_allroad_quattro/g_2015_5438/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2018_Audi_A4_Allroad_Quattro_Front.jpg/330px-2018_Audi_A4_Allroad_Quattro_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_A4_Allroad_Quattro_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a5/1",
       "name": "Audi A5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a5/g_2007_2390/"
+      "source": "https://www.drom.ru/catalog/audi/a5/g_2007_2390/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2010_Audi_A5_SE_TDi_2.0_Front.jpg/330px-2010_Audi_A5_SE_TDi_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Audi_A5_SE_TDi_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a5/2",
       "name": "Audi A5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a5/g_2016_6759/"
+      "source": "https://www.drom.ru/catalog/audi/a5/g_2016_6759/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2017_Audi_A5_S_Line_Quattro_2.0_Front.jpg/330px-2017_Audi_A5_S_Line_Quattro_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Audi_A5_S_Line_Quattro_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a5/3",
       "name": "Audi A5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a5/g_2025_23310/"
+      "source": "https://www.drom.ru/catalog/audi/a5/g_2025_23310/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Audi_A5_S_line_%28B10%29_%E2%80%93_f_01032025.jpg/330px-Audi_A5_S_line_%28B10%29_%E2%80%93_f_01032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A5_S_line_(B10)_%E2%80%93_f_01032025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/a5l/3",
       "name": "Audi A5L, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a5l/g_2025_21636/"
+      "source": "https://www.drom.ru/catalog/audi/a5l/g_2025_21636/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/AUDI_A5L_%28B10%29_China.jpg/330px-AUDI_A5L_%28B10%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AUDI_A5L_(B10)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a6/1",
       "name": "Audi A6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6/g_1994_5658/"
+      "source": "https://www.drom.ru/catalog/audi/a6/g_1994_5658/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/AudiA6C4.jpg/330px-AudiA6C4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AudiA6C4.jpg",
+      "license": "CC0",
+      "author": "TheRealTorxion ( Diskussion )",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "audi/a6/2",
       "name": "Audi A6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6/g_1997_5227/"
+      "source": "https://www.drom.ru/catalog/audi/a6/g_1997_5227/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/1998_Audi_A6_%284B%29_2.8_quattro_sedan_%282015-07-03%29.jpg/330px-1998_Audi_A6_%284B%29_2.8_quattro_sedan_%282015-07-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Audi_A6_(4B)_2.8_quattro_sedan_(2015-07-03).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "audi/a6/3",
       "name": "Audi A6, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6/g_2004_1267/"
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2004_1267/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Audi_A6_C6_3.2.jpg/330px-Audi_A6_C6_3.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A6_C6_3.2.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "audi/a6/4",
       "name": "Audi A6, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6/g_2010_1616/"
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2010_1616/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Audi_A6_Avant_TDI_quattro_S-line_%28C7%2C_Facelift%29_%E2%80%93_Frontansicht%2C_3._April_2015%2C_D%C3%BCsseldorf.jpg/330px-Audi_A6_Avant_TDI_quattro_S-line_%28C7%2C_Facelift%29_%E2%80%93_Frontansicht%2C_3._April_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A6_Avant_TDI_quattro_S-line_(C7,_Facelift)_%E2%80%93_Frontansicht,_3._April_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/a6/5",
       "name": "Audi A6, 5 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6/g_2018_8217/"
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2018_8217/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2018_Audi_A6_TDi_Quattro_Front.jpg/330px-2018_Audi_A6_TDi_Quattro_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_TDi_Quattro_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a6/6",
       "name": "Audi A6, 6 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6/g_2026_25249/"
+      "source": "https://www.drom.ru/catalog/audi/a6/g_2026_25249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Audi_A6_C9_IAA_2025_DSC_1920.jpg/330px-Audi_A6_C9_IAA_2025_DSC_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a6_allroad_quattro/1",
       "name": "Audi A6 allroad quattro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2000_10059/"
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2000_10059/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Audi_allroad_quattro_2.5_TDI_%28C5%2C_Facelift%29_%E2%80%93_Frontansicht%2C_3._Juli_2011%2C_Essen.jpg/330px-Audi_allroad_quattro_2.5_TDI_%28C5%2C_Facelift%29_%E2%80%93_Frontansicht%2C_3._Juli_2011%2C_Essen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_allroad_quattro_2.5_TDI_(C5,_Facelift)_%E2%80%93_Frontansicht,_3._Juli_2011,_Essen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/a6_allroad_quattro/2",
       "name": "Audi A6 allroad quattro, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2006_1319/"
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2006_1319/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2007_Audi_A6_%284F%29_allroad_quattro_3.0_TDI_station_wagon_02.jpg/330px-2007_Audi_A6_%284F%29_allroad_quattro_3.0_TDI_station_wagon_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Audi_A6_(4F)_allroad_quattro_3.0_TDI_station_wagon_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "audi/a6_allroad_quattro/3",
       "name": "Audi A6 allroad quattro, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2012_2115/"
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2012_2115/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2014_Audi_A6_Allroad_TDi_Quattro_Automatic_3.0_Front.jpg/330px-2014_Audi_A6_Allroad_TDi_Quattro_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Audi_A6_Allroad_TDi_Quattro_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a6_allroad_quattro/4",
       "name": "Audi A6 allroad quattro, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2019_9904/"
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2019_9904/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Audi_A6_Allroad_Quattro_C8_at_IAA_2019_IMG_0770.jpg/330px-Audi_A6_Allroad_Quattro_C8_at_IAA_2019_IMG_0770.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A6_Allroad_Quattro_C8_at_IAA_2019_IMG_0770.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a6_allroad_quattro/5",
       "name": "Audi A6 allroad quattro, 5 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2026_24680/"
+      "source": "https://www.drom.ru/catalog/audi/a6_allroad_quattro/g_2026_24680/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Audi_A6_allroad_e-hybrid_quattro_%28C9%29_%E2%80%93_f_21082026.jpg/330px-Audi_A6_allroad_e-hybrid_quattro_%28C9%29_%E2%80%93_f_21082026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A6_allroad_e-hybrid_quattro_(C9)_%E2%80%93_f_21082026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/a6_e-tron/1",
       "name": "Audi A6 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a6_e-tron/g_2025_22437/"
+      "source": "https://www.drom.ru/catalog/audi/a6_e-tron/g_2025_22437/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Audi_A6_Avant_e-tron_%E2%80%93_f_18042025.jpg/330px-Audi_A6_Avant_e-tron_%E2%80%93_f_18042025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A6_Avant_e-tron_%E2%80%93_f_18042025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/a7/1",
       "name": "Audi A7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a7/g_2010_1327/"
+      "source": "https://www.drom.ru/catalog/audi/a7/g_2010_1327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2011_Audi_A7_%284G%29_3.0_TFSI_quattro_hatchback_%282016-01-07%29_01.jpg/330px-2011_Audi_A7_%284G%29_3.0_TFSI_quattro_hatchback_%282016-01-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Audi_A7_(4G)_3.0_TFSI_quattro_hatchback_(2016-01-07)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a7/2",
       "name": "Audi A7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a7/g_2017_7946/"
+      "source": "https://www.drom.ru/catalog/audi/a7/g_2017_7946/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2019_Audi_A7_3.0_quattro_Premium_Plus_in_Brilliant_Black%2C_front_left.jpg/330px-2019_Audi_A7_3.0_quattro_Premium_Plus_in_Brilliant_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Audi_A7_3.0_quattro_Premium_Plus_in_Brilliant_Black,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "audi/a8/1",
       "name": "Audi A8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a8/g_1994_5542/"
+      "source": "https://www.drom.ru/catalog/audi/a8/g_1994_5542/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/A8_white.jpg/330px-A8_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A8_white.jpg",
+      "license": "CC BY 2.0",
+      "author": "User: My Hobo Soul",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/a8/2",
       "name": "Audi A8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a8/g_2002_5540/"
+      "source": "https://www.drom.ru/catalog/audi/a8/g_2002_5540/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/2003-2005_Audi_A8_%284E%29_4.2_quattro_sedan_%282011-01-05%29.jpg/330px-2003-2005_Audi_A8_%284E%29_4.2_quattro_sedan_%282011-01-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2005_Audi_A8_(4E)_4.2_quattro_sedan_(2011-01-05).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "audi/a8/3",
       "name": "Audi A8, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a8/g_2009_1260/"
+      "source": "https://www.drom.ru/catalog/audi/a8/g_2009_1260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2012_Audi_A8_%284H%29_4.2_quattro_sedan_%282018-10-12%29_01.jpg/330px-2012_Audi_A8_%284H%29_4.2_quattro_sedan_%282018-10-12%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Audi_A8_(4H)_4.2_quattro_sedan_(2018-10-12)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/a8/4",
       "name": "Audi A8, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/a8/g_2017_7706/"
+      "source": "https://www.drom.ru/catalog/audi/a8/g_2017_7706/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2018_Audi_A8_50_TDi_Quattro_Automatic_3.0_Front.jpg/330px-2018_Audi_A8_50_TDi_Quattro_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_A8_50_TDi_Quattro_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/cabriolet/1",
       "name": "Audi Cabriolet, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/cabriolet/g_1991_21905/"
+      "source": "https://www.drom.ru/catalog/audi/cabriolet/g_1991_21905/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Disfrutando_del_paisaje.JPG/330px-Disfrutando_del_paisaje.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Disfrutando_del_paisaje.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Gaditano76",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "audi/coupe-model/1",
       "name": "Audi Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/coupe-model/g_1980_16120/"
+      "source": "https://www.drom.ru/catalog/audi/coupe-model/g_1980_16120/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1986_Audi_Coup%C3%A9_GT_in_Stone_Gray_Metallic%2C_front_left.jpg/330px-1986_Audi_Coup%C3%A9_GT_in_Stone_Gray_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Audi_Coup%C3%A9_GT_in_Stone_Gray_Metallic,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "audi/coupe-model/2",
       "name": "Audi Coupe, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/coupe-model/g_1988_16119/"
+      "source": "https://www.drom.ru/catalog/audi/coupe-model/g_1988_16119/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Audi_Coup%C3%A9_Typ_89_vorne.png/330px-Audi_Coup%C3%A9_Typ_89_vorne.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Coup%C3%A9_Typ_89_vorne.png",
+      "license": "CC BY-SA 3.0",
+      "author": "Joschi71 at German Wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "audi/e-tron/1",
       "name": "Audi e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/e-tron/g_2018_11653/"
+      "source": "https://www.drom.ru/catalog/audi/e-tron/g_2018_11653/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2020_Audi_e-Tron_Sport_50_Quattro.jpg/330px-2020_Audi_e-Tron_Sport_50_Quattro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Audi_e-Tron_Sport_50_Quattro.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/e-tron_gt/1",
       "name": "Audi e-tron GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/e-tron_gt/g_2021_18481/"
+      "source": "https://www.drom.ru/catalog/audi/e-tron_gt/g_2021_18481/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Audi_e-tron_GT_IMG_5689.jpg/330px-Audi_e-tron_GT_IMG_5689.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_e-tron_GT_IMG_5689.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/e-tron_s/1",
@@ -289,447 +560,883 @@
     {
       "id": "audi/e-tron_sportback/1",
       "name": "Audi e-tron Sportback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/e-tron_sportback/g_2019_12926/"
+      "source": "https://www.drom.ru/catalog/audi/e-tron_sportback/g_2019_12926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Audi_e-tron_Sportback_1X7A6780.jpg/330px-Audi_e-tron_Sportback_1X7A6780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_e-tron_Sportback_1X7A6780.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/e-tron_sportback_s/1",
       "name": "Audi e-tron Sportback S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/e-tron_sportback_s/g_2020_14695/"
+      "source": "https://www.drom.ru/catalog/audi/e-tron_sportback_s/g_2020_14695/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Audi_e-tron_S_Sportback_1X7A6099.jpg/330px-Audi_e-tron_S_Sportback_1X7A6099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_e-tron_S_Sportback_1X7A6099.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/e5_sportback/1",
       "name": "Audi E5 Sportback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/e5_sportback/g_2025_22432/"
+      "source": "https://www.drom.ru/catalog/audi/e5_sportback/g_2025_22432/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/AUDI_E5_SPORTBACK_China.jpg/330px-AUDI_E5_SPORTBACK_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AUDI_E5_SPORTBACK_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/e7x/1",
       "name": "Audi E7X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/e7x/g_2026_24454/"
+      "source": "https://www.drom.ru/catalog/audi/e7x/g_2026_24454/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/AUDI_E7X_China.jpg/330px-AUDI_E7X_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AUDI_E7X_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/nuvolari/1",
       "name": "Audi Nuvolari, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/nuvolari/g_2026_24642/"
+      "source": "https://www.drom.ru/catalog/audi/nuvolari/g_2026_24642/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2026_Audi_Nuvolari.jpg/330px-2026_Audi_Nuvolari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Audi_Nuvolari.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q2/1",
       "name": "Audi Q2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q2/g_2017_16424/"
+      "source": "https://www.drom.ru/catalog/audi/q2/g_2017_16424/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2017_Audi_Q2_Sport_TDi_1.6_Front.jpg/330px-2017_Audi_Q2_Sport_TDi_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Audi_Q2_Sport_TDi_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q2_e-tron/1",
       "name": "Audi Q2 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q2_e-tron/g_2019_16948/"
+      "source": "https://www.drom.ru/catalog/audi/q2_e-tron/g_2019_16948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/AUDI_Q2L_E-TRON_China_%286%29.jpg/330px-AUDI_Q2L_E-TRON_China_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AUDI_Q2L_E-TRON_China_(6).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q3/1",
       "name": "Audi Q3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q3/g_2011_1617/"
+      "source": "https://www.drom.ru/catalog/audi/q3/g_2011_1617/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Audi_Q3_2.0_TDI_quattro_S_tronic_Karibubraun.JPG/330px-Audi_Q3_2.0_TDI_quattro_S_tronic_Karibubraun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q3_2.0_TDI_quattro_S_tronic_Karibubraun.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "audi/q3/2",
       "name": "Audi Q3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q3/g_2018_8543/"
+      "source": "https://www.drom.ru/catalog/audi/q3/g_2018_8543/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Audi_Q3_F3_DSC_7494.jpg/330px-Audi_Q3_F3_DSC_7494.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q3_F3_DSC_7494.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q3/3",
       "name": "Audi Q3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q3/g_2026_25251/"
+      "source": "https://www.drom.ru/catalog/audi/q3/g_2026_25251/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_f_29032026.jpg/330px-Audi_Q3_1.5_TFSI_e-hybrid_S_line_%28FJ%29_%E2%80%93_f_29032026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q3_1.5_TFSI_e-hybrid_S_line_(FJ)_%E2%80%93_f_29032026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/q3_sportback/1",
       "name": "Audi Q3 Sportback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q3_sportback/g_2019_10640/"
+      "source": "https://www.drom.ru/catalog/audi/q3_sportback/g_2019_10640/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Audi_Q3_Sportback_1X7A0175.jpg/330px-Audi_Q3_Sportback_1X7A0175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q3_Sportback_1X7A0175.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q3_sportback/2",
       "name": "Audi Q3 Sportback, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q3_sportback/g_2026_25252/"
+      "source": "https://www.drom.ru/catalog/audi/q3_sportback/g_2026_25252/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Audi_Q3_FJ_Sportback_IMG_7105.jpg/330px-Audi_Q3_FJ_Sportback_IMG_7105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q3_FJ_Sportback_IMG_7105.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q4_e-tron/1",
       "name": "Audi Q4 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q4_e-tron/g_2022_18500/"
+      "source": "https://www.drom.ru/catalog/audi/q4_e-tron/g_2022_18500/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2021_Audi_Q4_e-tron_Sport_35.jpg/330px-2021_Audi_Q4_e-tron_Sport_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Audi_Q4_e-tron_Sport_35.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q4_sportback_e-tron/1",
       "name": "Audi Q4 Sportback e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q4_sportback_e-tron/g_2022_18501/"
+      "source": "https://www.drom.ru/catalog/audi/q4_sportback_e-tron/g_2022_18501/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Audi_Q4_Sportback_e-tron_1X7A0300.jpg/330px-Audi_Q4_Sportback_e-tron_1X7A0300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q4_Sportback_e-tron_1X7A0300.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q5/1",
       "name": "Audi Q5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q5/g_2008_1262/"
+      "source": "https://www.drom.ru/catalog/audi/q5/g_2008_1262/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Audi_Q5_--_03-16-2012.JPG/330px-Audi_Q5_--_03-16-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q5_--_03-16-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "audi/q5/2",
       "name": "Audi Q5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q5/g_2016_7569/"
+      "source": "https://www.drom.ru/catalog/audi/q5/g_2016_7569/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2018_Audi_Q5_S_Line_TDi_Quattro_S-A_2.0_Front.jpg/330px-2018_Audi_Q5_S_Line_TDi_Quattro_S-A_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_Q5_S_Line_TDi_Quattro_S-A_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q5/3",
       "name": "Audi Q5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q5/g_2025_23361/"
+      "source": "https://www.drom.ru/catalog/audi/q5/g_2025_23361/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Audi_Q5_GU_2.0_TDI_IMG_3603.jpg/330px-Audi_Q5_GU_2.0_TDI_IMG_3603.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q5_GU_2.0_TDI_IMG_3603.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q5_e-tron/1",
       "name": "Audi Q5 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q5_e-tron/g_2021_17052/"
+      "source": "https://www.drom.ru/catalog/audi/q5_e-tron/g_2021_17052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Audi_Q5_e-tron_008_%28cropped%29.jpg/330px-Audi_Q5_e-tron_008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q5_e-tron_008_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q5_sportback/1",
       "name": "Audi Q5 Sportback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q5_sportback/g_2020_12215/"
+      "source": "https://www.drom.ru/catalog/audi/q5_sportback/g_2020_12215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Audi_Q5_Sportback_IMG_5021.jpg/330px-Audi_Q5_Sportback_IMG_5021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_IMG_5021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q5_sportback/2",
       "name": "Audi Q5 Sportback, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q5_sportback/g_2025_23363/"
+      "source": "https://www.drom.ru/catalog/audi/q5_sportback/g_2025_23363/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Audi_Q5_Sportback_GU_DSC_9268.jpg/330px-Audi_Q5_Sportback_GU_DSC_9268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_GU_DSC_9268.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q6/1",
       "name": "Audi Q6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q6/g_2022_15880/"
+      "source": "https://www.drom.ru/catalog/audi/q6/g_2022_15880/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2022_SAIC-Audi_Q6.jpg/330px-2022_SAIC-Audi_Q6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_SAIC-Audi_Q6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q6_e-tron/1",
       "name": "Audi Q6 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q6_e-tron/g_2024_25018/"
+      "source": "https://www.drom.ru/catalog/audi/q6_e-tron/g_2024_25018/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Audi_Q6_e-tron_DSC_7829.jpg/330px-Audi_Q6_e-tron_DSC_7829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q6_e-tron_sportback/1",
       "name": "Audi Q6 e-tron Sportback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q6_e-tron_sportback/g_2024_21322/"
+      "source": "https://www.drom.ru/catalog/audi/q6_e-tron_sportback/g_2024_21322/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2026_Audi_Q6_e-Tron_Sportback_rear.jpg/330px-2026_Audi_Q6_e-Tron_Sportback_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Audi_Q6_e-Tron_Sportback_rear.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q7/1",
       "name": "Audi Q7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q7/g_2005_5235/"
+      "source": "https://www.drom.ru/catalog/audi/q7/g_2005_5235/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2007-Audi-Q7.jpg/330px-2007-Audi-Q7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007-Audi-Q7.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "audi/q7/2",
       "name": "Audi Q7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q7/g_2015_3524/"
+      "source": "https://www.drom.ru/catalog/audi/q7/g_2015_3524/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2018_Audi_Q7_3.0_TDI_front.jpg/330px-2018_Audi_Q7_3.0_TDI_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_Q7_3.0_TDI_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q7/3",
       "name": "Audi Q7, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q7/g_2026_24664/"
+      "source": "https://www.drom.ru/catalog/audi/q7/g_2026_24664/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Audi_Q7_%28G8%29_IMG_7161.jpg/330px-Audi_Q7_%28G8%29_IMG_7161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q7_(G8)_IMG_7161.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q8/1",
       "name": "Audi Q8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q8/g_2018_8396/"
+      "source": "https://www.drom.ru/catalog/audi/q8/g_2018_8396/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg/330px-2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q8_e-tron/1",
       "name": "Audi Q8 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q8_e-tron/g_2022_23451/"
+      "source": "https://www.drom.ru/catalog/audi/q8_e-tron/g_2022_23451/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Audi_Q8_e-tron_IAA_2023_1X7A0616.jpg/330px-Audi_Q8_e-tron_IAA_2023_1X7A0616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q8_e-tron_IAA_2023_1X7A0616.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q8_sportback_e-tron/1",
       "name": "Audi Q8 Sportback e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q8_sportback_e-tron/g_2022_23459/"
+      "source": "https://www.drom.ru/catalog/audi/q8_sportback_e-tron/g_2022_23459/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Audi_Q8_e-tron_Sportback_1X7A7094.jpg/330px-Audi_Q8_e-tron_Sportback_1X7A7094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q8_e-tron_Sportback_1X7A7094.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/q9/1",
       "name": "Audi Q9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/q9/g_2026_24900/"
+      "source": "https://www.drom.ru/catalog/audi/q9/g_2026_24900/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Audi_Q9_Auto_Zuerich_2026_IMG_8962.jpg/330px-Audi_Q9_Auto_Zuerich_2026_IMG_8962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q9_Auto_Zuerich_2026_IMG_8962.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/quattro/1",
       "name": "Audi Quattro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/quattro/g_1980_2393/"
+      "source": "https://www.drom.ru/catalog/audi/quattro/g_1980_2393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/1985_Audi_Quattro.jpg/330px-1985_Audi_Quattro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Audi_Quattro.jpg",
+      "license": "CC0",
+      "author": "Calreyn88",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "audi/quattro_sport/1",
       "name": "Audi Quattro Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/quattro_sport/g_1983_20404/"
+      "source": "https://www.drom.ru/catalog/audi/quattro_sport/g_1983_20404/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Paris_-_Bonhams_2017_-_Audi_Quattro_sport_coup%C3%A9_-_1985_-_001.jpg/330px-Paris_-_Bonhams_2017_-_Audi_Quattro_sport_coup%C3%A9_-_1985_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2017_-_Audi_Quattro_sport_coup%C3%A9_-_1985_-_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/r8/1",
       "name": "Audi R8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/r8/g_2006_13954/"
+      "source": "https://www.drom.ru/catalog/audi/r8/g_2006_13954/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2013_Audi_R8_Spyder_Quattro_V10_S-A_5.2_Front.jpg/330px-2013_Audi_R8_Spyder_Quattro_V10_S-A_5.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Audi_R8_Spyder_Quattro_V10_S-A_5.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/r8/2",
       "name": "Audi R8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/r8/g_2015_3570/"
+      "source": "https://www.drom.ru/catalog/audi/r8/g_2015_3570/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2018_Audi_R8_Coupe_V10_plus_Front.jpg/330px-2018_Audi_R8_Coupe_V10_plus_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_R8_Coupe_V10_plus_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs_e-tron_gt/1",
       "name": "Audi RS e-tron GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs_e-tron_gt/g_2021_18492/"
+      "source": "https://www.drom.ru/catalog/audi/rs_e-tron_gt/g_2021_18492/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Audi_RS_e-tron_GT.jpg/330px-Audi_RS_e-tron_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs_q3/1",
       "name": "Audi RS Q3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs_q3/g_2013_7142/"
+      "source": "https://www.drom.ru/catalog/audi/rs_q3/g_2013_7142/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2014_Audi_RS_Q3_TFSi_Quattro_S-A_2.5.jpg/330px-2014_Audi_RS_Q3_TFSi_Quattro_S-A_2.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Audi_RS_Q3_TFSi_Quattro_S-A_2.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs_q3/2",
       "name": "Audi RS Q3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs_q3/g_2019_10379/"
+      "source": "https://www.drom.ru/catalog/audi/rs_q3/g_2019_10379/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Audi_RS_Q3_F3_1X7A7091.jpg/330px-Audi_RS_Q3_F3_1X7A7091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS_Q3_F3_1X7A7091.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs_q3_sportback/1",
       "name": "Audi RS Q3 Sportback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs_q3_sportback/g_2019_10393/"
+      "source": "https://www.drom.ru/catalog/audi/rs_q3_sportback/g_2019_10393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Audi_RS_Q3_Sportback_IMG_4828.jpg/330px-Audi_RS_Q3_Sportback_IMG_4828.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS_Q3_Sportback_IMG_4828.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs_q8/1",
       "name": "Audi RS Q8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs_q8/g_2019_10591/"
+      "source": "https://www.drom.ru/catalog/audi/rs_q8/g_2019_10591/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Audi_RSQ8_IMG_4308.jpg/330px-Audi_RSQ8_IMG_4308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RSQ8_IMG_4308.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs2/1",
       "name": "Audi RS2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs2/g_1994_16118/"
+      "source": "https://www.drom.ru/catalog/audi/rs2/g_1994_16118/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1995_Audi_RS2_Avant_LC25.jpg/330px-1995_Audi_RS2_Avant_LC25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Audi_RS2_Avant_LC25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs3/1",
       "name": "Audi RS3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs3/g_2011_1998/"
+      "source": "https://www.drom.ru/catalog/audi/rs3/g_2011_1998/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Audi_RS3_Sportback_Daytonagrau.JPG/330px-Audi_RS3_Sportback_Daytonagrau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS3_Sportback_Daytonagrau.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "audi/rs3/2",
       "name": "Audi RS3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs3/g_2015_3527/"
+      "source": "https://www.drom.ru/catalog/audi/rs3/g_2015_3527/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Audi_RS3_Sportback_%2851917758436%29.jpg/330px-Audi_RS3_Sportback_%2851917758436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS3_Sportback_(51917758436).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prevot",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "audi/rs3/3",
       "name": "Audi RS3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs3/g_2021_15207/"
+      "source": "https://www.drom.ru/catalog/audi/rs3/g_2021_15207/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Audi_RS3_8Y_IMG_8400.jpg/330px-Audi_RS3_8Y_IMG_8400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS3_8Y_IMG_8400.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs4/1",
       "name": "Audi RS4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs4/g_2000_9211/"
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2000_9211/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Audi-RS4-B5.jpg/330px-Audi-RS4-B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi-RS4-B5.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mas motorentechnik",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "audi/rs4/3",
       "name": "Audi RS4, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs4/g_2005_2308/"
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2005_2308/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2005-03-04_Motorshow_Geneva_052_%28cropped%29.JPG/330px-2005-03-04_Motorshow_Geneva_052_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-03-04_Motorshow_Geneva_052_(cropped).JPG",
+      "license": "CC BY 3.0",
+      "author": "Norbert Aepli, Switzerland ( User:Noebu )",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "audi/rs4/4",
       "name": "Audi RS4, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs4/g_2012_1983/"
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2012_1983/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2013_Audi_RS4_Avant_front.jpg/330px-2013_Audi_RS4_Avant_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Audi_RS4_Avant_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs4/5",
       "name": "Audi RS4, 5 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs4/g_2017_7879/"
+      "source": "https://www.drom.ru/catalog/audi/rs4/g_2017_7879/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2018_Audi_RS4_TFSi_Quattro_Automatic_2.9.jpg/330px-2018_Audi_RS4_TFSi_Quattro_Automatic_2.9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_RS4_TFSi_Quattro_Automatic_2.9.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs5/1",
       "name": "Audi RS5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs5/g_2010_7146/"
+      "source": "https://www.drom.ru/catalog/audi/rs5/g_2010_7146/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Audi_RS5_Coup%C3%A9_8T_IMG_3026.jpg/330px-Audi_RS5_Coup%C3%A9_8T_IMG_3026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS5_Coup%C3%A9_8T_IMG_3026.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs5/2",
       "name": "Audi RS5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs5/g_2017_7640/"
+      "source": "https://www.drom.ru/catalog/audi/rs5/g_2017_7640/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2018_Twin_Cities_Auto_Show_%2826867420468%29_%28cropped%29.jpg/330px-2018_Twin_Cities_Auto_Show_%2826867420468%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Twin_Cities_Auto_Show_(26867420468)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/rs5/3",
       "name": "Audi RS5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs5/g_2026_24198/"
+      "source": "https://www.drom.ru/catalog/audi/rs5/g_2026_24198/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Audi_RS5_B10_IMG_7872.jpg/330px-Audi_RS5_B10_IMG_7872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS5_B10_IMG_7872.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs6/2",
       "name": "Audi RS6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs6/g_2002_11150/"
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2002_11150/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Blue_Audi_RS6_C5_sedan_fl.jpg/330px-Blue_Audi_RS6_C5_sedan_fl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Blue_Audi_RS6_C5_sedan_fl.jpg",
+      "license": "CC BY 2.0",
+      "author": "The Car Spy",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/rs6/3",
       "name": "Audi RS6, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs6/g_2008_11140/"
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2008_11140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Audi_RS6_-_Flickr_-_Alexandre_Pr%C3%A9vot_%289%29_%28cropped%29.jpg/330px-Audi_RS6_-_Flickr_-_Alexandre_Pr%C3%A9vot_%289%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS6_-_Flickr_-_Alexandre_Pr%C3%A9vot_(9)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "audi/rs6/4",
       "name": "Audi RS6, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs6/g_2013_7143/"
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2013_7143/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2015_Audi_RS6_Avant_TFSi_Quattro_Automatic_4.0_Front.jpg/330px-2015_Audi_RS6_Avant_TFSi_Quattro_Automatic_4.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Audi_RS6_Avant_TFSi_Quattro_Automatic_4.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs6/5",
       "name": "Audi RS6, 5 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs6/g_2019_10309/"
+      "source": "https://www.drom.ru/catalog/audi/rs6/g_2019_10309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Audi_RS6_Avant_C8_IMG_0344.jpg/330px-Audi_RS6_Avant_C8_IMG_0344.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_C8_IMG_0344.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/rs7/1",
       "name": "Audi RS7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs7/g_2013_7144/"
+      "source": "https://www.drom.ru/catalog/audi/rs7/g_2013_7144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2014_Audi_RS7.jpg/330px-2014_Audi_RS7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Audi_RS7.jpg",
+      "license": "CC BY 2.0",
+      "author": "Sarah Larson from Ann Arbor, MI, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/rs7/2",
       "name": "Audi RS7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/rs7/g_2019_10377/"
+      "source": "https://www.drom.ru/catalog/audi/rs7/g_2019_10377/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Audi_RS7_C8_at_IAA_2019_IMG_0307.jpg/330px-Audi_RS7_C8_at_IAA_2019_IMG_0307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS7_C8_at_IAA_2019_IMG_0307.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s1/1",
       "name": "Audi S1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s1/g_2014_20143/"
+      "source": "https://www.drom.ru/catalog/audi/s1/g_2014_20143/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Audi_S1_Sportback_IMG_3210.jpg/330px-Audi_S1_Sportback_IMG_3210.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S1_Sportback_IMG_3210.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s2/1",
       "name": "Audi S2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s2/g_1993_16117/"
+      "source": "https://www.drom.ru/catalog/audi/s2/g_1993_16117/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Audi_S2_Avant_in_Canada.jpg/330px-Audi_S2_Avant_in_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S2_Avant_in_Canada.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ralleyquattro",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s3/1",
       "name": "Audi S3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s3/g_1999_19503/"
+      "source": "https://www.drom.ru/catalog/audi/s3/g_1999_19503/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Audi_S3_2003_dolphingray.jpg/330px-Audi_S3_2003_dolphingray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S3_2003_dolphingray.jpg",
+      "license": "CC BY-SA 2.5",
+      "author": "Afrank99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
     },
     {
       "id": "audi/s3/2",
       "name": "Audi S3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s3/g_2008_1309/"
+      "source": "https://www.drom.ru/catalog/audi/s3/g_2008_1309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/AudiS3_8P_front.jpg/330px-AudiS3_8P_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AudiS3_8P_front.jpg",
+      "license": "Public domain",
+      "author": "Camelboy at English Wikipedia"
     },
     {
       "id": "audi/s3/3",
       "name": "Audi S3, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s3/g_2014_2384/"
+      "source": "https://www.drom.ru/catalog/audi/s3/g_2014_2384/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2014_Audi_S3_%288V_MY14%29_quattro_Sportback_5-door_hatchback_%282015-07-24%29.jpg/330px-2014_Audi_S3_%288V_MY14%29_quattro_Sportback_5-door_hatchback_%282015-07-24%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Audi_S3_(8V_MY14)_quattro_Sportback_5-door_hatchback_(2015-07-24).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "audi/s3/4",
       "name": "Audi S3, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s3/g_2020_13740/"
+      "source": "https://www.drom.ru/catalog/audi/s3/g_2020_13740/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Audi_S3_8Y_IMG_5286.jpg/330px-Audi_S3_8Y_IMG_5286.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S3_8Y_IMG_5286.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s4/1",
       "name": "Audi S4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s4/g_1991_15272/"
+      "source": "https://www.drom.ru/catalog/audi/s4/g_1991_15272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1st-Audi-S4.jpg/330px-1st-Audi-S4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Audi-S4.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "audi/s4/2",
       "name": "Audi S4, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s4/g_1997_15271/"
+      "source": "https://www.drom.ru/catalog/audi/s4/g_1997_15271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Audis4avant_b5.jpg/330px-Audis4avant_b5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audis4avant_b5.jpg",
+      "license": "Public domain",
+      "author": "WikiPimpi"
     },
     {
       "id": "audi/s4/3",
       "name": "Audi S4, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s4/g_2004_15933/"
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2004_15933/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Audi_S4_Cabriolet_-_Flickr_-_The_Car_Spy_%2823%29.jpg/330px-Audi_S4_Cabriolet_-_Flickr_-_The_Car_Spy_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S4_Cabriolet_-_Flickr_-_The_Car_Spy_(23).jpg",
+      "license": "CC BY 2.0",
+      "author": "The Car Spy",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/s4/4",
       "name": "Audi S4, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s4/g_2006_9222/"
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2006_9222/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/AudiS4_B7_Avant_front.jpg/330px-AudiS4_B7_Avant_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AudiS4_B7_Avant_front.jpg",
+      "license": "Public domain",
+      "author": "WikiPimpi at German Wikipedia"
     },
     {
       "id": "audi/s4/5",
       "name": "Audi S4, 5 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s4/g_2008_9723/"
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2008_9723/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Audi_S4_Avant_%288661161216%29_%28cropped%29.jpg/330px-Audi_S4_Avant_%288661161216%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S4_Avant_(8661161216)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Shawn Jooste",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/s4/6",
       "name": "Audi S4, 6 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s4/g_2016_18668/"
+      "source": "https://www.drom.ru/catalog/audi/s4/g_2016_18668/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2017_Audi_S4_TFSi_Quattro_Automatic_Sedan_3.0_Front.jpg/330px-2017_Audi_S4_TFSi_Quattro_Automatic_Sedan_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Audi_S4_TFSi_Quattro_Automatic_Sedan_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s5/1",
       "name": "Audi S5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s5/g_2007_9476/"
+      "source": "https://www.drom.ru/catalog/audi/s5/g_2007_9476/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Audi_S5_-_Flickr_-_Alexandre_Pr%C3%A9vot_%285%29_%28cropped%29.jpg/330px-Audi_S5_-_Flickr_-_Alexandre_Pr%C3%A9vot_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S5_-_Flickr_-_Alexandre_Pr%C3%A9vot_(5)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "audi/s5/2",
       "name": "Audi S5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s5/g_2016_6761/"
+      "source": "https://www.drom.ru/catalog/audi/s5/g_2016_6761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2018_Audi_S5_sedan_front_4.11.18.jpg/330px-2018_Audi_S5_sedan_front_4.11.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_S5_sedan_front_4.11.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s5/3",
       "name": "Audi S5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s5/g_2025_23312/"
+      "source": "https://www.drom.ru/catalog/audi/s5/g_2025_23312/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Audi_S5_%28B10%29_%E2%80%93_f_29052025.jpg/330px-Audi_S5_%28B10%29_%E2%80%93_f_29052025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S5_(B10)_%E2%80%93_f_29052025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/s6/1",
       "name": "Audi S6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s6/g_1994_11172/"
+      "source": "https://www.drom.ru/catalog/audi/s6/g_1994_11172/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Audi_S6_C4.jpg/330px-Audi_S6_C4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S6_C4.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s6/2",
       "name": "Audi S6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s6/g_1997_11170/"
+      "source": "https://www.drom.ru/catalog/audi/s6/g_1997_11170/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2003_Audi_S6_C5_%28Typ_4B%29_%284383585474%29.jpg/330px-2003_Audi_S6_C5_%28Typ_4B%29_%284383585474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Audi_S6_C5_(Typ_4B)_(4383585474).jpg",
+      "license": "CC BY 2.0",
+      "author": "Spanish Coches",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/s6/3",
       "name": "Audi S6, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s6/g_2004_11165/"
+      "source": "https://www.drom.ru/catalog/audi/s6/g_2004_11165/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/AudiS6av_%28cropped%29.JPG/330px-AudiS6av_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AudiS6av_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Ton1~commonswiki",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "audi/s6/4",
       "name": "Audi S6, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s6/g_2011_7049/"
+      "source": "https://www.drom.ru/catalog/audi/s6/g_2011_7049/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Audi_S6_Avant_%28C7%29_%E2%80%93_Frontansicht%2C_7._September_2013%2C_M%C3%BCnster.jpg/330px-Audi_S6_Avant_%28C7%29_%E2%80%93_Frontansicht%2C_7._September_2013%2C_M%C3%BCnster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S6_Avant_(C7)_%E2%80%93_Frontansicht,_7._September_2013,_M%C3%BCnster.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/s6/5",
       "name": "Audi S6, 5 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s6/g_2019_11565/"
+      "source": "https://www.drom.ru/catalog/audi/s6/g_2019_11565/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Audi_S6_Avant_C8_IMG_1974.jpg/330px-Audi_S6_Avant_C8_IMG_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S6_Avant_C8_IMG_1974.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s6_e-tron/1",
       "name": "Audi S6 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s6_e-tron/g_2024_23481/"
+      "source": "https://www.drom.ru/catalog/audi/s6_e-tron/g_2024_23481/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2025_Audi_S6_Sportback_e-tron.jpg/330px-2025_Audi_S6_Sportback_e-tron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Audi_S6_Sportback_e-tron.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s7/1",
       "name": "Audi S7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s7/g_2012_7145/"
+      "source": "https://www.drom.ru/catalog/audi/s7/g_2012_7145/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Audi_S7_Sportback_4.0_TFSI_quattro_S_tronic.JPG/330px-Audi_S7_Sportback_4.0_TFSI_quattro_S_tronic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S7_Sportback_4.0_TFSI_quattro_S_tronic.JPG",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "audi/s7/2",
       "name": "Audi S7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s7/g_2019_11566/"
+      "source": "https://www.drom.ru/catalog/audi/s7/g_2019_11566/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Audi_S7_C8_1X7A6224.jpg/330px-Audi_S7_C8_1X7A6224.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S7_C8_1X7A6224.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/s8/1",
       "name": "Audi S8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s8/g_1996_11184/"
+      "source": "https://www.drom.ru/catalog/audi/s8/g_1996_11184/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Audi_S8_D2_%28Typ_4D%29_%283962439095%29.jpg/330px-Audi_S8_D2_%28Typ_4D%29_%283962439095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S8_D2_(Typ_4D)_(3962439095).jpg",
+      "license": "CC BY 2.0",
+      "author": "Spanish Coches",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "audi/s8/2",
       "name": "Audi S8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s8/g_2006_11181/"
+      "source": "https://www.drom.ru/catalog/audi/s8/g_2006_11181/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2007-Audi-S8.jpg/330px-2007-Audi-S8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007-Audi-S8.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "audi/s8/3",
       "name": "Audi S8, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s8/g_2011_7052/"
+      "source": "https://www.drom.ru/catalog/audi/s8/g_2011_7052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Audi_-_S8_-_Mondial_de_l%27Automobile_de_Paris_2012_-_203.jpg/330px-Audi_-_S8_-_Mondial_de_l%27Automobile_de_Paris_2012_-_203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_-_S8_-_Mondial_de_l%27Automobile_de_Paris_2012_-_203.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "audi/s8/4",
       "name": "Audi S8, 4 поколение",
-      "source": "https://www.drom.ru/catalog/audi/s8/g_2019_11105/"
+      "source": "https://www.drom.ru/catalog/audi/s8/g_2019_11105/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Audi_S8_D5_IMG_3491.jpg/330px-Audi_S8_D5_IMG_3491.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S8_D5_IMG_3491.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq2/1",
       "name": "Audi SQ2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq2/g_2019_21624/"
+      "source": "https://www.drom.ru/catalog/audi/sq2/g_2019_21624/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2019_Audi_SQ2_TFSi_S_tronic_2.0_Front.jpg/330px-2019_Audi_SQ2_TFSi_S_tronic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Audi_SQ2_TFSi_S_tronic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq5/1",
       "name": "Audi SQ5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq5/g_2013_2084/"
+      "source": "https://www.drom.ru/catalog/audi/sq5/g_2013_2084/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Audi_SQ5_TDI_%28Facelift%29_%E2%80%93_Frontansicht%2C_27._April_2014%2C_D%C3%BCsseldorf.jpg/330px-Audi_SQ5_TDI_%28Facelift%29_%E2%80%93_Frontansicht%2C_27._April_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ5_TDI_(Facelift)_%E2%80%93_Frontansicht,_27._April_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "audi/sq5/2",
       "name": "Audi SQ5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq5/g_2016_7571/"
+      "source": "https://www.drom.ru/catalog/audi/sq5/g_2016_7571/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2018_Audi_SQ5_TFSi_Quattro_Automatic_3.0_Front.jpg/330px-2018_Audi_SQ5_TFSi_Quattro_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_SQ5_TFSi_Quattro_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq5/3",
       "name": "Audi SQ5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq5/g_2025_23362/"
+      "source": "https://www.drom.ru/catalog/audi/sq5/g_2025_23362/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Audi_SQ5_%28GU%29_Rutesheimer_Autoschau_2025_DSC_9176.jpg/330px-Audi_SQ5_%28GU%29_Rutesheimer_Autoschau_2025_DSC_9176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ5_(GU)_Rutesheimer_Autoschau_2025_DSC_9176.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq5_sportback/1",
       "name": "Audi SQ5 Sportback, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq5_sportback/g_2020_14880/"
+      "source": "https://www.drom.ru/catalog/audi/sq5_sportback/g_2020_14880/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Audi_SQ5_Sportback_IMG_4932.jpg/330px-Audi_SQ5_Sportback_IMG_4932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ5_Sportback_IMG_4932.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq5_sportback/2",
       "name": "Audi SQ5 Sportback, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq5_sportback/g_2025_23364/"
+      "source": "https://www.drom.ru/catalog/audi/sq5_sportback/g_2025_23364/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Audi_SQ5_Sportback_GU_DSC_9369.jpg/330px-Audi_SQ5_Sportback_GU_DSC_9369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ5_Sportback_GU_DSC_9369.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq5_sportback/3",
@@ -739,7 +1446,12 @@
     {
       "id": "audi/sq6_e-tron/1",
       "name": "Audi SQ6 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq6_e-tron/g_2023_23486/"
+      "source": "https://www.drom.ru/catalog/audi/sq6_e-tron/g_2023_23486/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Audi_SQ6_e-tron_Automesse_Ludwigsburg_2024_IMG_1395.jpg/330px-Audi_SQ6_e-tron_Automesse_Ludwigsburg_2024_IMG_1395.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ6_e-tron_Automesse_Ludwigsburg_2024_IMG_1395.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq6_e-tron_sportback/1",
@@ -749,7 +1461,12 @@
     {
       "id": "audi/sq7/1",
       "name": "Audi SQ7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq7/g_2016_6763/"
+      "source": "https://www.drom.ru/catalog/audi/sq7/g_2016_6763/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2018_Audi_SQ7_front.jpg/330px-2018_Audi_SQ7_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_SQ7_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq7/3",
@@ -759,22 +1476,42 @@
     {
       "id": "audi/sq8/1",
       "name": "Audi SQ8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq8/g_2019_11513/"
+      "source": "https://www.drom.ru/catalog/audi/sq8/g_2019_11513/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Audi_SQ8_IMG_4425.jpg/330px-Audi_SQ8_IMG_4425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ8_IMG_4425.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq8/2",
       "name": "Audi SQ8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq8/g_2023_19242/"
+      "source": "https://www.drom.ru/catalog/audi/sq8/g_2023_19242/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Audi_SQ8_Facelift_Auto_Zuerich_2023_1X7A1108.jpg/330px-Audi_SQ8_Facelift_Auto_Zuerich_2023_1X7A1108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ8_Facelift_Auto_Zuerich_2023_1X7A1108.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq8_e-tron/1",
       "name": "Audi SQ8 e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq8_e-tron/g_2022_20795/"
+      "source": "https://www.drom.ru/catalog/audi/sq8_e-tron/g_2022_20795/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Audi_SQ8_e-tron_IMG_1780.jpg/330px-Audi_SQ8_e-tron_IMG_1780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ8_e-tron_IMG_1780.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq8_sportback_e-tron/1",
       "name": "Audi SQ8 Sportback e-tron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/sq8_sportback_e-tron/g_2022_20794/"
+      "source": "https://www.drom.ru/catalog/audi/sq8_sportback_e-tron/g_2022_20794/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Audi_SQ8_e-tron_Sportback_Auto_Zuerich_2023_1X7A1351.jpg/330px-Audi_SQ8_e-tron_Sportback_Auto_Zuerich_2023_1X7A1351.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_SQ8_e-tron_Sportback_Auto_Zuerich_2023_1X7A1351.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/sq9/1",
@@ -784,42 +1521,79 @@
     {
       "id": "audi/tt/1",
       "name": "Audi TT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/tt/g_1998_9214/"
+      "source": "https://www.drom.ru/catalog/audi/tt/g_1998_9214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2000_Audi_TT_Quattro_1.8_Front.jpg/330px-2000_Audi_TT_Quattro_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Audi_TT_Quattro_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/tt/2",
       "name": "Audi TT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/tt/g_2007_6852/"
+      "source": "https://www.drom.ru/catalog/audi/tt/g_2007_6852/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2007_Audi_TT_%288J%29_3.2_quattro_coupe_%282015-11-11%29_01.jpg/330px-2007_Audi_TT_%288J%29_3.2_quattro_coupe_%282015-11-11%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Audi_TT_(8J)_3.2_quattro_coupe_(2015-11-11)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "audi/tt/3",
       "name": "Audi TT, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/tt/g_2014_3573/"
+      "source": "https://www.drom.ru/catalog/audi/tt/g_2014_3573/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2018_Audi_TT_Sport_TFSi_1.8_Front.jpg/330px-2018_Audi_TT_Sport_TFSi_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_TT_Sport_TFSi_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/tt_rs/2",
       "name": "Audi TT RS, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/tt_rs/g_2009_1325/"
+      "source": "https://www.drom.ru/catalog/audi/tt_rs/g_2009_1325/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Audi_TT_RS_-_Flickr_-_Alexandre_Pr%C3%A9vot_%289%29_%28cropped%29.jpg/330px-Audi_TT_RS_-_Flickr_-_Alexandre_Pr%C3%A9vot_%289%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_TT_RS_-_Flickr_-_Alexandre_Pr%C3%A9vot_(9)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "audi/tt_rs/3",
       "name": "Audi TT RS, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/tt_rs/g_2016_7509/"
+      "source": "https://www.drom.ru/catalog/audi/tt_rs/g_2016_7509/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2018_Audi_TT_RS_Coupe.jpg/330px-2018_Audi_TT_RS_Coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Audi_TT_RS_Coupe.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/tts/2",
       "name": "Audi TTS, 2 поколение",
-      "source": "https://www.drom.ru/catalog/audi/tts/g_2008_1323/"
+      "source": "https://www.drom.ru/catalog/audi/tts/g_2008_1323/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2014_Audi_TTS_%288J_MY14%29_quattro_coupe_%282015-12-07%29_01.jpg/330px-2014_Audi_TTS_%288J_MY14%29_quattro_coupe_%282015-12-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Audi_TTS_(8J_MY14)_quattro_coupe_(2015-12-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "audi/tts/3",
       "name": "Audi TTS, 3 поколение",
-      "source": "https://www.drom.ru/catalog/audi/tts/g_2014_3792/"
+      "source": "https://www.drom.ru/catalog/audi/tts/g_2014_3792/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2016_Audi_TTS_TFSi_Quattro_S-A_2.0_Front.jpg/330px-2016_Audi_TTS_TFSi_Quattro_S-A_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Audi_TTS_TFSi_Quattro_S-A_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "audi/v8/1",
       "name": "Audi V8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/audi/v8/g_1988_2387/"
+      "source": "https://www.drom.ru/catalog/audi/v8/g_1988_2387/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Audi_V8Quattro.jpg/330px-Audi_V8Quattro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_V8Quattro.jpg",
+      "license": "Public domain",
+      "author": "Jagvar"
     }
   ]
 }

@@ -4,57 +4,111 @@
     {
       "id": "mitsuoka/buddy/1",
       "name": "Mitsuoka Buddy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/buddy/g_2020_12512/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/buddy/g_2020_12512/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mitsuoka_Buddy_20DX_%286BA-MXAA54%29_front.jpg/330px-Mitsuoka_Buddy_20DX_%286BA-MXAA54%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Buddy_20DX_(6BA-MXAA54)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsuoka/galue/1",
       "name": "Mitsuoka Galue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_1996_830/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_1996_830/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mitsuoka_Galue_I.jpg/330px-Mitsuoka_Galue_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_I.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsuoka/galue/2",
       "name": "Mitsuoka Galue, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_1999_833/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_1999_833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mitsuoka_Galue_II_%28Y34%29_front.JPG/330px-Mitsuoka_Galue_II_%28Y34%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_II_(Y34)_front.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsuoka/galue/3",
       "name": "Mitsuoka Galue, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2005_897/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2005_897/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mitsuoka_Galue_350LX_%28CBA-PY50%29_front.JPG/330px-Mitsuoka_Galue_350LX_%28CBA-PY50%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_350LX_(CBA-PY50)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/galue/4",
       "name": "Mitsuoka Galue, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2010_1355/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2010_1355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mitsuoka_Galue_IV_front.JPG/330px-Mitsuoka_Galue_IV_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_IV_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/galue/5",
       "name": "Mitsuoka Galue, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2015_3843/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue/g_2015_3843/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mitsuoka_Galue_25LX_%2715_%281%29.jpg/330px-Mitsuoka_Galue_25LX_%2715_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_25LX_%2715_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/galue_classic/3",
       "name": "Mitsuoka Galue Classic, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue_classic/g_2010_1249/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue_classic/g_2010_1249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mitsuoka_Galue_Classic_15LX_%28DBA-NZE141%29_front.jpg/330px-Mitsuoka_Galue_Classic_15LX_%28DBA-NZE141%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_Classic_15LX_(DBA-NZE141)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/galue-iii/3",
       "name": "Mitsuoka Galue Convertible, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue-iii/g_2007_1215/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue-iii/g_2007_1215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mitsuoka_Galue_Convertible_%2707_%281%29.jpg/330px-Mitsuoka_Galue_Convertible_%2707_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_Convertible_%2707_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/galue204/3",
       "name": "Mitsuoka Galue204, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/galue204/g_2008_1181/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/galue204/g_2008_1181/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mitsuoka_Galue_2-04_front.JPG/330px-Mitsuoka_Galue_2-04_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Galue_2-04_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/himiko/1",
       "name": "Mitsuoka Himiko, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/himiko/g_2008_1206/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/himiko/g_2008_1206/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mitsuoka_Himiko.jpg/330px-Mitsuoka_Himiko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Himiko.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/himiko/2",
       "name": "Mitsuoka Himiko, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/himiko/g_2018_8208/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/himiko/g_2018_8208/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mitsuoka_Himiko_S-Leather_Package_%285BA-ND5RC_tuned%29.jpg/330px-Mitsuoka_Himiko_S-Leather_Package_%285BA-ND5RC_tuned%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Himiko_S-Leather_Package_(5BA-ND5RC_tuned).jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/la1/1",
@@ -64,47 +118,91 @@
     {
       "id": "mitsuoka/le-seyde/2",
       "name": "Mitsuoka Le-Seyde, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/le-seyde/g_2000_8030/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/le-seyde/g_2000_8030/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mitsuoka_Le-Seyde_%2700_%281%29.jpg/330px-Mitsuoka_Le-Seyde_%2700_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Le-Seyde_%2700_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/like/1",
       "name": "Mitsuoka Like, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/like/g_2010_1328/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/like/g_2010_1328/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/The_frontview_of_Mitsuoka_Like_%28HA3WLDDB%29.JPG/330px-The_frontview_of_Mitsuoka_Like_%28HA3WLDDB%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Mitsuoka_Like_(HA3WLDDB).JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/m55/1",
       "name": "Mitsuoka M55, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/m55/g_2023_21659/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/m55/g_2023_21659/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Mitsuoka_M55_1st_Edition_%2726_%281%29.jpg/330px-Mitsuoka_M55_1st_Edition_%2726_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_M55_1st_Edition_%2726_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/micro_car/1",
       "name": "Mitsuoka Micro Car, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/micro_car/g_1998_837/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/micro_car/g_1998_837/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mitsuoka_MC-1.JPG/330px-Mitsuoka_MC-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_MC-1.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Yuri AMbox",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mitsuoka/nouera/1",
       "name": "Mitsuoka Nouera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/nouera/g_2003_835/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/nouera/g_2003_835/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Mitsuoka_Nouera_%2704_%281%29.jpg/330px-Mitsuoka_Nouera_%2704_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Nouera_%2704_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/nouera/2",
       "name": "Mitsuoka Nouera, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/nouera/g_2008_1207/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/nouera/g_2008_1207/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mitsuoka_DBA-NZE141_Nouera_15LX.jpg/330px-Mitsuoka_DBA-NZE141_Nouera_15LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_DBA-NZE141_Nouera_15LX.jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/orochi/1",
       "name": "Mitsuoka Orochi, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/orochi/g_2006_1114/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/orochi/g_2006_1114/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2009_Mitsuoka_Orochi_3.3_V6_%2854175538607%29.jpg/330px-2009_Mitsuoka_Orochi_3.3_V6_%2854175538607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Mitsuoka_Orochi_3.3_V6_(54175538607).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsuoka/ray/1",
       "name": "Mitsuoka Ray, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/ray/g_1996_842/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/ray/g_1996_842/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/1st_generation_Mitsuoka_Ray.jpg/330px-1st_generation_Mitsuoka_Ray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_generation_Mitsuoka_Ray.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "mitsuoka/ray/2",
       "name": "Mitsuoka Ray, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/ray/g_1999_844/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/ray/g_1999_844/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_frontview_of_Mitsuoka_Ray_II_660_base-grade.JPG/330px-The_frontview_of_Mitsuoka_Ray_II_660_base-grade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Mitsuoka_Ray_II_660_base-grade.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/ray/3",
@@ -114,52 +212,102 @@
     {
       "id": "mitsuoka/rock_star/1",
       "name": "Mitsuoka Rock Star, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/rock_star/g_2018_9304/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/rock_star/g_2018_9304/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mitsuoka_Rockstar_%285BA-ND5RC_tuned%29_front.jpg/330px-Mitsuoka_Rockstar_%285BA-ND5RC_tuned%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Rockstar_(5BA-ND5RC_tuned)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsuoka/ryoga/1",
       "name": "Mitsuoka Ryoga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/ryoga/g_1998_839/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/ryoga/g_1998_839/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mitsuoka_Ryoga_Sedan_1.8_%28P11%29_at_night_front.JPG/330px-Mitsuoka_Ryoga_Sedan_1.8_%28P11%29_at_night_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Ryoga_Sedan_1.8_(P11)_at_night_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/ryoga/2",
       "name": "Mitsuoka Ryoga, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/ryoga/g_2001_840/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/ryoga/g_2001_840/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2nd_generation_Mitsuoka_Ryoga_front.JPG/330px-2nd_generation_Mitsuoka_Ryoga_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_generation_Mitsuoka_Ryoga_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/ryugi/1",
       "name": "Mitsuoka Ryugi, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/ryugi/g_2014_2234/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/ryugi/g_2014_2234/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mitsuoka_Ryugi_15DX_%2715_%281%29.jpg/330px-Mitsuoka_Ryugi_15DX_%2715_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Ryugi_15DX_%2715_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/viewt/1",
       "name": "Mitsuoka Viewt, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_1995_836/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_1995_836/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mitsuoka_Viewt_1st-gen_%28front%29.png/330px-Mitsuoka_Viewt_1st-gen_%28front%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Viewt_1st-gen_(front).png",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/viewt/2",
       "name": "Mitsuoka Viewt, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2005_898/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2005_898/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mitsuoka_Viewt_%28K12%29_front.JPG/330px-Mitsuoka_Viewt_%28K12%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Viewt_(K12)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/viewt/3",
       "name": "Mitsuoka Viewt, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2012_1653/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2012_1653/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_frontview_of_Mitsuoka_Viewt_12ST_%28K13%29.jpg/330px-The_frontview_of_Mitsuoka_Viewt_12ST_%28K13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Mitsuoka_Viewt_12ST_(K13).jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/viewt/4",
       "name": "Mitsuoka Viewt, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2023_17362/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/viewt/g_2023_17362/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mitsuoka_Viewt_story_15DX_2WD_%285BA-MXPA10%29_front.jpg/330px-Mitsuoka_Viewt_story_15DX_2WD_%285BA-MXPA10%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Viewt_story_15DX_2WD_(5BA-MXPA10)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsuoka/yuga/1",
       "name": "Mitsuoka Yuga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/yuga/g_2000_838/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/yuga/g_2000_838/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mitsuoka_Yuga_front.JPG/330px-Mitsuoka_Yuga_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Yuga_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mitsuoka/zero_1/1",
       "name": "Mitsuoka Zero 1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsuoka/zero_1/g_1996_834/"
+      "source": "https://www.drom.ru/catalog/mitsuoka/zero_1/g_1996_834/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Mitsuoka_Zero1_Classic_Type_F_%281%29_%2796.jpg/330px-Mitsuoka_Zero1_Classic_Type_F_%281%29_%2796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsuoka_Zero1_Classic_Type_F_(1)_%2796.jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

@@ -4,177 +4,336 @@
     {
       "id": "mercury/cougar/1",
       "name": "Mercury Cougar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1966_17058/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1966_17058/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/1967_Mercury_Cougar%2C_front_right%2C_06-15-2024.jpg/330px-1967_Mercury_Cougar%2C_front_right%2C_06-15-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1967_Mercury_Cougar,_front_right,_06-15-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/cougar/2",
       "name": "Mercury Cougar, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1970_17063/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1970_17063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/1971_Mercury_Cougar.jpg/330px-1971_Mercury_Cougar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1971_Mercury_Cougar.jpg",
+      "license": "Public domain",
+      "author": "Chuckharris42 at English Wikipedia"
     },
     {
       "id": "mercury/cougar/3",
       "name": "Mercury Cougar, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1973_17065/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1973_17065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Mercury_Cougar_XR-7_2-Door_Hardtop.jpg/330px-Mercury_Cougar_XR-7_2-Door_Hardtop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercury_Cougar_XR-7_2-Door_Hardtop.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "GTHO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/cougar/4",
       "name": "Mercury Cougar, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1976_17066/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1976_17066/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/1979_Mercury_Cougar_XR-7%2C_front_right.jpg/330px-1979_Mercury_Cougar_XR-7%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Mercury_Cougar_XR-7,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/cougar/5",
       "name": "Mercury Cougar, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1979_17069/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1979_17069/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/RedMercuryCougarSide.jpg/330px-RedMercuryCougarSide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RedMercuryCougarSide.jpg",
+      "license": "Public domain",
+      "author": "Ryanandlenny"
     },
     {
       "id": "mercury/cougar/6",
       "name": "Mercury Cougar, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1983_14088/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1983_14088/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/1983_Mercury_Cougar_LS_in_Medium_Red%2C_Rear_Right%2C_05-23-2022.jpg/330px-1983_Mercury_Cougar_LS_in_Medium_Red%2C_Rear_Right%2C_05-23-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Mercury_Cougar_LS_in_Medium_Red,_Rear_Right,_05-23-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/cougar/7",
       "name": "Mercury Cougar, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1988_14089/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1988_14089/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/89-90_Mercury_Cougar.jpg/330px-89-90_Mercury_Cougar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:89-90_Mercury_Cougar.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/cougar/8",
       "name": "Mercury Cougar, 8 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1998_12577/"
+      "source": "https://www.drom.ru/catalog/mercury/cougar/g_1998_12577/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/2001-2002_Mercury_Cougar_--_03-30-2011.jpg/330px-2001-2002_Mercury_Cougar_--_03-30-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2002_Mercury_Cougar_--_03-30-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/grand_marquis/1",
       "name": "Mercury Grand Marquis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1979_11349/"
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1979_11349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1983_Mercury_Grand_Marquis_LS_2-Door.jpg/330px-1983_Mercury_Grand_Marquis_LS_2-Door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Mercury_Grand_Marquis_LS_2-Door.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Matt G. Mantik",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mercury/grand_marquis/2",
       "name": "Mercury Grand Marquis, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1990_11350/"
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1990_11350/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Mercury_Grand_Marquis_LS_1993_%28cropped%29.jpg/330px-Mercury_Grand_Marquis_LS_1993_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercury_Grand_Marquis_LS_1993_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Cimare",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/grand_marquis/3",
       "name": "Mercury Grand Marquis, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1997_11352/"
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_1997_11352/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/1998-2002_Mercury_Grand_Marquis_--_09-27-2010_1.jpg/330px-1998-2002_Mercury_Grand_Marquis_--_09-27-2010_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2002_Mercury_Grand_Marquis_--_09-27-2010_1.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/grand_marquis/4",
       "name": "Mercury Grand Marquis, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_2002_11353/"
+      "source": "https://www.drom.ru/catalog/mercury/grand_marquis/g_2002_11353/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2005_Mercury_Grand_Marquis_30th_Anniversary_Edition_--_06-02-2011.jpg/330px-2005_Mercury_Grand_Marquis_30th_Anniversary_Edition_--_06-02-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Mercury_Grand_Marquis_30th_Anniversary_Edition_--_06-02-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/mariner/1",
       "name": "Mercury Mariner, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/mariner/g_2004_13328/"
+      "source": "https://www.drom.ru/catalog/mercury/mariner/g_2004_13328/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2005-07_Mercury_Mariner.jpg/330px-2005-07_Mercury_Mariner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-07_Mercury_Mariner.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/mariner/2",
       "name": "Mercury Mariner, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/mariner/g_2006_16749/"
+      "source": "https://www.drom.ru/catalog/mercury/mariner/g_2006_16749/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2008_Mercury_Mariner_Premier_4WD%2C_front_right%2C_08-27-2023.jpg/330px-2008_Mercury_Mariner_Premier_4WD%2C_front_right%2C_08-27-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Mercury_Mariner_Premier_4WD,_front_right,_08-27-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/milan/1",
       "name": "Mercury Milan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/milan/g_2005_16760/"
+      "source": "https://www.drom.ru/catalog/mercury/milan/g_2005_16760/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mercury-Milan-Premier.JPG/330px-Mercury-Milan-Premier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercury-Milan-Premier.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/montego/1",
       "name": "Mercury Montego, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/montego/g_1967_16766/"
+      "source": "https://www.drom.ru/catalog/mercury/montego/g_1967_16766/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/1969_Mercury_Montego_%2815558121753%29.jpg/330px-1969_Mercury_Montego_%2815558121753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969_Mercury_Montego_(15558121753).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/montego/2",
       "name": "Mercury Montego, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/montego/g_1971_16774/"
+      "source": "https://www.drom.ru/catalog/mercury/montego/g_1971_16774/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Mercury_Montego_GT_green.jpg/330px-Mercury_Montego_GT_green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercury_Montego_GT_green.jpg",
+      "license": "CC BY 2.0",
+      "author": "dave_7",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/montego/3",
       "name": "Mercury Montego, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/montego/g_2004_16779/"
+      "source": "https://www.drom.ru/catalog/mercury/montego/g_2004_16779/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2004-2006_Mercury_Montego.jpg/330px-2004-2006_Mercury_Montego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2006_Mercury_Montego.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/monterey/1",
       "name": "Mercury Monterey, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1949_22577/"
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1949_22577/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/50_Mercury_Monterey_%286018283960%29.jpg/330px-50_Mercury_Monterey_%286018283960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:50_Mercury_Monterey_(6018283960).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/monterey/2",
       "name": "Mercury Monterey, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1951_22578/"
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1951_22578/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1952_Mercury_%2815976908491%29.jpg/330px-1952_Mercury_%2815976908491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1952_Mercury_(15976908491).jpg",
+      "license": "CC BY 2.0",
+      "author": "GPS 56 from New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/monterey/3",
       "name": "Mercury Monterey, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1954_22889/"
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1954_22889/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/1955_Mercury_Monterey_%2835170882210%29.jpg/330px-1955_Mercury_Monterey_%2835170882210%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1955_Mercury_Monterey_(35170882210).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/monterey/4",
       "name": "Mercury Monterey, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1956_22917/"
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1956_22917/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/1957_Mercury_Monterey_%2835487992701%29.jpg/330px-1957_Mercury_Monterey_%2835487992701%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1957_Mercury_Monterey_(35487992701).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/monterey/5",
       "name": "Mercury Monterey, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1958_22938/"
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1958_22938/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/1959_Mercury_Monterey_2_door_Hardtop.jpg/330px-1959_Mercury_Monterey_2_door_Hardtop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1959_Mercury_Monterey_2_door_Hardtop.jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/monterey/6",
       "name": "Mercury Monterey, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1960_22953/"
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1960_22953/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1961_Mercury_Monterey_5.8L_V8.jpg/330px-1961_Mercury_Monterey_5.8L_V8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1961_Mercury_Monterey_5.8L_V8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/monterey/7",
       "name": "Mercury Monterey, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1964_22969/"
+      "source": "https://www.drom.ru/catalog/mercury/monterey/g_1964_22969/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/1965_Mercury_Monterey_Marauder_%2833006704765%29.jpg/330px-1965_Mercury_Monterey_Marauder_%2833006704765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Mercury_Monterey_Marauder_(33006704765).jpg",
+      "license": "CC BY 2.0",
+      "author": "Michel Curi",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/mountaineer/1",
       "name": "Mercury Mountaineer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_1996_17148/"
+      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_1996_17148/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1998-2001_Mercury_Mountaineer_--_03-21-2012.JPG/330px-1998-2001_Mercury_Mountaineer_--_03-21-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2001_Mercury_Mountaineer_--_03-21-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/mountaineer/2",
       "name": "Mercury Mountaineer, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_2001_17150/"
+      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_2001_17150/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2nd_Mercury_Mountaineer.jpg/330px-2nd_Mercury_Mountaineer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Mercury_Mountaineer.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/mountaineer/3",
       "name": "Mercury Mountaineer, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_2005_17151/"
+      "source": "https://www.drom.ru/catalog/mercury/mountaineer/g_2005_17151/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2010_Mercury_Mountaineer_Premier_--_07-10-2010.jpg/330px-2010_Mercury_Mountaineer_Premier_--_07-10-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Mercury_Mountaineer_Premier_--_07-10-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/sable/1",
       "name": "Mercury Sable, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/sable/g_1986_20600/"
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1986_20600/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/1988_Mercury_Sable_GS_Sedan_in_Medium_Cabernet%2C_Front_Left%2C_07-08-2023.jpg/330px-1988_Mercury_Sable_GS_Sedan_in_Medium_Cabernet%2C_Front_Left%2C_07-08-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mercury_Sable_GS_Sedan_in_Medium_Cabernet,_Front_Left,_07-08-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/sable/2",
       "name": "Mercury Sable, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/sable/g_1991_20604/"
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1991_20604/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/1995_Mercury_Sable_GS_sedan%2C_front_left%2C_04-11-2021.jpg/330px-1995_Mercury_Sable_GS_sedan%2C_front_left%2C_04-11-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Mercury_Sable_GS_sedan,_front_left,_04-11-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercury/sable/3",
       "name": "Mercury Sable, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/sable/g_1995_20606/"
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1995_20606/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/96-97_Mercury_Sable.jpg/330px-96-97_Mercury_Sable.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:96-97_Mercury_Sable.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/sable/4",
       "name": "Mercury Sable, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/sable/g_1999_20608/"
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_1999_20608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/00-03_Mercury_Sable_GS_sedan.jpg/330px-00-03_Mercury_Sable_GS_sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:00-03_Mercury_Sable_GS_sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/sable/5",
       "name": "Mercury Sable, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/sable/g_2007_20610/"
+      "source": "https://www.drom.ru/catalog/mercury/sable/g_2007_20610/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2008_Mercury_Sable_Premier.jpg/330px-2008_Mercury_Sable_Premier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Mercury_Sable_Premier.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercury/topaz/1",
       "name": "Mercury Topaz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/topaz/g_1983_17143/"
+      "source": "https://www.drom.ru/catalog/mercury/topaz/g_1983_17143/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/1984_Mercury_Topaz_%285282421919%29.jpg/330px-1984_Mercury_Topaz_%285282421919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Mercury_Topaz_(5282421919).jpg",
+      "license": "CC BY 2.0",
+      "author": "dave_7 from Lethbridge, Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercury/topaz/2",
       "name": "Mercury Topaz, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercury/topaz/g_1987_17147/"
+      "source": "https://www.drom.ru/catalog/mercury/topaz/g_1987_17147/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%2792_Mercury_Topaz_Coupe.jpg/330px-%2792_Mercury_Topaz_Coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2792_Mercury_Topaz_Coupe.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     }
   ]
 }

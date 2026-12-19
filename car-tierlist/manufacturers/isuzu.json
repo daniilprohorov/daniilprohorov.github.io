@@ -4,87 +4,165 @@
     {
       "id": "isuzu/117/1",
       "name": "Isuzu 117 Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/117/g_1968_17045/"
+      "source": "https://www.drom.ru/catalog/isuzu/117/g_1968_17045/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Isuzu_PA90_117_Coup%C3%A9_%2824010610193%29.jpg/330px-Isuzu_PA90_117_Coup%C3%A9_%2824010610193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_PA90_117_Coup%C3%A9_(24010610193).jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "isuzu/amigo/1",
       "name": "Isuzu Amigo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/amigo/g_1989_19255/"
+      "source": "https://www.drom.ru/catalog/isuzu/amigo/g_1989_19255/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Isuzu_Amigo_XS.jpg/330px-Isuzu_Amigo_XS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Amigo_XS.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/amigo/2",
       "name": "Isuzu Amigo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/amigo/g_1997_19256/"
+      "source": "https://www.drom.ru/catalog/isuzu/amigo/g_1997_19256/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Isuzu_Amigo.jpg/330px-Isuzu_Amigo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Amigo.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/aska/1",
       "name": "Isuzu Aska, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1983_17823/"
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1983_17823/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/JJ120_ASKA_irmscher.jpg/330px-JJ120_ASKA_irmscher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JJ120_ASKA_irmscher.jpg",
+      "license": "Public domain",
+      "author": "jimbo 2006"
     },
     {
       "id": "isuzu/aska/2",
       "name": "Isuzu Aska, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1990_156/"
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1990_156/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Isuzu_aska_bcl_2.0cxtypeg_1_f.jpg/330px-Isuzu_aska_bcl_2.0cxtypeg_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_aska_bcl_2.0cxtypeg_1_f.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/aska/3",
       "name": "Isuzu Aska, 3 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1994_154/"
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1994_154/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/ISUZU_ASKA3-1.jpg/330px-ISUZU_ASKA3-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ISUZU_ASKA3-1.jpg",
+      "license": "Public domain",
+      "author": "me"
     },
     {
       "id": "isuzu/aska/4",
       "name": "Isuzu Aska, 4 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1997_155/"
+      "source": "https://www.drom.ru/catalog/isuzu/aska/g_1997_155/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/ISUZU_ASKA4-1.jpg/330px-ISUZU_ASKA4-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ISUZU_ASKA4-1.jpg",
+      "license": "Public domain",
+      "author": "me"
     },
     {
       "id": "isuzu/axiom/1",
       "name": "Isuzu Axiom, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/axiom/g_2001_9903/"
+      "source": "https://www.drom.ru/catalog/isuzu/axiom/g_2001_9903/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Isuzu--Axiom.jpg/330px-Isuzu--Axiom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu--Axiom.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/bighorn/1",
       "name": "Isuzu Bighorn, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/bighorn/g_1981_17825/"
+      "source": "https://www.drom.ru/catalog/isuzu/bighorn/g_1981_17825/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1982_Isuzu_Rodeo_Bighorn.jpg/330px-1982_Isuzu_Rodeo_Bighorn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Isuzu_Rodeo_Bighorn.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "isuzu/bighorn/2",
       "name": "Isuzu Bighorn, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/bighorn/g_1991_9994/"
+      "source": "https://www.drom.ru/catalog/isuzu/bighorn/g_1991_9994/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Isuzu_BIGHORN_Handling_by_Lotus_Long_%28E-UBS25GW%29_front.jpg/330px-Isuzu_BIGHORN_Handling_by_Lotus_Long_%28E-UBS25GW%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_BIGHORN_Handling_by_Lotus_Long_(E-UBS25GW)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/como/1",
       "name": "Isuzu Como, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/como/g_2001_24344/"
+      "source": "https://www.drom.ru/catalog/isuzu/como/g_2001_24344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/ISUZU_COMO.jpg/330px-ISUZU_COMO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ISUZU_COMO.jpg",
+      "license": "Public domain",
+      "author": "me"
     },
     {
       "id": "isuzu/como/2",
       "name": "Isuzu Como, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/como/g_2012_24348/"
+      "source": "https://www.drom.ru/catalog/isuzu/como/g_2012_24348/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Isuzu_Como_%28E26%29_front.JPG/330px-Isuzu_Como_%28E26%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Como_(E26)_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "isuzu/d-max/1",
       "name": "Isuzu D-MAX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2002_9740/"
+      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2002_9740/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Isuzu_D-Max_%28first_generation%29_%28front%29%2C_Serdang.jpg/330px-Isuzu_D-Max_%28first_generation%29_%28front%29%2C_Serdang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_D-Max_(first_generation)_(front),_Serdang.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:Two hundred percent .",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "isuzu/d-max/2",
       "name": "Isuzu D-MAX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2012_6985/"
+      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2012_6985/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2015_Isuzu_D-Max_Utah_2.5.jpg/330px-2015_Isuzu_D-Max_Utah_2.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Isuzu_D-Max_Utah_2.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/d-max/3",
       "name": "Isuzu D-MAX, 3 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2020_12664/"
+      "source": "https://www.drom.ru/catalog/isuzu/d-max/g_2020_12664/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2020_Isuzu_D-Max_LS-U_front.jpg/330px-2020_Isuzu_D-Max_LS-U_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Isuzu_D-Max_LS-U_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/fargo/1",
       "name": "Isuzu Fargo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/fargo/g_1980_17827/"
+      "source": "https://www.drom.ru/catalog/isuzu/fargo/g_1980_17827/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Isuzu_Fargovan_1991.jpg/330px-Isuzu_Fargovan_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Fargovan_1991.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "isuzu/fargo/2",
       "name": "Isuzu Fargo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/fargo/g_1995_173/"
+      "source": "https://www.drom.ru/catalog/isuzu/fargo/g_1995_173/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ISUZU_FARGO_White_Van.jpg/330px-ISUZU_FARGO_White_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ISUZU_FARGO_White_Van.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mj-bird",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "isuzu/fargo_filly/1",
@@ -94,57 +172,109 @@
     {
       "id": "isuzu/faster/1",
       "name": "Isuzu Faster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1972_13321/"
+      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1972_13321/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Isuzu_Faster_in_Ubon_Thailand.jpg/330px-Isuzu_Faster_in_Ubon_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Faster_in_Ubon_Thailand.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Ilya Pl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "isuzu/faster/2",
       "name": "Isuzu Faster, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1980_13322/"
+      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1980_13322/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Isuzu_P%27up_--_11-20-2011.jpg/330px-Isuzu_P%27up_--_11-20-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_P%27up_--_11-20-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/faster/3",
       "name": "Isuzu Faster, 3 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1988_13323/"
+      "source": "https://www.drom.ru/catalog/isuzu/faster/g_1988_13323/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Isuzu_TF_pickup_Euro_specification.jpg/330px-Isuzu_TF_pickup_Euro_specification.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_TF_pickup_Euro_specification.jpg",
+      "license": "Public domain",
+      "author": "Corvettec6r"
     },
     {
       "id": "isuzu/filly/1",
       "name": "Isuzu Filly, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/filly/g_1999_176/"
+      "source": "https://www.drom.ru/catalog/isuzu/filly/g_1999_176/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ISUZU_FILLY1.jpg/330px-ISUZU_FILLY1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ISUZU_FILLY1.jpg",
+      "license": "Public domain",
+      "author": "Se5020"
     },
     {
       "id": "isuzu/florian/1",
       "name": "Isuzu Florian, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/florian/g_1967_17820/"
+      "source": "https://www.drom.ru/catalog/isuzu/florian/g_1967_17820/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Florian.JPG/330px-Florian.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Florian.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "isuzu/gemini/1",
       "name": "Isuzu Gemini, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1974_13360/"
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1974_13360/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1975_Isuzu_Bellett_Gemini_LT_%28PF50%29_Coupe.jpg/330px-1975_Isuzu_Bellett_Gemini_LT_%28PF50%29_Coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Isuzu_Bellett_Gemini_LT_(PF50)_Coupe.jpg",
+      "license": "CC BY 4.0",
+      "author": "Coolalabright",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "isuzu/gemini/2",
       "name": "Isuzu Gemini, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1985_12595/"
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1985_12595/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Isuzu_Gemini_201.JPG/330px-Isuzu_Gemini_201.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Gemini_201.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "isuzu/gemini/3",
       "name": "Isuzu Gemini, 3 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1990_161/"
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1990_161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Isuzu_GEMINI_COUPE_OZ_%28E-JT191F%29.jpg/330px-Isuzu_GEMINI_COUPE_OZ_%28E-JT191F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_GEMINI_COUPE_OZ_(E-JT191F).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/gemini/4",
       "name": "Isuzu Gemini, 4 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1993_159/"
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1993_159/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/1994_Isuzu_Gemini_in_NZ%2C_front_left.jpg/330px-1994_Isuzu_Gemini_in_NZ%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Isuzu_Gemini_in_NZ,_front_left.jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "isuzu/gemini/5",
       "name": "Isuzu Gemini, 5 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1997_160/"
+      "source": "https://www.drom.ru/catalog/isuzu/gemini/g_1997_160/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Isuzu_Gemini_001.JPG/330px-Isuzu_Gemini_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Gemini_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "isuzu/i-mark/1",
       "name": "Isuzu I-Mark, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/i-mark/g_1981_17954/"
+      "source": "https://www.drom.ru/catalog/isuzu/i-mark/g_1981_17954/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Isuzu_I-Mark_Coup%C3%A9_%2801%29.jpg/330px-Isuzu_I-Mark_Coup%C3%A9_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_I-Mark_Coup%C3%A9_(01).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Moebiusuibeom-en",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/lingtuo/2",
@@ -164,62 +294,119 @@
     {
       "id": "isuzu/mu/1",
       "name": "Isuzu MU, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/mu/g_1989_10017/"
+      "source": "https://www.drom.ru/catalog/isuzu/mu/g_1989_10017/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1989-1992_Isuzu_MU_%28UCS55%29_hardtop_%282015-07-16%29.jpg/330px-1989-1992_Isuzu_MU_%28UCS55%29_hardtop_%282015-07-16%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989-1992_Isuzu_MU_(UCS55)_hardtop_(2015-07-16).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "isuzu/mu/2",
       "name": "Isuzu MU, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/mu/g_1998_10018/"
+      "source": "https://www.drom.ru/catalog/isuzu/mu/g_1998_10018/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2000-2002_Isuzu_Mu.jpg/330px-2000-2002_Isuzu_Mu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2002_Isuzu_Mu.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "isuzu/mu-x/2",
       "name": "Isuzu MU-X, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/mu-x/g_2017_21597/"
+      "source": "https://www.drom.ru/catalog/isuzu/mu-x/g_2017_21597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Isuzu_MU-X_UC_Facelift_Sanming_01_2022-11-17.jpg/330px-Isuzu_MU-X_UC_Facelift_Sanming_01_2022-11-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_MU-X_UC_Facelift_Sanming_01_2022-11-17.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/mu-x/3",
       "name": "Isuzu MU-X, 3 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/mu-x/g_2021_13998/"
+      "source": "https://www.drom.ru/catalog/isuzu/mu-x/g_2021_13998/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Isuzu_MU-X_RJ_1.9_LS_RZ4E_4x2_Mercury_Silver.jpg/330px-Isuzu_MU-X_RJ_1.9_LS_RZ4E_4x2_Mercury_Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_MU-X_RJ_1.9_LS_RZ4E_4x2_Mercury_Silver.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/pa_nero/1",
       "name": "Isuzu Pa Nero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/pa_nero/g_1991_153/"
+      "source": "https://www.drom.ru/catalog/isuzu/pa_nero/g_1991_153/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Jdm_pa_nero_coupe.JPG/330px-Jdm_pa_nero_coupe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jdm_pa_nero_coupe.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/piazza/1",
       "name": "Isuzu Piazza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/piazza/g_1981_168/"
+      "source": "https://www.drom.ru/catalog/isuzu/piazza/g_1981_168/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1988_Isuzu_Piazza_XE_Handling_by_Lotus.jpg/330px-1988_Isuzu_Piazza_XE_Handling_by_Lotus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Isuzu_Piazza_XE_Handling_by_Lotus.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "isuzu/piazza/2",
       "name": "Isuzu Piazza, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/piazza/g_1991_169/"
+      "source": "https://www.drom.ru/catalog/isuzu/piazza/g_1991_169/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1990-1993_Isuzu_Piazza_01.jpg/330px-1990-1993_Isuzu_Piazza_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990-1993_Isuzu_Piazza_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Original uploader was Kuha455405 at ja.wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "isuzu/piazza_nero/1",
       "name": "Isuzu Piazza Nero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/piazza_nero/g_1988_170/"
+      "source": "https://www.drom.ru/catalog/isuzu/piazza_nero/g_1988_170/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/1984-1987_Isuzu_Piazza_Nero_XS_Turbo.jpg/330px-1984-1987_Isuzu_Piazza_Nero_XS_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984-1987_Isuzu_Piazza_Nero_XS_Turbo.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "isuzu/piazza_nero/2",
       "name": "Isuzu Piazza Nero, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/piazza_nero/g_1991_171/"
+      "source": "https://www.drom.ru/catalog/isuzu/piazza_nero/g_1991_171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/1992_Isuzu_Piazza_Nero.jpg/330px-1992_Isuzu_Piazza_Nero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Isuzu_Piazza_Nero.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "isuzu/ruimai/1",
       "name": "Isuzu RE-MAX Ruimai, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/ruimai/g_2015_22444/"
+      "source": "https://www.drom.ru/catalog/isuzu/ruimai/g_2015_22444/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/JIM_RUIMAI_%28FROM_ISUZU_D-MAX_SECOND_GENERATION%29.jpg/330px-JIM_RUIMAI_%28FROM_ISUZU_D-MAX_SECOND_GENERATION%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JIM_RUIMAI_(FROM_ISUZU_D-MAX_SECOND_GENERATION).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/rodeo/1",
       "name": "Isuzu Rodeo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/rodeo/g_1988_20395/"
+      "source": "https://www.drom.ru/catalog/isuzu/rodeo/g_1988_20395/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Isuzu_Rodeo_2.8d_4WD_1992_%2845371122924%29.jpg/330px-Isuzu_Rodeo_2.8d_4WD_1992_%2845371122924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Rodeo_2.8d_4WD_1992_(45371122924).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "isuzu/rodeo/2",
       "name": "Isuzu Rodeo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/rodeo/g_1997_12560/"
+      "source": "https://www.drom.ru/catalog/isuzu/rodeo/g_1997_12560/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2004_Isuzu_Rodeo%2C_front_left%2C_07-28-2026.jpg/330px-2004_Isuzu_Rodeo%2C_front_left%2C_07-28-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Isuzu_Rodeo,_front_left,_07-28-2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "BuickRiviera99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "isuzu/t30_explorer/1",
@@ -229,22 +416,39 @@
     {
       "id": "isuzu/trooper/1",
       "name": "Isuzu Trooper, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/trooper/g_1983_11324/"
+      "source": "https://www.drom.ru/catalog/isuzu/trooper/g_1983_11324/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/1st-Isuzu-Trooper-1.jpg/330px-1st-Isuzu-Trooper-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Isuzu-Trooper-1.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/trooper/2",
       "name": "Isuzu Trooper, 2 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/trooper/g_1992_11230/"
+      "source": "https://www.drom.ru/catalog/isuzu/trooper/g_1992_11230/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Isuzu_Trooper_LS.jpg/330px-Isuzu_Trooper_LS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Trooper_LS.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/vehicross/1",
       "name": "Isuzu VehiCross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/vehicross/g_1997_163/"
+      "source": "https://www.drom.ru/catalog/isuzu/vehicross/g_1997_163/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Isuzu-VehiCross.jpg/330px-Isuzu-VehiCross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu-VehiCross.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "isuzu/wizard/1",
       "name": "Isuzu Wizard, 1 поколение",
-      "source": "https://www.drom.ru/catalog/isuzu/wizard/g_1998_157/"
+      "source": "https://www.drom.ru/catalog/isuzu/wizard/g_1998_157/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Isuzu_Wizard_V6_1998_%2812127135334%29.jpg/330px-Isuzu_Wizard_V6_1998_%2812127135334%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Isuzu_Wizard_V6_1998_(12127135334).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     }
   ]
 }

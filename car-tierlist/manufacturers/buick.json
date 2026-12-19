@@ -4,417 +4,820 @@
     {
       "id": "buick/cascada/1",
       "name": "Buick Cascada, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/cascada/g_2015_12238/"
+      "source": "https://www.drom.ru/catalog/buick/cascada/g_2015_12238/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2016_Buick_Cascada_Premium.jpg/330px-2016_Buick_Cascada_Premium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Buick_Cascada_Premium.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/century/2",
       "name": "Buick Century, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/century/g_1954_21467/"
+      "source": "https://www.drom.ru/catalog/buick/century/g_1954_21467/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/1955_Buick_Century_Riviera_%2829962314092%29.jpg/330px-1955_Buick_Century_Riviera_%2829962314092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1955_Buick_Century_Riviera_(29962314092).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/century/3",
       "name": "Buick Century, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/century/g_1972_21491/"
+      "source": "https://www.drom.ru/catalog/buick/century/g_1972_21491/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1973BuickCenturyGSlarge.JPG/330px-1973BuickCenturyGSlarge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973BuickCenturyGSlarge.JPG",
+      "license": "Public domain",
+      "author": "Someguy1991 at English Wikipedia"
     },
     {
       "id": "buick/century/4",
       "name": "Buick Century, 4 поколение",
-      "source": "https://www.drom.ru/catalog/buick/century/g_1977_21511/"
+      "source": "https://www.drom.ru/catalog/buick/century/g_1977_21511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/%2770s_Buick_Century.jpg/330px-%2770s_Buick_Century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2770s_Buick_Century.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "buick/century/5",
       "name": "Buick Century, 5 поколение",
-      "source": "https://www.drom.ru/catalog/buick/century/g_1981_21519/"
+      "source": "https://www.drom.ru/catalog/buick/century/g_1981_21519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/1984_Buick_Century_Limited_Sedan_in_Silver%2C_Front_Right%2C_10-26-2022.jpg/330px-1984_Buick_Century_Limited_Sedan_in_Silver%2C_Front_Right%2C_10-26-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Buick_Century_Limited_Sedan_in_Silver,_Front_Right,_10-26-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/century/6",
       "name": "Buick Century, 6 поколение",
-      "source": "https://www.drom.ru/catalog/buick/century/g_1996_21537/"
+      "source": "https://www.drom.ru/catalog/buick/century/g_1996_21537/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2003_Buick_Century_Limited_Package_in_Sterling_Silver_Metallic%2C_Front_Left%2C_05-02-2023.jpg/330px-2003_Buick_Century_Limited_Package_in_Sterling_Silver_Metallic%2C_Front_Left%2C_05-02-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Buick_Century_Limited_Package_in_Sterling_Silver_Metallic,_Front_Left,_05-02-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/electra_e5/1",
       "name": "Buick Electra E5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/electra_e5/g_2022_17617/"
+      "source": "https://www.drom.ru/catalog/buick/electra_e5/g_2022_17617/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2023_SAIC-GM_Buick_Electra_E5_%28front%29.jpg/330px-2023_SAIC-GM_Buick_Electra_E5_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_SAIC-GM_Buick_Electra_E5_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/electra_e7/1",
       "name": "Buick Electra E7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/electra_e7/g_2026_24450/"
+      "source": "https://www.drom.ru/catalog/buick/electra_e7/g_2026_24450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Buick_Electra_E7_MY2026_IMG01.jpg/330px-Buick_Electra_E7_MY2026_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Electra_E7_MY2026_IMG01.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "buick/electra_l7/1",
       "name": "Buick Electra L7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/electra_l7/g_2025_24452/"
+      "source": "https://www.drom.ru/catalog/buick/electra_l7/g_2025_24452/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Buick_Electra_L7_006.jpg/330px-Buick_Electra_L7_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Electra_L7_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "buick/enclave/1",
       "name": "Buick Enclave, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/enclave/g_2007_12435/"
+      "source": "https://www.drom.ru/catalog/buick/enclave/g_2007_12435/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Buick_Enclave_%28Lambda%29_IMG_6183.jpg/330px-Buick_Enclave_%28Lambda%29_IMG_6183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Enclave_(Lambda)_IMG_6183.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/enclave/2",
       "name": "Buick Enclave, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/enclave/g_2019_16087/"
+      "source": "https://www.drom.ru/catalog/buick/enclave/g_2019_16087/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Buick_Enlave_Chinese_version_003.jpg/330px-Buick_Enlave_Chinese_version_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Enlave_Chinese_version_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/enclave/3",
       "name": "Buick Enclave, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/enclave/g_2024_24577/"
+      "source": "https://www.drom.ru/catalog/buick/enclave/g_2024_24577/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/26_Buick_Enclave_Avenir.jpg/330px-26_Buick_Enclave_Avenir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:26_Buick_Enclave_Avenir.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "buick/encore/1",
       "name": "Buick Encore, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/encore/g_2012_16094/"
+      "source": "https://www.drom.ru/catalog/buick/encore/g_2012_16094/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Buick_Encore_01_China_2013-03-03.jpg/330px-Buick_Encore_01_China_2013-03-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Encore_01_China_2013-03-03.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/encore/2",
       "name": "Buick Encore, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/encore/g_2019_16096/"
+      "source": "https://www.drom.ru/catalog/buick/encore/g_2019_16096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/BUICK_ENCORE_%28GEM%29_China.jpg/330px-BUICK_ENCORE_%28GEM%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_ENCORE_(GEM)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/encore_gx/1",
       "name": "Buick Encore GX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/encore_gx/g_2019_16091/"
+      "source": "https://www.drom.ru/catalog/buick/encore_gx/g_2019_16091/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2020_SAIC-GM_Buick_Encore_GX.jpg/330px-2020_SAIC-GM_Buick_Encore_GX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_SAIC-GM_Buick_Encore_GX.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/envision/1",
       "name": "Buick Envision, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/envision/g_2014_16106/"
+      "source": "https://www.drom.ru/catalog/buick/envision/g_2014_16106/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Buick_Envision_01_China_2015-04-06.jpg/330px-Buick_Envision_01_China_2015-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Envision_01_China_2015-04-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/envision/2",
       "name": "Buick Envision, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/envision/g_2020_16110/"
+      "source": "https://www.drom.ru/catalog/buick/envision/g_2020_16110/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2022_Buick_Envision_S_Avenir%2C_front_8.3.23.jpg/330px-2022_Buick_Envision_S_Avenir%2C_front_8.3.23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Buick_Envision_S_Avenir,_front_8.3.23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/envision_plus/1",
       "name": "Buick Envision Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/envision_plus/g_2021_16128/"
+      "source": "https://www.drom.ru/catalog/buick/envision_plus/g_2021_16128/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/BUICK_ENVISION_PLUS_China_%2817%29.jpg/330px-BUICK_ENVISION_PLUS_China_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_ENVISION_PLUS_China_(17).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/envista/1",
       "name": "Buick Envista, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/envista/g_2022_17509/"
+      "source": "https://www.drom.ru/catalog/buick/envista/g_2022_17509/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/BUICK_ENVISTA_China.jpg/330px-BUICK_ENVISTA_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_ENVISTA_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/excelle/1",
       "name": "Buick Excelle, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/excelle/g_2003_17268/"
+      "source": "https://www.drom.ru/catalog/buick/excelle/g_2003_17268/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Buick_Excelle_facelift_01_China_2012-04-22.JPG/330px-Buick_Excelle_facelift_01_China_2012-04-22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Excelle_facelift_01_China_2012-04-22.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/excelle/2",
       "name": "Buick Excelle, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/excelle/g_2018_17271/"
+      "source": "https://www.drom.ru/catalog/buick/excelle/g_2018_17271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2019_SAIC-GM_Buick_Excelle_%28front%29.jpg/330px-2019_SAIC-GM_Buick_Excelle_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_SAIC-GM_Buick_Excelle_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/excelle_gt/1",
       "name": "Buick Excelle GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/excelle_gt/g_2010_17277/"
+      "source": "https://www.drom.ru/catalog/buick/excelle_gt/g_2010_17277/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Buick_Excelle_GT_01_China_2012-05-20.JPG/330px-Buick_Excelle_GT_01_China_2012-05-20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Excelle_GT_01_China_2012-05-20.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/excelle_gt/2",
       "name": "Buick Excelle GT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/excelle_gt/g_2015_17278/"
+      "source": "https://www.drom.ru/catalog/buick/excelle_gt/g_2015_17278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Buick_Excelle_GT_2017.9.21.jpg/330px-Buick_Excelle_GT_2017.9.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Excelle_GT_2017.9.21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/excelle_gx/1",
       "name": "Buick Excelle GX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/excelle_gx/g_2017_17287/"
+      "source": "https://www.drom.ru/catalog/buick/excelle_gx/g_2017_17287/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2018_Buick_Excelle_GX_1.3T_front_8.14.18.jpg/330px-2018_Buick_Excelle_GX_1.3T_front_8.14.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Buick_Excelle_GX_1.3T_front_8.14.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/excelle_xt/1",
       "name": "Buick Excelle XT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/excelle_xt/g_2009_17276/"
+      "source": "https://www.drom.ru/catalog/buick/excelle_xt/g_2009_17276/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Buick_Excelle_XT_01_China_2012-04-29.JPG/330px-Buick_Excelle_XT_01_China_2012-04-29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Excelle_XT_01_China_2012-04-29.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/gl6/1",
       "name": "Buick GL6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl6/g_2017_17699/"
+      "source": "https://www.drom.ru/catalog/buick/gl6/g_2017_17699/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2018_SAIC-GM_Buick_GL6.jpg/330px-2018_SAIC-GM_Buick_GL6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_SAIC-GM_Buick_GL6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8/1",
       "name": "Buick GL8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8/g_1999_17701/"
+      "source": "https://www.drom.ru/catalog/buick/gl8/g_1999_17701/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2003_Shanghai-GM_Buick_GL8_3.0_V6_GT%2C_front_8.4.18.jpg/330px-2003_Shanghai-GM_Buick_GL8_3.0_V6_GT%2C_front_8.4.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Shanghai-GM_Buick_GL8_3.0_V6_GT,_front_8.4.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8/2",
       "name": "Buick GL8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8/g_2010_17730/"
+      "source": "https://www.drom.ru/catalog/buick/gl8/g_2010_17730/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Buick_GL8_II_China_2012-05-01.JPG/330px-Buick_GL8_II_China_2012-05-01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_GL8_II_China_2012-05-01.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/gl8/3",
       "name": "Buick GL8, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8/g_2022_19693/"
+      "source": "https://www.drom.ru/catalog/buick/gl8/g_2022_19693/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2023_Buick_GL8_Land_Business_Edition_%28third_facelift%2C_front%29.jpg/330px-2023_Buick_GL8_Land_Business_Edition_%28third_facelift%2C_front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Buick_GL8_Land_Business_Edition_(third_facelift,_front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8_avenir/1",
       "name": "Buick GL8 Avenir, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8_avenir/g_2016_17745/"
+      "source": "https://www.drom.ru/catalog/buick/gl8_avenir/g_2016_17745/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/BUICK_GL8_AVENIR_China_%2844%29.jpg/330px-BUICK_GL8_AVENIR_China_%2844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_GL8_AVENIR_China_(44).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8_avenir/2",
       "name": "Buick GL8 Avenir, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8_avenir/g_2022_19685/"
+      "source": "https://www.drom.ru/catalog/buick/gl8_avenir/g_2022_19685/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/BUICK_GL8_AVENIR_China_%2826%29.jpg/330px-BUICK_GL8_AVENIR_China_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_GL8_AVENIR_China_(26).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8_century/1",
       "name": "Buick GL8 Century, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8_century/g_2022_17700/"
+      "source": "https://www.drom.ru/catalog/buick/gl8_century/g_2022_17700/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BUICK_GL8_CENTURY_%28BUICK_GL8_FOURTH_GENENRATION%29_China.jpg/330px-BUICK_GL8_CENTURY_%28BUICK_GL8_FOURTH_GENENRATION%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_GL8_CENTURY_(BUICK_GL8_FOURTH_GENENRATION)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8_encasa/1",
       "name": "Buick GL8 Encasa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8_encasa/g_2025_24453/"
+      "source": "https://www.drom.ru/catalog/buick/gl8_encasa/g_2025_24453/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/BUICK_ELECTRA_ENCASA_%28BUICK_GL8_ENCASA%29_China.jpg/330px-BUICK_ELECTRA_ENCASA_%28BUICK_GL8_ENCASA%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_ELECTRA_ENCASA_(BUICK_GL8_ENCASA)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8_es/1",
       "name": "Buick GL8 ES, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8_es/g_2016_17747/"
+      "source": "https://www.drom.ru/catalog/buick/gl8_es/g_2016_17747/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/BUICK_GL8_ES_%28152%29.jpg/330px-BUICK_GL8_ES_%28152%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_GL8_ES_(152).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8_es/2",
       "name": "Buick GL8 ES, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8_es/g_2022_19689/"
+      "source": "https://www.drom.ru/catalog/buick/gl8_es/g_2022_19689/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/BUICK_GL8_ES_%28151%29.jpg/330px-BUICK_GL8_ES_%28151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_GL8_ES_(151).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/gl8_firstland/1",
       "name": "Buick GL8 Firstland, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/gl8_firstland/g_2005_17721/"
+      "source": "https://www.drom.ru/catalog/buick/gl8_firstland/g_2005_17721/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Buick_GL8_FirstLand_01_China_2012-04-15.jpg/330px-Buick_GL8_FirstLand_01_China_2012-04-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_GL8_FirstLand_01_China_2012-04-15.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/lacrosse/1",
       "name": "Buick LaCrosse, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2006_16164/"
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2006_16164/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Buick_LaCrosse_CN_01_China_2012-04-04.jpg/330px-Buick_LaCrosse_CN_01_China_2012-04-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_LaCrosse_CN_01_China_2012-04-04.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/lacrosse/2",
       "name": "Buick LaCrosse, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2009_16168/"
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2009_16168/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Buick_LaCrosse_II_01_China_2012-05-06.JPG/330px-Buick_LaCrosse_II_01_China_2012-05-06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_LaCrosse_II_01_China_2012-05-06.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/lacrosse/3",
       "name": "Buick LaCrosse, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2015_16171/"
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2015_16171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Buick_LaCrosse_III_01_China_2016-03-28.jpg/330px-Buick_LaCrosse_III_01_China_2016-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_LaCrosse_III_01_China_2016-03-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/lacrosse/4",
       "name": "Buick LaCrosse, 4 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2023_23250/"
+      "source": "https://www.drom.ru/catalog/buick/lacrosse/g_2023_23250/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Buick_LaCrosse_IV_003.jpg/330px-Buick_LaCrosse_IV_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_LaCrosse_IV_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/lesabre/1",
       "name": "Buick LeSabre, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1958_21547/"
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1958_21547/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/1959_Buick_LeSabre_Four-Door_Hardtop_in_Magic-Mirror_Arctic_White%2C_Front_Left_%28Hilton_Beach_2023%29.jpg/330px-1959_Buick_LeSabre_Four-Door_Hardtop_in_Magic-Mirror_Arctic_White%2C_Front_Left_%28Hilton_Beach_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1959_Buick_LeSabre_Four-Door_Hardtop_in_Magic-Mirror_Arctic_White,_Front_Left_(Hilton_Beach_2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/lesabre/2",
       "name": "Buick LeSabre, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1960_21555/"
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1960_21555/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/1964_Buick_LeSabre_Custom_vf.jpg/330px-1964_Buick_LeSabre_Custom_vf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Buick_LeSabre_Custom_vf.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/lesabre/3",
       "name": "Buick LeSabre, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1964_21579/"
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1964_21579/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/1965_Buick_LeSabre_4-door_Hardtop_%28cropped%29.jpg/330px-1965_Buick_LeSabre_4-door_Hardtop_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Buick_LeSabre_4-door_Hardtop_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "GTHO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/lesabre/4",
       "name": "Buick LeSabre, 4 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1970_21603/"
+      "source": "https://www.drom.ru/catalog/buick/lesabre/g_1970_21603/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/1976_Buick_LeSabre_Custom_%28cropped%29.JPG/330px-1976_Buick_LeSabre_Custom_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1976_Buick_LeSabre_Custom_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Flybrian at en.wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "buick/lucerne/1",
       "name": "Buick Lucerne, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/lucerne/g_2005_16153/"
+      "source": "https://www.drom.ru/catalog/buick/lucerne/g_2005_16153/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Buick_Lucerne_CXL_.jpg/330px-Buick_Lucerne_CXL_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Lucerne_CXL_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/park_avenue/1",
       "name": "Buick Park Avenue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_1990_19698/"
+      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_1990_19698/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1st-Buick-Park-Avenue.jpg/330px-1st-Buick-Park-Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Buick-Park-Avenue.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/park_avenue/2",
       "name": "Buick Park Avenue, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_1996_19699/"
+      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_1996_19699/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Buick_Park_Avenue_--_01-07-2012.jpg/330px-Buick_Park_Avenue_--_01-07-2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Park_Avenue_--_01-07-2012.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/park_avenue/3",
       "name": "Buick Park Avenue, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_2007_17960/"
+      "source": "https://www.drom.ru/catalog/buick/park_avenue/g_2007_17960/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Buick_Park_Avenue_CN_China_2012-05-27.jpg/330px-Buick_Park_Avenue_CN_China_2012-05-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Park_Avenue_CN_China_2012-05-27.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/rainier/1",
       "name": "Buick Rainier, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/rainier/g_2003_16070/"
+      "source": "https://www.drom.ru/catalog/buick/rainier/g_2003_16070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Buick_Rainier_--_04-05-2011.jpg/330px-Buick_Rainier_--_04-05-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Rainier_--_04-05-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/regal/1",
       "name": "Buick Regal, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/regal/g_1972_19593/"
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1972_19593/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1973_Buick_Regal.jpg/330px-1973_Buick_Regal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Buick_Regal.jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/regal/2",
       "name": "Buick Regal, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/regal/g_1977_19627/"
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1977_19627/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1984_Buick_Regal_-_46886971875_%28cropped%29.jpg/330px-1984_Buick_Regal_-_46886971875_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Buick_Regal_-_46886971875_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/regal/3",
       "name": "Buick Regal, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/regal/g_1987_19642/"
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1987_19642/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Buick_Regal_2_--_10-30-2009.jpg/330px-Buick_Regal_2_--_10-30-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Regal_2_--_10-30-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/regal/4",
       "name": "Buick Regal, 4 поколение",
-      "source": "https://www.drom.ru/catalog/buick/regal/g_1999_19657/"
+      "source": "https://www.drom.ru/catalog/buick/regal/g_1999_19657/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Buick_Regal_CN_01_China_2012-06-16.jpg/330px-Buick_Regal_CN_01_China_2012-06-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Regal_CN_01_China_2012-06-16.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/regal/5",
       "name": "Buick Regal, 5 поколение",
-      "source": "https://www.drom.ru/catalog/buick/regal/g_2008_19658/"
+      "source": "https://www.drom.ru/catalog/buick/regal/g_2008_19658/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Buick_Regal_CN_II_01_China_2012-04-08.jpg/330px-Buick_Regal_CN_II_01_China_2012-04-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Regal_CN_II_01_China_2012-04-08.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/regal/6",
       "name": "Buick Regal, 6 поколение",
-      "source": "https://www.drom.ru/catalog/buick/regal/g_2017_19660/"
+      "source": "https://www.drom.ru/catalog/buick/regal/g_2017_19660/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/BUICK_REGAL_SIXTH_GENERATION_%28OPEL_INSIGNIA_B%29_China_%288%29.jpg/330px-BUICK_REGAL_SIXTH_GENERATION_%28OPEL_INSIGNIA_B%29_China_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BUICK_REGAL_SIXTH_GENERATION_(OPEL_INSIGNIA_B)_China_(8).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/rendezvous/1",
       "name": "Buick Rendezvous, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/rendezvous/g_2001_16133/"
+      "source": "https://www.drom.ru/catalog/buick/rendezvous/g_2001_16133/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/02-03_Buick_Rendezvous.jpg/330px-02-03_Buick_Rendezvous.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:02-03_Buick_Rendezvous.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/riviera/1",
       "name": "Buick Riviera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1962_16134/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1962_16134/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Buick_Riviera_silver_%28cropped%29.jpg/330px-Buick_Riviera_silver_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Riviera_silver_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "TKOIII",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/riviera/2",
       "name": "Buick Riviera, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1965_16136/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1965_16136/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/1966_Buick_Riviera_-Side_View.jpg/330px-1966_Buick_Riviera_-Side_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1966_Buick_Riviera_-Side_View.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Harleyriv",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/riviera/3",
       "name": "Buick Riviera, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1970_16142/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1970_16142/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/1972_Buick_Riviera_in_Finland.jpg/330px-1972_Buick_Riviera_in_Finland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1972_Buick_Riviera_in_Finland.jpg",
+      "license": "CC BY 2.0",
+      "author": "Jukka Peura from Pori, Suomi, cropped and altered by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/riviera/4",
       "name": "Buick Riviera, 4 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1973_16147/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1973_16147/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Buick_Riviera_%28Rassemblement_Saint-Bruno-De-Montarville_%2710%29.jpg/330px-Buick_Riviera_%28Rassemblement_Saint-Bruno-De-Montarville_%2710%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Riviera_(Rassemblement_Saint-Bruno-De-Montarville_%2710).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "buick/riviera/5",
       "name": "Buick Riviera, 5 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1976_16150/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1976_16150/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/1978_Buick_Riviera.png/330px-1978_Buick_Riviera.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Buick_Riviera.png",
+      "license": "CC BY-SA 2.0",
+      "author": "That Hartford Guy from Hartford, Connecticut, USA; cropped and lightly adjusted by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "buick/riviera/6",
       "name": "Buick Riviera, 6 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1978_12241/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1978_12241/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/1984_Buick_Riviera_coupe_in_two-tone_blue%2C_front_left.jpg/330px-1984_Buick_Riviera_coupe_in_two-tone_blue%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Buick_Riviera_coupe_in_two-tone_blue,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/riviera/7",
       "name": "Buick Riviera, 7 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1985_12239/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1985_12239/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Buick_Riviera_T-Type_--_10-29-2010.jpg/330px-Buick_Riviera_T-Type_--_10-29-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Riviera_T-Type_--_10-29-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/riviera/8",
       "name": "Buick Riviera, 8 поколение",
-      "source": "https://www.drom.ru/catalog/buick/riviera/g_1994_12236/"
+      "source": "https://www.drom.ru/catalog/buick/riviera/g_1994_12236/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/1996_Buick_Riviera_Supercharged%2C_front_left%2C_12-08-2022.jpg/330px-1996_Buick_Riviera_Supercharged%2C_front_left%2C_12-08-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Buick_Riviera_Supercharged,_front_left,_12-08-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/sail/1",
       "name": "Buick Sail, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/sail/g_2001_17962/"
+      "source": "https://www.drom.ru/catalog/buick/sail/g_2001_17962/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2003_Shanghai-GM_Buick_Sail_SLX%2C_front_8.11.18.jpg/330px-2003_Shanghai-GM_Buick_Sail_SLX%2C_front_8.11.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Shanghai-GM_Buick_Sail_SLX,_front_8.11.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/skylark/1",
       "name": "Buick Skylark, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1952_16197/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1952_16197/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Skylark-Wiki-Side-View-D.jpg/330px-Skylark-Wiki-Side-View-D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skylark-Wiki-Side-View-D.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "The original uploader was BuickGuy2 at English Wikipedia .",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "buick/skylark/2",
       "name": "Buick Skylark, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1960_16209/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1960_16209/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Buick_Skylark_1961.jpg/330px-Buick_Skylark_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Skylark_1961.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/skylark/3",
       "name": "Buick Skylark, 3 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1963_16214/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1963_16214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/1965_Buick_Skylark_Gran_Sport_front%2C_concours_6.1.19.jpg/330px-1965_Buick_Skylark_Gran_Sport_front%2C_concours_6.1.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Buick_Skylark_Gran_Sport_front,_concours_6.1.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/skylark/4",
       "name": "Buick Skylark, 4 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1967_16917/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1967_16917/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1968_Buick_Skylark_Custom_Convertible%2C_Brown%2C_front_left_%28Hershey_2019%29.jpg/330px-1968_Buick_Skylark_Custom_Convertible%2C_Brown%2C_front_left_%28Hershey_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1968_Buick_Skylark_Custom_Convertible,_Brown,_front_left_(Hershey_2019).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/skylark/5",
       "name": "Buick Skylark, 5 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1974_16990/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1974_16990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/1977_Buick_Skylark_S_2-door_coupe%2C_front_left.jpg/330px-1977_Buick_Skylark_S_2-door_coupe%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Buick_Skylark_S_2-door_coupe,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "buick/skylark/6",
       "name": "Buick Skylark, 6 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1979_16993/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1979_16993/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/1980_Buick_Skylark_%289502307665%29.jpg/330px-1980_Buick_Skylark_%289502307665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Buick_Skylark_(9502307665).jpg",
+      "license": "CC BY 2.0",
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/skylark/7",
       "name": "Buick Skylark, 7 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1985_16997/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1985_16997/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1986-1991_Buick_Skylark.jpg/330px-1986-1991_Buick_Skylark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986-1991_Buick_Skylark.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "buick/skylark/8",
       "name": "Buick Skylark, 8 поколение",
-      "source": "https://www.drom.ru/catalog/buick/skylark/g_1991_16998/"
+      "source": "https://www.drom.ru/catalog/buick/skylark/g_1991_16998/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/1996_Buick_Skylark_Limited_Sedan%2C_front_left%2C_01-01-2023.jpg/330px-1996_Buick_Skylark_Limited_Sedan%2C_front_left%2C_01-01-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Buick_Skylark_Limited_Sedan,_front_left,_01-01-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/special/1",
       "name": "Buick Special, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/special/g_1935_22572/"
+      "source": "https://www.drom.ru/catalog/buick/special/g_1935_22572/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/1939_Buick_4d_sdn_-_brown_-_13.jpg/330px-1939_Buick_4d_sdn_-_brown_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1939_Buick_4d_sdn_-_brown_-_13.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rex Gray",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/special/2",
       "name": "Buick Special, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/special/g_1949_13868/"
+      "source": "https://www.drom.ru/catalog/buick/special/g_1949_13868/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/52_Buick_Special_%289473833243%29.jpg/330px-52_Buick_Special_%289473833243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:52_Buick_Special_(9473833243).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/terraza/1",
       "name": "Buick Terraza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/terraza/g_2004_16152/"
+      "source": "https://www.drom.ru/catalog/buick/terraza/g_2004_16152/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2006_Buick_Terraza_CXL.JPG/330px-2006_Buick_Terraza_CXL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Buick_Terraza_CXL.JPG",
+      "license": "Public domain",
+      "author": "2001FordRangerXLT"
     },
     {
       "id": "buick/velite_5/1",
       "name": "Buick Velite 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/velite_5/g_2017_17615/"
+      "source": "https://www.drom.ru/catalog/buick/velite_5/g_2017_17615/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Buick_Velite_5_%28cropped%29.jpg/330px-Buick_Velite_5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Velite_5_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/velite_6/1",
       "name": "Buick Velite 6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/velite_6/g_2019_16405/"
+      "source": "https://www.drom.ru/catalog/buick/velite_6/g_2019_16405/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Buick_Velite_6_EV_003.jpg/330px-Buick_Velite_6_EV_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Velite_6_EV_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/velite_7/1",
       "name": "Buick Velite 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/velite_7/g_2020_17616/"
+      "source": "https://www.drom.ru/catalog/buick/velite_7/g_2020_17616/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Buick_Velite_7_IMG004.jpg/330px-Buick_Velite_7_IMG004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Velite_7_IMG004.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/verano/1",
       "name": "Buick Verano, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/verano/g_2011_17749/"
+      "source": "https://www.drom.ru/catalog/buick/verano/g_2011_17749/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Buick_Verano_NAIAS_2011.jpg/330px-Buick_Verano_NAIAS_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Verano_NAIAS_2011.jpg",
+      "license": "CC BY 2.0",
+      "author": "sarahlarson",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "buick/verano/2",
       "name": "Buick Verano, 2 поколение",
-      "source": "https://www.drom.ru/catalog/buick/verano/g_2015_17771/"
+      "source": "https://www.drom.ru/catalog/buick/verano/g_2015_17771/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Buick_Verano_II_sedan_3_China_2016-04-16.jpg/330px-Buick_Verano_II_sedan_3_China_2016-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Verano_II_sedan_3_China_2016-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/verano_gs/1",
       "name": "Buick Verano GS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/verano_gs/g_2015_17759/"
+      "source": "https://www.drom.ru/catalog/buick/verano_gs/g_2015_17759/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Buick_Verano_II_hatch_GS_01_China_2016-04-16.jpg/330px-Buick_Verano_II_hatch_GS_01_China_2016-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Buick_Verano_II_hatch_GS_01_China_2016-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "buick/verano_pro/1",
       "name": "Buick Verano Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/buick/verano_pro/g_2021_17775/"
+      "source": "https://www.drom.ru/catalog/buick/verano_pro/g_2021_17775/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2021_S%D0%90IC-GM_Buick_Verano_Pro_%28front%29.jpg/330px-2021_S%D0%90IC-GM_Buick_Verano_Pro_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_S%D0%90IC-GM_Buick_Verano_Pro_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

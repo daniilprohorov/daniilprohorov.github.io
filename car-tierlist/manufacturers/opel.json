@@ -4,507 +4,998 @@
     {
       "id": "opel/1200/1",
       "name": "Opel 1200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/1200/g_1959_14703/"
+      "source": "https://www.drom.ru/catalog/opel/1200/g_1959_14703/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Opel_1200%2C_Bj._60_%282011-09-24%29.jpg/330px-Opel_1200%2C_Bj._60_%282011-09-24%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_1200,_Bj._60_(2011-09-24).jpg",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Lothar Spurzem",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/1900/1",
       "name": "Opel 1900, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/1900/g_1970_15075/"
+      "source": "https://www.drom.ru/catalog/opel/1900/g_1970_15075/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Opel_1900_%28467859517%29.jpg/330px-Opel_1900_%28467859517%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_1900_(467859517).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "dave_7 from Lethbridge, Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "opel/adam/1",
       "name": "Opel Adam, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/adam/g_2013_2943/"
+      "source": "https://www.drom.ru/catalog/opel/adam/g_2013_2943/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Opel_Adam_1.4_Slam_%E2%80%93_Frontansicht%2C_15._Januar_2014%2C_D%C3%BCsseldorf.jpg/330px-Opel_Adam_1.4_Slam_%E2%80%93_Frontansicht%2C_15._Januar_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Adam_1.4_Slam_%E2%80%93_Frontansicht,_15._Januar_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/admiral/1",
       "name": "Opel Admiral, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/admiral/g_1937_15062/"
+      "source": "https://www.drom.ru/catalog/opel/admiral/g_1937_15062/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Opel_Admiral_Cabriolet%2C_Bauzeit_1937-1939_%2808.07.2007%29.jpg/330px-Opel_Admiral_Cabriolet%2C_Bauzeit_1937-1939_%2808.07.2007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Admiral_Cabriolet,_Bauzeit_1937-1939_(08.07.2007).jpg",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Lothar Spurzem",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/admiral/2",
       "name": "Opel Admiral, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/admiral/g_1964_15064/"
+      "source": "https://www.drom.ru/catalog/opel/admiral/g_1964_15064/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Opel_kapitaen_admiral_diplomat_a_sst.jpg/330px-Opel_kapitaen_admiral_diplomat_a_sst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_kapitaen_admiral_diplomat_a_sst.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Sven Storbeck ( talk · contribs )",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/admiral/3",
       "name": "Opel Admiral, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/admiral/g_1969_15065/"
+      "source": "https://www.drom.ru/catalog/opel/admiral/g_1969_15065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Opel_Admiral_B_%28front%29.jpg/330px-Opel_Admiral_B_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Admiral_B_(front).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Axel Schwenke from Meschede, Deutschland",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "opel/agila/1",
       "name": "Opel Agila, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/agila/g_2000_12524/"
+      "source": "https://www.drom.ru/catalog/opel/agila/g_2000_12524/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Opel_Agila_front_20071204.jpg/330px-Opel_Agila_front_20071204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Agila_front_20071204.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/agila/2",
       "name": "Opel Agila, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/agila/g_2007_3254/"
+      "source": "https://www.drom.ru/catalog/opel/agila/g_2007_3254/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Opel_Agila_B_front-2.jpg/330px-Opel_Agila_B_front-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Agila_B_front-2.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/ampera/1",
       "name": "Opel Ampera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/ampera/g_2011_9519/"
+      "source": "https://www.drom.ru/catalog/opel/ampera/g_2011_9519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Opel_Ampera_%282%29_%28cropped%29.jpg/330px-Opel_Ampera_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Ampera_(2)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dogs.barking.duster.rolling",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/ampera/2",
       "name": "Opel Ampera, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/ampera/g_2016_9522/"
+      "source": "https://www.drom.ru/catalog/opel/ampera/g_2016_9522/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Opel_Ampera-e_IMG_4453.jpg/330px-Opel_Ampera-e_IMG_4453.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Ampera-e_IMG_4453.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/antara/1",
       "name": "Opel Antara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/antara/g_2006_1504/"
+      "source": "https://www.drom.ru/catalog/opel/antara/g_2006_1504/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Opel_Antara_2.4_4x4_Design_Edition_%28Facelift%29_%E2%80%93_Frontansicht%2C_29._Oktober_2011%2C_D%C3%BCsseldorf.jpg/330px-Opel_Antara_2.4_4x4_Design_Edition_%28Facelift%29_%E2%80%93_Frontansicht%2C_29._Oktober_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Antara_2.4_4x4_Design_Edition_(Facelift)_%E2%80%93_Frontansicht,_29._Oktober_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/ascona/1",
       "name": "Opel Ascona, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/ascona/g_1970_15054/"
+      "source": "https://www.drom.ru/catalog/opel/ascona/g_1970_15054/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Opel_Ascona_2_d_Interlaken_1972.jpg/330px-Opel_Ascona_2_d_Interlaken_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Ascona_2_d_Interlaken_1972.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/ascona/2",
       "name": "Opel Ascona, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/ascona/g_1975_15043/"
+      "source": "https://www.drom.ru/catalog/opel/ascona/g_1975_15043/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ascona_B_rechts.jpg/330px-Ascona_B_rechts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ascona_B_rechts.jpg",
+      "license": "Public domain",
+      "author": "weickinger"
     },
     {
       "id": "opel/ascona/3",
       "name": "Opel Ascona, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/ascona/g_1981_3356/"
+      "source": "https://www.drom.ru/catalog/opel/ascona/g_1981_3356/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Opel_Ascona_C_GL.jpg/330px-Opel_Ascona_C_GL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Ascona_C_GL.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bene Riobó",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/astra/1",
       "name": "Opel Astra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra/g_1993_12092/"
+      "source": "https://www.drom.ru/catalog/opel/astra/g_1993_12092/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/1994_Opel_Astra_1.6i.jpg/330px-1994_Opel_Astra_1.6i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Opel_Astra_1.6i.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/astra/2",
       "name": "Opel Astra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra/g_1998_5797/"
+      "source": "https://www.drom.ru/catalog/opel/astra/g_1998_5797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Opel_Astra_1.6_Selection_%28G%29_%E2%80%93_Frontansicht%2C_21._Juni_2011%2C_Heiligenhaus.jpg/330px-Opel_Astra_1.6_Selection_%28G%29_%E2%80%93_Frontansicht%2C_21._Juni_2011%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_1.6_Selection_(G)_%E2%80%93_Frontansicht,_21._Juni_2011,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/astra/3",
       "name": "Opel Astra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra/g_2004_5165/"
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2004_5165/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Opel_Astra_H_front.jpg/330px-Opel_Astra_H_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_H_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/astra/4",
       "name": "Opel Astra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra/g_2010_1647/"
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2010_1647/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Opel_Astra_Design_Edition_%28J%29_%E2%80%93_Frontansicht_%281%29%2C_14._August_2011%2C_Heiligenhaus.jpg/330px-Opel_Astra_Design_Edition_%28J%29_%E2%80%93_Frontansicht_%281%29%2C_14._August_2011%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_Design_Edition_(J)_%E2%80%93_Frontansicht_(1),_14._August_2011,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/astra/5",
       "name": "Opel Astra, 5 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra/g_2016_8441/"
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2016_8441/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Opel_Astra_1.6_CDTI_ecoFLEX_Edition_%28K%29_%E2%80%93_Frontansicht%2C_13._Oktober_2015%2C_D%C3%BCsseldorf.jpg/330px-Opel_Astra_1.6_CDTI_ecoFLEX_Edition_%28K%29_%E2%80%93_Frontansicht%2C_13._Oktober_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_1.6_CDTI_ecoFLEX_Edition_(K)_%E2%80%93_Frontansicht,_13._Oktober_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/astra/6",
       "name": "Opel Astra, 6 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra/g_2021_25405/"
+      "source": "https://www.drom.ru/catalog/opel/astra/g_2021_25405/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Opel_Astra_L_1X7A6738.jpg/330px-Opel_Astra_L_1X7A6738.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_L_1X7A6738.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/astra_family/3",
       "name": "Opel Astra Family, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra_family/g_2011_2059/"
+      "source": "https://www.drom.ru/catalog/opel/astra_family/g_2011_2059/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Opel_Astra_H_Stufenheck_1.6_Ecotec_Edition_Starsilber_Heck.JPG/330px-Opel_Astra_H_Stufenheck_1.6_Ecotec_Edition_Starsilber_Heck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_H_Stufenheck_1.6_Ecotec_Edition_Starsilber_Heck.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/astra_gtc/3",
       "name": "Opel Astra GTC, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra_gtc/g_2004_5175/"
+      "source": "https://www.drom.ru/catalog/opel/astra_gtc/g_2004_5175/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Opel_Astra_GTC_%28H%2C_Facelift%29_%E2%80%93_Frontansicht%2C_28._Mai_2011%2C_Ratingen.jpg/330px-Opel_Astra_GTC_%28H%2C_Facelift%29_%E2%80%93_Frontansicht%2C_28._Mai_2011%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_GTC_(H,_Facelift)_%E2%80%93_Frontansicht,_28._Mai_2011,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/astra_gtc/4",
       "name": "Opel Astra GTC, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/astra_gtc/g_2011_1503/"
+      "source": "https://www.drom.ru/catalog/opel/astra_gtc/g_2011_1503/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Opel_Astra_GTC_1.4_Turbo_ecoFLEX_Edition_%28J%29_%E2%80%93_Frontansicht%2C_20._Oktober_2012%2C_Heiligenhaus.jpg/330px-Opel_Astra_GTC_1.4_Turbo_ecoFLEX_Edition_%28J%29_%E2%80%93_Frontansicht%2C_20._Oktober_2012%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Astra_GTC_1.4_Turbo_ecoFLEX_Edition_(J)_%E2%80%93_Frontansicht,_20._Oktober_2012,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/calibra/1",
       "name": "Opel Calibra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/calibra/g_1989_3253/"
+      "source": "https://www.drom.ru/catalog/opel/calibra/g_1989_3253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Opel_Calibra_front_20071007.jpg/330px-Opel_Calibra_front_20071007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Calibra_front_20071007.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/campo/1",
       "name": "Opel Campo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/campo/g_1991_14600/"
+      "source": "https://www.drom.ru/catalog/opel/campo/g_1991_14600/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/1996_Opel_Campo_Crew_Cab_TFS54.jpg/330px-1996_Opel_Campo_Crew_Cab_TFS54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Opel_Campo_Crew_Cab_TFS54.jpg",
+      "license": "CC BY 2.0",
+      "author": "FaceMePLS from The Hague, The Netherlands, cropped and levels adjusted by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/cascada/1",
       "name": "Opel Cascada, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/cascada/g_2013_3251/"
+      "source": "https://www.drom.ru/catalog/opel/cascada/g_2013_3251/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Opel_Cascada_1.6_EDIT_Innovation_%E2%80%93_Frontansicht%2C_23._M%C3%A4rz_2014%2C_D%C3%BCsseldorf.jpg/330px-Opel_Cascada_1.6_EDIT_Innovation_%E2%80%93_Frontansicht%2C_23._M%C3%A4rz_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Cascada_1.6_EDIT_Innovation_%E2%80%93_Frontansicht,_23._M%C3%A4rz_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/combo/3",
       "name": "Opel Combo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/combo/g_2001_12334/"
+      "source": "https://www.drom.ru/catalog/opel/combo/g_2001_12334/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Opel_Combo_C_front.jpg/330px-Opel_Combo_C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Combo_C_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/combo/4",
       "name": "Opel Combo, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/combo/g_2012_3250/"
+      "source": "https://www.drom.ru/catalog/opel/combo/g_2012_3250/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Opel_Combo_1.6_CDTI_Edition_%28D%29_%E2%80%93_Frontansicht%2C_18._M%C3%A4rz_2012%2C_Wuppertal.jpg/330px-Opel_Combo_1.6_CDTI_Edition_%28D%29_%E2%80%93_Frontansicht%2C_18._M%C3%A4rz_2012%2C_Wuppertal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Combo_1.6_CDTI_Edition_(D)_%E2%80%93_Frontansicht,_18._M%C3%A4rz_2012,_Wuppertal.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/combo/5",
       "name": "Opel Combo, 5 поколение",
-      "source": "https://www.drom.ru/catalog/opel/combo/g_2021_13124/"
+      "source": "https://www.drom.ru/catalog/opel/combo/g_2021_13124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Opel_Combo_E_XL_IMG_3307.jpg/330px-Opel_Combo_E_XL_IMG_3307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Combo_E_XL_IMG_3307.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/commodore/1",
       "name": "Opel Commodore, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/commodore/g_1967_15014/"
+      "source": "https://www.drom.ru/catalog/opel/commodore/g_1967_15014/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Opel_Commodore3.JPG/330px-Opel_Commodore3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Commodore3.JPG",
+      "license": "Public domain",
+      "author": "No machine-readable author provided. Gryffindor assumed (based on copyright claims)."
     },
     {
       "id": "opel/commodore/2",
       "name": "Opel Commodore, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/commodore/g_1972_15016/"
+      "source": "https://www.drom.ru/catalog/opel/commodore/g_1972_15016/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Opel_Commodore_B_IMG_5497.jpg/330px-Opel_Commodore_B_IMG_5497.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Commodore_B_IMG_5497.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/commodore/3",
       "name": "Opel Commodore, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/commodore/g_1978_15029/"
+      "source": "https://www.drom.ru/catalog/opel/commodore/g_1978_15029/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1979_Opel_Commodore_2.5S_Automatic_%2852833134080%29.jpg/330px-1979_Opel_Commodore_2.5S_Automatic_%2852833134080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Opel_Commodore_2.5S_Automatic_(52833134080).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/corsa/1",
       "name": "Opel Corsa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/corsa/g_1982_12144/"
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_1982_12144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Opel_Corsa_A_front_20080131.jpg/330px-Opel_Corsa_A_front_20080131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Corsa_A_front_20080131.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/corsa/2",
       "name": "Opel Corsa, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/corsa/g_1993_12133/"
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_1993_12133/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Opel_Corsa_B_WorldCup_Facelift.JPG/330px-Opel_Corsa_B_WorldCup_Facelift.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Corsa_B_WorldCup_Facelift.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/corsa/3",
       "name": "Opel Corsa, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/corsa/g_2000_5852/"
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2000_5852/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Opel_Corsa_C_front.jpg/330px-Opel_Corsa_C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Corsa_C_front.jpg",
+      "license": "Public domain",
+      "author": "M 93 ( talk ) 19:25, 4 February 2009 (UTC)"
     },
     {
       "id": "opel/corsa/4",
       "name": "Opel Corsa, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/corsa/g_2006_5205/"
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2006_5205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2006-2014_Opel_Corsa_D_Front.jpg/330px-2006-2014_Opel_Corsa_D_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2014_Opel_Corsa_D_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/corsa/5",
       "name": "Opel Corsa, 5 поколение",
-      "source": "https://www.drom.ru/catalog/opel/corsa/g_2014_13916/"
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2014_13916/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2016_Opel_Corsa_1.4_5-door_in_Argon_Silver%2C_front_left.jpg/330px-2016_Opel_Corsa_1.4_5-door_in_Argon_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Opel_Corsa_1.4_5-door_in_Argon_Silver,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/corsa/6",
       "name": "Opel Corsa, 6 поколение",
-      "source": "https://www.drom.ru/catalog/opel/corsa/g_2019_13907/"
+      "source": "https://www.drom.ru/catalog/opel/corsa/g_2019_13907/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Opel_Corsa_F_IMG_5816_%282%29.jpg/330px-Opel_Corsa_F_IMG_5816_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Corsa_F_IMG_5816_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/crossland_x/1",
       "name": "Opel Crossland, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/crossland_x/g_2017_14367/"
+      "source": "https://www.drom.ru/catalog/opel/crossland_x/g_2017_14367/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2018_Opel_Crossland_X_front.jpg/330px-2018_Opel_Crossland_X_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Opel_Crossland_X_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/diplomat/1",
       "name": "Opel Diplomat, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/diplomat/g_1965_3247/"
+      "source": "https://www.drom.ru/catalog/opel/diplomat/g_1965_3247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Opel_Diplomat_A_V8_Coup%C3%A9_1965-1967_frontleft_2008-07-17_U.jpg/330px-Opel_Diplomat_A_V8_Coup%C3%A9_1965-1967_frontleft_2008-07-17_U.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Diplomat_A_V8_Coup%C3%A9_1965-1967_frontleft_2008-07-17_U.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Detectandpreserve",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/diplomat/2",
       "name": "Opel Diplomat, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/diplomat/g_1969_14754/"
+      "source": "https://www.drom.ru/catalog/opel/diplomat/g_1969_14754/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Opel_Diplomat_V8_1Y7A6126.jpg/330px-Opel_Diplomat_V8_1Y7A6126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Diplomat_V8_1Y7A6126.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/frontera/1",
       "name": "Opel Frontera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/frontera/g_1991_9935/"
+      "source": "https://www.drom.ru/catalog/opel/frontera/g_1991_9935/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Opel_Frontera_A_090458144.jpg/330px-Opel_Frontera_A_090458144.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Frontera_A_090458144.jpg",
+      "license": "CC0",
+      "author": "Trop86",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "opel/frontera/2",
       "name": "Opel Frontera, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/frontera/g_1998_9937/"
+      "source": "https://www.drom.ru/catalog/opel/frontera/g_1998_9937/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Opel_Frontera_B_vl_blue_short.jpg/330px-Opel_Frontera_B_vl_blue_short.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Frontera_B_vl_blue_short.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/frontera/3",
       "name": "Opel Frontera, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/frontera/g_2024_22184/"
+      "source": "https://www.drom.ru/catalog/opel/frontera/g_2024_22184/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Opel_Frontera_1.2_DIT_Hybrid_Ultimate_%28C%29_%E2%80%93_f_03042026.jpg/330px-Opel_Frontera_1.2_DIT_Hybrid_Ultimate_%28C%29_%E2%80%93_f_03042026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Frontera_1.2_DIT_Hybrid_Ultimate_(C)_%E2%80%93_f_03042026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/grandland_x/1",
       "name": "Opel Grandland X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/grandland_x/g_2017_9672/"
+      "source": "https://www.drom.ru/catalog/opel/grandland_x/g_2017_9672/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Opel_Grandland_X_IMG_0382_%28colour_corrected%29.jpg/330px-Opel_Grandland_X_IMG_0382_%28colour_corrected%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Grandland_X_IMG_0382_(colour_corrected).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/grandland_x/2",
       "name": "Opel Grandland X, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/grandland_x/g_2024_24505/"
+      "source": "https://www.drom.ru/catalog/opel/grandland_x/g_2024_24505/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Opel_Grandland_B_IAA_2025_DSC_2116.jpg/330px-Opel_Grandland_B_IAA_2025_DSC_2116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Grandland_B_IAA_2025_DSC_2116.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/gt/1",
       "name": "Opel GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/gt/g_1968_14767/"
+      "source": "https://www.drom.ru/catalog/opel/gt/g_1968_14767/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Opel_GT%2C_Bj._1973_am_16.07.2006.jpg/330px-Opel_GT%2C_Bj._1973_am_16.07.2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_GT,_Bj._1973_am_16.07.2006.jpg",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Lothar Spurzem ( Spurzem at de.wikipedia )",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/gt/2",
       "name": "Opel GT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/gt/g_2006_3244/"
+      "source": "https://www.drom.ru/catalog/opel/gt/g_2006_3244/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Opel_GT_front.JPG/330px-Opel_GT_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_GT_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/insignia/1",
       "name": "Opel Insignia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/insignia/g_2008_1651/"
+      "source": "https://www.drom.ru/catalog/opel/insignia/g_2008_1651/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Opel_Insignia_2.0_BiTurbo_CDTI_Sport_OPC_Line-Paket_%E2%80%93_Frontansicht%2C_3._April_2012%2C_Velbert.jpg/330px-Opel_Insignia_2.0_BiTurbo_CDTI_Sport_OPC_Line-Paket_%E2%80%93_Frontansicht%2C_3._April_2012%2C_Velbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_2.0_BiTurbo_CDTI_Sport_OPC_Line-Paket_%E2%80%93_Frontansicht,_3._April_2012,_Velbert.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/insignia/2",
       "name": "Opel Insignia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/insignia/g_2017_13844/"
+      "source": "https://www.drom.ru/catalog/opel/insignia/g_2017_13844/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Opel_Insignia_Grand_Sport_1.6_Diesel_Business_Innovation_%28B%29_%E2%80%93_Frontansicht%2C_5._Mai_2017%2C_D%C3%BCsseldorf.jpg/330px-Opel_Insignia_Grand_Sport_1.6_Diesel_Business_Innovation_%28B%29_%E2%80%93_Frontansicht%2C_5._Mai_2017%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_Grand_Sport_1.6_Diesel_Business_Innovation_(B)_%E2%80%93_Frontansicht,_5._Mai_2017,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/kadett/1",
       "name": "Opel Kadett, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kadett/g_1936_12507/"
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1936_12507/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Opel-kadett-1936.jpg/330px-Opel-kadett-1936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel-kadett-1936.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/kadett/2",
       "name": "Opel Kadett, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kadett/g_1963_15185/"
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1963_15185/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/1963_Opel_Kadett_A_%27Oliver%27.jpg/330px-1963_Opel_Kadett_A_%27Oliver%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_Opel_Kadett_A_%27Oliver%27.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "John K",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/kadett/3",
       "name": "Opel Kadett, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kadett/g_1965_15188/"
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1965_15188/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Opel_Kadett_B_BW_2016-09-03_13-52-40.jpg/330px-Opel_Kadett_B_BW_2016-09-03_13-52-40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kadett_B_BW_2016-09-03_13-52-40.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Berthold Werner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/kadett/4",
       "name": "Opel Kadett, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kadett/g_1973_15199/"
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1973_15199/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/1973-77_Opel_Kadett_limousine_%2810383973825%29.jpg/330px-1973-77_Opel_Kadett_limousine_%2810383973825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973-77_Opel_Kadett_limousine_(10383973825).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charlie from United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/kadett/5",
       "name": "Opel Kadett, 5 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kadett/g_1979_15215/"
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1979_15215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Opel_Kadett_D_1_v_sst.jpg/330px-Opel_Kadett_D_1_v_sst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kadett_D_1_v_sst.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/kadett/6",
       "name": "Opel Kadett, 6 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kadett/g_1987_5881/"
+      "source": "https://www.drom.ru/catalog/opel/kadett/g_1987_5881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Opel_Kadett_1987.png/330px-Opel_Kadett_1987.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kadett_1987.png",
+      "license": "CC BY-SA 3.0",
+      "author": "Ellywa at Dutch Wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/kapitan/1",
       "name": "Opel Kapitan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1938_15249/"
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1938_15249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Opel_Kapit%C3%A4n_%28Modell_1939-40%29_b.JPG/330px-Opel_Kapit%C3%A4n_%28Modell_1939-40%29_b.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kapit%C3%A4n_(Modell_1939-40)_b.JPG",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Lothar Spurzem",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/kapitan/2",
       "name": "Opel Kapitan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1948_15248/"
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1948_15248/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Opel_Kapitan_4-Door_Sedan_1950.jpg/330px-Opel_Kapitan_4-Door_Sedan_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kapitan_4-Door_Sedan_1950.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lglswe",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/kapitan/3",
       "name": "Opel Kapitan, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1953_15245/"
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1953_15245/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Oldtimermuseum_Koller_Heldenberg_19.jpg/330px-Oldtimermuseum_Koller_Heldenberg_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oldtimermuseum_Koller_Heldenberg_19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Henry Kellner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/kapitan/4",
       "name": "Opel Kapitan, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1958_15230/"
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1958_15230/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Opel_Kapit%C3%A4n_2013-07-21_14-18-16.JPG/330px-Opel_Kapit%C3%A4n_2013-07-21_14-18-16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kapit%C3%A4n_2013-07-21_14-18-16.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Berthold Werner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/kapitan/5",
       "name": "Opel Kapitan, 5 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1959_15229/"
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1959_15229/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Opel_Kapitaen_P2_Classic-Days_2022_DSC_0056.jpg/330px-Opel_Kapitaen_P2_Classic-Days_2022_DSC_0056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kapitaen_P2_Classic-Days_2022_DSC_0056.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/kapitan/6",
       "name": "Opel Kapitan, 6 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1964_15228/"
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1964_15228/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Opel_Kapit%C3%A4n_A.jpg/330px-Opel_Kapit%C3%A4n_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kapit%C3%A4n_A.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Herranderssvensson",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/kapitan/7",
       "name": "Opel Kapitan, 7 поколение",
-      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1969_15227/"
+      "source": "https://www.drom.ru/catalog/opel/kapitan/g_1969_15227/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Opel_Kapit%C3%A4n_B_BW_1.JPG/330px-Opel_Kapit%C3%A4n_B_BW_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Kapit%C3%A4n_B_BW_1.JPG",
+      "license": "Public domain",
+      "author": "Berthold Werner"
     },
     {
       "id": "opel/karl/1",
       "name": "Opel Karl, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/karl/g_2015_3504/"
+      "source": "https://www.drom.ru/catalog/opel/karl/g_2015_3504/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Opel_Karl_1.0_ecoFLEX_Exklusiv_%E2%80%93_Frontansicht%2C_28._Oktober_2015%2C_D%C3%BCsseldorf.jpg/330px-Opel_Karl_1.0_ecoFLEX_Exklusiv_%E2%80%93_Frontansicht%2C_28._Oktober_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Karl_1.0_ecoFLEX_Exklusiv_%E2%80%93_Frontansicht,_28._Oktober_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/manta/1",
       "name": "Opel Manta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/manta/g_1970_14763/"
+      "source": "https://www.drom.ru/catalog/opel/manta/g_1970_14763/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Opel_Manta_A_at_Schaffen-Diest_in_2018.jpg/330px-Opel_Manta_A_at_Schaffen-Diest_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Manta_A_at_Schaffen-Diest_in_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/manta/2",
       "name": "Opel Manta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/manta/g_1975_3237/"
+      "source": "https://www.drom.ru/catalog/opel/manta/g_1975_3237/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1975_Opel_Manta_B_Front.jpg/330px-1975_Opel_Manta_B_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Opel_Manta_B_Front.jpg",
+      "license": "Public domain",
+      "author": "Kroelleboelle"
     },
     {
       "id": "opel/meriva/1",
       "name": "Opel Meriva, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/meriva/g_2002_5416/"
+      "source": "https://www.drom.ru/catalog/opel/meriva/g_2002_5416/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Opel_Meriva_front_20071126.jpg/330px-Opel_Meriva_front_20071126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Meriva_front_20071126.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/meriva/2",
       "name": "Opel Meriva, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/meriva/g_2009_1507/"
+      "source": "https://www.drom.ru/catalog/opel/meriva/g_2009_1507/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Opel_Meriva_1.4_Design_Edition_%28B%29_%E2%80%93_Frontansicht%2C_11._M%C3%A4rz_2012%2C_Heiligenhaus.jpg/330px-Opel_Meriva_1.4_Design_Edition_%28B%29_%E2%80%93_Frontansicht%2C_11._M%C3%A4rz_2012%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Meriva_1.4_Design_Edition_(B)_%E2%80%93_Frontansicht,_11._M%C3%A4rz_2012,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/mokka/1",
       "name": "Opel Mokka, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/mokka/g_2012_1656/"
+      "source": "https://www.drom.ru/catalog/opel/mokka/g_2012_1656/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Opel_Mokka_1.4_Turbo_ecoFLEX_Innovation_%E2%80%93_Frontansicht%2C_20._Oktober_2012%2C_Heiligenhaus.jpg/330px-Opel_Mokka_1.4_Turbo_ecoFLEX_Innovation_%E2%80%93_Frontansicht%2C_20._Oktober_2012%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Mokka_1.4_Turbo_ecoFLEX_Innovation_%E2%80%93_Frontansicht,_20._Oktober_2012,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/mokka/2",
       "name": "Opel Mokka, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/mokka/g_2020_14397/"
+      "source": "https://www.drom.ru/catalog/opel/mokka/g_2020_14397/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Opel_Mokka_B_IMG_4457.jpg/330px-Opel_Mokka_B_IMG_4457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Mokka_B_IMG_4457.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/monterey/1",
       "name": "Opel Monterey, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/monterey/g_1992_10894/"
+      "source": "https://www.drom.ru/catalog/opel/monterey/g_1992_10894/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Opel_Monterey_RS.jpg/330px-Opel_Monterey_RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Monterey_RS.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/monza/1",
       "name": "Opel Monza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/monza/g_1978_14597/"
+      "source": "https://www.drom.ru/catalog/opel/monza/g_1978_14597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/1979_Opel_Monza_Automatic_3.0_Front.jpg/330px-1979_Opel_Monza_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Opel_Monza_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/olympia/1",
       "name": "Opel Olympia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/olympia/g_1935_15104/"
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1935_15104/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Opel_olympia_cabriolet_coach_06011702.jpg/330px-Opel_olympia_cabriolet_coach_06011702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_olympia_cabriolet_coach_06011702.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/olympia/2",
       "name": "Opel Olympia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/olympia/g_1937_15106/"
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1937_15106/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Opel_Olympia_30er_vorne-links.jpg/330px-Opel_Olympia_30er_vorne-links.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Olympia_30er_vorne-links.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Norbert Schnitzler",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/olympia/3",
       "name": "Opel Olympia, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/olympia/g_1950_15115/"
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1950_15115/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Opel_Olympia_Cabrio_1951.JPG/330px-Opel_Olympia_Cabrio_1951.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Olympia_Cabrio_1951.JPG",
+      "license": "Public domain",
+      "author": "User ChiemseeMan on de.wikipedia"
     },
     {
       "id": "opel/olympia/4",
       "name": "Opel Olympia, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/olympia/g_1953_15123/"
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1953_15123/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2007-06-10_Opel_Olympia_Rekord%2C_Bj._1955_%28retusch%29.JPG/330px-2007-06-10_Opel_Olympia_Rekord%2C_Bj._1955_%28retusch%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007-06-10_Opel_Olympia_Rekord,_Bj._1955_(retusch).JPG",
+      "license": "CC BY-SA 2.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/olympia/5",
       "name": "Opel Olympia, 5 поколение",
-      "source": "https://www.drom.ru/catalog/opel/olympia/g_1957_15131/"
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1957_15131/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Opel_Rekord_1700_P1_%282008-06-14%29_ret.jpg/330px-Opel_Rekord_1700_P1_%282008-06-14%29_ret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rekord_1700_P1_(2008-06-14)_ret.jpg",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Spurzem - Lothar Spurzem",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/olympia/6",
       "name": "Opel Olympia, 6 поколение",
-      "source": "https://www.drom.ru/catalog/opel/olympia/g_1967_15071/"
+      "source": "https://www.drom.ru/catalog/opel/olympia/g_1967_15071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1968-Opel-Olympia.jpg/330px-1968-Opel-Olympia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1968-Opel-Olympia.jpg",
+      "license": "CC BY 2.0",
+      "author": "FaceMePLS from The Hague, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/omega/1",
       "name": "Opel Omega, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/omega/g_1986_5872/"
+      "source": "https://www.drom.ru/catalog/opel/omega/g_1986_5872/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Opel_Omega_A1_CD_sedan%2C_Berlin.jpg/330px-Opel_Omega_A1_CD_sedan%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Omega_A1_CD_sedan,_Berlin.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/omega/2",
       "name": "Opel Omega, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/omega/g_1994_5860/"
+      "source": "https://www.drom.ru/catalog/opel/omega/g_1994_5860/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Opel_Omega_front_20071109.jpg/330px-Opel_Omega_front_20071109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Omega_front_20071109.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/p4/1",
       "name": "Opel P4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/p4/g_1931_23244/"
+      "source": "https://www.drom.ru/catalog/opel/p4/g_1931_23244/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Opel_P4%2C_Baujahr_1936_%28Sp%29.JPG/330px-Opel_P4%2C_Baujahr_1936_%28Sp%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_P4,_Baujahr_1936_(Sp).JPG",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Lothar Spurzem",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/rekord/1",
       "name": "Opel Rekord, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rekord/g_1957_14988/"
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1957_14988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Opel_Rekord_1700_P1_%282008-06-14%29_ret.jpg/330px-Opel_Rekord_1700_P1_%282008-06-14%29_ret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rekord_1700_P1_(2008-06-14)_ret.jpg",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Spurzem - Lothar Spurzem",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "opel/rekord/2",
       "name": "Opel Rekord, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rekord/g_1960_14986/"
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1960_14986/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Opel_Rekord_BW_2016-07-17_14-18-09.jpg/330px-Opel_Rekord_BW_2016-07-17_14-18-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rekord_BW_2016-07-17_14-18-09.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Berthold Werner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/rekord/3",
       "name": "Opel Rekord, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rekord/g_1963_14959/"
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1963_14959/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Opel_Rekord_A_2605cc_1964_or_1965_at_Schaffen-Diest_2013.JPG/330px-Opel_Rekord_A_2605cc_1964_or_1965_at_Schaffen-Diest_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rekord_A_2605cc_1964_or_1965_at_Schaffen-Diest_2013.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/rekord/4",
       "name": "Opel Rekord, 4 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rekord/g_1965_14951/"
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1965_14951/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Opel-Rekord-B-1900.jpg/330px-Opel-Rekord-B-1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel-Rekord-B-1900.jpg",
+      "license": "CC BY 2.0",
+      "author": "joost j. bakker from ijmuiden, the netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/rekord/5",
       "name": "Opel Rekord, 5 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rekord/g_1966_14929/"
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1966_14929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Opel_Rekord_C_1900_L_white_1967.jpg/330px-Opel_Rekord_C_1900_L_white_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rekord_C_1900_L_white_1967.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "unknown, affiliated with Garage de l'Est, digitally modified and uploaded by User:328cia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/rekord/6",
       "name": "Opel Rekord, 6 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rekord/g_1971_14922/"
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1971_14922/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Opel_Rekord_D_1975.jpg/330px-Opel_Rekord_D_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rekord_D_1975.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "unknown, affiliated with Garage de l'Est, digitally modified and uploaded by User:328cia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/rekord/7",
       "name": "Opel Rekord, 7 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rekord/g_1977_3368/"
+      "source": "https://www.drom.ru/catalog/opel/rekord/g_1977_3368/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Opel_Rekord_E_Baujahr_1981_AT_01.jpg/330px-Opel_Rekord_E_Baujahr_1981_AT_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rekord_E_Baujahr_1981_AT_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nxr-at",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/rocks-e/1",
       "name": "Opel Rocks-e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/rocks-e/g_2021_14753/"
+      "source": "https://www.drom.ru/catalog/opel/rocks-e/g_2021_14753/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Opel_Rocks-e_%E2%80%93_f_03042026.jpg/330px-Opel_Rocks-e_%E2%80%93_f_03042026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Rocks-e_%E2%80%93_f_03042026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/senator/1",
       "name": "Opel Senator, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/senator/g_1978_14382/"
+      "source": "https://www.drom.ru/catalog/opel/senator/g_1978_14382/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/SenatorA1CD7816082009.jpg/330px-SenatorA1CD7816082009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SenatorA1CD7816082009.jpg",
+      "license": "Public domain",
+      "author": "Beck Wiesbaden 2009"
     },
     {
       "id": "opel/senator/2",
       "name": "Opel Senator, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/senator/g_1987_3230/"
+      "source": "https://www.drom.ru/catalog/opel/senator/g_1987_3230/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Opel_Senator_B_front_20080102.jpg/330px-Opel_Senator_B_front_20080102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Senator_B_front_20080102.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/signum/1",
       "name": "Opel Signum, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/signum/g_2003_12067/"
+      "source": "https://www.drom.ru/catalog/opel/signum/g_2003_12067/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Opel_Signum_Facelift_1.9_CDTI_front-2.jpg/330px-Opel_Signum_Facelift_1.9_CDTI_front-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Signum_Facelift_1.9_CDTI_front-2.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Luftfahrrad",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/sintra/1",
       "name": "Opel Sintra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/sintra/g_1996_3217/"
+      "source": "https://www.drom.ru/catalog/opel/sintra/g_1996_3217/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/OPEL-VAUX-SINTRA-A.jpg/330px-OPEL-VAUX-SINTRA-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:OPEL-VAUX-SINTRA-A.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ecogarf",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/speedster/1",
       "name": "Opel Speedster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/speedster/g_2000_14752/"
+      "source": "https://www.drom.ru/catalog/opel/speedster/g_2000_14752/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Opel_Speedster_Turbo_2003.JPG/330px-Opel_Speedster_Turbo_2003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Speedster_Turbo_2003.JPG",
+      "license": "Public domain",
+      "author": "Carsten Seehawer at de.wikipedia"
     },
     {
       "id": "opel/super_6/1",
       "name": "Opel Super 6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/super_6/g_1937_22415/"
+      "source": "https://www.drom.ru/catalog/opel/super_6/g_1937_22415/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Opel_Super_6_BW_3.JPG/330px-Opel_Super_6_BW_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Super_6_BW_3.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Berthold Werner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "opel/tigra/1",
       "name": "Opel Tigra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/tigra/g_1995_17586/"
+      "source": "https://www.drom.ru/catalog/opel/tigra/g_1995_17586/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Opel_Tigra_front_20071212.jpg/330px-Opel_Tigra_front_20071212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Tigra_front_20071212.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/tigra/2",
       "name": "Opel Tigra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/tigra/g_2004_3214/"
+      "source": "https://www.drom.ru/catalog/opel/tigra/g_2004_3214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Opel_Tigra_Twin_Top_20090510_front.jpg/330px-Opel_Tigra_Twin_Top_20090510_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Tigra_Twin_Top_20090510_front.jpg",
+      "license": "Public domain",
+      "author": "M 93"
     },
     {
       "id": "opel/vectra/1",
       "name": "Opel Vectra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/vectra/g_1988_5397/"
+      "source": "https://www.drom.ru/catalog/opel/vectra/g_1988_5397/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/1992_Opel_Vectra_A_1.8_%2815497994005%29_%28cropped%29.jpg/330px-1992_Opel_Vectra_A_1.8_%2815497994005%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Opel_Vectra_A_1.8_(15497994005)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/vectra/2",
       "name": "Opel Vectra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/vectra/g_1995_5377/"
+      "source": "https://www.drom.ru/catalog/opel/vectra/g_1995_5377/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Opel_Vectra_%2813033887374%29_%282%29.jpg/330px-Opel_Vectra_%2813033887374%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Vectra_(13033887374)_(2).jpg",
+      "license": "CC BY 2.0",
+      "author": "Kieran White from Manchester, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "opel/vectra/3",
       "name": "Opel Vectra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/vectra/g_2002_5357/"
+      "source": "https://www.drom.ru/catalog/opel/vectra/g_2002_5357/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Opel_Vectra_front_20080302.jpg/330px-Opel_Vectra_front_20080302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Vectra_front_20080302.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/vita/1",
       "name": "Opel Vita, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/vita/g_1995_11131/"
+      "source": "https://www.drom.ru/catalog/opel/vita/g_1995_11131/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/OPEL_VITA_GLS_1.4_16V_%28GF-XG142%29_front.jpg/330px-OPEL_VITA_GLS_1.4_16V_%28GF-XG142%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:OPEL_VITA_GLS_1.4_16V_(GF-XG142)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/vita/2",
@@ -514,37 +1005,70 @@
     {
       "id": "opel/vivaro/1",
       "name": "Opel Vivaro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2001_12377/"
+      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2001_12377/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Opel_Vivaro_front_20080108.jpg/330px-Opel_Vivaro_front_20080108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Vivaro_front_20080108.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/vivaro/2",
       "name": "Opel Vivaro, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2014_3369/"
+      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2014_3369/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2015_Opel_Vivaro_in_Glacier_White%2C_front_right%2C_06-05-2025.jpg/330px-2015_Opel_Vivaro_in_Glacier_White%2C_front_right%2C_06-05-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Opel_Vivaro_in_Glacier_White,_front_right,_06-05-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "opel/vivaro/3",
       "name": "Opel Vivaro, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2019_10844/"
+      "source": "https://www.drom.ru/catalog/opel/vivaro/g_2019_10844/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Opel_Vivaro_C_IMG_2456.jpg/330px-Opel_Vivaro_C_IMG_2456.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Vivaro_C_IMG_2456.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "opel/zafira/1",
       "name": "Opel Zafira, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/zafira/g_1999_5402/"
+      "source": "https://www.drom.ru/catalog/opel/zafira/g_1999_5402/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Opel_Zafira_A_Elegance.jpg/330px-Opel_Zafira_A_Elegance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Zafira_A_Elegance.jpg",
+      "license": "Public domain",
+      "author": "Sefa43"
     },
     {
       "id": "opel/zafira/2",
       "name": "Opel Zafira, 2 поколение",
-      "source": "https://www.drom.ru/catalog/opel/zafira/g_2005_5401/"
+      "source": "https://www.drom.ru/catalog/opel/zafira/g_2005_5401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Opel_Zafira_08-7-2005_silver_vr.jpg/330px-Opel_Zafira_08-7-2005_silver_vr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Zafira_08-7-2005_silver_vr.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "opel/zafira/3",
       "name": "Opel Zafira, 3 поколение",
-      "source": "https://www.drom.ru/catalog/opel/zafira/g_2011_1649/"
+      "source": "https://www.drom.ru/catalog/opel/zafira/g_2011_1649/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Opel_Zafira_Tourer_1.4_Turbo_ecoFLEX_Edition_%28C%29_%E2%80%93_Frontansicht%2C_15._September_2012%2C_D%C3%BCsseldorf.jpg/330px-Opel_Zafira_Tourer_1.4_Turbo_ecoFLEX_Edition_%28C%29_%E2%80%93_Frontansicht%2C_15._September_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Zafira_Tourer_1.4_Turbo_ecoFLEX_Edition_(C)_%E2%80%93_Frontansicht,_15._September_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "opel/zafira_life/1",
       "name": "Opel Zafira Life, 1 поколение",
-      "source": "https://www.drom.ru/catalog/opel/zafira_life/g_2019_9671/"
+      "source": "https://www.drom.ru/catalog/opel/zafira_life/g_2019_9671/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Opel_Zafira_Life_IMG_3458.jpg/330px-Opel_Zafira_Life_IMG_3458.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Opel_Zafira_Life_IMG_3458.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

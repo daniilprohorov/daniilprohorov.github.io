@@ -4,117 +4,230 @@
     {
       "id": "renault/4/1",
       "name": "Renault 4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/4/g_1961_20840/"
+      "source": "https://www.drom.ru/catalog/renault/4/g_1961_20840/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1984_Renault_4_GTL%2C_front_left_%28Germany%29.jpg/330px-1984_Renault_4_GTL%2C_front_left_%28Germany%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Renault_4_GTL,_front_left_(Germany).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/4_e_tech/1",
       "name": "Renault 4 E-Tech, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/4_e_tech/g_2024_24634/"
+      "source": "https://www.drom.ru/catalog/renault/4_e_tech/g_2024_24634/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Renault_4_E-Tech_150_Comfort_Range_Techno_%E2%80%93_f_22062025.jpg/330px-Renault_4_E-Tech_150_Comfort_Range_Techno_%E2%80%93_f_22062025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_4_E-Tech_150_Comfort_Range_Techno_%E2%80%93_f_22062025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/11/1",
       "name": "Renault 11, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/11/g_1983_10027/"
+      "source": "https://www.drom.ru/catalog/renault/11/g_1983_10027/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/WhiteRenault11GTLfront.jpg/330px-WhiteRenault11GTLfront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WhiteRenault11GTLfront.jpg",
+      "license": "Public domain",
+      "author": "Strelivi ( talk )"
     },
     {
       "id": "renault/14/1",
       "name": "Renault 14, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/14/g_1976_19254/"
+      "source": "https://www.drom.ru/catalog/renault/14/g_1976_19254/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Renault_14_GTL_1980_-_Spain._Delantera.jpg/330px-Renault_14_GTL_1980_-_Spain._Delantera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_14_GTL_1980_-_Spain._Delantera.jpg",
+      "license": "CC0",
+      "author": "Lebrozu",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "renault/18/1",
       "name": "Renault 18, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/18/g_1977_24300/"
+      "source": "https://www.drom.ru/catalog/renault/18/g_1977_24300/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/R18_American_av.jpg/330px-R18_American_av.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:R18_American_av.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lebubu93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/19/1",
       "name": "Renault 19, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/19/g_1990_10049/"
+      "source": "https://www.drom.ru/catalog/renault/19/g_1990_10049/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Renault_19_%2840204793531%29.jpg/330px-Renault_19_%2840204793531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_19_(40204793531).jpg",
+      "license": "CC0",
+      "author": "Guillaume Vachey from Chalon sur Saone, France",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "renault/21/1",
       "name": "Renault 21, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/21/g_1986_10061/"
+      "source": "https://www.drom.ru/catalog/renault/21/g_1986_10061/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/1988_Renault_21_1.7_TS_%2814448803777%29.jpg/330px-1988_Renault_21_1.7_TS_%2814448803777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Renault_21_1.7_TS_(14448803777).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charlie from United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "renault/25/1",
       "name": "Renault 25, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/25/g_1984_10081/"
+      "source": "https://www.drom.ru/catalog/renault/25/g_1984_10081/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/1985_Renault_25_GTX_%289306986941%29_%28cropped%29.jpg/330px-1985_Renault_25_GTX_%289306986941%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Renault_25_GTX_(9306986941)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "renault/5_e_tech/1",
       "name": "Renault 5 E-Tech, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/5_e_tech/g_2024_21790/"
+      "source": "https://www.drom.ru/catalog/renault/5_e_tech/g_2024_21790/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2025_Renault_5_E-Tech_in_Jaune_Pop_nacr%C3%A9%2C_front_left.jpg/330px-2025_Renault_5_E-Tech_in_Jaune_Pop_nacr%C3%A9%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Renault_5_E-Tech_in_Jaune_Pop_nacr%C3%A9,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/alaskan/1",
       "name": "Renault Alaskan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/alaskan/g_2016_20013/"
+      "source": "https://www.drom.ru/catalog/renault/alaskan/g_2016_20013/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Renault_Alaskan_IMG_9663.jpg/330px-Renault_Alaskan_IMG_9663.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Alaskan_IMG_9663.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/arkana/1",
       "name": "Renault Arkana, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/arkana/g_2018_9403/"
+      "source": "https://www.drom.ru/catalog/renault/arkana/g_2018_9403/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Renault_Arkana_%28Russia%29.png/330px-Renault_Arkana_%28Russia%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Arkana_(Russia).png",
+      "license": "CC BY 3.0",
+      "author": "Gooose",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "renault/austral/1",
       "name": "Renault Austral, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/austral/g_2022_15381/"
+      "source": "https://www.drom.ru/catalog/renault/austral/g_2022_15381/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Renault_Austral_1X7A6753.jpg/330px-Renault_Austral_1X7A6753.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Austral_1X7A6753.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/avantime/1",
       "name": "Renault Avantime, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/avantime/g_2001_2443/"
+      "source": "https://www.drom.ru/catalog/renault/avantime/g_2001_2443/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2002_Renault_Avantime_Privilege_3.0_Front.jpg/330px-2002_Renault_Avantime_Privilege_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Renault_Avantime_Privilege_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/captur/1",
       "name": "Renault Captur, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/captur/g_2013_21969/"
+      "source": "https://www.drom.ru/catalog/renault/captur/g_2013_21969/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Renault_Captur_Luxe_ENERGY_TCe_90_Start_%26_Stop_eco%C2%B2_%E2%80%93_Frontansicht%2C_10._Juli_2013%2C_M%C3%BCnster_%281%29.jpg/330px-Renault_Captur_Luxe_ENERGY_TCe_90_Start_%26_Stop_eco%C2%B2_%E2%80%93_Frontansicht%2C_10._Juli_2013%2C_M%C3%BCnster_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Captur_Luxe_ENERGY_TCe_90_Start_%26_Stop_eco%C2%B2_%E2%80%93_Frontansicht,_10._Juli_2013,_M%C3%BCnster_(1).jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/captur/2",
       "name": "Renault Captur, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/captur/g_2021_21748/"
+      "source": "https://www.drom.ru/catalog/renault/captur/g_2021_21748/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Renault_Captur_II_1X7A1982.jpg/330px-Renault_Captur_II_1X7A1982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Captur_II_1X7A1982.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/city_k-ze/1",
       "name": "Renault City K-ZE, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/city_k-ze/g_2019_13425/"
+      "source": "https://www.drom.ru/catalog/renault/city_k-ze/g_2019_13425/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Renault_City_K-ZE_IMG001.jpg/330px-Renault_City_K-ZE_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_City_K-ZE_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/clio/1",
       "name": "Renault Clio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/clio/g_1990_10140/"
+      "source": "https://www.drom.ru/catalog/renault/clio/g_1990_10140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/1993_Renault_Clio_RN_1.4_%28cropped%29.jpg/330px-1993_Renault_Clio_RN_1.4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Renault_Clio_RN_1.4_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "renault/clio/2",
       "name": "Renault Clio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/clio/g_1999_13319/"
+      "source": "https://www.drom.ru/catalog/renault/clio/g_1999_13319/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/1998_Renault_Clio_Grande_1.2_Front.jpg/330px-1998_Renault_Clio_Grande_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Renault_Clio_Grande_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Makizox",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/clio/3",
       "name": "Renault Clio, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/clio/g_2005_1478/"
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2005_1478/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Renault_Clio_III_20090527_front.JPG/330px-Renault_Clio_III_20090527_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Clio_III_20090527_front.JPG",
+      "license": "Public domain",
+      "author": "M 93"
     },
     {
       "id": "renault/clio/4",
       "name": "Renault Clio, 4 поколение",
-      "source": "https://www.drom.ru/catalog/renault/clio/g_2012_2150/"
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2012_2150/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Renault_Clio_TCe_90_Luxe_%28IV%29_%E2%80%93_Frontansicht%2C_17._Mai_2013%2C_M%C3%BCnster.jpg/330px-Renault_Clio_TCe_90_Luxe_%28IV%29_%E2%80%93_Frontansicht%2C_17._Mai_2013%2C_M%C3%BCnster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe_90_Luxe_(IV)_%E2%80%93_Frontansicht,_17._Mai_2013,_M%C3%BCnster.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/clio/5",
       "name": "Renault Clio, 5 поколение",
-      "source": "https://www.drom.ru/catalog/renault/clio/g_2019_22963/"
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2019_22963/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Renault_Clio_V_IMG_4178.jpg/330px-Renault_Clio_V_IMG_4178.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Clio_V_IMG_4178.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/clio/6",
       "name": "Renault Clio, 6 поколение",
-      "source": "https://www.drom.ru/catalog/renault/clio/g_2025_23344/"
+      "source": "https://www.drom.ru/catalog/renault/clio/g_2025_23344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Renault_Clio_TCe_115_Techno_%28VI%29_%E2%80%93_f_17032026.jpg/330px-Renault_Clio_TCe_115_Techno_%28VI%29_%E2%80%93_f_17032026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Clio_TCe_115_Techno_(VI)_%E2%80%93_f_17032026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/dokker/1",
       "name": "Renault Dokker, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/dokker/g_2012_7713/"
+      "source": "https://www.drom.ru/catalog/renault/dokker/g_2012_7713/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Renault_Dokker_1.6_Cargo_2015_%2816265122254%29.jpg/330px-Renault_Dokker_1.6_Cargo_2015_%2816265122254%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Dokker_1.6_Cargo_2015_(16265122254).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "renault/dokker_stepway/1",
@@ -124,167 +237,329 @@
     {
       "id": "renault/duster/1",
       "name": "Renault Duster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/duster/g_2010_1532/"
+      "source": "https://www.drom.ru/catalog/renault/duster/g_2010_1532/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bogot%C3%A1_avenida_7_calle_72_Renault_%28cropped%29.jpg/330px-Bogot%C3%A1_avenida_7_calle_72_Renault_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_avenida_7_calle_72_Renault_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Felipe Restrepo Acosta",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/duster/2",
       "name": "Renault Duster, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/duster/g_2020_12623/"
+      "source": "https://www.drom.ru/catalog/renault/duster/g_2020_12623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Renault_Duster_2020_%28Russia%29_%28cropped%29.jpg/330px-Renault_Duster_2020_%28Russia%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Duster_2020_(Russia)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/duster/3",
       "name": "Renault Duster, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/duster/g_2023_22388/"
+      "source": "https://www.drom.ru/catalog/renault/duster/g_2023_22388/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Renault_Duster_TCe_160_Iconic_%28III%29_%E2%80%93_f_29112026.jpg/330px-Renault_Duster_TCe_160_Iconic_%28III%29_%E2%80%93_f_29112026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Duster_TCe_160_Iconic_(III)_%E2%80%93_f_29112026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/espace/1",
       "name": "Renault Espace, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/espace/g_1984_9949/"
+      "source": "https://www.drom.ru/catalog/renault/espace/g_1984_9949/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/1987_Renault_Espace_TSE_2.0.jpg/330px-1987_Renault_Espace_TSE_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_Renault_Espace_TSE_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/espace/2",
       "name": "Renault Espace, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/espace/g_1991_9953/"
+      "source": "https://www.drom.ru/catalog/renault/espace/g_1991_9953/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Renault_Espace_front_20080215.jpg/330px-Renault_Espace_front_20080215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Espace_front_20080215.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "renault/espace/3",
       "name": "Renault Espace, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/espace/g_1996_9954/"
+      "source": "https://www.drom.ru/catalog/renault/espace/g_1996_9954/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2002_Renault_Espace_Expression_DCi_2.2_Front.jpg/330px-2002_Renault_Espace_Expression_DCi_2.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Renault_Espace_Expression_DCi_2.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/espace/4",
       "name": "Renault Espace, 4 поколение",
-      "source": "https://www.drom.ru/catalog/renault/espace/g_2002_1255/"
+      "source": "https://www.drom.ru/catalog/renault/espace/g_2002_1255/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2009_Renault_Grand_Espace_Dynamic_DCi_150_Automatic_2.0_Front.jpg/330px-2009_Renault_Grand_Espace_Dynamic_DCi_150_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Renault_Grand_Espace_Dynamic_DCi_150_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/espace/5",
       "name": "Renault Espace, 5 поколение",
-      "source": "https://www.drom.ru/catalog/renault/espace/g_2014_3808/"
+      "source": "https://www.drom.ru/catalog/renault/espace/g_2014_3808/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Renault_Espace_Intens_ENERGY_dCi_160_EDC_%28V%29_%E2%80%93_Frontansicht%2C_2._Mai_2015%2C_D%C3%BCsseldorf.jpg/330px-Renault_Espace_Intens_ENERGY_dCi_160_EDC_%28V%29_%E2%80%93_Frontansicht%2C_2._Mai_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Espace_Intens_ENERGY_dCi_160_EDC_(V)_%E2%80%93_Frontansicht,_2._Mai_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/espace/6",
       "name": "Renault Espace, 6 поколение",
-      "source": "https://www.drom.ru/catalog/renault/espace/g_2023_21835/"
+      "source": "https://www.drom.ru/catalog/renault/espace/g_2023_21835/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Renault_Espace_VI_Automesse_Ludwigsburg_2024_IMG_1558.jpg/330px-Renault_Espace_VI_Automesse_Ludwigsburg_2024_IMG_1558.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Espace_VI_Automesse_Ludwigsburg_2024_IMG_1558.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/estafette/1",
       "name": "Renault Estafette, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/estafette/g_1959_11644/"
+      "source": "https://www.drom.ru/catalog/renault/estafette/g_1959_11644/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/1960_Renault_Estafette.JPG/330px-1960_Renault_Estafette.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1960_Renault_Estafette.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Wleiter",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/estafette/2",
       "name": "Renault Estafette, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/estafette/g_1962_11646/"
+      "source": "https://www.drom.ru/catalog/renault/estafette/g_1962_11646/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/RenaultEstafette20070722.jpg/330px-RenaultEstafette20070722.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RenaultEstafette20070722.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "zv0486",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "renault/estafette/3",
       "name": "Renault Estafette, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/estafette/g_1968_11648/"
+      "source": "https://www.drom.ru/catalog/renault/estafette/g_1968_11648/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/1977_Renault_Estafette.jpg/330px-1977_Renault_Estafette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Renault_Estafette.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "jean-pierre 60 ; Levels adjusted, cropped by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/express/1",
       "name": "Renault Express, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/express/g_1985_11044/"
+      "source": "https://www.drom.ru/catalog/renault/express/g_1985_11044/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Renault_Express.jpg/330px-Renault_Express.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Express.jpg",
+      "license": "Public domain",
+      "author": "No machine-readable author provided. Randroide~commonswiki assumed (based on copyright claims)."
     },
     {
       "id": "renault/express/2",
       "name": "Renault Express, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/express/g_2020_20432/"
+      "source": "https://www.drom.ru/catalog/renault/express/g_2020_20432/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Renault_Express_II_IMG_5622.jpg/330px-Renault_Express_II_IMG_5622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Express_II_IMG_5622.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/filante/1",
       "name": "Renault Filante, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/filante/g_2026_24004/"
+      "source": "https://www.drom.ru/catalog/renault/filante/g_2026_24004/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Renault_Filante_Hybrid_E-Tech_iconic_AR2_Metallic_Black_%284%29.jpg/330px-Renault_Filante_Hybrid_E-Tech_iconic_AR2_Metallic_Black_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Filante_Hybrid_E-Tech_iconic_AR2_Metallic_Black_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/fluence/1",
       "name": "Renault Fluence, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/fluence/g_2009_1253/"
+      "source": "https://www.drom.ru/catalog/renault/fluence/g_2009_1253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Renault_Fluence_2.JPG/330px-Renault_Fluence_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Fluence_2.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Ascaron",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/fluence_ze/1",
       "name": "Renault Fluence Z.E., 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/fluence_ze/g_2009_9501/"
+      "source": "https://www.drom.ru/catalog/renault/fluence_ze/g_2009_9501/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Renault_Fluence_Z.E._%E2%80%93_Frontansicht%2C_25._Februar_2012%2C_D%C3%BCsseldorf.jpg/330px-Renault_Fluence_Z.E._%E2%80%93_Frontansicht%2C_25._Februar_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Fluence_Z.E._%E2%80%93_Frontansicht,_25._Februar_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/grand_koleos/1",
       "name": "Renault Grand Koleos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/grand_koleos/g_2024_22477/"
+      "source": "https://www.drom.ru/catalog/renault/grand_koleos/g_2024_22477/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Renault_Grand_Koleos_E-Tech_Hybrid_Aurora_I_Metallic_Black_%288%29.jpg/330px-Renault_Grand_Koleos_E-Tech_Hybrid_Aurora_I_Metallic_Black_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Grand_Koleos_E-Tech_Hybrid_Aurora_I_Metallic_Black_(8).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/grand_scenic/1",
       "name": "Renault Grand Scenic, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2004_7222/"
+      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2004_7222/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Renault_granscenic_jmf4_2.0_1_f.jpg/330px-Renault_granscenic_jmf4_2.0_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_granscenic_jmf4_2.0_1_f.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/grand_scenic/2",
       "name": "Renault Grand Scenic, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2009_2445/"
+      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2009_2445/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Renault_Grand_Sc%C3%A9nic_III_20090531_front.JPG/330px-Renault_Grand_Sc%C3%A9nic_III_20090531_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Grand_Sc%C3%A9nic_III_20090531_front.JPG",
+      "license": "Public domain",
+      "author": "M 93"
     },
     {
       "id": "renault/grand_scenic/3",
       "name": "Renault Grand Scenic, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2016_12570/"
+      "source": "https://www.drom.ru/catalog/renault/grand_scenic/g_2016_12570/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2017_Renault_Grand_Scenic_SIG_NAV_DCi_1.5_Front.jpg/330px-2017_Renault_Grand_Scenic_SIG_NAV_DCi_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Renault_Grand_Scenic_SIG_NAV_DCi_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/kadjar/1",
       "name": "Renault Kadjar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/kadjar/g_2015_3566/"
+      "source": "https://www.drom.ru/catalog/renault/kadjar/g_2015_3566/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2016_Renault_Kadjar_Dynamique_NAV_DCi_1.5_Front.jpg/330px-2016_Renault_Kadjar_Dynamique_NAV_DCi_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Renault_Kadjar_Dynamique_NAV_DCi_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/kangoo/1",
       "name": "Renault Kangoo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/kangoo/g_1997_6228/"
+      "source": "https://www.drom.ru/catalog/renault/kangoo/g_1997_6228/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2002_Renault_Kangoo_Authentique_DCI_%28Closer%29.jpg/330px-2002_Renault_Kangoo_Authentique_DCI_%28Closer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Renault_Kangoo_Authentique_DCI_(Closer).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Makizox",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/kangoo/2",
       "name": "Renault Kangoo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/kangoo/g_2008_4067/"
+      "source": "https://www.drom.ru/catalog/renault/kangoo/g_2008_4067/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Renault_Kangoo_front_20080415.jpg/330px-Renault_Kangoo_front_20080415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Kangoo_front_20080415.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "renault/kangoo_ze/1",
       "name": "Renault Kangoo Z.E., 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/kangoo_ze/g_2013_7000/"
+      "source": "https://www.drom.ru/catalog/renault/kangoo_ze/g_2013_7000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Renault_Kangoo_Z.E._de_la_gendarmerie.jpg/330px-Renault_Kangoo_Z.E._de_la_gendarmerie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Kangoo_Z.E._de_la_gendarmerie.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "France Miaou",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "renault/kaptur/1",
       "name": "Renault Kaptur, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/kaptur/g_2016_4738/"
+      "source": "https://www.drom.ru/catalog/renault/kaptur/g_2016_4738/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2018_Renault_Captur_TCE_front.jpg/330px-2018_Renault_Captur_TCE_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Renault_Captur_TCE_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/koleos/1",
       "name": "Renault Koleos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/koleos/g_2007_1231/"
+      "source": "https://www.drom.ru/catalog/renault/koleos/g_2007_1231/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Renault_Koleos_front.JPG/330px-Renault_Koleos_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Koleos_front.JPG",
+      "license": "Public domain",
+      "author": "Corvettec6r"
     },
     {
       "id": "renault/koleos/2",
       "name": "Renault Koleos, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/koleos/g_2016_7648/"
+      "source": "https://www.drom.ru/catalog/renault/koleos/g_2016_7648/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2019_Renault_Koleos_GT_Line_Front.jpg/330px-2019_Renault_Koleos_GT_Line_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Renault_Koleos_GT_Line_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/kwid/1",
       "name": "Renault KWID, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/kwid/g_2015_3935/"
+      "source": "https://www.drom.ru/catalog/renault/kwid/g_2015_3935/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Renault_Kwid_2017_in_Montevideo_%28front%29.jpg/330px-Renault_Kwid_2017_in_Montevideo_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Kwid_2017_in_Montevideo_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "NaBUru38",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/laguna/1",
       "name": "Renault Laguna, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/laguna/g_1993_7887/"
+      "source": "https://www.drom.ru/catalog/renault/laguna/g_1993_7887/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2000_Renault_Laguna_Sport_1.8_Front.jpg/330px-2000_Renault_Laguna_Sport_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Renault_Laguna_Sport_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/laguna/2",
       "name": "Renault Laguna, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/laguna/g_2001_6030/"
+      "source": "https://www.drom.ru/catalog/renault/laguna/g_2001_6030/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2003_Renault_Laguna_1.8_Front.jpg/330px-2003_Renault_Laguna_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Renault_Laguna_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/laguna/3",
       "name": "Renault Laguna, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/laguna/g_2008_1241/"
+      "source": "https://www.drom.ru/catalog/renault/laguna/g_2008_1241/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2008_Renault_Laguna_Dynamique_Estate_2.0_Front.jpg/330px-2008_Renault_Laguna_Dynamique_Estate_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Renault_Laguna_Dynamique_Estate_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/latitude/1",
       "name": "Renault Latitude, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/latitude/g_2010_1307/"
+      "source": "https://www.drom.ru/catalog/renault/latitude/g_2010_1307/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Renault_Latitude_1X7A6504.jpg/330px-Renault_Latitude_1X7A6504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Latitude_1X7A6504.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/lodgy/1",
@@ -294,212 +569,419 @@
     {
       "id": "renault/logan/1",
       "name": "Renault Logan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/logan/g_2004_4041/"
+      "source": "https://www.drom.ru/catalog/renault/logan/g_2004_4041/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Renault_Logan.JPG/330px-Renault_Logan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Logan.JPG",
+      "license": "Public domain",
+      "author": "Renault_Logan_side_view_near_SPIIRAS.JPG : Alexey Kashevnik derivative work: ZZZico"
     },
     {
       "id": "renault/logan/2",
       "name": "Renault Logan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/logan/g_2014_2191/"
+      "source": "https://www.drom.ru/catalog/renault/logan/g_2014_2191/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Moscow%2C_Renault_Logan_II_gold-brown%2C_Sept_2025_01.jpg/330px-Moscow%2C_Renault_Logan_II_gold-brown%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Renault_Logan_II_gold-brown,_Sept_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "renault/logan_stepway/1",
       "name": "Renault Logan Stepway, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/logan_stepway/g_2018_9007/"
+      "source": "https://www.drom.ru/catalog/renault/logan_stepway/g_2018_9007/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%A0%D0%B5%D0%BD%D0%BE_%D0%9B%D0%BE%D0%B3%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B2%D0%B5%D0%B9_2021_%E2%80%94_side.png/330px-%D0%A0%D0%B5%D0%BD%D0%BE_%D0%9B%D0%BE%D0%B3%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B2%D0%B5%D0%B9_2021_%E2%80%94_side.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BD%D0%BE_%D0%9B%D0%BE%D0%B3%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B2%D0%B5%D0%B9_2021_%E2%80%94_side.png",
+      "license": "CC BY 3.0",
+      "author": "АВТО ОТЗЫВ",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "renault/lutecia/4",
       "name": "Renault Lutecia, 4 поколение",
-      "source": "https://www.drom.ru/catalog/renault/lutecia/g_2013_25166/"
+      "source": "https://www.drom.ru/catalog/renault/lutecia/g_2013_25166/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Renault_Lut%C3%A9cia_front_-_Tokyo_Motor_Show_2013.jpg/330px-Renault_Lut%C3%A9cia_front_-_Tokyo_Motor_Show_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Lut%C3%A9cia_front_-_Tokyo_Motor_Show_2013.jpg",
+      "license": "CC0",
+      "author": "Loadbeta",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "renault/lutecia/5",
       "name": "Renault Lutecia, 5 поколение",
-      "source": "https://www.drom.ru/catalog/renault/lutecia/g_2020_22139/"
+      "source": "https://www.drom.ru/catalog/renault/lutecia/g_2020_22139/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Renault_LUTECIA_INTENS_Tech_Pack_%287BA-BJAH5H%29_front.jpg/330px-Renault_LUTECIA_INTENS_Tech_Pack_%287BA-BJAH5H%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_LUTECIA_INTENS_Tech_Pack_(7BA-BJAH5H)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/megane/1",
       "name": "Renault Megane, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/megane/g_1995_7867/"
+      "source": "https://www.drom.ru/catalog/renault/megane/g_1995_7867/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Renault_Megane_front_20080104.jpg/330px-Renault_Megane_front_20080104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Megane_front_20080104.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "renault/megane/2",
       "name": "Renault Megane, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/megane/g_2002_1233/"
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2002_1233/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Renault_M%C3%A9gane_Stufenheck_1.6_16V_%28II%29_%E2%80%93_Frontansicht%2C_25._August_2013%2C_D%C3%BCsseldorf.jpg/330px-Renault_M%C3%A9gane_Stufenheck_1.6_16V_%28II%29_%E2%80%93_Frontansicht%2C_25._August_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_Stufenheck_1.6_16V_(II)_%E2%80%93_Frontansicht,_25._August_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/megane/3",
       "name": "Renault Megane, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/megane/g_2008_1235/"
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2008_1235/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2010_Renault_Megane_in_Eclipse%2C_front_left%2C_06-08-2025.jpg/330px-2010_Renault_Megane_in_Eclipse%2C_front_left%2C_06-08-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Renault_Megane_in_Eclipse,_front_left,_06-08-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "renault/megane/4",
       "name": "Renault Megane, 4 поколение",
-      "source": "https://www.drom.ru/catalog/renault/megane/g_2017_23713/"
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2017_23713/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Renault_M%C3%A9gane_%28IV%29_%E2%80%93_f_26082025.jpg/330px-Renault_M%C3%A9gane_%28IV%29_%E2%80%93_f_26082025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_(IV)_%E2%80%93_f_26082025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/megane/5",
       "name": "Renault Megane, 5 поколение",
-      "source": "https://www.drom.ru/catalog/renault/megane/g_2021_21873/"
+      "source": "https://www.drom.ru/catalog/renault/megane/g_2021_21873/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Renault_M%C3%A9gane_E-Tech_IMG_4064.jpg/330px-Renault_M%C3%A9gane_E-Tech_IMG_4064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_E-Tech_IMG_4064.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/modus/1",
       "name": "Renault Modus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/modus/g_2004_9127/"
+      "source": "https://www.drom.ru/catalog/renault/modus/g_2004_9127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Renault_Modus_1.5_dCi_%E2%80%93_f_26082025.jpg/330px-Renault_Modus_1.5_dCi_%E2%80%93_f_26082025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Modus_1.5_dCi_%E2%80%93_f_26082025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/qm6/1",
       "name": "Renault QM6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/qm6/g_2024_23725/"
+      "source": "https://www.drom.ru/catalog/renault/qm6/g_2024_23725/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Renault_QM6_2.0_PREMIERE_HZG_FL2_Nocturn_Blue_%286%29.jpg/330px-Renault_QM6_2.0_PREMIERE_HZG_FL2_Nocturn_Blue_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_QM6_2.0_PREMIERE_HZG_FL2_Nocturn_Blue_(6).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/r5/1",
       "name": "Renault R5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/r5/g_1972_10086/"
+      "source": "https://www.drom.ru/catalog/renault/r5/g_1972_10086/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/50_ans_Renault_5_-_R%C3%A9tromobile_02_crop.jpg/330px-50_ans_Renault_5_-_R%C3%A9tromobile_02_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:50_ans_Renault_5_-_R%C3%A9tromobile_02_crop.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Y.Leclercq©",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/r5/2",
       "name": "Renault R5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/r5/g_1984_2671/"
+      "source": "https://www.drom.ru/catalog/renault/r5/g_1984_2671/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/1985_Renault_5_GTL_23321.jpg/330px-1985_Renault_5_GTL_23321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Renault_5_GTL_23321.jpg",
+      "license": "CC BY 4.0",
+      "author": "Toquehusk",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "renault/r9/1",
       "name": "Renault R9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/r9/g_1981_2673/"
+      "source": "https://www.drom.ru/catalog/renault/r9/g_1981_2673/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/R9_phase_1_bis_Broadway.jpg/330px-R9_phase_1_bis_Broadway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:R9_phase_1_bis_Broadway.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "DarkPrinz",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/rafale/1",
       "name": "Renault Rafale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/rafale/g_2024_23922/"
+      "source": "https://www.drom.ru/catalog/renault/rafale/g_2024_23922/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Renault_Rafale_E-Tech_Plug-in_Hybrid_300_4x4_Atelier_Alpine_%E2%80%93_f_30032025.jpg/330px-Renault_Rafale_E-Tech_Plug-in_Hybrid_300_4x4_Atelier_Alpine_%E2%80%93_f_30032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Rafale_E-Tech_Plug-in_Hybrid_300_4x4_Atelier_Alpine_%E2%80%93_f_30032025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/safrane/1",
       "name": "Renault Safrane, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/safrane/g_1992_10207/"
+      "source": "https://www.drom.ru/catalog/renault/safrane/g_1992_10207/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Renault_Safrane_a_Wissembourg.JPG/330px-Renault_Safrane_a_Wissembourg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Safrane_a_Wissembourg.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/safrane/2",
       "name": "Renault Safrane, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/safrane/g_2008_21840/"
+      "source": "https://www.drom.ru/catalog/renault/safrane/g_2008_21840/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Renault_Safrane_ftl_SIAM_2008_2.JPG/330px-Renault_Safrane_ftl_SIAM_2008_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Safrane_ftl_SIAM_2008_2.JPG",
+      "license": "Public domain",
+      "author": "Alfacevedoa"
     },
     {
       "id": "renault/sandero/1",
       "name": "Renault Sandero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/sandero/g_2009_1230/"
+      "source": "https://www.drom.ru/catalog/renault/sandero/g_2009_1230/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Renault-Sandero-2013.jpg/330px-Renault-Sandero-2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault-Sandero-2013.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Nick13Rpo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/sandero/2",
       "name": "Renault Sandero, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/sandero/g_2012_2258/"
+      "source": "https://www.drom.ru/catalog/renault/sandero/g_2012_2258/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Russian_Renault_Sandero_%28front%29.jpg/330px-Russian_Renault_Sandero_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Russian_Renault_Sandero_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Self-Proclaimed-Car-Enthusiast",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/sandero_stepway/1",
       "name": "Renault Sandero Stepway, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/sandero_stepway/g_2010_1636/"
+      "source": "https://www.drom.ru/catalog/renault/sandero_stepway/g_2010_1636/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Renault_Sandero_1.6_Stepway_2012.jpg/330px-Renault_Sandero_1.6_Stepway_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Sandero_1.6_Stepway_2012.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "renault/sandero_stepway/2",
       "name": "Renault Sandero Stepway, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/sandero_stepway/g_2014_3392/"
+      "source": "https://www.drom.ru/catalog/renault/sandero_stepway/g_2014_3392/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Renault-Sandero_Stepway_Brazil-2017.jpg/330px-Renault-Sandero_Stepway_Brazil-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault-Sandero_Stepway_Brazil-2017.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Umehlig",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/scenic/1",
       "name": "Renault Scenic, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/scenic/g_1996_10229/"
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_1996_10229/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Renault_M%C3%A9gane_Sc%C3%A9nic_I_Phase_I.JPG/330px-Renault_M%C3%A9gane_Sc%C3%A9nic_I_Phase_I.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_Sc%C3%A9nic_I_Phase_I.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "renault/scenic/2",
       "name": "Renault Scenic, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/scenic/g_2003_3953/"
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2003_3953/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2004_Renault_Scenic_Privilege_16V_Automatic_1.6_Front.jpg/330px-2004_Renault_Scenic_Privilege_16V_Automatic_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Renault_Scenic_Privilege_16V_Automatic_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/scenic/3",
       "name": "Renault Scenic, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/scenic/g_2009_1239/"
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2009_1239/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Renault_Sc%C3%A9nic_%28III%29_%E2%80%93_Frontansicht%2C_2._Juli_2011%2C_Ratingen.jpg/330px-Renault_Sc%C3%A9nic_%28III%29_%E2%80%93_Frontansicht%2C_2._Juli_2011%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Sc%C3%A9nic_(III)_%E2%80%93_Frontansicht,_2._Juli_2011,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/scenic/4",
       "name": "Renault Scenic, 4 поколение",
-      "source": "https://www.drom.ru/catalog/renault/scenic/g_2016_13404/"
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2016_13404/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Renault_Sc%C3%A9nic_%28IV%29_%E2%80%93_f_20102024.jpg/330px-Renault_Sc%C3%A9nic_%28IV%29_%E2%80%93_f_20102024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Sc%C3%A9nic_(IV)_%E2%80%93_f_20102024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/scenic/5",
       "name": "Renault Scenic, 5 поколение",
-      "source": "https://www.drom.ru/catalog/renault/scenic/g_2022_24446/"
+      "source": "https://www.drom.ru/catalog/renault/scenic/g_2022_24446/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Renault_Sc%C3%A9nic_E-Tech_Electric_220_Long_Range_Techno_%E2%80%93_f_30062024.jpg/330px-Renault_Sc%C3%A9nic_E-Tech_Electric_220_Long_Range_Techno_%E2%80%93_f_30062024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Sc%C3%A9nic_E-Tech_Electric_220_Long_Range_Techno_%E2%80%93_f_30062024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/scenic_rx4/1",
       "name": "Renault Scenic RX4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/scenic_rx4/g_2000_17086/"
+      "source": "https://www.drom.ru/catalog/renault/scenic_rx4/g_2000_17086/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2001_Renault_Sc%C3%A9nic_RX4_%28J64_Phase_2%29_Privilege_hatchback_%282015-07-03%29_01.jpg/330px-2001_Renault_Sc%C3%A9nic_RX4_%28J64_Phase_2%29_Privilege_hatchback_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Renault_Sc%C3%A9nic_RX4_(J64_Phase_2)_Privilege_hatchback_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "renault/sport_spider/1",
       "name": "Renault Sport Spider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/sport_spider/g_1995_2450/"
+      "source": "https://www.drom.ru/catalog/renault/sport_spider/g_1995_2450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2002_Renault_Sport_Spider_%2889664%29.jpg/330px-2002_Renault_Sport_Spider_%2889664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Renault_Sport_Spider_(89664).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/symbioz/1",
       "name": "Renault Symbioz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/symbioz/g_2024_24989/"
+      "source": "https://www.drom.ru/catalog/renault/symbioz/g_2024_24989/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Renault_Symbioz_IMG_0676.jpg/330px-Renault_Symbioz_IMG_0676.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Symbioz_IMG_0676.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/symbol/1",
       "name": "Renault Symbol, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/symbol/g_1999_10242/"
+      "source": "https://www.drom.ru/catalog/renault/symbol/g_1999_10242/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Renault_Clio_Sedan_2006_silver.jpg/330px-Renault_Clio_Sedan_2006_silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Clio_Sedan_2006_silver.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rodrigocd",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/symbol/2",
       "name": "Renault Symbol, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/symbol/g_2008_1237/"
+      "source": "https://www.drom.ru/catalog/renault/symbol/g_2008_1237/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/RenaultSymbolfrontright.jpg/330px-RenaultSymbolfrontright.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RenaultSymbolfrontright.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "OnkelFordTaunus",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/talisman/1",
       "name": "Renault Talisman, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/talisman/g_2015_3756/"
+      "source": "https://www.drom.ru/catalog/renault/talisman/g_2015_3756/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Renault_Talisman_bei_Albert_Heijn_Kerkrade_03.jpg/330px-Renault_Talisman_bei_Albert_Heijn_Kerkrade_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Talisman_bei_Albert_Heijn_Kerkrade_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/trafic/2",
       "name": "Renault Trafic, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/trafic/g_2001_9368/"
+      "source": "https://www.drom.ru/catalog/renault/trafic/g_2001_9368/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Renault_Trafic_Grand_Passenger_Black_Edition_dCi_115_%28II%2C_Facelift%29_%E2%80%93_Frontansicht%2C_1._September_2013%2C_M%C3%BCnster.jpg/330px-Renault_Trafic_Grand_Passenger_Black_Edition_dCi_115_%28II%2C_Facelift%29_%E2%80%93_Frontansicht%2C_1._September_2013%2C_M%C3%BCnster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Trafic_Grand_Passenger_Black_Edition_dCi_115_(II,_Facelift)_%E2%80%93_Frontansicht,_1._September_2013,_M%C3%BCnster.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/trafic/3",
       "name": "Renault Trafic, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/trafic/g_2014_12995/"
+      "source": "https://www.drom.ru/catalog/renault/trafic/g_2014_12995/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2018_Renault_Trafic_SL27_Business%2B_Energy_1.6_Front.jpg/330px-2018_Renault_Trafic_SL27_Business%2B_Energy_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Renault_Trafic_SL27_Business%2B_Energy_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/twingo/1",
       "name": "Renault Twingo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/twingo/g_1992_10115/"
+      "source": "https://www.drom.ru/catalog/renault/twingo/g_1992_10115/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/1997_Renault_Twingo_1.15.jpg/330px-1997_Renault_Twingo_1.15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Renault_Twingo_1.15.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/twingo/2",
       "name": "Renault Twingo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault/twingo/g_2007_10118/"
+      "source": "https://www.drom.ru/catalog/renault/twingo/g_2007_10118/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Renault_Twingo_%28II%2C_Facelift%29_%E2%80%93_Frontansicht%2C_21._Juli_2012%2C_Heiligenhaus.jpg/330px-Renault_Twingo_%28II%2C_Facelift%29_%E2%80%93_Frontansicht%2C_21._Juli_2012%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Twingo_(II,_Facelift)_%E2%80%93_Frontansicht,_21._Juli_2012,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "renault/twingo/3",
       "name": "Renault Twingo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault/twingo/g_2014_2452/"
+      "source": "https://www.drom.ru/catalog/renault/twingo/g_2014_2452/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Renault_Twingo_%2823033444306%29.jpg/330px-Renault_Twingo_%2823033444306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Twingo_(23033444306).jpg",
+      "license": "CC BY 2.0",
+      "author": "TuRbO_J from Adelaide, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "renault/twizy/1",
       "name": "Renault Twizy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/twizy/g_2012_7021/"
+      "source": "https://www.drom.ru/catalog/renault/twizy/g_2012_7021/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Renault_Twizy.jpg/330px-Renault_Twizy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Twizy.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault/vel_satis/1",
       "name": "Renault Vel Satis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/vel_satis/g_2001_9125/"
+      "source": "https://www.drom.ru/catalog/renault/vel_satis/g_2001_9125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2002_Renault_Vel_Satis_Privilege_DCi_2.2_Front.jpg/330px-2002_Renault_Vel_Satis_Privilege_DCi_2.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Renault_Vel_Satis_Privilege_DCi_2.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault/wind/1",
       "name": "Renault Wind, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/wind/g_2010_2454/"
+      "source": "https://www.drom.ru/catalog/renault/wind/g_2010_2454/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2010_Renault_Wind_1.6_16V_133_Exception_%2816333707963%29.jpg/330px-2010_Renault_Wind_1.6_16V_133_Exception_%2816333707963%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Renault_Wind_1.6_16V_133_Exception_(16333707963).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "renault/zoe/1",
       "name": "Renault ZOE, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault/zoe/g_2012_9505/"
+      "source": "https://www.drom.ru/catalog/renault/zoe/g_2012_9505/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Renault_Zoe_R110_Z.E._50_Experience_%28Facelift%29_%E2%80%93_f_22112020.jpg/330px-Renault_Zoe_R110_Z.E._50_Experience_%28Facelift%29_%E2%80%93_f_22112020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_%E2%80%93_f_22112020.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     }
   ]
 }

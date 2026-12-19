@@ -4,22 +4,42 @@
     {
       "id": "changan/alsvin/3",
       "name": "Changan Alsvin, 3 поколение",
-      "source": "https://www.drom.ru/catalog/changan/alsvin/g_2018_18379/"
+      "source": "https://www.drom.ru/catalog/changan/alsvin/g_2018_18379/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Changan_Alsvin_II_001.jpg/330px-Changan_Alsvin_II_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Alsvin_II_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/alsvin_v7/1",
       "name": "Changan Alsvin V7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/alsvin_v7/g_2014_22820/"
+      "source": "https://www.drom.ru/catalog/changan/alsvin_v7/g_2014_22820/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Chang%27an_Alsvin_V7_001_China_2015-04-13.jpg/330px-Chang%27an_Alsvin_V7_001_China_2015-04-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_Alsvin_V7_001_China_2015-04-13.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/benben/1",
       "name": "Changan Benben, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/benben/g_2006_17026/"
+      "source": "https://www.drom.ru/catalog/changan/benben/g_2006_17026/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2009_Chang%27an_Ben_Ben%2C_front_8.3.18.jpg/330px-2009_Chang%27an_Ben_Ben%2C_front_8.3.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Chang%27an_Ben_Ben,_front_8.3.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/benben/2",
       "name": "Changan Benben, 2 поколение",
-      "source": "https://www.drom.ru/catalog/changan/benben/g_2013_17024/"
+      "source": "https://www.drom.ru/catalog/changan/benben/g_2013_17024/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Changan_Benni_2017.11.4.jpg/330px-Changan_Benni_2017.11.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Benni_2017.11.4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/kuayue_f3/1",
@@ -44,172 +64,342 @@
     {
       "id": "changan/cs15/1",
       "name": "Changan CS15, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs15/g_2015_12053/"
+      "source": "https://www.drom.ru/catalog/changan/cs15/g_2015_12053/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chang%27an_CS15_001_China_2016-03-29.jpg/330px-Chang%27an_CS15_001_China_2016-03-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_CS15_001_China_2016-03-29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs35/1",
       "name": "Changan CS35, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs35/g_2013_2116/"
+      "source": "https://www.drom.ru/catalog/changan/cs35/g_2013_2116/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2014_Chang%27an_CS35%2C_front_8.4.18.jpg/330px-2014_Chang%27an_CS35%2C_front_8.4.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Chang%27an_CS35,_front_8.4.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs35_max/1",
       "name": "Changan CS35 Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs35_max/g_2025_23375/"
+      "source": "https://www.drom.ru/catalog/changan/cs35_max/g_2025_23375/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Oshan_X5_Plus_012.jpg/330px-Oshan_X5_Plus_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_X5_Plus_012.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/cs35_plus/1",
       "name": "Changan CS35 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs35_plus/g_2018_10190/"
+      "source": "https://www.drom.ru/catalog/changan/cs35_plus/g_2018_10190/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Changan_CS35_Plus_facelift_003.jpg/330px-Changan_CS35_Plus_facelift_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_CS35_Plus_facelift_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs55/1",
       "name": "Changan CS55, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs55/g_2017_10543/"
+      "source": "https://www.drom.ru/catalog/changan/cs55/g_2017_10543/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2017_Chang%27an_CS55%2C_front_8.2.18.jpg/330px-2017_Chang%27an_CS55%2C_front_8.2.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Chang%27an_CS55,_front_8.2.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs55_e_rock/1",
       "name": "Changan CS55 E-Rock, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs55_e_rock/g_2020_24374/"
+      "source": "https://www.drom.ru/catalog/changan/cs55_e_rock/g_2020_24374/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Changan_CS55_E-Rock_IMG001.jpg/330px-Changan_CS55_E-Rock_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_CS55_E-Rock_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs55_plus/1",
       "name": "Changan CS55 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs55_plus/g_2019_20272/"
+      "source": "https://www.drom.ru/catalog/changan/cs55_plus/g_2019_20272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Changan_CS55_Plus_001.jpg/330px-Changan_CS55_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_CS55_Plus_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs55_plus/2",
       "name": "Changan CS55 Plus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs55_plus/g_2021_16440/"
+      "source": "https://www.drom.ru/catalog/changan/cs55_plus/g_2021_16440/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_Chang%27an_CS55_Plus_%28front%29.jpg/330px-2021_Chang%27an_CS55_Plus_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Chang%27an_CS55_Plus_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs75/1",
       "name": "Changan CS75, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs75/g_2015_3612/"
+      "source": "https://www.drom.ru/catalog/changan/cs75/g_2015_3612/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chang%27an_CS75_facelift_01_China_2019-03-20.jpg/330px-Chang%27an_CS75_facelift_01_China_2019-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_CS75_facelift_01_China_2019-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs75_plus/1",
       "name": "Changan CS75 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2019_15978/"
+      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2019_15978/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2019_Chang%27an_CS75_Plus_%28front%29.jpg/330px-2019_Chang%27an_CS75_Plus_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Chang%27an_CS75_Plus_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs75_plus/2",
       "name": "Changan CS75 Plus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2022_15980/"
+      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2022_15980/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Changan_CS75_Plus_II_IMG001.jpg/330px-Changan_CS75_Plus_II_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_CS75_Plus_II_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs75_plus/3",
       "name": "Changan CS75 Plus, 3 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2024_23092/"
+      "source": "https://www.drom.ru/catalog/changan/cs75_plus/g_2024_23092/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Changan_CS75_Plus_IV_001.jpg/330px-Changan_CS75_Plus_IV_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_CS75_Plus_IV_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/cs75_pro/1",
       "name": "Changan CS75 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs75_pro/g_2025_23533/"
+      "source": "https://www.drom.ru/catalog/changan/cs75_pro/g_2025_23533/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Chang%27an_CS75_Pro_01_China_2026-04-21.jpg/330px-Chang%27an_CS75_Pro_01_China_2026-04-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_CS75_Pro_01_China_2026-04-21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs85_coupe/1",
       "name": "Changan CS85 Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs85_coupe/g_2018_16940/"
+      "source": "https://www.drom.ru/catalog/changan/cs85_coupe/g_2018_16940/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Changan_CS85_Coupe_IMG001.jpg/330px-Changan_CS85_Coupe_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_CS85_Coupe_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs95/1",
       "name": "Changan CS95, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs95/g_2016_16936/"
+      "source": "https://www.drom.ru/catalog/changan/cs95/g_2016_16936/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Chang%27an_CS95_01_China_2017-03-19.jpg/330px-Chang%27an_CS95_01_China_2017-03-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_CS95_01_China_2017-03-19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs95/2",
       "name": "Changan CS95, 2 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs95/g_2023_19504/"
+      "source": "https://www.drom.ru/catalog/changan/cs95/g_2023_19504/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Changan_CS95_IMG001.jpg/330px-Changan_CS95_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_CS95_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cs95_plus/1",
       "name": "Changan CS95 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cs95_plus/g_2023_17921/"
+      "source": "https://www.drom.ru/catalog/changan/cs95_plus/g_2023_17921/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Chang%27an_CS95_Plus_01_China_2023-04-10.jpg/330px-Chang%27an_CS95_Plus_01_China_2023-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_CS95_Plus_01_China_2023-04-10.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/cx20/1",
       "name": "Changan CX20, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/cx20/g_2010_22821/"
+      "source": "https://www.drom.ru/catalog/changan/cx20/g_2010_22821/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Chang%27an_CX20_facelift_China_2014-04-16.jpg/330px-Chang%27an_CX20_facelift_China_2014-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_CX20_facelift_China_2014-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/eado/1",
       "name": "Changan Eado, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/eado/g_2013_2117/"
+      "source": "https://www.drom.ru/catalog/changan/eado/g_2013_2117/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Chang%27an_Eado_01_China_2012-05-27.JPG/330px-Chang%27an_Eado_01_China_2012-05-27.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_Eado_01_China_2012-05-27.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "changan/eado/2",
       "name": "Changan Eado, 2 поколение",
-      "source": "https://www.drom.ru/catalog/changan/eado/g_2018_17103/"
+      "source": "https://www.drom.ru/catalog/changan/eado/g_2018_17103/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Chang%27an_Eado_II_01_China_2018-03-28.jpg/330px-Chang%27an_Eado_II_01_China_2018-03-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_Eado_II_01_China_2018-03-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/eado/3",
       "name": "Changan Eado, 3 поколение",
-      "source": "https://www.drom.ru/catalog/changan/eado/g_2024_21506/"
+      "source": "https://www.drom.ru/catalog/changan/eado/g_2024_21506/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Changan_Eado_III_001.jpg/330px-Changan_Eado_III_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Eado_III_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/eado_dt/1",
       "name": "Changan Eado DT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/eado_dt/g_2018_17098/"
+      "source": "https://www.drom.ru/catalog/changan/eado_dt/g_2018_17098/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Changan_Eado_DT_002.jpg/330px-Changan_Eado_DT_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Eado_DT_002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/eado_plus/1",
       "name": "Changan Eado Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/eado_plus/g_2019_18457/"
+      "source": "https://www.drom.ru/catalog/changan/eado_plus/g_2019_18457/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Changan_Eado_Plus_009.jpg/330px-Changan_Eado_Plus_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Eado_Plus_009.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/eado_xt/1",
       "name": "Changan Eado XT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/eado_xt/g_2013_17095/"
+      "source": "https://www.drom.ru/catalog/changan/eado_xt/g_2013_17095/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Chang%27an_Eado_XT_01_China_2014-04-17.jpg/330px-Chang%27an_Eado_XT_01_China_2014-04-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_Eado_XT_01_China_2014-04-17.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "changan/eado_xt/2",
       "name": "Changan Eado XT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/changan/eado_xt/g_2018_17097/"
+      "source": "https://www.drom.ru/catalog/changan/eado_xt/g_2018_17097/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Chang%27an_Eado_XT_II_01_China_2019-03-14.jpg/330px-Chang%27an_Eado_XT_II_01_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_Eado_XT_II_01_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/hunter/1",
       "name": "Changan Hunter, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/hunter/g_2023_20585/"
+      "source": "https://www.drom.ru/catalog/changan/hunter/g_2023_20585/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Changan_Hunter_EREV_001.jpg/330px-Changan_Hunter_EREV_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Hunter_EREV_001.jpg",
+      "license": "CC0",
+      "author": "Zoerides",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/hunter_plus/1",
       "name": "Changan Hunter Plus (Lantop), 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/hunter_plus/g_2022_18661/"
+      "source": "https://www.drom.ru/catalog/changan/hunter_plus/g_2022_18661/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2023_Changan_Hunter_Plus_front.jpg/330px-2023_Changan_Hunter_Plus_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Changan_Hunter_Plus_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/kaicene_f70/1",
       "name": "Changan Kaicene F70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/kaicene_f70/g_2019_21539/"
+      "source": "https://www.drom.ru/catalog/changan/kaicene_f70/g_2019_21539/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kaicene_F70.jpg/330px-Kaicene_F70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kaicene_F70.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/kaicene_m60/1",
       "name": "Changan Kaicene Ruixing M60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/kaicene_m60/g_2019_20206/"
+      "source": "https://www.drom.ru/catalog/changan/kaicene_m60/g_2019_20206/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kaicene_Raesor_M60_001.jpg/330px-Kaicene_Raesor_M60_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kaicene_Raesor_M60_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SAIC GM sucks",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/kaicene_star_5/1",
       "name": "Changan Kaicene Star 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/kaicene_star_5/g_2012_19900/"
+      "source": "https://www.drom.ru/catalog/changan/kaicene_star_5/g_2012_19900/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kaicene_Star_5_facelift_IMG03.jpg/330px-Kaicene_Star_5_facelift_IMG03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kaicene_Star_5_facelift_IMG03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/lamore/1",
       "name": "Changan Lamore, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/lamore/g_2023_18776/"
+      "source": "https://www.drom.ru/catalog/changan/lamore/g_2023_18776/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Changan_Yida_006.jpg/330px-Changan_Yida_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Yida_006.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/linmax/1",
       "name": "Changan Linmax, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/linmax/g_2017_16929/"
+      "source": "https://www.drom.ru/catalog/changan/linmax/g_2017_16929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Changan_Linmax_003.jpg/330px-Changan_Linmax_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Linmax_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/lumin/1",
       "name": "Changan Lumin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/lumin/g_2022_20486/"
+      "source": "https://www.drom.ru/catalog/changan/lumin/g_2022_20486/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2022_Chang%27an_Lumin_%28front%29.jpg/330px-2022_Chang%27an_Lumin_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Chang%27an_Lumin_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/qiyuan_a05/1",
       "name": "Changan Qiyuan Nevo A05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_a05/g_2023_19546/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_a05/g_2023_19546/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nevo_A05_005.jpg/330px-Nevo_A05_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_A05_005.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/qiyuan_a05l/1",
@@ -219,97 +409,192 @@
     {
       "id": "changan/qiyuan_a06/1",
       "name": "Changan Qiyuan Nevo A06, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_a06/g_2025_23171/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_a06/g_2025_23171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nevo_A06_MY2026_IMG03.jpg/330px-Nevo_A06_MY2026_IMG03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_A06_MY2026_IMG03.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/qiyuan_a07/1",
       "name": "Changan Qiyuan Nevo A07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_a07/g_2023_19547/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_a07/g_2023_19547/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Nevo_A07_006.jpg/330px-Nevo_A07_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_A07_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/qiyuan_e07/1",
       "name": "Changan Qiyuan Nevo E07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_e07/g_2024_21426/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_e07/g_2024_21426/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Nevo_E07_007.jpg/330px-Nevo_E07_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_E07_007.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/qiyuan_hunter_k50/1",
       "name": "Changan Qiyuan Nevo Hunter K50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_hunter_k50/g_2025_23170/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_hunter_k50/g_2025_23170/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Nevo_Hunter_K50_001.jpg/330px-Nevo_Hunter_K50_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_Hunter_K50_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/qiyuan_q05/1",
       "name": "Changan Qiyuan Nevo Q05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_q05/g_2023_19548/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q05/g_2023_19548/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Nevo_Q05_001.jpg/330px-Nevo_Q05_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_Q05_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/qiyuan_q05/2",
       "name": "Changan Qiyuan Nevo Q05, 2 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_q05/g_2025_23262/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q05/g_2025_23262/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nevo_Q05_II_01_China_2026-03-21.jpg/330px-Nevo_Q05_II_01_China_2026-03-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_Q05_II_01_China_2026-03-21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/qiyuan_q06/1",
       "name": "Changan Qiyuan Nevo Q06, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_q06/g_2026_24367/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q06/g_2026_24367/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Nevo_Q06_001.jpg/330px-Nevo_Q06_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Nevo_Q06_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/qiyuan_q07/1",
       "name": "Changan Qiyuan Nevo Q07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/qiyuan_q07/g_2024_21930/"
+      "source": "https://www.drom.ru/catalog/changan/qiyuan_q07/g_2024_21930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Changan_Nevo_Q07_001.jpg/330px-Changan_Nevo_Q07_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Nevo_Q07_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/raeton/1",
       "name": "Changan Raeton, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/raeton/g_2013_2118/"
+      "source": "https://www.drom.ru/catalog/changan/raeton/g_2013_2118/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Changan_Raeton_003.jpg/330px-Changan_Raeton_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Raeton_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/raeton_cc/1",
       "name": "Changan Raeton CC, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/raeton_cc/g_2017_2968/"
+      "source": "https://www.drom.ru/catalog/changan/raeton_cc/g_2017_2968/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chang%27an_Raeton_CC_China_2019-03-14.jpg/330px-Chang%27an_Raeton_CC_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_Raeton_CC_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/raeton_plus/1",
       "name": "Changan Raeton Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/raeton_plus/g_2022_18775/"
+      "source": "https://www.drom.ru/catalog/changan/raeton_plus/g_2022_18775/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Changan_Raeton_Plus_007.jpg/330px-Changan_Raeton_Plus_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Raeton_Plus_007.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/uni-k/1",
       "name": "Changan UNI-K, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/uni-k/g_2020_14556/"
+      "source": "https://www.drom.ru/catalog/changan/uni-k/g_2020_14556/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Changan_UNI-K_001.jpg/330px-Changan_UNI-K_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_UNI-K_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/uni-s/1",
       "name": "Changan UNI-S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/uni-s/g_2024_21161/"
+      "source": "https://www.drom.ru/catalog/changan/uni-s/g_2024_21161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2024_Changan_UNI-S_grey.jpg/330px-2024_Changan_UNI-S_grey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Changan_UNI-S_grey.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/uni-t/1",
       "name": "Changan UNI-T, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/uni-t/g_2023_18637/"
+      "source": "https://www.drom.ru/catalog/changan/uni-t/g_2023_18637/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2023_Chang%27an_UNI-T%2C_front_8.17.23.jpg/330px-2023_Chang%27an_UNI-T%2C_front_8.17.23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Chang%27an_UNI-T,_front_8.17.23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/uni-v/1",
       "name": "Changan UNI-V, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/uni-v/g_2021_16611/"
+      "source": "https://www.drom.ru/catalog/changan/uni-v/g_2021_16611/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Changan_UNI-V_IMG01.jpg/330px-Changan_UNI-V_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_UNI-V_IMG01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Hangzhou car freak",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/uni-z/1",
       "name": "Changan UNI-Z, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/uni-z/g_2024_25238/"
+      "source": "https://www.drom.ru/catalog/changan/uni-z/g_2024_25238/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Changan_UNI-Z_001.jpg/330px-Changan_UNI-Z_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_UNI-Z_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/x5_plus/1",
       "name": "Changan X5 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/x5_plus/g_2024_20735/"
+      "source": "https://www.drom.ru/catalog/changan/x5_plus/g_2024_20735/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Chang%27an_X5_Plus_China_2025-04-03.jpg/330px-Chang%27an_X5_Plus_China_2025-04-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chang%27an_X5_Plus_China_2025-04-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "changan/x7_plus/1",
       "name": "Changan X7 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/x7_plus/g_2024_20740/"
+      "source": "https://www.drom.ru/catalog/changan/x7_plus/g_2024_20740/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Changan_X7_Plus_001.jpg/330px-Changan_X7_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_X7_Plus_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "changan/yida/1",
       "name": "Changan Yida, 1 поколение",
-      "source": "https://www.drom.ru/catalog/changan/yida/g_2023_19411/"
+      "source": "https://www.drom.ru/catalog/changan/yida/g_2023_19411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Changan_Yida_006.jpg/330px-Changan_Yida_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Changan_Yida_006.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

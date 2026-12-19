@@ -4,617 +4,1219 @@
     {
       "id": "mercedes-benz/190/1",
       "name": "Mercedes-Benz 190, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/190/g_1982_2464/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/190/g_1982_2464/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/1993_190E_2.3.jpg/330px-1993_190E_2.3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_190E_2.3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bretbmorgan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/a-class/1",
       "name": "Mercedes-Benz A-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_1997_8094/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_1997_8094/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/W168-A160_novaviolett.jpg/330px-W168-A160_novaviolett.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:W168-A160_novaviolett.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Christos Vittoratos",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/a-class/2",
       "name": "Mercedes-Benz A-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2004_9705/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2004_9705/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mercedes-Benz_A_180_CDI_Coup%C3%A9_Avantgarde_%28C_169%2C_Facelift%29_%E2%80%93_Heckansicht%2C_1._Mai_2011%2C_Ratingen.jpg/330px-Mercedes-Benz_A_180_CDI_Coup%C3%A9_Avantgarde_%28C_169%2C_Facelift%29_%E2%80%93_Heckansicht%2C_1._Mai_2011%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_A_180_CDI_Coup%C3%A9_Avantgarde_(C_169,_Facelift)_%E2%80%93_Heckansicht,_1._Mai_2011,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/a-class/3",
       "name": "Mercedes-Benz A-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2012_1975/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2012_1975/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mercedes-Benz_A_180_Urban_%28W_176%29_%E2%80%93_Frontansicht%2C_30._November_2014%2C_Ratingen.jpg/330px-Mercedes-Benz_A_180_Urban_%28W_176%29_%E2%80%93_Frontansicht%2C_30._November_2014%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_A_180_Urban_(W_176)_%E2%80%93_Frontansicht,_30._November_2014,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/a-class/4",
       "name": "Mercedes-Benz A-Class, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2018_8547/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/a-class/g_2018_8547/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mercedes-Benz_A_180_Progressive_%28W_177%29_%E2%80%93_f_16032019.jpg/330px-Mercedes-Benz_A_180_Progressive_%28W_177%29_%E2%80%93_f_16032019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_A_180_Progressive_(W_177)_%E2%80%93_f_16032019.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/amg_gt/1",
       "name": "Mercedes-Benz AMG GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt/g_2018_8242/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt/g_2018_8242/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mercedes-Benz_AMG_GT_63S_%2851750035016%29_%28cropped%29.jpg/330px-Mercedes-Benz_AMG_GT_63S_%2851750035016%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_AMG_GT_63S_(51750035016)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jason Lawrence from New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/amg_gt/2",
       "name": "Mercedes-Benz AMG GT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt/g_2023_23936/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt/g_2023_23936/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mercedes-AMG_C192_1X7A0832.jpg/330px-Mercedes-AMG_C192_1X7A0832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C192_1X7A0832.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/amg_gt_suv/1",
       "name": "Mercedes-Benz AMG GT SUV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt_suv/g_2026_25221/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_gt_suv/g_2026_25221/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Mercedes-AMG_GT_SUV%2C_Auto_2026%2C_Zurich_%2820261105-P1109972%29.jpg/330px-Mercedes-AMG_GT_SUV%2C_Auto_2026%2C_Zurich_%2820261105-P1109972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_SUV,_Auto_2026,_Zurich_(20261105-P1109972).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
     },
     {
       "id": "mercedes-benz/amg_one/1",
       "name": "Mercedes-Benz AMG One, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_one/g_2022_21825/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/amg_one/g_2022_21825/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mercedes-AMG_One_at_the_2022_Goodwood_Festival_of_Speed.jpg/330px-Mercedes-AMG_One_at_the_2022_Goodwood_Festival_of_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_One_at_the_2022_Goodwood_Festival_of_Speed.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Andrew Basterfield",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mercedes-benz/b-class/1",
       "name": "Mercedes-Benz B-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2005_1561/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2005_1561/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mercedes_Benz_B_170_silver_vl.jpg/330px-Mercedes_Benz_B_170_silver_vl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_B_170_silver_vl.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Stahlkocher",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/b-class/2",
       "name": "Mercedes-Benz B-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2011_1838/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2011_1838/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/MERCEDES-BENZ_B-CLASS_%28W246%29_China_%282%29.jpg/330px-MERCEDES-BENZ_B-CLASS_%28W246%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_B-CLASS_(W246)_China_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/b-class/3",
       "name": "Mercedes-Benz B-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2018_8971/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/b-class/g_2018_8971/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mercedes-Benz_W247_IMG_0380.jpg/330px-Mercedes-Benz_W247_IMG_0380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W247_IMG_0380.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/c-class/1",
       "name": "Mercedes-Benz C-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_1993_14422/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_1993_14422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mercedes_W202_front_20071030.jpg/330px-Mercedes_W202_front_20071030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_W202_front_20071030.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/c-class/2",
       "name": "Mercedes-Benz C-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2000_5410/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2000_5410/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mercedes-Benz_C_230_Elegance_%28W_203%2C_Facelift%29_%E2%80%93_Frontansicht_%281%29%2C_29._August_2011%2C_Mettmann.jpg/330px-Mercedes-Benz_C_230_Elegance_%28W_203%2C_Facelift%29_%E2%80%93_Frontansicht_%281%29%2C_29._August_2011%2C_Mettmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_230_Elegance_(W_203,_Facelift)_%E2%80%93_Frontansicht_(1),_29._August_2011,_Mettmann.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/c-class/3",
       "name": "Mercedes-Benz C-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2007_5432/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2007_5432/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mercedes-Benz_C_180_Kompressor_Avantgarde_%28W_204%29_%E2%80%93_Frontansicht%2C_14._April_2011%2C_Velbert.jpg/330px-Mercedes-Benz_C_180_Kompressor_Avantgarde_%28W_204%29_%E2%80%93_Frontansicht%2C_14._April_2011%2C_Velbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_180_Kompressor_Avantgarde_(W_204)_%E2%80%93_Frontansicht,_14._April_2011,_Velbert.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/c-class/4",
       "name": "Mercedes-Benz C-Class, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2015_3796/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2015_3796/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mercedes-Benz_C_200_Avantgarde_%28W_205%29_%E2%80%93_Frontansicht%2C_26._April_2014%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_C_200_Avantgarde_%28W_205%29_%E2%80%93_Frontansicht%2C_26._April_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_200_Avantgarde_(W_205)_%E2%80%93_Frontansicht,_26._April_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/c-class/5",
       "name": "Mercedes-Benz C-Class, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2021_12987/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2021_12987/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mercedes-Benz_W206_IMG_5796.jpg/330px-Mercedes-Benz_W206_IMG_5796.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_5796.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/c-class/6",
       "name": "Mercedes-Benz C-Class, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2026_24594/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/c-class/g_2026_24594/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mercedes-Benz_W520_IMG_8876.jpg/330px-Mercedes-Benz_W520_IMG_8876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W520_IMG_8876.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/citan/1",
       "name": "Mercedes-Benz Citan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/citan/g_2012_8773/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/citan/g_2012_8773/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mercedes-Benz_Citan_Kastenwagen_Lang_108_CDI_%28W_415%29_%E2%80%93_Frontansicht%2C_23._M%C3%A4rz_2014%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_Citan_Kastenwagen_Lang_108_CDI_%28W_415%29_%E2%80%93_Frontansicht%2C_23._M%C3%A4rz_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Citan_Kastenwagen_Lang_108_CDI_(W_415)_%E2%80%93_Frontansicht,_23._M%C3%A4rz_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/citan/2",
       "name": "Mercedes-Benz Citan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/citan/g_2021_25423/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/citan/g_2021_25423/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mercedes-Benz_W420_1X7A0314.jpg/330px-Mercedes-Benz_W420_1X7A0314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W420_1X7A0314.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/cl-class/1",
       "name": "Mercedes-Benz CL-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_1992_9392/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_1992_9392/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Benz_C140_registered_1996_at_Knebworth_in_2014.JPG/330px-Mercedes-Benz_C140_registered_1996_at_Knebworth_in_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C140_registered_1996_at_Knebworth_in_2014.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/cl-class/2",
       "name": "Mercedes-Benz CL-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_1999_9148/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_1999_9148/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2003-Mercedes-Benz-CL55-AMG.jpg/330px-2003-Mercedes-Benz-CL55-AMG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-Mercedes-Benz-CL55-AMG.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercedes-benz/cl-class/3",
       "name": "Mercedes-Benz CL-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_2006_6306/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cl-class/g_2006_6306/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Mercedes-Benz_CL500_%287125915093%29.jpg/330px-Mercedes-Benz_CL500_%287125915093%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CL500_(7125915093).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/cla-class/1",
       "name": "Mercedes-Benz CLA-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2013_2006/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2013_2006/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mercedes-Benz_CLA_180_Urban_%28C_117%29_%E2%80%93_Frontansicht%2C_18._August_2013%2C_Hilden.jpg/330px-Mercedes-Benz_CLA_180_Urban_%28C_117%29_%E2%80%93_Frontansicht%2C_18._August_2013%2C_Hilden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_180_Urban_(C_117)_%E2%80%93_Frontansicht,_18._August_2013,_Hilden.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/cla-class/2",
       "name": "Mercedes-Benz CLA-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2019_9393/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2019_9393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2019_Mercedes-Benz_CLA_220_AMG_Line_Premium_2.0_Front.jpg/330px-2019_Mercedes-Benz_CLA_220_AMG_Line_Premium_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_CLA_220_AMG_Line_Premium_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/cla-class/3",
       "name": "Mercedes-Benz CLA-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2025_25246/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cla-class/g_2025_25246/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mercedes-Benz_C174_350_4Matic_DSC_8529.jpg/330px-Mercedes-Benz_C174_350_4Matic_DSC_8529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_DSC_8529.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/clc-class/1",
       "name": "Mercedes-Benz CLC-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/clc-class/g_2008_2368/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/clc-class/g_2008_2368/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mercedes-Benz_CL203_CLC180_Kompressor_Front.JPG/330px-Mercedes-Benz_CL203_CLC180_Kompressor_Front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CL203_CLC180_Kompressor_Front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/cle-class/1",
       "name": "Mercedes-Benz CLE-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cle-class/g_2023_22022/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cle-class/g_2023_22022/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mercedes-Benz_CLE_200_Coup%C3%A9_AMG_Line_%28C_236%29_%E2%80%93_f_21012024.jpg/330px-Mercedes-Benz_CLE_200_Coup%C3%A9_AMG_Line_%28C_236%29_%E2%80%93_f_21012024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLE_200_Coup%C3%A9_AMG_Line_(C_236)_%E2%80%93_f_21012024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/clk-class/1",
       "name": "Mercedes-Benz CLK-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/clk-class/g_1997_22125/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/clk-class/g_1997_22125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Red_MB_C208_CLK_430_%28US_spec_AMG_package%29_fl%2C_Washington%2C_D.C._%2820120715-DSC03683.dng%29.jpg/330px-Red_MB_C208_CLK_430_%28US_spec_AMG_package%29_fl%2C_Washington%2C_D.C._%2820120715-DSC03683.dng%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red_MB_C208_CLK_430_(US_spec_AMG_package)_fl,_Washington,_D.C._(20120715-DSC03683.dng).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Matti Blume ( MB-one )",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mercedes-benz/clk-class/2",
       "name": "Mercedes-Benz CLK-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/clk-class/g_2002_6203/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/clk-class/g_2002_6203/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mercedes_CLK200Kompressor_Sportpaket_front.JPG/330px-Mercedes_CLK200Kompressor_Sportpaket_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_CLK200Kompressor_Sportpaket_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mercedes-benz/cls-class/1",
       "name": "Mercedes-Benz CLS-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2004_6081/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2004_6081/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2006-Mercedes-Benz-CLS55-AMG-2.jpg/330px-2006-Mercedes-Benz-CLS55-AMG-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-Mercedes-Benz-CLS55-AMG-2.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercedes-benz/cls-class/2",
       "name": "Mercedes-Benz CLS-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2010_6102/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2010_6102/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mercedes-Benz_CLS_350_BlueEFFICIENCY_Edition_1_%28C_218%29_%E2%80%93_Frontansicht_%282%29%2C_16._April_2011%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_CLS_350_BlueEFFICIENCY_Edition_1_%28C_218%29_%E2%80%93_Frontansicht_%282%29%2C_16._April_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLS_350_BlueEFFICIENCY_Edition_1_(C_218)_%E2%80%93_Frontansicht_(2),_16._April_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/cls-class/3",
       "name": "Mercedes-Benz CLS-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2017_7986/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/cls-class/g_2017_7986/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mercedes-Benz_CLS_450_4Matic_Genf_2018.jpg/330px-Mercedes-Benz_CLS_450_4Matic_Genf_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLS_450_4Matic_Genf_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/e-class/1",
       "name": "Mercedes-Benz E-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_1987_5629/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_1987_5629/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1990_300CE.jpg/330px-1990_300CE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_300CE.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bretbmorgan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/e-class/2",
       "name": "Mercedes-Benz E-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_1995_5126/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_1995_5126/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Mercedes-Benz_W210_AMG_50_1X7A2522.jpg/330px-Mercedes-Benz_W210_AMG_50_1X7A2522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W210_AMG_50_1X7A2522.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/e-class/3",
       "name": "Mercedes-Benz E-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2002_5296/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2002_5296/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2002_Mercedes-Benz_W211_E240_Avantgarde_%281%29.jpg/330px-2002_Mercedes-Benz_W211_E240_Avantgarde_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Mercedes-Benz_W211_E240_Avantgarde_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/e-class/4",
       "name": "Mercedes-Benz E-Class, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2009_4037/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2009_4037/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2011_Mercedes-Benz_E250_Sport_CDi_BlueEFFICIENCY_Coupe_2.1_Front.jpg/330px-2011_Mercedes-Benz_E250_Sport_CDi_BlueEFFICIENCY_Coupe_2.1_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Mercedes-Benz_E250_Sport_CDi_BlueEFFICIENCY_Coupe_2.1_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/e-class/5",
       "name": "Mercedes-Benz E-Class, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2017_7515/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2017_7515/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mercedes-Benz_E_200_Coup%C3%A9_Sports_%28C238%29_front.jpg/330px-Mercedes-Benz_E_200_Coup%C3%A9_Sports_%28C238%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E_200_Coup%C3%A9_Sports_(C238)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/e-class/6",
       "name": "Mercedes-Benz E-Class, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2024_21089/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/e-class/g_2024_21089/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mercedes-Benz_W214_1X7A1841.jpg/330px-Mercedes-Benz_W214_1X7A1841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqa/1",
       "name": "Mercedes-Benz EQA, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqa/g_2021_18007/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqa/g_2021_18007/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mercedes-Benz_H243_IMG_0006.jpg/330px-Mercedes-Benz_H243_IMG_0006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_H243_IMG_0006.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqb/1",
       "name": "Mercedes-Benz EQB, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqb/g_2022_18126/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqb/g_2022_18126/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mercedes-Benz_X243_300_1X7A0306.jpg/330px-Mercedes-Benz_X243_300_1X7A0306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X243_300_1X7A0306.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqc/1",
       "name": "Mercedes-Benz EQC, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqc/g_2019_18127/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqc/g_2019_18127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mercedes-Benz_EQC_%2804%29.jpg/330px-Mercedes-Benz_EQC_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQC_(04).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Y.Leclercq",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqe/1",
       "name": "Mercedes-Benz EQE, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqe/g_2022_17521/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqe/g_2022_17521/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mercedes-Benz_V295_350%2B_Classic-Days_2022_DSC_0020.jpg/330px-Mercedes-Benz_V295_350%2B_Classic-Days_2022_DSC_0020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V295_350%2B_Classic-Days_2022_DSC_0020.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqe_suv/1",
       "name": "Mercedes-Benz EQE SUV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqe_suv/g_2023_21128/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqe_suv/g_2023_21128/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mercedes-Benz_X294_IMG_8682.jpg/330px-Mercedes-Benz_X294_IMG_8682.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X294_IMG_8682.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqs/1",
       "name": "Mercedes-Benz EQS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqs/g_2022_17526/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqs/g_2022_17526/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mercedes-Benz_V297_%282021%E2%80%932024%29_DSC_7277_%28cropped%29.jpg/330px-Mercedes-Benz_V297_%282021%E2%80%932024%29_DSC_7277_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V297_(2021%E2%80%932024)_DSC_7277_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqs_suv/1",
       "name": "Mercedes-Benz EQS SUV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqs_suv/g_2023_18414/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqs_suv/g_2023_18414/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mercedes-Benz_X296_1X7A7042.jpg/330px-Mercedes-Benz_X296_1X7A7042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X296_1X7A7042.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqt/1",
       "name": "Mercedes-Benz EQT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqt/g_2022_25454/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqt/g_2022_25454/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mercedes-Benz_EQT_1X7A1715.jpg/330px-Mercedes-Benz_EQT_1X7A1715.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQT_1X7A1715.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/eqv/1",
       "name": "Mercedes-Benz EQV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/eqv/g_2019_13968/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/eqv/g_2019_13968/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2020_Mercedes-Benz_EQV.jpg/330px-2020_Mercedes-Benz_EQV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_EQV.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/g-class/1",
       "name": "Mercedes-Benz G-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_1979_9788/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_1979_9788/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/1986_280GE.jpg/330px-1986_280GE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_280GE.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bretbmorgan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/g-class/2",
       "name": "Mercedes-Benz G-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_1989_9824/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_1989_9824/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mercedes-Benz_G500.jpg/330px-Mercedes-Benz_G500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_G500.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercedes-benz/g-class/3",
       "name": "Mercedes-Benz G-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_2018_8048/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/g-class/g_2018_8048/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Mercedes-Benz_G_350d_Genf_2019_1Y7A5114.jpg/330px-Mercedes-Benz_G_350d_Genf_2019_1Y7A5114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_G_350d_Genf_2019_1Y7A5114.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/gl-class/1",
       "name": "Mercedes-Benz GL-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gl-class/g_2006_9739/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gl-class/g_2006_9739/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mercedes_GL_320_CDI_4Matic_front.jpg/330px-Mercedes_GL_320_CDI_4Matic_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_GL_320_CDI_4Matic_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/gl-class/2",
       "name": "Mercedes-Benz GL-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gl-class/g_2012_1836/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gl-class/g_2012_1836/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mercedes-Benz_GL_350_BlueTEC_4MATIC_Sport-Paket_AMG_%28X_166%29_%E2%80%93_Frontansicht%2C_31._Dezember_2012%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_GL_350_BlueTEC_4MATIC_Sport-Paket_AMG_%28X_166%29_%E2%80%93_Frontansicht%2C_31._Dezember_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GL_350_BlueTEC_4MATIC_Sport-Paket_AMG_(X_166)_%E2%80%93_Frontansicht,_31._Dezember_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/gla-class/1",
       "name": "Mercedes-Benz GLA-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2013_2126/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2013_2126/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mercedes-Benz_GLA_200_CDI_Urban_%28X_156%29_%E2%80%93_Frontansicht%2C_30._August_2014%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_GLA_200_CDI_Urban_%28X_156%29_%E2%80%93_Frontansicht%2C_30._August_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLA_200_CDI_Urban_(X_156)_%E2%80%93_Frontansicht,_30._August_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/gla-class/2",
       "name": "Mercedes-Benz GLA-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2019_10603/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2019_10603/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mercedes-Benz_H247_IMG_3397.jpg/330px-Mercedes-Benz_H247_IMG_3397.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_H247_IMG_3397.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/gla-class/3",
       "name": "Mercedes-Benz GLA-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2026_24912/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gla-class/g_2026_24912/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mercedes-Benz_H244_Auto_Zuerich_2026_IMG_8544.jpg/330px-Mercedes-Benz_H244_Auto_Zuerich_2026_IMG_8544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_H244_Auto_Zuerich_2026_IMG_8544.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/glb/1",
       "name": "Mercedes-Benz GLB-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glb/g_2019_9929/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glb/g_2019_9929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mercedes-Benz_X247_IMG_5751.jpg/330px-Mercedes-Benz_X247_IMG_5751.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X247_IMG_5751.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/glb/2",
       "name": "Mercedes-Benz GLB-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glb/g_2025_23824/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glb/g_2025_23824/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mercedes-Benz_X244_IMG_6206.jpg/330px-Mercedes-Benz_X244_IMG_6206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X244_IMG_6206.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/glc_coupe/1",
       "name": "Mercedes-Benz GLC Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_coupe/g_2016_6491/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_coupe/g_2016_6491/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mercedes-Benz_GLC220d_4MATIC_Coup%C3%A9_Sports_%28C253%29_front.jpg/330px-Mercedes-Benz_GLC220d_4MATIC_Coup%C3%A9_Sports_%28C253%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC220d_4MATIC_Coup%C3%A9_Sports_(C253)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/glc_coupe/2",
       "name": "Mercedes-Benz GLC Coupe, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_coupe/g_2023_21093/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_coupe/g_2023_21093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mercedes-Benz_GLC_220_d_4MATIC_Coup%C3%A9_AMG_Line_%28C_254%29_%E2%80%93_f_03062024.jpg/330px-Mercedes-Benz_GLC_220_d_4MATIC_Coup%C3%A9_AMG_Line_%28C_254%29_%E2%80%93_f_03062024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_220_d_4MATIC_Coup%C3%A9_AMG_Line_(C_254)_%E2%80%93_f_03062024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/glc_eq/1",
       "name": "Mercedes-Benz GLC EQ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_eq/g_2025_24433/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc_eq/g_2025_24433/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mercedes-Benz_GLC_with_EQ_Technology_IMG_7086.jpg/330px-Mercedes-Benz_GLC_with_EQ_Technology_IMG_7086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_7086.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/glc-class/1",
       "name": "Mercedes-Benz GLC-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glc-class/g_2015_3735/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc-class/g_2015_3735/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2018_Mercedes-Benz_GLC_250_Urban_Edition_4MATIC_2.0_Front.jpg/330px-2018_Mercedes-Benz_GLC_250_Urban_Edition_4MATIC_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_GLC_250_Urban_Edition_4MATIC_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/glc-class/2",
       "name": "Mercedes-Benz GLC-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glc-class/g_2023_17761/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glc-class/g_2023_17761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mercedes-Benz_X254_400e_1X7A6270.jpg/330px-Mercedes-Benz_X254_400e_1X7A6270.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X254_400e_1X7A6270.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/gle_coupe/1",
       "name": "Mercedes-Benz GLE Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gle_coupe/g_2014_3528/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle_coupe/g_2014_3528/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mercedes_Benz_C292_%2825745989317%29.jpg/330px-Mercedes_Benz_C292_%2825745989317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_C292_(25745989317).jpg",
+      "license": "CC BY 2.0",
+      "author": "David Merrett from Daventry, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/gle_coupe/2",
       "name": "Mercedes-Benz GLE Coupe, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gle_coupe/g_2019_10272/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle_coupe/g_2019_10272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mercedes-AMG_C167_at_IAA_2019_IMG_0656.jpg/330px-Mercedes-AMG_C167_at_IAA_2019_IMG_0656.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C167_at_IAA_2019_IMG_0656.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/gle-class/1",
       "name": "Mercedes-Benz GLE-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gle-class/g_2015_3593/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle-class/g_2015_3593/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mercedes_Classe_GLE_W166.jpg/330px-Mercedes_Classe_GLE_W166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_Classe_GLE_W166.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Futurhit12",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/gle-class/2",
       "name": "Mercedes-Benz GLE-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gle-class/g_2018_8890/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gle-class/g_2018_8890/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_%28V_167%29_%E2%80%93_f_18042021.jpg/330px-Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_%28V_167%29_%E2%80%93_f_18042021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_(V_167)_%E2%80%93_f_18042021.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/glk-class/1",
       "name": "Mercedes-Benz GLK-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/glk-class/g_2008_4539/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/glk-class/g_2008_4539/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Mercedes-Benz_GLK_220_CDI_4MATIC_Sport-Paket_AMG_%28X_204%2C_Facelift%29_%E2%80%93_Frontansicht%2C_24._August_2014%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_GLK_220_CDI_4MATIC_Sport-Paket_AMG_%28X_204%2C_Facelift%29_%E2%80%93_Frontansicht%2C_24._August_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLK_220_CDI_4MATIC_Sport-Paket_AMG_(X_204,_Facelift)_%E2%80%93_Frontansicht,_24._August_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/gls-class/1",
       "name": "Mercedes-Benz GLS-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gls-class/g_2015_3885/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gls-class/g_2015_3885/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mercedes-Benz_GLS350d_4MATIC_Sports_%28X166%29_front.JPG/330px-Mercedes-Benz_GLS350d_4MATIC_Sports_%28X166%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLS350d_4MATIC_Sports_(X166)_front.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/gls-class/2",
       "name": "Mercedes-Benz GLS-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/gls-class/g_2019_9737/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/gls-class/g_2019_9737/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2020_Mercedes-Benz_GLS_450%2C_front_1.20.20.jpg/330px-2020_Mercedes-Benz_GLS_450%2C_front_1.20.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_GLS_450,_front_1.20.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/m-class/1",
       "name": "Mercedes-Benz M-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_1997_9152/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_1997_9152/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2000_Mercedes-Benz_ML_320_%28W_163_MY00%29_wagon_%282010-09-23%29_01.jpg/330px-2000_Mercedes-Benz_ML_320_%28W_163_MY00%29_wagon_%282010-09-23%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Mercedes-Benz_ML_320_(W_163_MY00)_wagon_(2010-09-23)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mercedes-benz/m-class/2",
       "name": "Mercedes-Benz M-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_2005_9155/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_2005_9155/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2007_Mercedes-Benz_ML_320_CDI_%28W_164_MY08%29_Luxury_wagon_%282011-11-18%29_01.jpg/330px-2007_Mercedes-Benz_ML_320_CDI_%28W_164_MY08%29_Luxury_wagon_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Mercedes-Benz_ML_320_CDI_(W_164_MY08)_Luxury_wagon_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mercedes-benz/m-class/3",
       "name": "Mercedes-Benz M-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_2011_1575/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/m-class/g_2011_1575/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mercedes-Benz_ML_350_BlueTEC_4MATIC_%28W_166%29_%E2%80%93_Frontansicht%2C_8._September_2013%2C_B%C3%B6sensell.jpg/330px-Mercedes-Benz_ML_350_BlueTEC_4MATIC_%28W_166%29_%E2%80%93_Frontansicht%2C_8._September_2013%2C_B%C3%B6sensell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_ML_350_BlueTEC_4MATIC_(W_166)_%E2%80%93_Frontansicht,_8._September_2013,_B%C3%B6sensell.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/metris/1",
       "name": "Mercedes-Benz Metris, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/metris/g_2015_17582/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/metris/g_2015_17582/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mercedes-Benz_Metris_W447_white_%282%29.jpg/330px-Mercedes-Benz_Metris_W447_white_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Metris_W447_white_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/r-class/1",
       "name": "Mercedes-Benz R-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/r-class/g_2005_8100/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/r-class/g_2005_8100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2010_Mercedes-Benz_R350L_Grand_Edition_CDi_Automatic_3.0_Front.jpg/330px-2010_Mercedes-Benz_R350L_Grand_Edition_CDi_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Mercedes-Benz_R350L_Grand_Edition_CDi_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/s-class/1",
       "name": "Mercedes-Benz S-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1972_8763/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1972_8763/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/1979_Mercedes-Benz_280_SEL_%28V_116%29_sedan_%282015-07-09%29_01.jpg/330px-1979_Mercedes-Benz_280_SEL_%28V_116%29_sedan_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Mercedes-Benz_280_SEL_(V_116)_sedan_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mercedes-benz/s-class/2",
       "name": "Mercedes-Benz S-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1981_8764/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1981_8764/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1987-1991_Mercedes-Benz_300_SEL_%28V_126%29_sedan_%282010-04-03%29_02.jpg/330px-1987-1991_Mercedes-Benz_300_SEL_%28V_126%29_sedan_%282010-04-03%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987-1991_Mercedes-Benz_300_SEL_(V_126)_sedan_(2010-04-03)_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mercedes-benz/s-class/3",
       "name": "Mercedes-Benz S-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1991_5826/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1991_5826/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mercedes-Benz_S-Class_W140.jpg/330px-Mercedes-Benz_S-Class_W140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_S-Class_W140.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercedes-benz/s-class/4",
       "name": "Mercedes-Benz S-Class, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1998_5289/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_1998_5289/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mercedes-Benz_S430_W220.jpg/330px-Mercedes-Benz_S430_W220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_S430_W220.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercedes-benz/s-class/5",
       "name": "Mercedes-Benz S-Class, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2005_5273/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2005_5273/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mercedes-Benz_S_320_CDI_4MATIC_L_%28V_221%29_%E2%80%93_Frontansicht_%281%29%2C_30._August_2011%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_S_320_CDI_4MATIC_L_%28V_221%29_%E2%80%93_Frontansicht_%281%29%2C_30._August_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_S_320_CDI_4MATIC_L_(V_221)_%E2%80%93_Frontansicht_(1),_30._August_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/s-class/6",
       "name": "Mercedes-Benz S-Class, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2014_2248/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2014_2248/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2014_Mercedes-Benz_S_350_BlueTEC_%28W_222%29_sedan_%282016-01-04%29_01.jpg/330px-2014_Mercedes-Benz_S_350_BlueTEC_%28W_222%29_sedan_%282016-01-04%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Mercedes-Benz_S_350_BlueTEC_(W_222)_sedan_(2016-01-04)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mercedes-benz/s-class/7",
       "name": "Mercedes-Benz S-Class, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2020_12497/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/s-class/g_2020_12497/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mercedes-Benz_W223_IMG_3951.jpg/330px-Mercedes-Benz_W223_IMG_3951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W223_IMG_3951.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/sl-class/1",
       "name": "Mercedes-Benz SL-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1954_9420/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1954_9420/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Fox_Classic_Car_Collection%2C_2008_%2802%29.JPG/330px-Fox_Classic_Car_Collection%2C_2008_%2802%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fox_Classic_Car_Collection,_2008_(02).JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Bahnfrend",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/sl-class/2",
       "name": "Mercedes-Benz SL-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1963_9425/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1963_9425/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/1969_Mercedes_280_SL_Pagoda.jpg/330px-1969_Mercedes_280_SL_Pagoda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969_Mercedes_280_SL_Pagoda.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/sl-class/3",
       "name": "Mercedes-Benz SL-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1971_9427/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1971_9427/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/1988_Mercedes_SL_280.jpg/330px-1988_Mercedes_SL_280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Mercedes_SL_280.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/sl-class/4",
       "name": "Mercedes-Benz SL-Class, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1989_9434/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_1989_9434/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mercedes-Benz_SL_R129_.jpg/330px-Mercedes-Benz_SL_R129_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SL_R129_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mercedes-benz/sl-class/5",
       "name": "Mercedes-Benz SL-Class, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2001_9171/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2001_9171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mercedes_R230_front_20071102.jpg/330px-Mercedes_R230_front_20071102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_R230_front_20071102.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/sl-class/6",
       "name": "Mercedes-Benz SL-Class, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2012_1837/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2012_1837/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mercedes-Benz_SL_350_%28R_231%29_%E2%80%93_Frontansicht_ge%C3%B6ffnet_%281%29%2C_22._Mai_2013%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_SL_350_%28R_231%29_%E2%80%93_Frontansicht_ge%C3%B6ffnet_%281%29%2C_22._Mai_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SL_350_(R_231)_%E2%80%93_Frontansicht_ge%C3%B6ffnet_(1),_22._Mai_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/sl-class/7",
       "name": "Mercedes-Benz SL-Class, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2022_18187/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sl-class/g_2022_18187/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mercedes-AMG_SL_43_IMG_8050.jpg/330px-Mercedes-AMG_SL_43_IMG_8050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_43_IMG_8050.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/slc-class/1",
       "name": "Mercedes-Benz SLC-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/slc-class/g_1971_14737/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slc-class/g_1971_14737/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mercedes-Benz_SLC_%28C107%29.jpg/330px-Mercedes-Benz_SLC_%28C107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLC_(C107).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/slc-class/2",
       "name": "Mercedes-Benz SLC-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/slc-class/g_2016_4121/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slc-class/g_2016_4121/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2017_Mercedes-Benz_AMG_SLC43_in_Selenite_Gray_Metallic%2C_front_left.jpg/330px-2017_Mercedes-Benz_AMG_SLC43_in_Selenite_Gray_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_AMG_SLC43_in_Selenite_Gray_Metallic,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mercedes-benz/slk-class/1",
       "name": "Mercedes-Benz SLK-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_1996_9141/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_1996_9141/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2004_Mercedes-Benz_SLK200_Kompressor_2.0_facelift_Front.jpg/330px-2004_Mercedes-Benz_SLK200_Kompressor_2.0_facelift_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Mercedes-Benz_SLK200_Kompressor_2.0_facelift_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/slk-class/2",
       "name": "Mercedes-Benz SLK-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_2004_9167/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_2004_9167/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2007_Mercedes-Benz_SLK_280%2C_front_right%2C_09-09-2023.jpg/330px-2007_Mercedes-Benz_SLK_280%2C_front_right%2C_09-09-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Mercedes-Benz_SLK_280,_front_right,_09-09-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/slk-class/3",
       "name": "Mercedes-Benz SLK-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_2011_1578/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slk-class/g_2011_1578/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2015_Mercedes-Benz_SLK250_AMG_Sport_CDi_BlueTec_2.1_Front.jpg/330px-2015_Mercedes-Benz_SLK250_AMG_Sport_CDi_BlueTec_2.1_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_SLK250_AMG_Sport_CDi_BlueTec_2.1_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/slr_mclaren/1",
       "name": "Mercedes-Benz SLR McLaren, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/slr_mclaren/g_2003_2366/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/slr_mclaren/g_2003_2366/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mercedes-Benz_SLR_McLaren_%288615164079%29.jpg/330px-Mercedes-Benz_SLR_McLaren_%288615164079%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLR_McLaren_(8615164079).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mercedes-benz/sls_amg/1",
       "name": "Mercedes-Benz SLS AMG, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/sls_amg/g_2009_1579/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/sls_amg/g_2009_1579/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mercedes-Benz_SLS_AMG_%28C_197%29_%E2%80%93_Frontansicht_ge%C3%B6ffnet%2C_10._August_2011%2C_D%C3%BCsseldorf.jpg/330px-Mercedes-Benz_SLS_AMG_%28C_197%29_%E2%80%93_Frontansicht_ge%C3%B6ffnet%2C_10._August_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/t-class/1",
       "name": "Mercedes-Benz T-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/t-class/g_2022_25425/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/t-class/g_2022_25425/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Mercedes-Benz_T-Class_%28W420%29_Automesse_Ludwigsburg_2022_1X7A5899.jpg/330px-Mercedes-Benz_T-Class_%28W420%29_Automesse_Ludwigsburg_2022_1X7A5899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_T-Class_(W420)_Automesse_Ludwigsburg_2022_1X7A5899.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/v-class/1",
       "name": "Mercedes-Benz V-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_1996_9151/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_1996_9151/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mercedes-Benz_V_220_CDI_Trend_%28W_638%29_%E2%80%93_Frontansicht%2C_12._August_2013%2C_Velbert.jpg/330px-Mercedes-Benz_V_220_CDI_Trend_%28W_638%29_%E2%80%93_Frontansicht%2C_12._August_2013%2C_Velbert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V_220_CDI_Trend_(W_638)_%E2%80%93_Frontansicht,_12._August_2013,_Velbert.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/v-class/2",
       "name": "Mercedes-Benz V-Class, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_2006_17937/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_2006_17937/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mercedes_Viano_front_20070913.jpg/330px-Mercedes_Viano_front_20070913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_Viano_front_20070913.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/v-class/3",
       "name": "Mercedes-Benz V-Class, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_2014_2189/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/v-class/g_2014_2189/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mercedes-Benz_V_250_BlueTEC_Edition_1_Lang_%28V_447%29_%E2%80%93_Frontansicht%2C_18._Oktober_2015%2C_Ratingen.jpg/330px-Mercedes-Benz_V_250_BlueTEC_Edition_1_Lang_%28V_447%29_%E2%80%93_Frontansicht%2C_18._Oktober_2015%2C_Ratingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V_250_BlueTEC_Edition_1_Lang_(V_447)_%E2%80%93_Frontansicht,_18._Oktober_2015,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/vaneo/1",
       "name": "Mercedes-Benz Vaneo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/vaneo/g_2002_9925/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vaneo/g_2002_9925/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Mercedes_Vaneo_front_20071009.jpg/330px-Mercedes_Vaneo_front_20071009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_Vaneo_front_20071009.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/viano/2",
       "name": "Mercedes-Benz Viano, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/viano/g_2003_9161/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/viano/g_2003_9161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mercedes_Viano_front_20070913.jpg/330px-Mercedes_Viano_front_20070913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes_Viano_front_20070913.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/vito/1",
       "name": "Mercedes-Benz Vito, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_1996_9157/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_1996_9157/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mercedes-Benz_Vito_W638.JPG/330px-Mercedes-Benz_Vito_W638.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Vito_W638.JPG",
+      "license": "Public domain",
+      "author": "Corvettec6r"
     },
     {
       "id": "mercedes-benz/vito/2",
       "name": "Mercedes-Benz Vito, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_2003_6210/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_2003_6210/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2004_Mercedes-Benz_Vito_%28W_639%29_109CDI_van_%2826917800681%29.jpg/330px-2004_Mercedes-Benz_Vito_%28W_639%29_109CDI_van_%2826917800681%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Mercedes-Benz_Vito_(W_639)_109CDI_van_(26917800681).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/vito/3",
       "name": "Mercedes-Benz Vito, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_2014_3446/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vito/g_2014_3446/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mercedes-Benz_Vito_Tourer_W447_Vorderansicht.jpg/330px-Mercedes-Benz_Vito_Tourer_W447_Vorderansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Vito_Tourer_W447_Vorderansicht.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Basotxerri",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/vle/1",
       "name": "Mercedes-Benz VLE, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/vle/g_2026_24254/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/vle/g_2026_24254/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mercedes-Benz_VLE_-_Avant.jpg/330px-Mercedes-Benz_VLE_-_Avant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_VLE_-_Avant.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Y.Leclercq",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/w108/1",
       "name": "Mercedes-Benz W108, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w108/g_1965_20355/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w108/g_1965_20355/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1970_Mercedes-Benz_280_SE_%28W_108%29_sedan_%282015-07-09%29_01.jpg/330px-1970_Mercedes-Benz_280_SE_%28W_108%29_sedan_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Mercedes-Benz_280_SE_(W_108)_sedan_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mercedes-benz/w111/1",
       "name": "Mercedes-Benz W111, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w111/g_1961_19416/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w111/g_1961_19416/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Terenure%2C_Co._Dublin_-_Ireland_%286038324974%29.jpg/330px-Terenure%2C_Co._Dublin_-_Ireland_%286038324974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Terenure,_Co._Dublin_-_Ireland_(6038324974).jpg",
+      "license": "CC BY 2.0",
+      "author": "Mic from Reading - Berkshire, United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/w114/1",
       "name": "Mercedes-Benz W114, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w114/g_1967_16789/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w114/g_1967_16789/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/1970_Mercedes-Benz_250_CE_%28W_114%29_coupe_%2827117724592%29.jpg/330px-1970_Mercedes-Benz_250_CE_%28W_114%29_coupe_%2827117724592%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Mercedes-Benz_250_CE_(W_114)_coupe_(27117724592).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/w115/1",
       "name": "Mercedes-Benz W115, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w115/g_1967_16806/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w115/g_1967_16806/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mercedes-Benz_W115_220_D_%281970%29_Classic-Gala_2022_1X7A0312_%28cropped%29.jpg/330px-Mercedes-Benz_W115_220_D_%281970%29_Classic-Gala_2022_1X7A0312_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W115_220_D_(1970)_Classic-Gala_2022_1X7A0312_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/w120/1",
       "name": "Mercedes-Benz W120, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w120/g_1953_22244/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w120/g_1953_22244/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1953_Mercedes-Benz_180_%28W_120%29_sedan_%2829009931566%29.jpg/330px-1953_Mercedes-Benz_180_%28W_120%29_sedan_%2829009931566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1953_Mercedes-Benz_180_(W_120)_sedan_(29009931566).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mercedes-benz/w121/1",
       "name": "Mercedes-Benz W121, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w121/g_1956_22245/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w121/g_1956_22245/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/1959_Mercedes-Benz_Ponton_190_Sedan.jpg/330px-1959_Mercedes-Benz_Ponton_190_Sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1959_Mercedes-Benz_Ponton_190_Sedan.jpg",
+      "license": "CC BY 4.0",
+      "author": "Coolalabright",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "mercedes-benz/w123/1",
       "name": "Mercedes-Benz W123, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w123/g_1975_12140/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w123/g_1975_12140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/1984_Mercedes-Benz_280E_Sedan_%28cropped%29.jpg/330px-1984_Mercedes-Benz_280E_Sedan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Mercedes-Benz_280E_Sedan_(cropped).jpg",
+      "license": "CC0",
+      "author": "Verdict09",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mercedes-benz/w128/1",
       "name": "Mercedes-Benz W128, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w128/g_1958_14720/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w128/g_1958_14720/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/W128_220SE_%28cropped%29.JPG/330px-W128_220SE_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:W128_220SE_(cropped).JPG",
+      "license": "CC BY-SA 2.5",
+      "author": "Rainer Persicke",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
     },
     {
       "id": "mercedes-benz/w136/1",
       "name": "Mercedes-Benz W136, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w136/g_1936_14373/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w136/g_1936_14373/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/W136.jpg/330px-W136.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:W136.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "No machine-readable author provided. Pahu~commonswiki assumed (based on copyright claims).",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mercedes-benz/w142/1",
       "name": "Mercedes-Benz W142, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w142/g_1937_23357/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w142/g_1937_23357/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/1937_Mercedes_320_Cabriolet_A%2C_front_left.jpg/330px-1937_Mercedes_320_Cabriolet_A%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1937_Mercedes_320_Cabriolet_A,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/w143/1",
       "name": "Mercedes-Benz W143, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w143/g_1937_15675/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w143/g_1937_15675/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mercedes-Benz_W143_Retro_Classics_2020_IMG_0036.jpg/330px-Mercedes-Benz_W143_Retro_Classics_2020_IMG_0036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W143_Retro_Classics_2020_IMG_0036.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/w180/1",
       "name": "Mercedes-Benz W180, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w180/g_1954_14713/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w180/g_1954_14713/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Mercedes-Benz_220_W_180_%282014-09-13_7000%29.JPG/330px-Mercedes-Benz_220_W_180_%282014-09-13_7000%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_220_W_180_(2014-09-13_7000).JPG",
+      "license": "CC BY-SA 2.0 de",
+      "author": "Lothar Spurzem",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en"
     },
     {
       "id": "mercedes-benz/w180/2",
       "name": "Mercedes-Benz W180, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w180/g_1956_14715/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w180/g_1956_14715/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/1957_Mercedes_Benz_220_S_Coupe_Lengerich_Westf._17.10_%282%29_%28cropped%29.JPG/330px-1957_Mercedes_Benz_220_S_Coupe_Lengerich_Westf._17.10_%282%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1957_Mercedes_Benz_220_S_Coupe_Lengerich_Westf._17.10_(2)_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Martin V.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mercedes-benz/w187/1",
       "name": "Mercedes-Benz W187, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w187/g_1953_14711/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w187/g_1953_14711/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1952_Mercedes-Benz_W187_Ditzingen_Mobil_IMG_9824.jpg/330px-1952_Mercedes-Benz_W187_Ditzingen_Mobil_IMG_9824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1952_Mercedes-Benz_W187_Ditzingen_Mobil_IMG_9824.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mercedes-benz/w189/1",
       "name": "Mercedes-Benz W189, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w189/g_1958_18975/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w189/g_1958_18975/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/1962_Mercedes-Benz_300d_Adenauer_in_Elfenbein%2C_front_left_%28Waveny_Park%29.jpg/330px-1962_Mercedes-Benz_300d_Adenauer_in_Elfenbein%2C_front_left_%28Waveny_Park%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Mercedes-Benz_300d_Adenauer_in_Elfenbein,_front_left_(Waveny_Park).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mercedes-benz/w21/1",
       "name": "Mercedes-Benz W21, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/w21/g_1933_22994/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/w21/g_1933_22994/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mercedes-Benz_200_Pullmann-Limousine_AME.jpg/330px-Mercedes-Benz_200_Pullmann-Limousine_AME.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_200_Pullmann-Limousine_AME.jpg",
+      "license": "CC BY 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "mercedes-benz/x-class/1",
       "name": "Mercedes-Benz X-Class, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mercedes-benz/x-class/g_2017_8207/"
+      "source": "https://www.drom.ru/catalog/mercedes-benz/x-class/g_2017_8207/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2018_Mercedes-Benz_X250_Power_D_4MATIC_Automatic_2.3_Front.jpg/330px-2018_Mercedes-Benz_X250_Power_D_4MATIC_Automatic_2.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_X250_Power_D_4MATIC_Automatic_2.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

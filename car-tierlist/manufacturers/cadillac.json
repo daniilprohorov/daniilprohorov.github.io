@@ -4,317 +4,618 @@
     {
       "id": "cadillac/ats/1",
       "name": "Cadillac ATS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/ats/g_2012_1966/"
+      "source": "https://www.drom.ru/catalog/cadillac/ats/g_2012_1966/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cadillac_ATS_2.0_Turbo_AWD_Premium_%E2%80%93_Frontansicht%2C_16._Oktober_2015%2C_D%C3%BCsseldorf.jpg/330px-Cadillac_ATS_2.0_Turbo_AWD_Premium_%E2%80%93_Frontansicht%2C_16._Oktober_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_ATS_2.0_Turbo_AWD_Premium_%E2%80%93_Frontansicht,_16._Oktober_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "cadillac/bls/1",
       "name": "Cadillac BLS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/bls/g_2006_3034/"
+      "source": "https://www.drom.ru/catalog/cadillac/bls/g_2006_3034/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cadillac_BLS_front.JPG/330px-Cadillac_BLS_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_BLS_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "cadillac/brougham/1",
       "name": "Cadillac Brougham, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/brougham/g_1986_3036/"
+      "source": "https://www.drom.ru/catalog/cadillac/brougham/g_1986_3036/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/85-92_Cadillac_Brougham.jpg/330px-85-92_Cadillac_Brougham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:85-92_Cadillac_Brougham.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/catera/1",
       "name": "Cadillac Catera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/catera/g_1996_3037/"
+      "source": "https://www.drom.ru/catalog/cadillac/catera/g_1996_3037/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/1997_Cadillac_Catera%2C_front_left%2C_12-11-2022.jpg/330px-1997_Cadillac_Catera%2C_front_left%2C_12-11-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Cadillac_Catera,_front_left,_12-11-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/celestiq/1",
       "name": "Cadillac Celestiq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/celestiq/g_2022_24340/"
+      "source": "https://www.drom.ru/catalog/cadillac/celestiq/g_2022_24340/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2025_Cadillac_Celestiq_%22Vale%22%2C_front_right_%28Greenwich_2025%29.jpg/330px-2025_Cadillac_Celestiq_%22Vale%22%2C_front_right_%28Greenwich_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Cadillac_Celestiq_%22Vale%22,_front_right_(Greenwich_2025).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/ct4/1",
       "name": "Cadillac CT4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/ct4/g_2019_19855/"
+      "source": "https://www.drom.ru/catalog/cadillac/ct4/g_2019_19855/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2023_Cadillac_CT4_Luxury%2B_in_Summit_White%2C_front_left.jpg/330px-2023_Cadillac_CT4_Luxury%2B_in_Summit_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Cadillac_CT4_Luxury%2B_in_Summit_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "cadillac/ct5/1",
       "name": "Cadillac CT5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/ct5/g_2019_19856/"
+      "source": "https://www.drom.ru/catalog/cadillac/ct5/g_2019_19856/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2020_SAIC-GM_Cadillac_CT5.jpg/330px-2020_SAIC-GM_Cadillac_CT5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_SAIC-GM_Cadillac_CT5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/ct5/2",
       "name": "Cadillac CT5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/ct5/g_2023_19857/"
+      "source": "https://www.drom.ru/catalog/cadillac/ct5/g_2023_19857/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cadillac_CT5_facelift_001.jpg/330px-Cadillac_CT5_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_CT5_facelift_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cadillac/ct6/1",
       "name": "Cadillac CT6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/ct6/g_2015_7985/"
+      "source": "https://www.drom.ru/catalog/cadillac/ct6/g_2015_7985/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cadillac_CT6_3.6_Premium_6KM69_Phantom_Gray_Metallic_%281%29_%28cropped%29.jpg/330px-Cadillac_CT6_3.6_Premium_6KM69_Phantom_Gray_Metallic_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_CT6_3.6_Premium_6KM69_Phantom_Gray_Metallic_(1)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/ct6/2",
       "name": "Cadillac CT6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/ct6/g_2022_18798/"
+      "source": "https://www.drom.ru/catalog/cadillac/ct6/g_2022_18798/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cadillac_CT6_II_006.jpg/330px-Cadillac_CT6_II_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_CT6_II_006.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/cts/1",
       "name": "Cadillac CTS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2002_5844/"
+      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2002_5844/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2007_Cadillac_CTS_3.6L%2C_front_right%2C_07-12-2023.jpg/330px-2007_Cadillac_CTS_3.6L%2C_front_right%2C_07-12-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Cadillac_CTS_3.6L,_front_right,_07-12-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/cts/2",
       "name": "Cadillac CTS, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2009_1692/"
+      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2009_1692/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2010_Cadillac_CTS_sedan_--_10-30-2009.jpg/330px-2010_Cadillac_CTS_sedan_--_10-30-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Cadillac_CTS_sedan_--_10-30-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/cts/3",
       "name": "Cadillac CTS, 3 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2013_1691/"
+      "source": "https://www.drom.ru/catalog/cadillac/cts/g_2013_1691/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Cadillac_CTS_2.0_Turbo_Luxury_%28III%29_%E2%80%93_Frontansicht%2C_5._September_2015%2C_D%C3%BCsseldorf.jpg/330px-Cadillac_CTS_2.0_Turbo_Luxury_%28III%29_%E2%80%93_Frontansicht%2C_5._September_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_CTS_2.0_Turbo_Luxury_(III)_%E2%80%93_Frontansicht,_5._September_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "cadillac/deville/1",
       "name": "Cadillac DeVille, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1948_11980/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1948_11980/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Cadillac_Coupe_De_Ville_1950.jpg/330px-Cadillac_Coupe_De_Ville_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Coupe_De_Ville_1950.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lars-Göran Lindgren Sweden",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "cadillac/deville/2",
       "name": "Cadillac DeVille, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1954_11981/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1954_11981/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1955CoupeDeville.jpg/330px-1955CoupeDeville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1955CoupeDeville.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "BUTTON74",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/deville/3",
       "name": "Cadillac DeVille, 3 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1958_11985/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1958_11985/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cadillac_Sedan_de_Ville_BW_2017-07-16_13-07-24.jpg/330px-Cadillac_Sedan_de_Ville_BW_2017-07-16_13-07-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Sedan_de_Ville_BW_2017-07-16_13-07-24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Berthold Werner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/deville/4",
       "name": "Cadillac DeVille, 4 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1960_11988/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1960_11988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/1961_Cadillac_six_window_Sedan_Deville_fvl.jpg/330px-1961_Cadillac_six_window_Sedan_Deville_fvl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1961_Cadillac_six_window_Sedan_Deville_fvl.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "That Hartford Guy",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "cadillac/deville/5",
       "name": "Cadillac DeVille, 5 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1964_12001/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1964_12001/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/1965_Cadillac_Coupe_Deville.jpg/330px-1965_Cadillac_Coupe_Deville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Cadillac_Coupe_Deville.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "That Hartford Guy",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "cadillac/deville/6",
       "name": "Cadillac DeVille, 6 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1970_12010/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1970_12010/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1973_Cadillac_Sedan_Deville.jpg/330px-1973_Cadillac_Sedan_Deville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Cadillac_Sedan_Deville.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "That Hartford Guy",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "cadillac/deville/7",
       "name": "Cadillac DeVille, 7 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1976_12056/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1976_12056/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/1977_Cadillac_Coupe_Deville_%2801%29.jpg/330px-1977_Cadillac_Coupe_Deville_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Cadillac_Coupe_Deville_(01).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "That Hartford Guy from Hartford, Connecticut, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "cadillac/deville/8",
       "name": "Cadillac DeVille, 8 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1984_12070/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1984_12070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/85_Cadillac_Coupe_de_Ville_%282%29.jpg/330px-85_Cadillac_Coupe_de_Ville_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:85_Cadillac_Coupe_de_Ville_(2).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/deville/9",
       "name": "Cadillac DeVille, 9 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1993_12074/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1993_12074/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/1994-1996_Cadillac_Deville_--_01-28-2010.jpg/330px-1994-1996_Cadillac_Deville_--_01-28-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994-1996_Cadillac_Deville_--_01-28-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/deville/10",
       "name": "Cadillac DeVille, 10 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1999_3038/"
+      "source": "https://www.drom.ru/catalog/cadillac/deville/g_1999_3038/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Cadillac_Deville_--_10-30-2009.jpg/330px-Cadillac_Deville_--_10-30-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Deville_--_10-30-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/dts/1",
       "name": "Cadillac DTS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/dts/g_2005_3039/"
+      "source": "https://www.drom.ru/catalog/cadillac/dts/g_2005_3039/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cadillac_DTS_--_02-29-2012.JPG/330px-Cadillac_DTS_--_02-29-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_DTS_--_02-29-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/eldorado/1",
       "name": "Cadillac Eldorado, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1953_14771/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1953_14771/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/1953_Eldorado_%2814245524610%29.jpg/330px-1953_Eldorado_%2814245524610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1953_Eldorado_(14245524610).jpg",
+      "license": "CC BY 2.0",
+      "author": "JOHN LLOYD from Concrete, Washington, United States",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/eldorado/2",
       "name": "Cadillac Eldorado, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1954_14772/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1954_14772/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cadillac_Eldorado_Special_%281955%29%2C_photo-02.jpg/330px-Cadillac_Eldorado_Special_%281955%29%2C_photo-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Eldorado_Special_(1955),_photo-02.jpg",
+      "license": "CC0",
+      "author": "Alfvanbeem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cadillac/eldorado/3",
       "name": "Cadillac Eldorado, 3 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1956_14777/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1956_14777/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/1958_Cadillac_Eldorado_Seville.JPG/330px-1958_Cadillac_Eldorado_Seville.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1958_Cadillac_Eldorado_Seville.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "GTHO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/eldorado/4",
       "name": "Cadillac Eldorado, 4 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1958_14782/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1958_14782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cadillac_Series_6400_Eldorado_Biarritz_%2822022010200%29.jpg/330px-Cadillac_Series_6400_Eldorado_Biarritz_%2822022010200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Series_6400_Eldorado_Biarritz_(22022010200).jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cadillac/eldorado/5",
       "name": "Cadillac Eldorado, 5 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1960_14787/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1960_14787/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1961_Cadillac_Series_64_Eldorado_Biarritz_Convertible_%2832568908543%29.jpg/330px-1961_Cadillac_Series_64_Eldorado_Biarritz_Convertible_%2832568908543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1961_Cadillac_Series_64_Eldorado_Biarritz_Convertible_(32568908543).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/eldorado/6",
       "name": "Cadillac Eldorado, 6 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1962_14789/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1962_14789/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/1964_Cadillac_Eldorado_Biarritz_Convertible_type_6367.jpg/330px-1964_Cadillac_Eldorado_Biarritz_Convertible_type_6367.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Cadillac_Eldorado_Biarritz_Convertible_type_6367.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "cadillac/eldorado/7",
       "name": "Cadillac Eldorado, 7 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1964_14791/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1964_14791/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cadillac_Eldorado_Convertible_1966_%2814523210954%29.jpg/330px-Cadillac_Eldorado_Convertible_1966_%2814523210954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Eldorado_Convertible_1966_(14523210954).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/eldorado/8",
       "name": "Cadillac Eldorado, 8 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1966_14793/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1966_14793/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/My_1968_Cadillac_Eldorado._-_Flickr_-_That_Hartford_Guy.jpg/330px-My_1968_Cadillac_Eldorado._-_Flickr_-_That_Hartford_Guy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:My_1968_Cadillac_Eldorado._-_Flickr_-_That_Hartford_Guy.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "That Hartford Guy from Hartford, Connecticut, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "cadillac/eldorado/9",
       "name": "Cadillac Eldorado, 9 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1970_14798/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1970_14798/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/1976_Cadillac_Eldorado_convertible_1_--_10-23-2009.jpg/330px-1976_Cadillac_Eldorado_convertible_1_--_10-23-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1976_Cadillac_Eldorado_convertible_1_--_10-23-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/eldorado/10",
       "name": "Cadillac Eldorado, 10 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1978_14811/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1978_14811/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1979_Cadillac_Eldorado_%2814176870659%29.jpg/330px-1979_Cadillac_Eldorado_%2814176870659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Cadillac_Eldorado_(14176870659).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/eldorado/11",
       "name": "Cadillac Eldorado, 11 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1985_14821/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1985_14821/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/7th_Cadillac_Eldorado.jpg/330px-7th_Cadillac_Eldorado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:7th_Cadillac_Eldorado.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/eldorado/12",
       "name": "Cadillac Eldorado, 12 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1991_14820/"
+      "source": "https://www.drom.ru/catalog/cadillac/eldorado/g_1991_14820/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2001_Cadillac_Eldorado_Sport_Coupe%2C_08-10-2022.jpg/330px-2001_Cadillac_Eldorado_Sport_Coupe%2C_08-10-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Cadillac_Eldorado_Sport_Coupe,_08-10-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/elr/1",
       "name": "Cadillac ELR, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/elr/g_2013_9520/"
+      "source": "https://www.drom.ru/catalog/cadillac/elr/g_2013_9520/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2016_Cadillac_ELR%2C_front_left%2C_06-24-2024.jpg/330px-2016_Cadillac_ELR%2C_front_left%2C_06-24-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Cadillac_ELR,_front_left,_06-24-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/escalade/1",
       "name": "Cadillac Escalade, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_1999_5771/"
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_1999_5771/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/1st-Cadillac-Escalade.jpg/330px-1st-Cadillac-Escalade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Cadillac-Escalade.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/escalade/2",
       "name": "Cadillac Escalade, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2002_5785/"
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2002_5785/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2005_Cadillac_Escalade_Front.jpg/330px-2005_Cadillac_Escalade_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Cadillac_Escalade_Front.jpg",
+      "license": "CC0",
+      "author": "Bejara70",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cadillac/escalade/3",
       "name": "Cadillac Escalade, 3 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2006_1693/"
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2006_1693/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2009_Cadillac_Escalade_AWD%2C_front_left%2C_08-24-2022.jpg/330px-2009_Cadillac_Escalade_AWD%2C_front_left%2C_08-24-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Cadillac_Escalade_AWD,_front_left,_08-24-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/escalade/4",
       "name": "Cadillac Escalade, 4 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2013_3538/"
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2013_3538/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2018_Cadillac_Escalade_ESV_Platinum_front_4.6.19.jpg/330px-2018_Cadillac_Escalade_ESV_Platinum_front_4.6.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Cadillac_Escalade_ESV_Platinum_front_4.6.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/escalade/5",
       "name": "Cadillac Escalade, 5 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2020_13533/"
+      "source": "https://www.drom.ru/catalog/cadillac/escalade/g_2020_13533/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2021_Cadillac_Escalade_Premium_Luxury%2C_front_3.7.22.jpg/330px-2021_Cadillac_Escalade_Premium_Luxury%2C_front_3.7.22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Cadillac_Escalade_Premium_Luxury,_front_3.7.22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/escalade_iq/1",
       "name": "Cadillac Escalade IQ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/escalade_iq/g_2025_23315/"
+      "source": "https://www.drom.ru/catalog/cadillac/escalade_iq/g_2025_23315/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2026_Cadillac_Escalade_IQL_1000E4.jpg/330px-2026_Cadillac_Escalade_IQL_1000E4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Escalade_IQL_1000E4.jpg",
+      "license": "Public domain",
+      "author": "2000chevymontecarlo"
     },
     {
       "id": "cadillac/fleetwood/1",
       "name": "Cadillac Fleetwood, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/fleetwood/g_1984_11689/"
+      "source": "https://www.drom.ru/catalog/cadillac/fleetwood/g_1984_11689/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1987_Cadillac_Fleetwood_d%27Elegance%2C_front_right%2C_07-18-2024.jpg/330px-1987_Cadillac_Fleetwood_d%27Elegance%2C_front_right%2C_07-18-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_Cadillac_Fleetwood_d%27Elegance,_front_right,_07-18-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/fleetwood/2",
       "name": "Cadillac Fleetwood, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/fleetwood/g_1993_3042/"
+      "source": "https://www.drom.ru/catalog/cadillac/fleetwood/g_1993_3042/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/1994_Cadillac_Fleetwood%2C_front_left%2C_11-04-2022.jpg/330px-1994_Cadillac_Fleetwood%2C_front_left%2C_11-04-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Cadillac_Fleetwood,_front_left,_11-04-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/gt4/1",
       "name": "Cadillac GT4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/gt4/g_2023_18797/"
+      "source": "https://www.drom.ru/catalog/cadillac/gt4/g_2023_18797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/CADILLAC_GT4_China_%285%29.jpg/330px-CADILLAC_GT4_China_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CADILLAC_GT4_China_(5).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/lyriq/1",
       "name": "Cadillac Lyriq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/lyriq/g_2020_17207/"
+      "source": "https://www.drom.ru/catalog/cadillac/lyriq/g_2020_17207/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2023_SAIC-GM-Cadillac_Lyriq.jpg/330px-2023_SAIC-GM-Cadillac_Lyriq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_SAIC-GM-Cadillac_Lyriq.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/optiq/1",
       "name": "Cadillac Optiq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/optiq/g_2023_20922/"
+      "source": "https://www.drom.ru/catalog/cadillac/optiq/g_2023_20922/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cadillac_Optiq_%28IQ_Aoge%29_01_China_2024-04-23.jpg/330px-Cadillac_Optiq_%28IQ_Aoge%29_01_China_2024-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Optiq_(IQ_Aoge)_01_China_2024-04-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/seville/1",
       "name": "Cadillac Seville, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1975_11095/"
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1975_11095/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cadillac_Seville_%2814401270109%29.jpg/330px-Cadillac_Seville_%2814401270109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_Seville_(14401270109).jpg",
+      "license": "CC BY 2.0",
+      "author": "Kieran White from Manchester, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/seville/2",
       "name": "Cadillac Seville, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1979_11096/"
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1979_11096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/1985_Cadillac_Seville_%2814487395474%29.jpg/330px-1985_Cadillac_Seville_%2814487395474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Cadillac_Seville_(14487395474).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/seville/3",
       "name": "Cadillac Seville, 3 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1985_11097/"
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1985_11097/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/1990_Cadillac_Seville%2C_front_left_%28Bellerose_Manor%29.jpg/330px-1990_Cadillac_Seville%2C_front_left_%28Bellerose_Manor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Cadillac_Seville,_front_left_(Bellerose_Manor).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "cadillac/seville/4",
       "name": "Cadillac Seville, 4 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1991_11098/"
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1991_11098/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/1992-1994_Cadillac_Seville.jpg/330px-1992-1994_Cadillac_Seville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1994_Cadillac_Seville.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/seville/5",
       "name": "Cadillac Seville, 5 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1997_3043/"
+      "source": "https://www.drom.ru/catalog/cadillac/seville/g_1997_3043/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/5th_Cadillac_Seville.jpg/330px-5th_Cadillac_Seville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:5th_Cadillac_Seville.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/srx/1",
       "name": "Cadillac SRX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/srx/g_2003_5749/"
+      "source": "https://www.drom.ru/catalog/cadillac/srx/g_2003_5749/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1st_Cadillac_SRX_--_04-10-2011.jpg/330px-1st_Cadillac_SRX_--_04-10-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Cadillac_SRX_--_04-10-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/srx/2",
       "name": "Cadillac SRX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/srx/g_2009_5766/"
+      "source": "https://www.drom.ru/catalog/cadillac/srx/g_2009_5766/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2012_Cadillac_SRX_--_NHTSA.jpg/330px-2012_Cadillac_SRX_--_NHTSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Cadillac_SRX_--_NHTSA.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "cadillac/sts/1",
       "name": "Cadillac STS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/sts/g_2004_9071/"
+      "source": "https://www.drom.ru/catalog/cadillac/sts/g_2004_9071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cadillac--STS.jpg/330px-Cadillac--STS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac--STS.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "cadillac/vistiq/1",
       "name": "Cadillac Vistiq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/vistiq/g_2024_24444/"
+      "source": "https://www.drom.ru/catalog/cadillac/vistiq/g_2024_24444/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2026_Cadillac_Vistiq_Sport_900e4_in_Stellar_Black%2C_front_left.jpg/330px-2026_Cadillac_Vistiq_Sport_900e4_in_Stellar_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Vistiq_Sport_900e4_in_Stellar_Black,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/xlr/1",
       "name": "Cadillac XLR, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/xlr/g_2003_14764/"
+      "source": "https://www.drom.ru/catalog/cadillac/xlr/g_2003_14764/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Black_Cadillac_XLR%3B_Hastings%2C_MN_%2841324714390%29_%28cropped%29.jpg/330px-Black_Cadillac_XLR%3B_Hastings%2C_MN_%2841324714390%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Black_Cadillac_XLR;_Hastings,_MN_(41324714390)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "cadillac/xt4/1",
       "name": "Cadillac XT4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/xt4/g_2018_10864/"
+      "source": "https://www.drom.ru/catalog/cadillac/xt4/g_2018_10864/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Cadillac_XT4_0001_China_2019-03-13_%28cropped%29.jpg/330px-Cadillac_XT4_0001_China_2019-03-13_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cadillac_XT4_0001_China_2019-03-13_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/xt5/1",
       "name": "Cadillac XT5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/xt5/g_2016_3887/"
+      "source": "https://www.drom.ru/catalog/cadillac/xt5/g_2016_3887/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2019_Cadillac_XT5_Luxury_3.6L_front_3.24.19.jpg/330px-2019_Cadillac_XT5_Luxury_3.6L_front_3.24.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Cadillac_XT5_Luxury_3.6L_front_3.24.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/xt5/2",
       "name": "Cadillac XT5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/xt5/g_2024_22911/"
+      "source": "https://www.drom.ru/catalog/cadillac/xt5/g_2024_22911/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/CADILLAC_XT5_SECOND_GENERATION_China.jpg/330px-CADILLAC_XT5_SECOND_GENERATION_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CADILLAC_XT5_SECOND_GENERATION_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/xt6/1",
       "name": "Cadillac XT6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/xt6/g_2019_10778/"
+      "source": "https://www.drom.ru/catalog/cadillac/xt6/g_2019_10778/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2020_Cadillac_XT6_Sport_AWD_3.6L%2C_front_2.16.20.jpg/330px-2020_Cadillac_XT6_Sport_AWD_3.6L%2C_front_2.16.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Cadillac_XT6_Sport_AWD_3.6L,_front_2.16.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cadillac/xts/1",
       "name": "Cadillac XTS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cadillac/xts/g_2012_14769/"
+      "source": "https://www.drom.ru/catalog/cadillac/xts/g_2012_14769/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2014_Cadillac_XTS_Luxury_in_Black_Diamond%2C_front_right.jpg/330px-2014_Cadillac_XTS_Luxury_in_Black_Diamond%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Cadillac_XTS_Luxury_in_Black_Diamond,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   ]
 }

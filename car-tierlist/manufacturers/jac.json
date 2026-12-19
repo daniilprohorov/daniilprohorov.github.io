@@ -4,27 +4,52 @@
     {
       "id": "jac/binyue/1",
       "name": "JAC Binyue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/binyue/g_2007_19639/"
+      "source": "https://www.drom.ru/catalog/jac/binyue/g_2007_19639/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/JAC_Binyue_C200_002.jpg/330px-JAC_Binyue_C200_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Binyue_C200_002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/iev/1",
       "name": "JAC iEV4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/iev/g_2014_20096/"
+      "source": "https://www.drom.ru/catalog/jac/iev/g_2014_20096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/2018_JAC_iEV4%2C_front_8.16.18.jpg/330px-2018_JAC_iEV4%2C_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_JAC_iEV4,_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/iev5/1",
       "name": "JAC iEV5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/iev5/g_2015_18278/"
+      "source": "https://www.drom.ru/catalog/jac/iev5/g_2015_18278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/JAC_iEV5.jpg/330px-JAC_iEV5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_iEV5.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jac/iev6e/1",
       "name": "JAC iEV6E, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/iev6e/g_2016_19782/"
+      "source": "https://www.drom.ru/catalog/jac/iev6e/g_2016_19782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/JAC_iEV6E_front_8.13.18.jpg/330px-JAC_iEV6E_front_8.13.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_iEV6E_front_8.13.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/iev6e_sport/1",
       "name": "JAC iEV6E Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/iev6e_sport/g_2018_18238/"
+      "source": "https://www.drom.ru/catalog/jac/iev6e_sport/g_2018_18238/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/JAC_iEV6e_Sport_001.jpg/330px-JAC_iEV6e_Sport_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_iEV6e_Sport_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/iev6s/1",
@@ -34,52 +59,102 @@
     {
       "id": "jac/iev7l/1",
       "name": "JAC iEV7L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/iev7l/g_2017_18235/"
+      "source": "https://www.drom.ru/catalog/jac/iev7l/g_2017_18235/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/JAC_iEV_facelift_002.jpg/330px-JAC_iEV_facelift_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_iEV_facelift_002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/iev7s/1",
       "name": "JAC iEV7S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/iev7s/g_2020_11761/"
+      "source": "https://www.drom.ru/catalog/jac/iev7s/g_2020_11761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/JAC_iEV7S_02.jpg/330px-JAC_iEV7S_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_iEV7S_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/ieva50/1",
       "name": "JAC iEVA50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/ieva50/g_2018_15869/"
+      "source": "https://www.drom.ru/catalog/jac/ieva50/g_2018_15869/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/IEVA50_001.jpg/330px-IEVA50_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IEVA50_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/ievs4/1",
       "name": "JAC iEVS4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/ievs4/g_2019_13000/"
+      "source": "https://www.drom.ru/catalog/jac/ievs4/g_2019_13000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Refine_iEVS4_001.jpg/330px-Refine_iEVS4_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Refine_iEVS4_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/j2/1",
       "name": "JAC J2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/j2/g_2014_2584/"
+      "source": "https://www.drom.ru/catalog/jac/j2/g_2014_2584/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/JAC_J2.jpg/330px-JAC_J2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_J2.jpg",
+      "license": "CC BY 2.0",
+      "author": "Jason Lawrence",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jac/j3/1",
       "name": "JAC J3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/j3/g_2011_3532/"
+      "source": "https://www.drom.ru/catalog/jac/j3/g_2011_3532/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/JAC_J3_Turin_1.3_2014_%2814529158453%29.jpg/330px-JAC_J3_Turin_1.3_2014_%2814529158453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_J3_Turin_1.3_2014_(14529158453).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "jac/j5/1",
       "name": "JAC J5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/j5/g_2013_2596/"
+      "source": "https://www.drom.ru/catalog/jac/j5/g_2013_2596/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/JAC_Heyue_facelift_--_Auto_China_--_2014-04-23.jpg/330px-JAC_Heyue_facelift_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Heyue_facelift_--_Auto_China_--_2014-04-23.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jac/j6/1",
       "name": "JAC J6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/j6/g_2013_3239/"
+      "source": "https://www.drom.ru/catalog/jac/j6/g_2013_3239/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/JAC_J6_1.8_BSE_2014_%2815831263932%29.jpg/330px-JAC_J6_1.8_BSE_2014_%2815831263932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_J6_1.8_BSE_2014_(15831263932).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "jac/j7/1",
       "name": "JAC J7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/j7/g_2020_11743/"
+      "source": "https://www.drom.ru/catalog/jac/j7/g_2020_11743/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2023_JAC_J7_grey_rear.jpg/330px-2023_JAC_J7_grey_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_JAC_J7_grey_rear.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "jac/jiayue_a5/1",
       "name": "JAC Jiayue A5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/jiayue_a5/g_2019_17977/"
+      "source": "https://www.drom.ru/catalog/jac/jiayue_a5/g_2019_17977/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/JAC_Jiayue_A5_001.jpg/330px-JAC_Jiayue_A5_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Jiayue_A5_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/js2_pro/1",
@@ -89,12 +164,22 @@
     {
       "id": "jac/js3/1",
       "name": "JAC JS3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/js3/g_2023_19489/"
+      "source": "https://www.drom.ru/catalog/jac/js3/g_2023_19489/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/JAC_Refine_S3_2019_facelift_006.jpg/330px-JAC_Refine_S3_2019_facelift_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S3_2019_facelift_006.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "China Street Shots",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/js4/1",
       "name": "JAC JS4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/js4/g_2022_16089/"
+      "source": "https://www.drom.ru/catalog/jac/js4/g_2022_16089/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2022_JAC_JS4_1.6_Comfort.jpg/330px-2022_JAC_JS4_1.6_Comfort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_JAC_JS4_1.6_Comfort.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "jac/js5/1",
@@ -104,7 +189,12 @@
     {
       "id": "jac/js6/1",
       "name": "JAC JS6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/js6/g_2021_16090/"
+      "source": "https://www.drom.ru/catalog/jac/js6/g_2021_16090/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/JAC_JS6_1.5_TGDi_Comfort_2023.jpg/330px-JAC_JS6_1.5_TGDi_Comfort_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_JS6_1.5_TGDi_Comfort_2023.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "jac/js9/1",
@@ -114,122 +204,242 @@
     {
       "id": "jac/m1/1",
       "name": "JAC M1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/m1/g_2006_18602/"
+      "source": "https://www.drom.ru/catalog/jac/m1/g_2006_18602/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2007_JAC_Refine%2C_front_8.3.18.jpg/330px-2007_JAC_Refine%2C_front_8.3.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_JAC_Refine,_front_8.3.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine/1",
       "name": "JAC Refine, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine/g_2006_12490/"
+      "source": "https://www.drom.ru/catalog/jac/refine/g_2006_12490/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2007_JAC_Refine%2C_front_8.3.18.jpg/330px-2007_JAC_Refine%2C_front_8.3.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_JAC_Refine,_front_8.3.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_a60/1",
       "name": "JAC Refine A60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_a60/g_2015_18684/"
+      "source": "https://www.drom.ru/catalog/jac/refine_a60/g_2015_18684/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/JAC_Refine_A60_001.jpg/330px-JAC_Refine_A60_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_A60_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_l6_max/1",
       "name": "JAC Refine L6 Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_l6_max/g_2020_18691/"
+      "source": "https://www.drom.ru/catalog/jac/refine_l6_max/g_2020_18691/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Refine_L6_Max_001.jpg/330px-Refine_L6_Max_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Refine_L6_Max_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jac/refine_m3/1",
       "name": "JAC Refine M3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_m3/g_2014_18689/"
+      "source": "https://www.drom.ru/catalog/jac/refine_m3/g_2014_18689/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/JAC_Refine_M3_China_2015-04-10.jpg/330px-JAC_Refine_M3_China_2015-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_M3_China_2015-04-10.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_m4/1",
       "name": "JAC Refine M4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_m4/g_2016_24964/"
+      "source": "https://www.drom.ru/catalog/jac/refine_m4/g_2016_24964/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2017_JAC_Refine_M4%2C_front_8.16.18.jpg/330px-2017_JAC_Refine_M4%2C_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_JAC_Refine_M4,_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_m5/1",
       "name": "JAC Refine M5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_m5/g_2011_18692/"
+      "source": "https://www.drom.ru/catalog/jac/refine_m5/g_2011_18692/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2015_JAC_Refine_M5%2C_front_8.16.18.jpg/330px-2015_JAC_Refine_M5%2C_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_JAC_Refine_M5,_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_m6/1",
       "name": "JAC Refine M6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_m6/g_2017_18688/"
+      "source": "https://www.drom.ru/catalog/jac/refine_m6/g_2017_18688/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Refine_M6_facelift_001.jpg/330px-Refine_M6_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Refine_M6_facelift_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_r3/1",
       "name": "JAC Refine R3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_r3/g_2017_18687/"
+      "source": "https://www.drom.ru/catalog/jac/refine_r3/g_2017_18687/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2018_JAC_Refine_R3_front_8.16.18.jpg/330px-2018_JAC_Refine_R3_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_JAC_Refine_R3_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_rf8/1",
       "name": "JAC Refine RF8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_rf8/g_2023_21465/"
+      "source": "https://www.drom.ru/catalog/jac/refine_rf8/g_2023_21465/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/JAC_Refine_RF8_001.jpg/330px-JAC_Refine_RF8_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_RF8_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jac/refine_s2/1",
       "name": "JAC Refine S2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_s2/g_2015_18685/"
+      "source": "https://www.drom.ru/catalog/jac/refine_s2/g_2015_18685/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/JAC_Refine_S2_01_China_2016-04-03.jpg/330px-JAC_Refine_S2_01_China_2016-04-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S2_01_China_2016-04-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_s3/1",
       "name": "JAC Refine S3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_s3/g_2014_18672/"
+      "source": "https://www.drom.ru/catalog/jac/refine_s3/g_2014_18672/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2015_JAC_Refine_S3%2C_front_8.6.18.jpg/330px-2015_JAC_Refine_S3%2C_front_8.6.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_JAC_Refine_S3,_front_8.6.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_s4/1",
       "name": "JAC Refine S4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_s4/g_2018_18283/"
+      "source": "https://www.drom.ru/catalog/jac/refine_s4/g_2018_18283/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/JAC_Refine_S4_01_China_2019-03-14.jpg/330px-JAC_Refine_S4_01_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S4_01_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/refine_s5/1",
       "name": "JAC Refine S5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_s5/g_2012_18281/"
+      "source": "https://www.drom.ru/catalog/jac/refine_s5/g_2012_18281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/JAC_Refine_S5_China_2013-03-04.jpg/330px-JAC_Refine_S5_China_2013-03-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S5_China_2013-03-04.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jac/refine_s7/1",
       "name": "JAC Refine S7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/refine_s7/g_2017_18279/"
+      "source": "https://www.drom.ru/catalog/jac/refine_s7/g_2017_18279/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/JAC_Refine_S7_001.jpg/330px-JAC_Refine_S7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S7_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/rein/1",
       "name": "JAC Rein, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/rein/g_2006_2602/"
+      "source": "https://www.drom.ru/catalog/jac/rein/g_2006_2602/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/JAC_Rein_China_2012-05-12.JPG/330px-JAC_Rein_China_2012-05-12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Rein_China_2012-05-12.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/rf8/1",
       "name": "JAC RF8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/rf8/g_2023_23581/"
+      "source": "https://www.drom.ru/catalog/jac/rf8/g_2023_23581/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/JAC_Refine_RF8_001.jpg/330px-JAC_Refine_RF8_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_RF8_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jac/s1/1",
       "name": "JAC S1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/s1/g_2018_18603/"
+      "source": "https://www.drom.ru/catalog/jac/s1/g_2018_18603/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/JAC_S1_2019_rear.jpg/330px-JAC_S1_2019_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_S1_2019_rear.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "jac/s3/1",
       "name": "JAC S3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/s3/g_2016_8383/"
+      "source": "https://www.drom.ru/catalog/jac/s3/g_2016_8383/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2018_JAC_Refine_S3_%28facelift%29%2C_front_8.13.18.jpg/330px-2018_JAC_Refine_S3_%28facelift%29%2C_front_8.13.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_JAC_Refine_S3_(facelift),_front_8.13.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/s3_pro/1",
       "name": "JAC S3 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/s3_pro/g_2022_19787/"
+      "source": "https://www.drom.ru/catalog/jac/s3_pro/g_2022_19787/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/JAC_Refine_S3_2019_facelift_006.jpg/330px-JAC_Refine_S3_2019_facelift_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S3_2019_facelift_006.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "China Street Shots",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/s5/1",
       "name": "JAC S5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/s5/g_2013_2601/"
+      "source": "https://www.drom.ru/catalog/jac/s5/g_2013_2601/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/JAC_Refine_S5_China_2013-03-04.jpg/330px-JAC_Refine_S5_China_2013-03-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S5_China_2013-03-04.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jac/s7/1",
       "name": "JAC S7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/s7/g_2020_12399/"
+      "source": "https://www.drom.ru/catalog/jac/s7/g_2020_12399/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Refine_S7_001.jpg/330px-Refine_S7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Refine_S7_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_a5/1",
       "name": "JAC Sehol A5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_a5/g_2020_19446/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_a5/g_2020_19446/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sehol_A5_IMG001.jpg/330px-Sehol_A5_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_A5_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_a5_plus/1",
       "name": "JAC Sehol A5 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_a5_plus/g_2021_17976/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_a5_plus/g_2021_17976/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Sehol_A5_Plus_001.jpg/330px-Sehol_A5_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_A5_Plus_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_aipao/1",
@@ -239,22 +449,42 @@
     {
       "id": "jac/sehol_e10x/1",
       "name": "JAC Sehol E10X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_e10x/g_2020_18201/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_e10x/g_2020_18201/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2021_JAC_Sehol_E10X_%28front%29.jpg/330px-2021_JAC_Sehol_E10X_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_JAC_Sehol_E10X_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_e20x/1",
       "name": "JAC Sehol E20X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_e20x/g_2018_22870/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_e20x/g_2018_22870/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sehol_E20X_2022072101.jpg/330px-Sehol_E20X_2022072101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_E20X_2022072101.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Evnerd",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_e40x/1",
       "name": "JAC Sehol E40X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_e40x/g_2021_16861/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_e40x/g_2021_16861/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sehol_E40X_001.jpg/330px-Sehol_E40X_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_E40X_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_qx/1",
       "name": "JAC Sehol QX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_qx/g_2021_18202/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_qx/g_2021_18202/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sehol_QX_010.jpg/330px-Sehol_QX_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_QX_010.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SAIC GM sucks",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_x4/1",
@@ -264,37 +494,72 @@
     {
       "id": "jac/sehol_x6/1",
       "name": "JAC Sehol X6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_x6/g_2022_18219/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_x6/g_2022_18219/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sehol_X6_photo1.jpg/330px-Sehol_X6_photo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_X6_photo1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nico Huet",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_x7/1",
       "name": "JAC Sehol X7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_x7/g_2020_22333/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_x7/g_2020_22333/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/JAC_X7_IMG001.jpg/330px-JAC_X7_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_X7_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_x8/1",
       "name": "JAC Sehol X8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_x8/g_2020_18220/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_x8/g_2020_18220/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sehol_X8_002.jpg/330px-Sehol_X8_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_X8_002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/sehol_x8_plus/1",
       "name": "JAC Sehol X8 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/sehol_x8_plus/g_2022_18221/"
+      "source": "https://www.drom.ru/catalog/jac/sehol_x8_plus/g_2022_18221/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sehol_X8_Plus_001.jpg/330px-Sehol_X8_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sehol_X8_Plus_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/t40/1",
       "name": "JAC T40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/t40/g_2017_18228/"
+      "source": "https://www.drom.ru/catalog/jac/t40/g_2017_18228/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/JAC_Refine_S2_01_China_2016-04-03.jpg/330px-JAC_Refine_S2_01_China_2016-04-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Refine_S2_01_China_2016-04-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/t6/1",
       "name": "JAC T6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/t6/g_2018_9284/"
+      "source": "https://www.drom.ru/catalog/jac/t6/g_2018_9284/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2018_JAC_Shuailing_T6%2C_front_8.7.18.jpg/330px-2018_JAC_Shuailing_T6%2C_front_8.7.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_JAC_Shuailing_T6,_front_8.7.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/t8/1",
       "name": "JAC T8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/t8/g_2023_19792/"
+      "source": "https://www.drom.ru/catalog/jac/t8/g_2023_19792/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/JAC_T8_1X7A7304.jpg/330px-JAC_T8_1X7A7304.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_T8_1X7A7304.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/t8_pro/1",
@@ -304,12 +569,22 @@
     {
       "id": "jac/t9/1",
       "name": "JAC T9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/t9/g_2020_20682/"
+      "source": "https://www.drom.ru/catalog/jac/t9/g_2020_20682/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/JAC_Hunter_facelift_001.jpg/330px-JAC_Hunter_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Hunter_facelift_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jac/yttrium_3/1",
       "name": "JAC Yttrium 3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jac/yttrium_3/g_2023_19496/"
+      "source": "https://www.drom.ru/catalog/jac/yttrium_3/g_2023_19496/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/JAC_Yiwei_3_001.jpg/330px-JAC_Yiwei_3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAC_Yiwei_3_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

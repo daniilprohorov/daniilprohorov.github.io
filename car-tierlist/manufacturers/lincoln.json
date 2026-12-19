@@ -4,217 +4,418 @@
     {
       "id": "lincoln/aviator/1",
       "name": "Lincoln Aviator, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/aviator/g_2002_3929/"
+      "source": "https://www.drom.ru/catalog/lincoln/aviator/g_2002_3929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lincoln_Aviator.jpg/330px-Lincoln_Aviator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_Aviator.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/aviator/2",
       "name": "Lincoln Aviator, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/aviator/g_2018_23236/"
+      "source": "https://www.drom.ru/catalog/lincoln/aviator/g_2018_23236/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2020_Chang%27an-Lincoln_Aviator_%28front%29.jpg/330px-2020_Chang%27an-Lincoln_Aviator_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Chang%27an-Lincoln_Aviator_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/blackwood/1",
       "name": "Lincoln Blackwood, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/blackwood/g_2001_3930/"
+      "source": "https://www.drom.ru/catalog/lincoln/blackwood/g_2001_3930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2002_Lincoln_Blackwood_1.jpg/330px-2002_Lincoln_Blackwood_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Lincoln_Blackwood_1.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/continental/1",
       "name": "Lincoln Continental, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1939_10435/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1939_10435/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bonhams_-_The_Paris_Sale_2012_-_Lincoln_Continental_Coupe_-_1941_-_003.jpg/330px-Bonhams_-_The_Paris_Sale_2012_-_Lincoln_Continental_Coupe_-_1941_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bonhams_-_The_Paris_Sale_2012_-_Lincoln_Continental_Coupe_-_1941_-_003.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/continental/2",
       "name": "Lincoln Continental, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1955_10442/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1955_10442/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/1956_Continental_Mark_II_-_midnight_blue_-_fvr.jpg/330px-1956_Continental_Mark_II_-_midnight_blue_-_fvr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1956_Continental_Mark_II_-_midnight_blue_-_fvr.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rex Gray from Southern California",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lincoln/continental/3",
       "name": "Lincoln Continental, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1957_10446/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1957_10446/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/1959_Lincoln_Continental_Mark_IV_2_door_Hardtop_%2824559398488%29.jpg/330px-1959_Lincoln_Continental_Mark_IV_2_door_Hardtop_%2824559398488%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1959_Lincoln_Continental_Mark_IV_2_door_Hardtop_(24559398488).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lincoln/continental/4",
       "name": "Lincoln Continental, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1960_10458/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1960_10458/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1961_Lincoln_Continental_Convertible_%2820907384860%29.jpg/330px-1961_Lincoln_Continental_Convertible_%2820907384860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1961_Lincoln_Continental_Convertible_(20907384860).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lincoln/continental/5",
       "name": "Lincoln Continental, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1969_10480/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1969_10480/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/1970_Lincoln_Continental_Coupe_%282016%29.jpg/330px-1970_Lincoln_Continental_Coupe_%282016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Lincoln_Continental_Coupe_(2016).jpg",
+      "license": "CC BY 2.0",
+      "author": "1970 Lincoln Continental",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lincoln/continental/6",
       "name": "Lincoln Continental, 6 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1979_10493/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1979_10493/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/1980_Lincoln_Continental_Coupe%2C_front_right_%28Hershey_2019%29.jpg/330px-1980_Lincoln_Continental_Coupe%2C_front_right_%28Hershey_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Lincoln_Continental_Coupe,_front_right_(Hershey_2019).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/continental/7",
       "name": "Lincoln Continental, 7 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1981_10497/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1981_10497/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/82LincolnContinental.jpg/330px-82LincolnContinental.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:82LincolnContinental.jpg",
+      "license": "Public domain",
+      "author": "Hkw2121"
     },
     {
       "id": "lincoln/continental/8",
       "name": "Lincoln Continental, 8 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1987_10501/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1987_10501/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/A_1991_Lincoln_Continental.jpg/330px-A_1991_Lincoln_Continental.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:A_1991_Lincoln_Continental.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "JGrex1",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/continental/9",
       "name": "Lincoln Continental, 9 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1994_10508/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_1994_10508/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/1995-1997_Lincoln_Continental_--_11-26-2011.jpg/330px-1995-1997_Lincoln_Continental_--_11-26-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995-1997_Lincoln_Continental_--_11-26-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/continental/10",
       "name": "Lincoln Continental, 10 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/continental/g_2016_10511/"
+      "source": "https://www.drom.ru/catalog/lincoln/continental/g_2016_10511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2019_Lincoln_Continental_%22Select%22%2C_front_10.29.19.jpg/330px-2019_Lincoln_Continental_%22Select%22%2C_front_10.29.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Lincoln_Continental_%22Select%22,_front_10.29.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/corsair/1",
       "name": "Lincoln Corsair, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/corsair/g_2019_23238/"
+      "source": "https://www.drom.ru/catalog/lincoln/corsair/g_2019_23238/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Lincoln_Corsair_Sanming_01_2022-11-17.jpg/330px-Lincoln_Corsair_Sanming_01_2022-11-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_Corsair_Sanming_01_2022-11-17.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/ls/1",
       "name": "Lincoln LS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/ls/g_1999_3932/"
+      "source": "https://www.drom.ru/catalog/lincoln/ls/g_1999_3932/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/00-02_Lincoln_LS_2.jpg/330px-00-02_Lincoln_LS_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:00-02_Lincoln_LS_2.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/mark/1",
       "name": "Lincoln Mark, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1955_24859/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1955_24859/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/1956_Continental_Mark_II_Coupe_Supercharged%2C_front_left_%28Hershey_2019%29.jpg/330px-1956_Continental_Mark_II_Coupe_Supercharged%2C_front_left_%28Hershey_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1956_Continental_Mark_II_Coupe_Supercharged,_front_left_(Hershey_2019).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/mark/2",
       "name": "Lincoln Mark, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1968_24860/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1968_24860/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/1970_Lincoln_Continental_Mark_III_coupe_%287708169358%29.jpg/330px-1970_Lincoln_Continental_Mark_III_coupe_%287708169358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Lincoln_Continental_Mark_III_coupe_(7708169358).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "sv1ambo"
     },
     {
       "id": "lincoln/mark/3",
       "name": "Lincoln Mark, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1971_24861/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1971_24861/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Lincoln_Continental_Mark_IV_%287593627152%29.jpg/330px-Lincoln_Continental_Mark_IV_%287593627152%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_Continental_Mark_IV_(7593627152).jpg",
+      "license": "CC BY 2.0",
+      "author": "nakhon100",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lincoln/mark/4",
       "name": "Lincoln Mark, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1976_24862/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1976_24862/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/1978_Lincoln_Continental_Mk_V_Coupe_%2812862017203%29.jpg/330px-1978_Lincoln_Continental_Mk_V_Coupe_%2812862017203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Lincoln_Continental_Mk_V_Coupe_(12862017203).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lincoln/mark/5",
       "name": "Lincoln Mark, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1979_24863/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1979_24863/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1982_Continental_Mark_VI_Two-Door_in_Dark_Red_Metallic%2C_front_right%2C_2024-09-28.jpg/330px-1982_Continental_Mark_VI_Two-Door_in_Dark_Red_Metallic%2C_front_right%2C_2024-09-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Continental_Mark_VI_Two-Door_in_Dark_Red_Metallic,_front_right,_2024-09-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/mark/6",
       "name": "Lincoln Mark, 6 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1983_24864/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1983_24864/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/1989_Lincoln_Mark_VII_LSC%2C_front_left%2C_03-24-2023.jpg/330px-1989_Lincoln_Mark_VII_LSC%2C_front_left%2C_03-24-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Lincoln_Mark_VII_LSC,_front_left,_03-24-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/mark/7",
       "name": "Lincoln Mark, 7 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1992_24865/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark/g_1992_24865/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/93_Lincoln_Mark_VIII_%289678105220%29_%28cropped%29.jpg/330px-93_Lincoln_Mark_VIII_%289678105220%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:93_Lincoln_Mark_VIII_(9678105220)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lincoln/mark_lt/1",
       "name": "Lincoln Mark LT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark_lt/g_2005_15046/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark_lt/g_2005_15046/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2006_Lincoln_Mark_LT_in_White%2C_front_left.jpg/330px-2006_Lincoln_Mark_LT_in_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Lincoln_Mark_LT_in_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/mark_lt/2",
       "name": "Lincoln Mark LT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mark_lt/g_2009_3936/"
+      "source": "https://www.drom.ru/catalog/lincoln/mark_lt/g_2009_3936/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lincoln_P415_Mark_LT.jpg/330px-Lincoln_P415_Mark_LT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_P415_Mark_LT.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "lincoln/mkc/1",
       "name": "Lincoln MKC, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mkc/g_2013_3937/"
+      "source": "https://www.drom.ru/catalog/lincoln/mkc/g_2013_3937/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Lincoln_mkc_front_%28cropped%29.jpg/330px-Lincoln_mkc_front_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_mkc_front_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Aneekr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/mks/1",
       "name": "Lincoln MKS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mks/g_2007_15035/"
+      "source": "https://www.drom.ru/catalog/lincoln/mks/g_2007_15035/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2009_Lincoln_MKS_AWD%2C_front_right%2C_05-09-2023.jpg/330px-2009_Lincoln_MKS_AWD%2C_front_right%2C_05-09-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Lincoln_MKS_AWD,_front_right,_05-09-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/mkt/1",
       "name": "Lincoln MKT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mkt/g_2009_3939/"
+      "source": "https://www.drom.ru/catalog/lincoln/mkt/g_2009_3939/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2010_Lincoln_MKT_--_NHTSA_1.jpg/330px-2010_Lincoln_MKT_--_NHTSA_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Lincoln_MKT_--_NHTSA_1.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "lincoln/mkx/1",
       "name": "Lincoln MKX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mkx/g_2006_15024/"
+      "source": "https://www.drom.ru/catalog/lincoln/mkx/g_2006_15024/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2009_Lincoln_MKX.jpg/330px-2009_Lincoln_MKX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Lincoln_MKX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/mkx/2",
       "name": "Lincoln MKX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mkx/g_2014_3940/"
+      "source": "https://www.drom.ru/catalog/lincoln/mkx/g_2014_3940/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Lincoln_MKX_2.7_AWD_Reserve_U540_White_Platinum_Metallic_Tri-coat_%281%29_%28cropped%29.jpg/330px-Lincoln_MKX_2.7_AWD_Reserve_U540_White_Platinum_Metallic_Tri-coat_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_MKX_2.7_AWD_Reserve_U540_White_Platinum_Metallic_Tri-coat_(1)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/mkz/1",
       "name": "Lincoln MKZ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mkz/g_2005_15026/"
+      "source": "https://www.drom.ru/catalog/lincoln/mkz/g_2005_15026/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lincoln_MKZ.jpg/330px-Lincoln_MKZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_MKZ.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/mkz/2",
       "name": "Lincoln MKZ, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/mkz/g_2012_23240/"
+      "source": "https://www.drom.ru/catalog/lincoln/mkz/g_2012_23240/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lincoln_MKZ_II_01_China_2016-04-04.jpg/330px-Lincoln_MKZ_II_01_China_2016-04-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lincoln_MKZ_II_01_China_2016-04-04.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/nautilus/1",
       "name": "Lincoln Nautilus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/nautilus/g_2017_14362/"
+      "source": "https://www.drom.ru/catalog/lincoln/nautilus/g_2017_14362/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2019_Lincoln_Nautilus_%22Reserve%22_2.7L_front_%282%29_4.22.19.jpg/330px-2019_Lincoln_Nautilus_%22Reserve%22_2.7L_front_%282%29_4.22.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Lincoln_Nautilus_%22Reserve%22_2.7L_front_(2)_4.22.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/nautilus/2",
       "name": "Lincoln Nautilus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/nautilus/g_2023_20187/"
+      "source": "https://www.drom.ru/catalog/lincoln/nautilus/g_2023_20187/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/LINCOLN_NAUTILUS_%28CDX707%29_China_%287%29.jpg/330px-LINCOLN_NAUTILUS_%28CDX707%29_China_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LINCOLN_NAUTILUS_(CDX707)_China_(7).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/navigator/1",
       "name": "Lincoln Navigator, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_1997_7402/"
+      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_1997_7402/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2001%E2%80%9302_Lincoln_Navigator_in_College_Park%2C_Maryland_%28December_15%2C_2007%29.jpg/330px-2001%E2%80%9302_Lincoln_Navigator_in_College_Park%2C_Maryland_%28December_15%2C_2007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001%E2%80%9302_Lincoln_Navigator_in_College_Park,_Maryland_(December_15,_2007).jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/navigator/2",
       "name": "Lincoln Navigator, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2002_7401/"
+      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2002_7401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2003-2004_Lincoln_Navigator_--_04-22-2010.jpg/330px-2003-2004_Lincoln_Navigator_--_04-22-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2004_Lincoln_Navigator_--_04-22-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/navigator/3",
       "name": "Lincoln Navigator, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2006_12499/"
+      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2006_12499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/3rd_Lincoln_Navigator_--_08-01-2011.jpg/330px-3rd_Lincoln_Navigator_--_08-01-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd_Lincoln_Navigator_--_08-01-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/navigator/4",
       "name": "Lincoln Navigator, 4 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2017_22469/"
+      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2017_22469/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/LINCOLN_NAVIGATOR_PRESIDENTIAL_FOURTH_GENERATION_China.jpg/330px-LINCOLN_NAVIGATOR_PRESIDENTIAL_FOURTH_GENERATION_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LINCOLN_NAVIGATOR_PRESIDENTIAL_FOURTH_GENERATION_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/navigator/5",
       "name": "Lincoln Navigator, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2024_22459/"
+      "source": "https://www.drom.ru/catalog/lincoln/navigator/g_2024_22459/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/LINCOLN_NAVIGATOR_%28FIFTH_GENERATION%29_China.jpg/330px-LINCOLN_NAVIGATOR_%28FIFTH_GENERATION%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LINCOLN_NAVIGATOR_(FIFTH_GENERATION)_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lincoln/town_car/1",
       "name": "Lincoln Town Car, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/town_car/g_1980_10429/"
+      "source": "https://www.drom.ru/catalog/lincoln/town_car/g_1980_10429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/1980_Lincoln_Continental_Coupe%2C_rear_right_%28Hershey_2019%29.jpg/330px-1980_Lincoln_Continental_Coupe%2C_rear_right_%28Hershey_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980_Lincoln_Continental_Coupe,_rear_right_(Hershey_2019).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/town_car/2",
       "name": "Lincoln Town Car, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/town_car/g_1989_10430/"
+      "source": "https://www.drom.ru/catalog/lincoln/town_car/g_1989_10430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1990_Lincoln_Town_Car_base%2C_front_right.jpg/330px-1990_Lincoln_Town_Car_base%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Lincoln_Town_Car_base,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lincoln/town_car/3",
       "name": "Lincoln Town Car, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/town_car/g_1997_6364/"
+      "source": "https://www.drom.ru/catalog/lincoln/town_car/g_1997_6364/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/98-02_Lincoln_Town_Car_Cartier.jpg/330px-98-02_Lincoln_Town_Car_Cartier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:98-02_Lincoln_Town_Car_Cartier.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/zephyr/1",
       "name": "Lincoln Zephyr, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/zephyr/g_2005_3942/"
+      "source": "https://www.drom.ru/catalog/lincoln/zephyr/g_2005_3942/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/06-Lincoln-Zephyr.jpg/330px-06-Lincoln-Zephyr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:06-Lincoln-Zephyr.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "lincoln/zephyr/2",
       "name": "Lincoln Zephyr, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lincoln/zephyr/g_2021_15033/"
+      "source": "https://www.drom.ru/catalog/lincoln/zephyr/g_2021_15033/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2022_Chang%27an-Lincoln_Zephyr.jpg/330px-2022_Chang%27an-Lincoln_Zephyr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Chang%27an-Lincoln_Zephyr.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

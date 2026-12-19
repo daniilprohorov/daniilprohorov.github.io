@@ -4,117 +4,223 @@
     {
       "id": "jeep/avenger/1",
       "name": "Jeep Avenger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/avenger/g_2022_16744/"
+      "source": "https://www.drom.ru/catalog/jeep/avenger/g_2022_16744/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Jeep_Avenger_1X7A6669.jpg/330px-Jeep_Avenger_1X7A6669.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Avenger_1X7A6669.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/cherokee/1",
       "name": "Jeep Cherokee, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_1973_10356/"
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_1973_10356/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/1975_Jeep_Cherokee_in_beige%2C_front_right.jpg/330px-1975_Jeep_Cherokee_in_beige%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Jeep_Cherokee_in_beige,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jeep/cherokee/2",
       "name": "Jeep Cherokee, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_1983_9378/"
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_1983_9378/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jeep_Cherokee_2-door.jpg/330px-Jeep_Cherokee_2-door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Cherokee_2-door.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/cherokee/3",
       "name": "Jeep Cherokee, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2001_9085/"
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2001_9085/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2003_Jeep_Cherokee_%28KJ_MY03%29_Limited_Edition_wagon_%282015-07-09%29_01.jpg/330px-2003_Jeep_Cherokee_%28KJ_MY03%29_Limited_Edition_wagon_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Jeep_Cherokee_(KJ_MY03)_Limited_Edition_wagon_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "jeep/cherokee/4",
       "name": "Jeep Cherokee, 4 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2007_1703/"
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2007_1703/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Moscow%2C_Jeep_Cherokee_olive%2C_Sept_2025_01.jpg/330px-Moscow%2C_Jeep_Cherokee_olive%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Jeep_Cherokee_olive,_Sept_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jeep/cherokee/5",
       "name": "Jeep Cherokee, 5 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2014_2213/"
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2014_2213/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2015_Jeep_Cherokee_%28KL%29_Longitude_wagon_%282018-09-03%29_01.jpg/330px-2015_Jeep_Cherokee_%28KL%29_Longitude_wagon_%282018-09-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Jeep_Cherokee_(KL)_Longitude_wagon_(2018-09-03)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/cherokee/6",
       "name": "Jeep Cherokee, 6 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2025_23270/"
+      "source": "https://www.drom.ru/catalog/jeep/cherokee/g_2025_23270/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/26_Jeep_Cherokee_Limited_AZIAS.jpg/330px-26_Jeep_Cherokee_Limited_AZIAS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:26_Jeep_Cherokee_Limited_AZIAS.jpg",
+      "license": "CC0",
+      "author": "HJUdall",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jeep/commander/1",
       "name": "Jeep Commander, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/commander/g_2005_9099/"
+      "source": "https://www.drom.ru/catalog/jeep/commander/g_2005_9099/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Jeep-Commander.jpg/330px-Jeep-Commander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep-Commander.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/commander/2",
       "name": "Jeep Commander, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/commander/g_2018_16745/"
+      "source": "https://www.drom.ru/catalog/jeep/commander/g_2018_16745/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Jeep_Commander_XL_01_China_2019-03-20.jpg/330px-Jeep_Commander_XL_01_China_2019-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Commander_XL_01_China_2019-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/compass/1",
       "name": "Jeep Compass, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/compass/g_2006_9100/"
+      "source": "https://www.drom.ru/catalog/jeep/compass/g_2006_9100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2008_Jeep_Compass_%28MK_MY08%29_Limited_2.4_wagon_%282015-11-11%29_01.jpg/330px-2008_Jeep_Compass_%28MK_MY08%29_Limited_2.4_wagon_%282015-11-11%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Jeep_Compass_(MK_MY08)_Limited_2.4_wagon_(2015-11-11)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "jeep/compass/2",
       "name": "Jeep Compass, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/compass/g_2016_8117/"
+      "source": "https://www.drom.ru/catalog/jeep/compass/g_2016_8117/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2018_Jeep_Compass_Latitude_2.4L_front_4.20.19.jpg/330px-2018_Jeep_Compass_Latitude_2.4L_front_4.20.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Compass_Latitude_2.4L_front_4.20.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/compass/3",
       "name": "Jeep Compass, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/compass/g_2025_22485/"
+      "source": "https://www.drom.ru/catalog/jeep/compass/g_2025_22485/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Jeep_Compass_e_%28J4U%29_Leonberg_2026_IMG_8766.jpg/330px-Jeep_Compass_e_%28J4U%29_Leonberg_2026_IMG_8766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Compass_e_(J4U)_Leonberg_2026_IMG_8766.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/gladiator/1",
       "name": "Jeep Gladiator, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/gladiator/g_1962_16743/"
+      "source": "https://www.drom.ru/catalog/jeep/gladiator/g_1962_16743/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/1964_Jeep_Pick-Up_%2814296525169%29.jpg/330px-1964_Jeep_Pick-Up_%2814296525169%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Jeep_Pick-Up_(14296525169).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jeep/gladiator/2",
       "name": "Jeep Gladiator, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/gladiator/g_2018_14156/"
+      "source": "https://www.drom.ru/catalog/jeep/gladiator/g_2018_14156/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2020_Jeep_Gladiator_Rubicon%2C_front_10.25.20.jpg/330px-2020_Jeep_Gladiator_Rubicon%2C_front_10.25.20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Jeep_Gladiator_Rubicon,_front_10.25.20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/grand_cherokee/1",
       "name": "Jeep Grand Cherokee, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_1992_11435/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_1992_11435/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1993-1995_Jeep_Grand_Cherokee_--_03-30-2012.JPG/330px-1993-1995_Jeep_Grand_Cherokee_--_03-30-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-1995_Jeep_Grand_Cherokee_--_03-30-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/grand_cherokee/2",
       "name": "Jeep Grand Cherokee, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_1998_8358/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_1998_8358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Jeep-Grand-Cherokee-WJ.jpg/330px-Jeep-Grand-Cherokee-WJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep-Grand-Cherokee-WJ.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/grand_cherokee/3",
       "name": "Jeep Grand Cherokee, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2004_6005/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2004_6005/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/3rd-Jeep-Grand-Cherokee.jpg/330px-3rd-Jeep-Grand-Cherokee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd-Jeep-Grand-Cherokee.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/grand_cherokee/4",
       "name": "Jeep Grand Cherokee, 4 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2010_4073/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2010_4073/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/4th_Jeep_Grand_Cherokee_--_03-21-2012_2.JPG/330px-4th_Jeep_Grand_Cherokee_--_03-21-2012_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:4th_Jeep_Grand_Cherokee_--_03-21-2012_2.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/grand_cherokee/5",
       "name": "Jeep Grand Cherokee, 5 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2021_14130/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_cherokee/g_2021_14130/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jeep_Grand_Cherokee_4xe_Auto_Zuerich_2024_DSC_6769.jpg/330px-Jeep_Grand_Cherokee_4xe_Auto_Zuerich_2024_DSC_6769.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_4xe_Auto_Zuerich_2024_DSC_6769.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/grand_commander/1",
       "name": "Jeep Grand Commander, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_commander/g_2018_16746/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_commander/g_2018_16746/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Jeep_Grand_Commander_PHEV_001.jpg/330px-Jeep_Grand_Commander_PHEV_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Commander_PHEV_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/grand_wagoneer/1",
       "name": "Jeep Grand Wagoneer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_1983_16795/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_1983_16795/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/1990_Jeep_Grand_Wagoneer_%2828459801253%29_%28cropped%29.jpg/330px-1990_Jeep_Grand_Wagoneer_%2828459801253%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Jeep_Grand_Wagoneer_(28459801253)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jeep/grand_wagoneer/2",
       "name": "Jeep Grand Wagoneer, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_1992_16796/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_1992_16796/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/1993_Jeep_Grand_Wagoneer_Black_Cherry_front.jpg/330px-1993_Jeep_Grand_Wagoneer_Black_Cherry_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Jeep_Grand_Wagoneer_Black_Cherry_front.jpg",
+      "license": "Public domain",
+      "author": "CZmarlin — Christopher Ziemnowicz, a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you!"
     },
     {
       "id": "jeep/grand_wagoneer/3",
       "name": "Jeep Grand Wagoneer, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_2021_16459/"
+      "source": "https://www.drom.ru/catalog/jeep/grand_wagoneer/g_2021_16459/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2022_Jeep_Grand_Wagoneer_Series_III_in_Bright_White_and_Black%2C_front_left.jpg/330px-2022_Jeep_Grand_Wagoneer_Series_III_in_Bright_White_and_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Jeep_Grand_Wagoneer_Series_III_in_Bright_White_and_Black,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "jeep/liberty/1",
@@ -124,17 +230,30 @@
     {
       "id": "jeep/liberty/2",
       "name": "Jeep Liberty, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/liberty/g_2007_10682/"
+      "source": "https://www.drom.ru/catalog/jeep/liberty/g_2007_10682/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Second_generation_KK_%28Jeep_Liberty%29.jpg/330px-Second_generation_KK_%28Jeep_Liberty%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Second_generation_KK_(Jeep_Liberty).jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/patriot/1",
       "name": "Jeep Patriot, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/patriot/g_2006_10669/"
+      "source": "https://www.drom.ru/catalog/jeep/patriot/g_2006_10669/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Jeep_Patriot_20090301_front.jpg/330px-Jeep_Patriot_20090301_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Patriot_20090301_front.jpg",
+      "license": "Public domain",
+      "author": "M 93"
     },
     {
       "id": "jeep/renegade/1",
       "name": "Jeep Renegade, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/renegade/g_2014_2395/"
+      "source": "https://www.drom.ru/catalog/jeep/renegade/g_2014_2395/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Jeep_Renegade_1.6_MultiJet_2WD_Longitude_%E2%80%93_Frontansicht%2C_9._November_2014%2C_D%C3%BCsseldorf.jpg/330px-Jeep_Renegade_1.6_MultiJet_2WD_Longitude_%E2%80%93_Frontansicht%2C_9._November_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Renegade_1.6_MultiJet_2WD_Longitude_%E2%80%93_Frontansicht,_9._November_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "jeep/wagoneer/1",
@@ -144,32 +263,59 @@
     {
       "id": "jeep/wagoneer/2",
       "name": "Jeep Wagoneer, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/wagoneer/g_1983_16750/"
+      "source": "https://www.drom.ru/catalog/jeep/wagoneer/g_1983_16750/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/JeepWagoneerXJ.jpg/330px-JeepWagoneerXJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JeepWagoneerXJ.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/wagoneer/3",
       "name": "Jeep Wagoneer, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/wagoneer/g_2021_16458/"
+      "source": "https://www.drom.ru/catalog/jeep/wagoneer/g_2021_16458/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2022_Jeep_Wagoneer_Series_I%2C_front_right%2C_07-13-2023.jpg/330px-2022_Jeep_Wagoneer_Series_I%2C_front_right%2C_07-13-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Jeep_Wagoneer_Series_I,_front_right,_07-13-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jeep/wrangler/1",
       "name": "Jeep Wrangler, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_1986_10378/"
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_1986_10378/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/94_JEEP_Wrangler_%288235592322%29.jpg/330px-94_JEEP_Wrangler_%288235592322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:94_JEEP_Wrangler_(8235592322).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "jeep/wrangler/2",
       "name": "Jeep Wrangler, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_1996_9097/"
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_1996_9097/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/TJ-Jeep-Wrangler-X.jpg/330px-TJ-Jeep-Wrangler-X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TJ-Jeep-Wrangler-X.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "jeep/wrangler/3",
       "name": "Jeep Wrangler, 3 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_2006_9096/"
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_2006_9096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Jeep_JK_Wrangler_Sahara_2-Door_Convertible.jpg/330px-Jeep_JK_Wrangler_Sahara_2-Door_Convertible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_JK_Wrangler_Sahara_2-Door_Convertible.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "jeep/wrangler/4",
       "name": "Jeep Wrangler, 4 поколение",
-      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_2017_7978/"
+      "source": "https://www.drom.ru/catalog/jeep/wrangler/g_2017_7978/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Moscow%2C_Jeep_Wrangler_Sahara_blue%2C_Aug_2025_01.jpg/330px-Moscow%2C_Jeep_Wrangler_Sahara_blue%2C_Aug_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Jeep_Wrangler_Sahara_blue,_Aug_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

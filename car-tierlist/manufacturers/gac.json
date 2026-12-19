@@ -4,197 +4,392 @@
     {
       "id": "gac/aion_hyper_gt/1",
       "name": "GAC Aion Hyptec GT (Hyper GT), 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_hyper_gt/g_2022_20003/"
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_gt/g_2022_20003/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Aion_Hyper_GT_008.jpg/330px-Aion_Hyper_GT_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aion_Hyper_GT_008.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/aion_hyper_hl/1",
       "name": "GAC Aion Hyptec HL (Hyper HL), 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_hyper_hl/g_2024_21671/"
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_hl/g_2024_21671/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hyptec_HL_001.jpg/330px-Hyptec_HL_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyptec_HL_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/aion_hyper_ht/1",
       "name": "GAC Aion Hyptec HT (Hyper HT), 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_hyper_ht/g_2023_24780/"
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_ht/g_2023_24780/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Hyptec_HT_001.jpg/330px-Hyptec_HT_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyptec_HT_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/aion_hyper_ssr/1",
       "name": "GAC Aion Hyptec SSR (Hyper SSR), 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_hyper_ssr/g_2022_20005/"
+      "source": "https://www.drom.ru/catalog/gac/aion_hyper_ssr/g_2022_20005/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/MAP_2024_Aion_Hyper_SSR.jpg/330px-MAP_2024_Aion_Hyper_SSR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MAP_2024_Aion_Hyper_SSR.jpg",
+      "license": "CC BY 4.0",
+      "author": "WikiGenesis",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "gac/aion_i60/1",
       "name": "GAC Aion i60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_i60/g_2025_24761/"
+      "source": "https://www.drom.ru/catalog/gac/aion_i60/g_2025_24761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2026_Aion_i60_Max.jpg/330px-2026_Aion_i60_Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Aion_i60_Max.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_lx/1",
       "name": "GAC Aion LX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_lx/g_2019_14635/"
+      "source": "https://www.drom.ru/catalog/gac/aion_lx/g_2019_14635/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2019_GAC_Aion_LX.jpg/330px-2019_GAC_Aion_LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_GAC_Aion_LX.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_lx_plus/1",
       "name": "GAC Aion LX Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_lx_plus/g_2022_17241/"
+      "source": "https://www.drom.ru/catalog/gac/aion_lx_plus/g_2022_17241/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2022_GAC_Aion_LX_Plus_%28front%29.jpg/330px-2022_GAC_Aion_LX_Plus_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_GAC_Aion_LX_Plus_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_n60/1",
       "name": "GAC Aion N60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_n60/g_2026_24764/"
+      "source": "https://www.drom.ru/catalog/gac/aion_n60/g_2026_24764/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2026_GAC_Aion_N60_%28front%29.jpg/330px-2026_GAC_Aion_N60_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_GAC_Aion_N60_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_s/1",
       "name": "GAC Aion S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_s/g_2018_15416/"
+      "source": "https://www.drom.ru/catalog/gac/aion_s/g_2018_15416/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Aion_S_IMG001.jpg/330px-Aion_S_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aion_S_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_s_plus/1",
       "name": "GAC Aion S Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_s_plus/g_2021_17237/"
+      "source": "https://www.drom.ru/catalog/gac/aion_s_plus/g_2021_17237/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2021_GAC_Aion_S_Plus_%28front%29.jpg/330px-2021_GAC_Aion_S_Plus_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_GAC_Aion_S_Plus_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_ut/1",
       "name": "GAC Aion UT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_ut/g_2024_21672/"
+      "source": "https://www.drom.ru/catalog/gac/aion_ut/g_2024_21672/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Aion_UT_01_China_2025-03-26_%28cropped%29.jpg/330px-Aion_UT_01_China_2025-03-26_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aion_UT_01_China_2025-03-26_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_v/1",
       "name": "GAC Aion V, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_v/g_2020_15765/"
+      "source": "https://www.drom.ru/catalog/gac/aion_v/g_2020_15765/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Aion_V_in_Yangpu_Shanghai_20210207.jpg/330px-Aion_V_in_Yangpu_Shanghai_20210207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aion_V_in_Yangpu_Shanghai_20210207.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Evnerd",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_v/2",
       "name": "GAC Aion V, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_v/g_2024_24352/"
+      "source": "https://www.drom.ru/catalog/gac/aion_v/g_2024_24352/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/GAC_Aion_V_%28second_generation%29_IAA_2025_DSC_1406.jpg/330px-GAC_Aion_V_%28second_generation%29_IAA_2025_DSC_1406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Aion_V_(second_generation)_IAA_2025_DSC_1406.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_v_plus/1",
       "name": "GAC Aion V Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_v_plus/g_2021_18397/"
+      "source": "https://www.drom.ru/catalog/gac/aion_v_plus/g_2021_18397/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2021_GAC_Aion_V_Plus_%28front%29.jpg/330px-2021_GAC_Aion_V_Plus_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_GAC_Aion_V_Plus_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_y/1",
       "name": "GAC Aion Y, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_y/g_2021_19574/"
+      "source": "https://www.drom.ru/catalog/gac/aion_y/g_2021_19574/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2021_GAC_Aion_Y_%28front%29.jpg/330px-2021_GAC_Aion_Y_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_GAC_Aion_Y_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/aion_y_plus/1",
       "name": "GAC Aion Y Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/aion_y_plus/g_2022_19575/"
+      "source": "https://www.drom.ru/catalog/gac/aion_y_plus/g_2022_19575/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2022_GAC_Aion_Y_Plus.jpg/330px-2022_GAC_Aion_Y_Plus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_GAC_Aion_Y_Plus.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/ea6/1",
       "name": "GAC EA6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/ea6/g_2021_17257/"
+      "source": "https://www.drom.ru/catalog/gac/ea6/g_2021_17257/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/GAC-Honda_EA6_001.jpg/330px-GAC-Honda_EA6_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC-Honda_EA6_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/empow/1",
       "name": "GAC Empow, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/empow/g_2025_22264/"
+      "source": "https://www.drom.ru/catalog/gac/empow/g_2025_22264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Trumpchi_Empow_IMG003.jpg/330px-Trumpchi_Empow_IMG003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_Empow_IMG003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/gn8/1",
       "name": "GAC GN8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/gn8/g_2020_11290/"
+      "source": "https://www.drom.ru/catalog/gac/gn8/g_2020_11290/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/GAC_GN8.jpg/330px-GAC_GN8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_GN8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs3/1",
       "name": "GAC GS3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3/g_2017_17392/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3/g_2017_17392/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2017_GAC_Trumpchi_GS3_%28front%29.jpg/330px-2017_GAC_Trumpchi_GS3_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_GAC_Trumpchi_GS3_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs3/2",
       "name": "GAC GS3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3/g_2023_20648/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3/g_2023_20648/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Trumpchi_GS3_II_IMG03.jpg/330px-Trumpchi_GS3_II_IMG03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS3_II_IMG03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/gs4/1",
       "name": "GAC GS4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/gs4/g_2024_22266/"
+      "source": "https://www.drom.ru/catalog/gac/gs4/g_2024_22266/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_GAC_GS4_grey.jpg/330px-2025_GAC_GS4_grey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_GAC_GS4_grey.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/gs5/1",
       "name": "GAC GS5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/gs5/g_2018_11836/"
+      "source": "https://www.drom.ru/catalog/gac/gs5/g_2018_11836/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/GAC_GS5_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/330px-GAC_GS5_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_GS5_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/gs8/1",
       "name": "GAC GS8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/gs8/g_2016_10354/"
+      "source": "https://www.drom.ru/catalog/gac/gs8/g_2016_10354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2016_GAC_Trumpchi_GS8.jpg/330px-2016_GAC_Trumpchi_GS8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_GAC_Trumpchi_GS8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/gs8/2",
       "name": "GAC GS8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/gs8/g_2023_18871/"
+      "source": "https://www.drom.ru/catalog/gac/gs8/g_2023_18871/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2021_GAC_Trumpchi_GS8_%28front%29.jpg/330px-2021_GAC_Trumpchi_GS8_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_GAC_Trumpchi_GS8_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/ia5/1",
       "name": "GAC iA5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/ia5/g_2019_17255/"
+      "source": "https://www.drom.ru/catalog/gac/ia5/g_2019_17255/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Leahead_iA5_001.jpg/330px-Leahead_iA5_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leahead_iA5_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_m8/1",
       "name": "GAC M8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_m8/g_2020_17261/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m8/g_2020_17261/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Trumpchi_M8_001.jpg/330px-Trumpchi_M8_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_M8_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_m8/2",
       "name": "GAC M8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_m8/g_2023_20183/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m8/g_2023_20183/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2022_GAC_Trumpchi_M8.jpg/330px-2022_GAC_Trumpchi_M8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_GAC_Trumpchi_M8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/s7/1",
       "name": "GAC S7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/s7/g_2026_24059/"
+      "source": "https://www.drom.ru/catalog/gac/s7/g_2026_24059/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Trumpchi_S7_003.jpg/330px-Trumpchi_S7_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_S7_003.jpg",
+      "license": "CC0",
+      "author": "Zoerides",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/s9/1",
       "name": "GAC S9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/s9/g_2026_24537/"
+      "source": "https://www.drom.ru/catalog/gac/s9/g_2026_24537/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Trumpchi_Xiangwang_S9_001.jpg/330px-Trumpchi_Xiangwang_S9_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_Xiangwang_S9_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi/1",
       "name": "GAC Trumpchi, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi/g_2011_17260/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi/g_2011_17260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/GAC_Trumpchi_--_Auto_Chongqing_--_2012-06-07.jpg/330px-GAC_Trumpchi_--_Auto_Chongqing_--_2012-06-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_--_Auto_Chongqing_--_2012-06-07.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "gac/trumpchi_e8/1",
       "name": "GAC Trumpchi E8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_e8/g_2023_19847/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_e8/g_2023_19847/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Trumpchi_E8_002.jpg/330px-Trumpchi_E8_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_E8_002.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi_e9/1",
       "name": "GAC Trumpchi E9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_e9/g_2023_19846/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_e9/g_2023_19846/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/GAC_Trumpchi_E9_In_Guangzhou_20231214.jpg/330px-GAC_Trumpchi_E9_In_Guangzhou_20231214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_E9_In_Guangzhou_20231214.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nissangeniss",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_emkoo/1",
       "name": "GAC Trumpchi Emkoo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_emkoo/g_2022_19415/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_emkoo/g_2022_19415/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2022_GAC_Trumpchi_Emkoo.jpg/330px-2022_GAC_Trumpchi_Emkoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_GAC_Trumpchi_Emkoo.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_empow/1",
       "name": "GAC Trumpchi Empow, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_empow/g_2021_17432/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_empow/g_2021_17432/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Trumpchi_Empow_IMG003.jpg/330px-Trumpchi_Empow_IMG003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_Empow_IMG003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_es9_phev/1",
       "name": "GAC Trumpchi ES9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_es9_phev/g_2023_19848/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_es9_phev/g_2023_19848/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/GAC_Trumpchi_ES9_In_Guangzhou_20231214.jpg/330px-GAC_Trumpchi_ES9_In_Guangzhou_20231214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_ES9_In_Guangzhou_20231214.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nissangeniss",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ga3/1",
       "name": "GAC Trumpchi GA3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga3/g_2013_17462/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga3/g_2013_17462/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/GAC_Trumpchi_GA3_01_China_2014-04-15.jpg/330px-GAC_Trumpchi_GA3_01_China_2014-04-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_GA3_01_China_2014-04-15.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ga3s/1",
       "name": "GAC Trumpchi GA3S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga3s/g_2014_17461/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga3s/g_2014_17461/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/GAC_Trumpchi_GA3S_China_2015-04-08.jpg/330px-GAC_Trumpchi_GA3S_China_2015-04-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_GA3S_China_2015-04-08.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ga4/1",
       "name": "GAC Trumpchi GA4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga4/g_2018_17463/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga4/g_2018_17463/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2018_GAC-Trumpchi_GA4%2C_front_8.16.18.jpg/330px-2018_GAC-Trumpchi_GA4%2C_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_GAC-Trumpchi_GA4,_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ga4_plus/1",
@@ -204,142 +399,282 @@
     {
       "id": "gac/trumpchi_ga5/1",
       "name": "GAC Trumpchi GA5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga5/g_2012_17448/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga5/g_2012_17448/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/GAC_Trumpchi_GA5_REV_01_China_2016-04-16.jpg/330px-GAC_Trumpchi_GA5_REV_01_China_2016-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_GA5_REV_01_China_2016-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ga6/1",
       "name": "GAC Trumpchi GA6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga6/g_2014_17451/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga6/g_2014_17451/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/GAC_Trumpchi_GA6_01_China_2017-03-26.jpg/330px-GAC_Trumpchi_GA6_01_China_2017-03-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_GA6_01_China_2017-03-26.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ga6/2",
       "name": "GAC Trumpchi GA6, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga6/g_2019_17450/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga6/g_2019_17450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Trumpchi_GA6_II_007_%28cropped%29.jpg/330px-Trumpchi_GA6_II_007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GA6_II_007_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ga8/1",
       "name": "GAC Trumpchi GA8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga8/g_2016_17433/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ga8/g_2016_17433/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Trumpchi_GA8_facelift_in_Guangzhou.jpg/330px-Trumpchi_GA8_facelift_in_Guangzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GA8_facelift_in_Guangzhou.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rtierney14",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_ge3/1",
       "name": "GAC Trumpchi GE3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_ge3/g_2017_17315/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_ge3/g_2017_17315/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2018_GAC_Trumpchi_GE3.jpg/330px-2018_GAC_Trumpchi_GE3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_GAC_Trumpchi_GE3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gm6/1",
       "name": "GAC Trumpchi GM6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gm6/g_2018_17314/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gm6/g_2018_17314/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/GAC_Trumpchi_GM6_01_China_2019-04-02.jpg/330px-GAC_Trumpchi_GM6_01_China_2019-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_GM6_01_China_2019-04-02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gm8/1",
       "name": "GAC Trumpchi GM8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gm8/g_2017_19597/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gm8/g_2017_19597/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2018_GAC-Trumpchi_GM8%2C_front_8.16.18.jpg/330px-2018_GAC-Trumpchi_GM8%2C_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_GAC-Trumpchi_GM8,_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs3_power/1",
       "name": "GAC Trumpchi GS3 Power, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3_power/g_2020_17393/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs3_power/g_2020_17393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Trumpchi_GS3_Power_003.jpg/330px-Trumpchi_GS3_Power_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS3_Power_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi_gs4/1",
       "name": "GAC Trumpchi GS4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2015_17293/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2015_17293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2015_GAC_Trumpchi_GS4.jpg/330px-2015_GAC_Trumpchi_GS4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_GAC_Trumpchi_GS4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs4/2",
       "name": "GAC Trumpchi GS4, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2019_17297/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2019_17297/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2019_GAC_Trumpchi_GS4_270T_%28front%29.jpg/330px-2019_GAC_Trumpchi_GS4_270T_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_GAC_Trumpchi_GS4_270T_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs4/5",
       "name": "GAC Trumpchi GS4, 5 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2026_25449/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4/g_2026_25449/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Trumpchi_GS4_V_001.jpg/330px-Trumpchi_GS4_V_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS4_V_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi_gs4_coupe/1",
       "name": "GAC Trumpchi GS4 Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_coupe/g_2019_17299/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_coupe/g_2019_17299/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Trumpchi_GS4_Coupe_01_--2022-12-17.jpg/330px-Trumpchi_GS4_Coupe_01_--2022-12-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS4_Coupe_01_--2022-12-17.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rtu718629",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs4_max/1",
       "name": "GAC Trumpchi GS4 Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_max/g_2024_22101/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_max/g_2024_22101/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Trumpchi_GS4_Max_001.jpg/330px-Trumpchi_GS4_Max_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS4_Max_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi_gs4_plus/1",
       "name": "GAC Trumpchi GS4 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_plus/g_2021_17296/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs4_plus/g_2021_17296/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2022_GAC_Trumpchi_GS4_Plus.jpg/330px-2022_GAC_Trumpchi_GS4_Plus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_GAC_Trumpchi_GS4_Plus.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs5/1",
       "name": "GAC Trumpchi GS5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5/g_2011_17290/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5/g_2011_17290/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2013_GAC-Trumpchi_GS5%2C_front_8.2.18.jpg/330px-2013_GAC-Trumpchi_GS5%2C_front_8.2.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_GAC-Trumpchi_GS5,_front_8.2.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs5/2",
       "name": "GAC Trumpchi GS5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5/g_2018_17291/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5/g_2018_17291/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2019_GAC_Trumpchi_GS5_%28front%29.jpg/330px-2019_GAC_Trumpchi_GS5_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_GAC_Trumpchi_GS5_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs5_super/1",
       "name": "GAC Trumpchi GS5 Super, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5_super/g_2014_17292/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs5_super/g_2014_17292/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2015_GAC-Trumpchi_GS5_Super%2C_front_8.4.18.jpg/330px-2015_GAC-Trumpchi_GS5_Super%2C_front_8.4.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_GAC-Trumpchi_GS5_Super,_front_8.4.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs7/1",
       "name": "GAC Trumpchi GS7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs7/g_2017_17288/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs7/g_2017_17288/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Trumpchi_GS7_front_001.jpg/330px-Trumpchi_GS7_front_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS7_front_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs8/1",
       "name": "GAC Trumpchi GS8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8/g_2016_18422/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8/g_2016_18422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2016_GAC_Trumpchi_GS8.jpg/330px-2016_GAC_Trumpchi_GS8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_GAC_Trumpchi_GS8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs8/2",
       "name": "GAC Trumpchi GS8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8/g_2021_17316/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8/g_2021_17316/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2021_GAC_Trumpchi_GS8_%28front%29.jpg/330px-2021_GAC_Trumpchi_GS8_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_GAC_Trumpchi_GS8_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_gs8s/1",
       "name": "GAC Trumpchi GS8S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8s/g_2020_18420/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_gs8s/g_2020_18420/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Trumpchi_GS8S_IMG001.jpg/330px-Trumpchi_GS8S_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_GS8S_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_m6/1",
       "name": "GAC Trumpchi M6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6/g_2020_17283/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6/g_2020_17283/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/GAC_Trumpchi_GM6_01_China_2019-04-02.jpg/330px-GAC_Trumpchi_GM6_01_China_2019-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_GM6_01_China_2019-04-02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_m6_max/1",
       "name": "GAC Trumpchi M6 Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6_max/g_2024_24773/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6_max/g_2024_24773/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Trumpchi_M6_Max_001.jpg/330px-Trumpchi_M6_Max_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_M6_Max_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi_m6_pro/1",
       "name": "GAC Trumpchi M6 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6_pro/g_2021_17262/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_m6_pro/g_2021_17262/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Trumpchi_M6_Pro_IMG01.jpg/330px-Trumpchi_M6_Pro_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_M6_Pro_IMG01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gac/trumpchi_s7/1",
       "name": "GAC Trumpchi S7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_s7/g_2025_22149/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_s7/g_2025_22149/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Trumpchi_S7_003.jpg/330px-Trumpchi_S7_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_S7_003.jpg",
+      "license": "CC0",
+      "author": "Zoerides",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi_s9/1",
       "name": "GAC Trumpchi S9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_s9/g_2025_23531/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_s9/g_2025_23531/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Trumpchi_Xiangwang_S9_001.jpg/330px-Trumpchi_Xiangwang_S9_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_Xiangwang_S9_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/trumpchi_yue7/1",
       "name": "GAC Trumpchi Yue 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/trumpchi_yue7/g_2026_25489/"
+      "source": "https://www.drom.ru/catalog/gac/trumpchi_yue7/g_2026_25489/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Trumpchi_Yue_7_001.jpg/330px-Trumpchi_Yue_7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Trumpchi_Yue_7_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gac/way/1",
       "name": "GAC Way, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gac/way/g_2016_10919/"
+      "source": "https://www.drom.ru/catalog/gac/way/g_2016_10919/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/GAC_Way_Van_2014_%2814247819655%29.jpg/330px-GAC_Way_Van_2014_%2814247819655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAC_Way_Van_2014_(14247819655).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     }
   ]
 }

@@ -4,237 +4,468 @@
     {
       "id": "skoda/100/1",
       "name": "Skoda 100, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/100/g_1970_15362/"
+      "source": "https://www.drom.ru/catalog/skoda/100/g_1970_15362/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Skoda_110_R_%288073614352%29.jpg/330px-Skoda_110_R_%288073614352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_110_R_(8073614352).jpg",
+      "license": "CC BY 2.0",
+      "author": "Tobias Nordhausen from Sondershausen, Deutschland",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "skoda/1000-1100_mb/1",
       "name": "Skoda 1000/1100 MB, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/1000-1100_mb/g_1963_15367/"
+      "source": "https://www.drom.ru/catalog/skoda/1000-1100_mb/g_1963_15367/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Skoda_1000_MBX_%2826378084166%29.jpg/330px-Skoda_1000_MBX_%2826378084166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_1000_MBX_(26378084166).jpg",
+      "license": "CC BY 2.0",
+      "author": "Andrew Bone from Weymouth, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "skoda/105-120-125/1",
       "name": "Skoda 105/120/125, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/105-120-125/g_1976_15396/"
+      "source": "https://www.drom.ru/catalog/skoda/105-120-125/g_1976_15396/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/%C5%A0koda_105_BJ_1978_%28Foto_Hilarmont%29_%281%29.JPG/330px-%C5%A0koda_105_BJ_1978_%28Foto_Hilarmont%29_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_105_BJ_1978_(Foto_Hilarmont)_(1).JPG",
+      "license": "CC BY-SA 3.0 de",
+      "author": "Hilarmont",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "skoda/1101-1102/1",
       "name": "Skoda 1101/1102, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/1101-1102/g_1946_15376/"
+      "source": "https://www.drom.ru/catalog/skoda/1101-1102/g_1946_15376/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%C5%A0koda_1101_tudor.JPG/330px-%C5%A0koda_1101_tudor.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_1101_tudor.JPG",
+      "license": "Public domain",
+      "author": "cs:User:Sigma"
     },
     {
       "id": "skoda/1201/1",
       "name": "Skoda 1201, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/1201/g_1956_15406/"
+      "source": "https://www.drom.ru/catalog/skoda/1201/g_1956_15406/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Skoda_1201_Stationsvagn_1959.jpg/330px-Skoda_1201_Stationsvagn_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_1201_Stationsvagn_1959.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lars-Göran Lindgren Sweden",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "skoda/1202/1",
       "name": "Skoda 1202, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/1202/g_1963_15481/"
+      "source": "https://www.drom.ru/catalog/skoda/1202/g_1963_15481/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Skoda1202pick-up_in_Jilemnice_crop.jpg/330px-Skoda1202pick-up_in_Jilemnice_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda1202pick-up_in_Jilemnice_crop.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jiří Erben",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/1203/1",
       "name": "Skoda 1203, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/1203/g_1968_15499/"
+      "source": "https://www.drom.ru/catalog/skoda/1203/g_1968_15499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Skoda1203_red.jpg/330px-Skoda1203_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda1203_red.jpg",
+      "license": "CC BY 2.5",
+      "author": "No machine-readable author provided. VillanyGabi assumed (based on copyright claims).",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     },
     {
       "id": "skoda/440-445-450/1",
       "name": "Skoda 440/445/450, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/440-445-450/g_1955_15382/"
+      "source": "https://www.drom.ru/catalog/skoda/440-445-450/g_1955_15382/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%C5%A0koda_440_%281955%29.jpg/330px-%C5%A0koda_440_%281955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_440_(1955).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Addvisor",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/citigo/1",
       "name": "Skoda Citigo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/citigo/g_2011_2372/"
+      "source": "https://www.drom.ru/catalog/skoda/citigo/g_2011_2372/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Skoda_Citigo_1.0_Ambition_%E2%80%93_Frontansicht%2C_17._M%C3%A4rz_2012%2C_D%C3%BCsseldorf.jpg/330px-Skoda_Citigo_1.0_Ambition_%E2%80%93_Frontansicht%2C_17._M%C3%A4rz_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Citigo_1.0_Ambition_%E2%80%93_Frontansicht,_17._M%C3%A4rz_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "skoda/elroq/1",
       "name": "Skoda Elroq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/elroq/g_2024_21377/"
+      "source": "https://www.drom.ru/catalog/skoda/elroq/g_2024_21377/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%C5%A0koda_Elroq_DSC_9260.jpg/330px-%C5%A0koda_Elroq_DSC_9260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_DSC_9260.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/enyaq_iv/1",
       "name": "Skoda Enyaq iV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/enyaq_iv/g_2020_11997/"
+      "source": "https://www.drom.ru/catalog/skoda/enyaq_iv/g_2020_11997/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%C5%A0koda_Enyaq_IMG_1190.jpg/330px-%C5%A0koda_Enyaq_IMG_1190.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Enyaq_IMG_1190.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/enyaq_iv_coupe/1",
       "name": "Skoda Enyaq iV Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/enyaq_iv_coupe/g_2022_15048/"
+      "source": "https://www.drom.ru/catalog/skoda/enyaq_iv_coupe/g_2022_15048/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%C5%A0koda_Enyaq_Coup%C3%A9_DSC_7070.jpg/330px-%C5%A0koda_Enyaq_Coup%C3%A9_DSC_7070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Enyaq_Coup%C3%A9_DSC_7070.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/epiq/1",
       "name": "Skoda Epiq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/epiq/g_2026_24552/"
+      "source": "https://www.drom.ru/catalog/skoda/epiq/g_2026_24552/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%C5%A0koda_Epiq_Auto_Zuerich_2026_IMG_8960.jpg/330px-%C5%A0koda_Epiq_Auto_Zuerich_2026_IMG_8960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Epiq_Auto_Zuerich_2026_IMG_8960.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/fabia/1",
       "name": "Skoda Fabia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2000_2371/"
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2000_2371/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2002_Skoda_Fabia_16v_Saloon.jpg/330px-2002_Skoda_Fabia_16v_Saloon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Skoda_Fabia_16v_Saloon.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/fabia/2",
       "name": "Skoda Fabia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2007_5429/"
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2007_5429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Skoda_Fabia_II_Combi_20090503_front.JPG/330px-Skoda_Fabia_II_Combi_20090503_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Fabia_II_Combi_20090503_front.JPG",
+      "license": "Public domain",
+      "author": "M 93"
     },
     {
       "id": "skoda/fabia/3",
       "name": "Skoda Fabia, 3 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2014_3540/"
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2014_3540/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2015_Skoda_Fabia_%28NP_MY16%29_81TSI_station_wagon_%282018-10-19%29_01.jpg/330px-2015_Skoda_Fabia_%28NP_MY16%29_81TSI_station_wagon_%282018-10-19%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Skoda_Fabia_(NP_MY16)_81TSI_station_wagon_(2018-10-19)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/fabia/4",
       "name": "Skoda Fabia, 4 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2021_15342/"
+      "source": "https://www.drom.ru/catalog/skoda/fabia/g_2021_15342/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Skoda_Fabia_IV_IMG_5307.jpg/330px-Skoda_Fabia_IV_IMG_5307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Fabia_IV_IMG_5307.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/favorit/1",
       "name": "Skoda Favorit, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/favorit/g_1990_10861/"
+      "source": "https://www.drom.ru/catalog/skoda/favorit/g_1990_10861/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Brno%2C_Wurmova%2C_%C5%A0koda_Pick-up.jpg/330px-Brno%2C_Wurmova%2C_%C5%A0koda_Pick-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brno,_Wurmova,_%C5%A0koda_Pick-up.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Harold",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "skoda/felicia/0",
       "name": "Skoda Felicia, 0 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/felicia/g_1959_15354/"
+      "source": "https://www.drom.ru/catalog/skoda/felicia/g_1959_15354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Skoda_Felicia_Super_%281959%29_1Y7A6085.jpg/330px-Skoda_Felicia_Super_%281959%29_1Y7A6085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Felicia_Super_(1959)_1Y7A6085.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/felicia/1",
       "name": "Skoda Felicia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/felicia/g_1997_2379/"
+      "source": "https://www.drom.ru/catalog/skoda/felicia/g_1997_2379/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Skoda_Felicia_Pickup.jpg/330px-Skoda_Felicia_Pickup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Felicia_Pickup.jpg",
+      "license": "Public domain",
+      "author": "Pujanak"
     },
     {
       "id": "skoda/forman/1",
       "name": "Skoda Forman, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/forman/g_1990_2381/"
+      "source": "https://www.drom.ru/catalog/skoda/forman/g_1990_2381/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/MHV_Skoda_Forman_01.jpg/330px-MHV_Skoda_Forman_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MHV_Skoda_Forman_01.jpg",
+      "license": "Public domain",
+      "author": "MartinHansV"
     },
     {
       "id": "skoda/garde/1",
       "name": "Skoda Garde, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/garde/g_1981_15343/"
+      "source": "https://www.drom.ru/catalog/skoda/garde/g_1981_15343/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Garde_Front.JPG/330px-Garde_Front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Garde_Front.JPG",
+      "license": "CC BY 2.0",
+      "author": "Ondrej Ertl",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "skoda/kamiq/1",
       "name": "Skoda Kamiq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/kamiq/g_2018_15344/"
+      "source": "https://www.drom.ru/catalog/skoda/kamiq/g_2018_15344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%C5%A0koda_Kamiq_CN_001_China_2019-03-25.jpg/330px-%C5%A0koda_Kamiq_CN_001_China_2019-03-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kamiq_CN_001_China_2019-03-25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/karoq/1",
       "name": "Skoda Karoq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/karoq/g_2017_10604/"
+      "source": "https://www.drom.ru/catalog/skoda/karoq/g_2017_10604/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Skoda_Karoq_%E2%80%93_f_18042025.jpg/330px-Skoda_Karoq_%E2%80%93_f_18042025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Karoq_%E2%80%93_f_18042025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "skoda/kodiaq/1",
       "name": "Skoda Kodiaq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/kodiaq/g_2016_6968/"
+      "source": "https://www.drom.ru/catalog/skoda/kodiaq/g_2016_6968/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Skoda_Kodiaq_Vienna_19-20_IMG_2247.jpg/330px-Skoda_Kodiaq_Vienna_19-20_IMG_2247.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_Vienna_19-20_IMG_2247.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/kodiaq/2",
       "name": "Skoda Kodiaq, 2 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/kodiaq/g_2023_19517/"
+      "source": "https://www.drom.ru/catalog/skoda/kodiaq/g_2023_19517/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Skoda_Kodiaq_1.5_TSI_iV_Selection_%28II%29_%E2%80%93_h_01032025.jpg/330px-Skoda_Kodiaq_1.5_TSI_iV_Selection_%28II%29_%E2%80%93_h_01032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_1.5_TSI_iV_Selection_(II)_%E2%80%93_h_01032025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "skoda/kodiaq_gt/1",
       "name": "Skoda Kodiaq GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/kodiaq_gt/g_2018_20445/"
+      "source": "https://www.drom.ru/catalog/skoda/kodiaq_gt/g_2018_20445/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%C5%A0koda_Kodiaq_GT_01_China_2019-03-25.jpg/330px-%C5%A0koda_Kodiaq_GT_01_China_2019-03-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kodiaq_GT_01_China_2019-03-25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/kushaq/1",
       "name": "Skoda Kushaq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/kushaq/g_2021_24139/"
+      "source": "https://www.drom.ru/catalog/skoda/kushaq/g_2021_24139/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2021_%C5%A0koda_Kushaq_%28India%29_front_view.png/330px-2021_%C5%A0koda_Kushaq_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_%C5%A0koda_Kushaq_(India)_front_view.png",
+      "license": "CC BY 3.0",
+      "author": "DriveSpark",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "skoda/octavia/0",
       "name": "Skoda Octavia, 0 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/octavia/g_1959_15349/"
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_1959_15349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%C5%A0koda_Octavia_%281959-1971%29.jpg/330px-%C5%A0koda_Octavia_%281959-1971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Octavia_(1959-1971).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Leonardo Tunin",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/octavia/1",
       "name": "Skoda Octavia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/octavia/g_1996_5511/"
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_1996_5511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Skoda_Octavia_I_front_20080213.jpg/330px-Skoda_Octavia_I_front_20080213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Octavia_I_front_20080213.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "skoda/octavia/2",
       "name": "Skoda Octavia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2004_5213/"
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2004_5213/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Skoda_Octavia_II_front.jpg/330px-Skoda_Octavia_II_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Octavia_II_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "nl:Gebruiker:Higgy",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "skoda/octavia/3",
       "name": "Skoda Octavia, 3 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2012_2028/"
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2012_2028/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_front_right%2C_06-05-2025.jpg/330px-2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic%2C_front_right%2C_06-05-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_%C5%A0koda_Octavia_in_Brilliant_Silver_Metallic,_front_right,_06-05-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "skoda/octavia/4",
       "name": "Skoda Octavia, 4 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2019_10519/"
+      "source": "https://www.drom.ru/catalog/skoda/octavia/g_2019_10519/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2021_Skoda_Octavia_SE_First_Edition_TSi_e-TEC_SA_1.0_Front.jpg/330px-2021_Skoda_Octavia_SE_First_Edition_TSi_e-TEC_SA_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Skoda_Octavia_SE_First_Edition_TSi_e-TEC_SA_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/peaq/1",
       "name": "Skoda Peaq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/peaq/g_2026_24708/"
+      "source": "https://www.drom.ru/catalog/skoda/peaq/g_2026_24708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg/330px-%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/popular/1",
       "name": "Skoda Popular, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/popular/g_1934_15516/"
+      "source": "https://www.drom.ru/catalog/skoda/popular/g_1934_15516/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2014_%C5%A0koda_Museum%2C_%C5%A0koda_Popular_typ_418_1934_01.JPG/330px-2014_%C5%A0koda_Museum%2C_%C5%A0koda_Popular_typ_418_1934_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_%C5%A0koda_Museum,_%C5%A0koda_Popular_typ_418_1934_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Cherubino",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/popular/2",
       "name": "Skoda Popular, 2 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/popular/g_1939_15512/"
+      "source": "https://www.drom.ru/catalog/skoda/popular/g_1939_15512/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/1939_Skoda_Popular_1100_OHV_type_927_pic1.JPG/330px-1939_Skoda_Popular_1100_OHV_type_927_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1939_Skoda_Popular_1100_OHV_type_927_pic1.JPG",
+      "license": "CC0",
+      "author": "AlfvanBeem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "skoda/rapid/0",
       "name": "Skoda Rapid, 0 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/rapid/g_1984_15359/"
+      "source": "https://www.drom.ru/catalog/skoda/rapid/g_1984_15359/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/1985SkodaRapid5.jpg/330px-1985SkodaRapid5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985SkodaRapid5.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Entheta",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "skoda/rapid/1",
       "name": "Skoda Rapid, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/rapid/g_2012_2188/"
+      "source": "https://www.drom.ru/catalog/skoda/rapid/g_2012_2188/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2014_Skoda_Rapid_SE_Connect_TSi_1.2_Front.jpg/330px-2014_Skoda_Rapid_SE_Connect_TSi_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Skoda_Rapid_SE_Connect_TSi_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/rapid/2",
       "name": "Skoda Rapid, 2 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/rapid/g_2019_10605/"
+      "source": "https://www.drom.ru/catalog/skoda/rapid/g_2019_10605/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Moscow%2C_Skoda_Rapid_Delimobil%2C_Sept_2025_01.jpg/330px-Moscow%2C_Skoda_Rapid_Delimobil%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Skoda_Rapid_Delimobil,_Sept_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "skoda/roomster/1",
       "name": "Skoda Roomster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/roomster/g_2006_6960/"
+      "source": "https://www.drom.ru/catalog/skoda/roomster/g_2006_6960/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2008_Skoda_Roomster_front.jpg/330px-2008_Skoda_Roomster_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Skoda_Roomster_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/scala/1",
       "name": "Skoda Scala, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/scala/g_2018_10247/"
+      "source": "https://www.drom.ru/catalog/skoda/scala/g_2018_10247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Skoda_Scala_IMG_3560.jpg/330px-Skoda_Scala_IMG_3560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Scala_IMG_3560.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/superb/0",
       "name": "Skoda Superb, 0 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/superb/g_1934_15401/"
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_1934_15401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Skoda_640%2C_Techno-Classica_2018%2C_Essen_%28IMG_9666%29.jpg/330px-Skoda_640%2C_Techno-Classica_2018%2C_Essen_%28IMG_9666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_640,_Techno-Classica_2018,_Essen_(IMG_9666).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/superb/1",
       "name": "Skoda Superb, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/superb/g_2001_6729/"
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2001_6729/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Skoda_Superb_blau.JPG/330px-Skoda_Superb_blau.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_blau.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "skoda/superb/2",
       "name": "Skoda Superb, 2 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/superb/g_2008_1520/"
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2008_1520/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2009_Skoda_Superb_Elegance_CRTDi_Automatic_2.0_Front.jpg/330px-2009_Skoda_Superb_Elegance_CRTDi_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Skoda_Superb_Elegance_CRTDi_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/superb/3",
       "name": "Skoda Superb, 3 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/superb/g_2015_3580/"
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2015_3580/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Skoda_Superb_162TSI%2C_2018_front.jpg/330px-Skoda_Superb_162TSI%2C_2018_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_162TSI,_2018_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "skoda/superb/4",
       "name": "Skoda Superb, 4 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/superb/g_2023_19544/"
+      "source": "https://www.drom.ru/catalog/skoda/superb/g_2023_19544/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2024_%C5%A0koda_Superb_%28cropped%29.jpg/330px-2024_%C5%A0koda_Superb_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_%C5%A0koda_Superb_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "skoda/yeti/1",
       "name": "Skoda Yeti, 1 поколение",
-      "source": "https://www.drom.ru/catalog/skoda/yeti/g_2009_4019/"
+      "source": "https://www.drom.ru/catalog/skoda/yeti/g_2009_4019/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2011_Skoda_Yeti_S_TSi_1.2_Front.jpg/330px-2011_Skoda_Yeti_S_TSi_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Skoda_Yeti_S_TSi_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

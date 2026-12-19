@@ -4,7 +4,12 @@
     {
       "id": "lada/oka/1",
       "name": "Лада 1111 Ока, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/oka/g_1989_3379/"
+      "source": "https://www.drom.ru/catalog/lada/oka/g_1989_3379/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tsentralnyy_rayon%2C_Volgograd%2C_Volgogradskaya_oblast%27%2C_Russia_-_panoramio_%28192%29_%28cropped%29.jpg/330px-Tsentralnyy_rayon%2C_Volgograd%2C_Volgogradskaya_oblast%27%2C_Russia_-_panoramio_%28192%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tsentralnyy_rayon,_Volgograd,_Volgogradskaya_oblast%27,_Russia_-_panoramio_(192)_(cropped).jpg",
+      "license": "CC BY 3.0",
+      "author": "Victor Belousov",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "lada/2101/1",
@@ -14,242 +19,479 @@
     {
       "id": "lada/2102/1",
       "name": "Лада 2102, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2102/g_1971_3378/"
+      "source": "https://www.drom.ru/catalog/lada/2102/g_1971_3378/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/1976_Lada_2102_Estate.jpg/330px-1976_Lada_2102_Estate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1976_Lada_2102_Estate.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/2103/1",
       "name": "Лада 2103, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2103/g_1972_3374/"
+      "source": "https://www.drom.ru/catalog/lada/2103/g_1972_3374/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vaz_2103_1972_time_series_%283%29.jpg/330px-Vaz_2103_1972_time_series_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Vaz_2103_1972_time_series_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bricizar",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/2104/1",
       "name": "Лада 2104, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2104/g_1993_24216/"
+      "source": "https://www.drom.ru/catalog/lada/2104/g_1993_24216/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/VAZ_21043-33.jpg/330px-VAZ_21043-33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VAZ_21043-33.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kirill Borisenko",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/2105/1",
       "name": "Лада 2105, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2105/g_1979_2607/"
+      "source": "https://www.drom.ru/catalog/lada/2105/g_1979_2607/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lada_%287906196964%29.jpg/330px-Lada_%287906196964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_(7906196964).jpg",
+      "license": "CC BY 2.0",
+      "author": "Torsten Maue",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lada/2106/1",
       "name": "Лада 2106, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2106/g_1975_2499/"
+      "source": "https://www.drom.ru/catalog/lada/2106/g_1975_2499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Lada_2106.JPG/330px-Lada_2106.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_2106.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Александр Земляникин",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/2107/1",
       "name": "Лада 2107, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2107/g_1982_1729/"
+      "source": "https://www.drom.ru/catalog/lada/2107/g_1982_1729/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lada_VAZ-2107_Riva_2.jpg/330px-Lada_VAZ-2107_Riva_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_VAZ-2107_Riva_2.jpg",
+      "license": "CC BY 3.0",
+      "author": "Andrej Danković",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "lada/2108/1",
       "name": "Лада 2108, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2108/g_1984_2608/"
+      "source": "https://www.drom.ru/catalog/lada/2108/g_1984_2608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/VAZ-2108_Riga_2017_%2835129274611%29.jpg/330px-VAZ-2108_Riga_2017_%2835129274611%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VAZ-2108_Riga_2017_(35129274611).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Егор Журавлёв from Smarde, Latvia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "lada/2109/1",
       "name": "Лада 2109, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2109/g_1987_9411/"
+      "source": "https://www.drom.ru/catalog/lada/2109/g_1987_9411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/1980s_Lada_Samara_1100E_5_door_hatchback_%2810747777804%29.jpg/330px-1980s_Lada_Samara_1100E_5_door_hatchback_%2810747777804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980s_Lada_Samara_1100E_5_door_hatchback_(10747777804).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charlie from United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lada/2110/1",
       "name": "Лада 2110, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2110/g_1995_1827/"
+      "source": "https://www.drom.ru/catalog/lada/2110/g_1995_1827/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Lada_110_saloon_Turkey.jpg/330px-Lada_110_saloon_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_110_saloon_Turkey.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/2111/1",
       "name": "Лада 2111, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2111/g_1997_1832/"
+      "source": "https://www.drom.ru/catalog/lada/2111/g_1997_1832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2001_Lada_111_16V_%288972562966%29.jpg/330px-2001_Lada_111_16V_%288972562966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Lada_111_16V_(8972562966).jpg",
+      "license": "CC BY 2.0",
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lada/2112/1",
       "name": "Лада 2112, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2112/g_2002_9323/"
+      "source": "https://www.drom.ru/catalog/lada/2112/g_2002_9323/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/VAZ-21123_coupe_%28front_view%29.jpg/330px-VAZ-21123_coupe_%28front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VAZ-21123_coupe_(front_view).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kirill Borisenko",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/21099/1",
       "name": "Лада 21099, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/21099/g_1990_3375/"
+      "source": "https://www.drom.ru/catalog/lada/21099/g_1990_3375/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2003_VAZ_21099_blue_front.jpg/330px-2003_VAZ_21099_blue_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_VAZ_21099_blue_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/2113/1",
       "name": "Лада 2113 Самара, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2113/g_2004_3380/"
+      "source": "https://www.drom.ru/catalog/lada/2113/g_2004_3380/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/LADA_SAMARA_%28VAZ_2113%29.jpg/330px-LADA_SAMARA_%28VAZ_2113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LADA_SAMARA_(VAZ_2113).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Firoku",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/2114/1",
       "name": "Лада 2114 Самара, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2114/g_2001_2465/"
+      "source": "https://www.drom.ru/catalog/lada/2114/g_2001_2465/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%D0%92%D0%90%D0%97-2114.jpg/330px-%D0%92%D0%90%D0%97-2114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%90%D0%97-2114.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "lada/2115/1",
       "name": "Лада 2115 Самара, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2115/g_1997_2532/"
+      "source": "https://www.drom.ru/catalog/lada/2115/g_1997_2532/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/VAZ-2115.jpg/330px-VAZ-2115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VAZ-2115.jpg",
+      "license": "Public domain",
+      "author": "Insider"
     },
     {
       "id": "lada/2120_nadezhda/1",
       "name": "Лада 2120 Надежда, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2120_nadezhda/g_1998_11134/"
+      "source": "https://www.drom.ru/catalog/lada/2120_nadezhda/g_1998_11134/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/VAZ-2120_blue_colored_%28front_view%29.jpg/330px-VAZ-2120_blue_colored_%28front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VAZ-2120_blue_colored_(front_view).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kirill Borisenko",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/2129/1",
       "name": "Лада 2129, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2129/g_1993_11526/"
+      "source": "https://www.drom.ru/catalog/lada/2129/g_1993_11526/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/1994_Lada_2129_red_front.jpg/330px-1994_Lada_2129_red_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Lada_2129_red_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "https://platesmania.com/ru/nomer32472408",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lada/2121_4x4_niva/1",
       "name": "Лада 4x4 2121 Нива, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2121_4x4_niva/g_1977_23259/"
+      "source": "https://www.drom.ru/catalog/lada/2121_4x4_niva/g_1977_23259/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/1983_Lada_Niva_in_Orange%2C_front_left_%28Brooklyn%29.jpg/330px-1983_Lada_Niva_in_Orange%2C_front_left_%28Brooklyn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Lada_Niva_in_Orange,_front_left_(Brooklyn).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/2131_4x4_niva/1",
       "name": "Лада 4x4 2131 Нива, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2131_4x4_niva/g_1993_1812/"
+      "source": "https://www.drom.ru/catalog/lada/2131_4x4_niva/g_1993_1812/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2004_Lada_21310_white_front.jpg/330px-2004_Lada_21310_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Lada_21310_white_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/4x4_bronto/1",
       "name": "Лада 4x4 Бронто, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/4x4_bronto/g_2009_12452/"
+      "source": "https://www.drom.ru/catalog/lada/4x4_bronto/g_2009_12452/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2011_Bronto_212140_front.jpg/330px-2011_Bronto_212140_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Bronto_212140_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "alex74_2011",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lada/4x4_urban/1",
       "name": "Лада 4x4 Урбан, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/4x4_urban/g_2014_3886/"
+      "source": "https://www.drom.ru/catalog/lada/4x4_urban/g_2014_3886/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Lada_Niva_Urban_white_front_%282%29.jpg/330px-Lada_Niva_Urban_white_front_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Niva_Urban_white_front_(2).jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lada/el_lada/1",
       "name": "Лада EL LADA, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/el_lada/g_2011_7358/"
+      "source": "https://www.drom.ru/catalog/lada/el_lada/g_2011_7358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Lada_Kalina_El_Lada.jpg/330px-Lada_Kalina_El_Lada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Kalina_El_Lada.jpg",
+      "license": "CC0",
+      "author": "Ultron m12",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/samara_hatchback/1",
       "name": "Лада Samara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/samara_hatchback/g_1990_9322/"
+      "source": "https://www.drom.ru/catalog/lada/samara_hatchback/g_1990_9322/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Lada_Natacha_%2841976441010%29.jpg/330px-Lada_Natacha_%2841976441010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Natacha_(41976441010).jpg",
+      "license": "CC0",
+      "author": "Guillaume Vachey from Chalon sur Saone, France",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/azimut/1",
       "name": "Лада Азимут, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/azimut/g_2025_22999/"
+      "source": "https://www.drom.ru/catalog/lada/azimut/g_2025_22999/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Moscow_car_show_2026-08-01_2027_Lada_Azimut_01.jpg/330px-Moscow_car_show_2026-08-01_2027_Lada_Azimut_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow_car_show_2026-08-01_2027_Lada_Azimut_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/aura/1",
       "name": "Лада Аура, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/aura/g_2023_21187/"
+      "source": "https://www.drom.ru/catalog/lada/aura/g_2023_21187/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2024_Lada_Aura_black_front.jpg/330px-2024_Lada_Aura_black_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Lada_Aura_black_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lada/vesta/1",
       "name": "Лада Веста, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/vesta/g_2015_2429/"
+      "source": "https://www.drom.ru/catalog/lada/vesta/g_2015_2429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Lada_Vesta_sedan_blue_front_%28cropped%29.jpg/330px-Lada_Vesta_sedan_blue_front_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Vesta_sedan_blue_front_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vyacheslav Bukharov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/vesta_cross/1",
       "name": "Лада Веста Кросс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/vesta_cross/g_2018_8347/"
+      "source": "https://www.drom.ru/catalog/lada/vesta_cross/g_2018_8347/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2021_Lada_Vesta_Cross_GFL110_black_front.jpg/330px-2021_Lada_Vesta_Cross_GFL110_black_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Lada_Vesta_Cross_GFL110_black_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/vesta_sport/1",
       "name": "Лада Веста Спорт, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/vesta_sport/g_2018_8485/"
+      "source": "https://www.drom.ru/catalog/lada/vesta_sport/g_2018_8485/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2019_Lada_Vesta_Sport_GFLS30_silver_front_%281%29.jpg/330px-2019_Lada_Vesta_Sport_GFLS30_silver_front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Lada_Vesta_Sport_GFLS30_silver_front_(1).jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/granta/1",
       "name": "Лада Гранта, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/granta/g_2011_1726/"
+      "source": "https://www.drom.ru/catalog/lada/granta/g_2011_1726/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Lada_Granta_2.JPG/330px-Lada_Granta_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Granta_2.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Ilya Plekhanov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/granta_cross/1",
       "name": "Лада Гранта Кросс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/granta_cross/g_2025_23025/"
+      "source": "https://www.drom.ru/catalog/lada/granta_cross/g_2025_23025/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2025_Lada_Granta_Active_Cross_black_front.jpg/330px-2025_Lada_Granta_Active_Cross_black_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Lada_Granta_Active_Cross_black_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/granta_sport/1",
       "name": "Лада Гранта Спорт, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/granta_sport/g_2013_2001/"
+      "source": "https://www.drom.ru/catalog/lada/granta_sport/g_2013_2001/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2018_Lada_Granta_Sport_219059-010_blue_front.jpg/330px-2018_Lada_Granta_Sport_219059-010_blue_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Lada_Granta_Sport_219059-010_blue_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "pietarilainen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/iskra/1",
       "name": "Лада Искра, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/iskra/g_2024_20655/"
+      "source": "https://www.drom.ru/catalog/lada/iskra/g_2024_20655/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2025_Lada_Iskra_white_front.jpg/330px-2025_Lada_Iskra_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Lada_Iskra_white_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lada/iskra_cross/1",
       "name": "Лада Искра Кросс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/iskra_cross/g_2025_22142/"
+      "source": "https://www.drom.ru/catalog/lada/iskra_cross/g_2025_22142/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2025_Lada_Iskra_SW_Cross_orange_front.jpg/330px-2025_Lada_Iskra_SW_Cross_orange_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Lada_Iskra_SW_Cross_orange_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lada/kalina/1",
       "name": "Лада Калина, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/kalina/g_2004_3376/"
+      "source": "https://www.drom.ru/catalog/lada/kalina/g_2004_3376/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Lada_Kalina_%281118%29.jpg/330px-Lada_Kalina_%281118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Kalina_(1118).jpg",
+      "license": "Public domain",
+      "author": "No machine-readable author provided. Ilya p assumed (based on copyright claims)."
     },
     {
       "id": "lada/kalina/2",
       "name": "Лада Калина, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lada/kalina/g_2013_2093/"
+      "source": "https://www.drom.ru/catalog/lada/kalina/g_2013_2093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Lada_2194_Kalina_II%2C_front_right.jpg/330px-Lada_2194_Kalina_II%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_2194_Kalina_II,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/kalina_cross/1",
       "name": "Лада Калина Кросс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/kalina_cross/g_2014_2574/"
+      "source": "https://www.drom.ru/catalog/lada/kalina_cross/g_2014_2574/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2016_Lada_Kalina_Cross%2C_front_right_%28Halmstad%29.jpg/330px-2016_Lada_Kalina_Cross%2C_front_right_%28Halmstad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Lada_Kalina_Cross,_front_right_(Halmstad).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/kalina_sport/1",
       "name": "Лада Калина Спорт, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/kalina_sport/g_2008_1785/"
+      "source": "https://www.drom.ru/catalog/lada/kalina_sport/g_2008_1785/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%C5%81ada_Kalina_Sport.jpg/330px-%C5%81ada_Kalina_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%C5%81ada_Kalina_Sport.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "W0zny",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/kalina_sport/2",
       "name": "Лада Калина Спорт, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lada/kalina_sport/g_2014_2252/"
+      "source": "https://www.drom.ru/catalog/lada/kalina_sport/g_2014_2252/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2015_Lada_Kalina_Sport_219259-010_white_front.jpg/330px-2015_Lada_Kalina_Sport_219259-010_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Lada_Kalina_Sport_219259-010_white_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "pietarilainen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/largus/1",
       "name": "Лада Ларгус, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/largus/g_2017_7520/"
+      "source": "https://www.drom.ru/catalog/lada/largus/g_2017_7520/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lada_Largus_in_Tomsk.JPG/330px-Lada_Largus_in_Tomsk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Largus_in_Tomsk.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Ilya Plekhanov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/largus_cross/1",
       "name": "Лада Ларгус Кросс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/largus_cross/g_2014_3373/"
+      "source": "https://www.drom.ru/catalog/lada/largus_cross/g_2014_3373/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lada_%27XV_at_the_Kurumoch_International_Airport_02.JPG/330px-Lada_%27XV_at_the_Kurumoch_International_Airport_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_%27XV_at_the_Kurumoch_International_Airport_02.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Derbrauni",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/niva/1",
       "name": "Лада Нива (2020-21 гг.), 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/niva/g_2020_11759/"
+      "source": "https://www.drom.ru/catalog/lada/niva/g_2020_11759/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lada_Niva_2020.jpg/330px-Lada_Niva_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Niva_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/niva_bronto/1",
       "name": "Лада Нива Бронто, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/niva_bronto/g_2021_13835/"
+      "source": "https://www.drom.ru/catalog/lada/niva_bronto/g_2021_13835/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2023_Lada_4x4_Bronto_black_front.jpg/330px-2023_Lada_4x4_Bronto_black_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Lada_4x4_Bronto_black_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "michel",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lada/niva_legend/1",
       "name": "Лада Нива Легенд, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/niva_legend/g_2021_12781/"
+      "source": "https://www.drom.ru/catalog/lada/niva_legend/g_2021_12781/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2023_Lada_Niva_Legend_black_front.jpg/330px-2023_Lada_Niva_Legend_black_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Lada_Niva_Legend_black_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/2329_4x4_pickup/1",
       "name": "Лада Нива Пикап, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/2329_4x4_pickup/g_1995_3382/"
+      "source": "https://www.drom.ru/catalog/lada/2329_4x4_pickup/g_1995_3382/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/VAZ-2329-1_pickup.jpg/330px-VAZ-2329-1_pickup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VAZ-2329-1_pickup.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Sah68 at Russian Wikipedia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lada/niva_sport/1",
       "name": "Лада Нива Спорт, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/niva_sport/g_2024_22121/"
+      "source": "https://www.drom.ru/catalog/lada/niva_sport/g_2024_22121/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Lada_Niva_Sport_front.jpg/330px-Lada_Niva_Sport_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Niva_Sport_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lada/niva_travel/1",
       "name": "Лада Нива Тревел, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/niva_travel/g_2020_12665/"
+      "source": "https://www.drom.ru/catalog/lada/niva_travel/g_2020_12665/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lada_Niva_Travel_during_the_%22Armiya_2021%22_exhibition.jpg/330px-Lada_Niva_Travel_during_the_%22Armiya_2021%22_exhibition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Niva_Travel_during_the_%22Armiya_2021%22_exhibition.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kirill Borisenko",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/priora/1",
       "name": "Лада Приора, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/priora/g_2007_4063/"
+      "source": "https://www.drom.ru/catalog/lada/priora/g_2007_4063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lada_Priora_2018.jpg/330px-Lada_Priora_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_Priora_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Rifter0666",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/riva/1",
       "name": "Лада Рива, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/riva/g_1982_21033/"
+      "source": "https://www.drom.ru/catalog/lada/riva/g_1982_21033/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/1980s_Lada_Riva_1300_S_%2810349639174%29.jpg/330px-1980s_Lada_Riva_1300_S_%2810349639174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1980s_Lada_Riva_1300_S_(10349639174).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charlie from United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lada/tarzan/1",
@@ -259,17 +501,32 @@
     {
       "id": "lada/tarzan/2",
       "name": "Лада Тарзан, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lada/tarzan/g_1999_23429/"
+      "source": "https://www.drom.ru/catalog/lada/tarzan/g_1999_23429/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Tarzan-2_5794.JPG/330px-Tarzan-2_5794.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tarzan-2_5794.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "ShinePhantom",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/xray/1",
       "name": "Лада Х-рей, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/xray/g_2015_3557/"
+      "source": "https://www.drom.ru/catalog/lada/xray/g_2015_3557/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bruna_Lada_XRAY_en_Tjumeno_02.jpg/330px-Bruna_Lada_XRAY_en_Tjumeno_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bruna_Lada_XRAY_en_Tjumeno_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "RG72",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lada/xray_cross/1",
       "name": "Лада Х-рей Кросс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lada/xray_cross/g_2018_9042/"
+      "source": "https://www.drom.ru/catalog/lada/xray_cross/g_2018_9042/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lada_show_room_in_Tomsk_02.jpg/330px-Lada_show_room_in_Tomsk_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lada_show_room_in_Tomsk_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ilya Plekhanov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

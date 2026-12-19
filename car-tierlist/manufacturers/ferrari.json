@@ -4,222 +4,442 @@
     {
       "id": "ferrari/12cilindri/1",
       "name": "Ferrari 12Cilindri, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/12cilindri/g_2024_20555/"
+      "source": "https://www.drom.ru/catalog/ferrari/12cilindri/g_2024_20555/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_front_left.jpg/330px-2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_in_Rosso_Imola,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/296_gtb/1",
       "name": "Ferrari 296 GTB, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/296_gtb/g_2021_13714/"
+      "source": "https://www.drom.ru/catalog/ferrari/296_gtb/g_2021_13714/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ferrari_296_GTB_Auto_Zuerich_2024_DSC_6405.jpg/330px-Ferrari_296_GTB_Auto_Zuerich_2024_DSC_6405.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_296_GTB_Auto_Zuerich_2024_DSC_6405.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/296_gts/1",
       "name": "Ferrari 296 GTS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/296_gts/g_2022_15480/"
+      "source": "https://www.drom.ru/catalog/ferrari/296_gts/g_2022_15480/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ferrari_296_GTS.png/330px-Ferrari_296_GTS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_296_GTS.png",
+      "license": "CC BY 2.0",
+      "author": "pelican-actor",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ferrari/296_speciale/1",
       "name": "Ferrari 296 Speciale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/296_speciale/g_2025_24774/"
+      "source": "https://www.drom.ru/catalog/ferrari/296_speciale/g_2025_24774/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ferrari_296_Speciale_%2855112786260%29.jpg/330px-Ferrari_296_Speciale_%2855112786260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_296_Speciale_(55112786260).jpg",
+      "license": "CC0",
+      "author": "Mustang Joe",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ferrari/328/1",
       "name": "Ferrari 328, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/328/g_1986_3072/"
+      "source": "https://www.drom.ru/catalog/ferrari/328/g_1986_3072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ferrari_328_GTB_-_Flickr_-_Alexandre_Pr%C3%A9vot_%28crop2%29.jpg/330px-Ferrari_328_GTB_-_Flickr_-_Alexandre_Pr%C3%A9vot_%28crop2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_328_GTB_-_Flickr_-_Alexandre_Pr%C3%A9vot_(crop2).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ferrari/348/1",
       "name": "Ferrari 348, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/348/g_1989_3074/"
+      "source": "https://www.drom.ru/catalog/ferrari/348/g_1989_3074/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/1992_Ferrari_348.jpg/330px-1992_Ferrari_348.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Ferrari_348.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/360/1",
       "name": "Ferrari 360, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/360/g_1999_3070/"
+      "source": "https://www.drom.ru/catalog/ferrari/360/g_1999_3070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ferrari_360_Modena_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2826%29_%28cropped%29.jpg/330px-Ferrari_360_Modena_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2826%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_360_Modena_-_Flickr_-_Alexandre_Pr%C3%A9vot_(26)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ferrari/458_italia/1",
       "name": "Ferrari 458 Italia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/458_italia/g_2009_1877/"
+      "source": "https://www.drom.ru/catalog/ferrari/458_italia/g_2009_1877/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ferrari_458_Italia_%282012%29_%2854870064493%29.jpg/330px-Ferrari_458_Italia_%282012%29_%2854870064493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_(2012)_(54870064493).jpg",
+      "license": "CC0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ferrari/458_spider/1",
       "name": "Ferrari 458 Spider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/458_spider/g_2011_1878/"
+      "source": "https://www.drom.ru/catalog/ferrari/458_spider/g_2011_1878/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2012_Ferrari_458_Spider_HT_front.jpg/330px-2012_Ferrari_458_Spider_HT_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Ferrari_458_Spider_HT_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ferrari/458_speciale/1",
       "name": "Ferrari 458 Speciale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/458_speciale/g_2013_2242/"
+      "source": "https://www.drom.ru/catalog/ferrari/458_speciale/g_2013_2242/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2013-2015_Ferrari_458_Speciale_coupe_%282017-11-18%29_03.jpg/330px-2013-2015_Ferrari_458_Speciale_coupe_%282017-11-18%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013-2015_Ferrari_458_Speciale_coupe_(2017-11-18)_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/488_gtb/1",
       "name": "Ferrari 488 GTB, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/488_gtb/g_2015_5079/"
+      "source": "https://www.drom.ru/catalog/ferrari/488_gtb/g_2015_5079/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Ferrari_488_GTB_%2855069717742%29_%28cropped%29.jpg/330px-Ferrari_488_GTB_%2855069717742%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_488_GTB_(55069717742)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexandre Prevot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/488_spider/1",
       "name": "Ferrari 488 Spider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/488_spider/g_2015_4062/"
+      "source": "https://www.drom.ru/catalog/ferrari/488_spider/g_2015_4062/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg/330px-2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/488_pista/1",
       "name": "Ferrari 488 Pista, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/488_pista/g_2018_8360/"
+      "source": "https://www.drom.ru/catalog/ferrari/488_pista/g_2018_8360/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ferrari_488_Pista_MYLE_Festival_2025_DSC_9444.jpg/330px-Ferrari_488_Pista_MYLE_Festival_2025_DSC_9444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_488_Pista_MYLE_Festival_2025_DSC_9444.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/575m_maranello/1",
       "name": "Ferrari 575M Maranello, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/575m_maranello/g_2002_3067/"
+      "source": "https://www.drom.ru/catalog/ferrari/575m_maranello/g_2002_3067/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ferrari575M.jpg/330px-Ferrari575M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari575M.jpg",
+      "license": "CC BY 2.0",
+      "author": "Ed Callow",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ferrari/599_gtb_fiorano/1",
       "name": "Ferrari 599 GTB Fiorano, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/599_gtb_fiorano/g_2006_3066/"
+      "source": "https://www.drom.ru/catalog/ferrari/599_gtb_fiorano/g_2006_3066/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2009_Ferrari_599_GTB_Fiorano_F1%2C_Rosso_Fiorano_-_front_right.jpg/330px-2009_Ferrari_599_GTB_Fiorano_F1%2C_Rosso_Fiorano_-_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Ferrari_599_GTB_Fiorano_F1,_Rosso_Fiorano_-_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ferrari/599_gto/1",
       "name": "Ferrari 599 GTO, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/599_gto/g_2010_3065/"
+      "source": "https://www.drom.ru/catalog/ferrari/599_gto/g_2010_3065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ferrari_599_GTO_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2812%29_%28cropped%29.jpg/330px-Ferrari_599_GTO_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2812%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_599_GTO_-_Flickr_-_Alexandre_Pr%C3%A9vot_(12)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ferrari/612_scaglietti/1",
       "name": "Ferrari 612 Scaglietti, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/612_scaglietti/g_2004_3064/"
+      "source": "https://www.drom.ru/catalog/ferrari/612_scaglietti/g_2004_3064/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ferrari_612_Scaglietti_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2816%29_%28cropped%29.jpg/330px-Ferrari_612_Scaglietti_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2816%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_612_Scaglietti_-_Flickr_-_Alexandre_Pr%C3%A9vot_(16)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ferrari/812_gts/1",
       "name": "Ferrari 812 GTS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/812_gts/g_2019_10325/"
+      "source": "https://www.drom.ru/catalog/ferrari/812_gts/g_2019_10325/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ferrari_812_GTS_in_Kuala_Lumpur%2C_Malaysia_%28cropped%29.jpg/330px-Ferrari_812_GTS_in_Kuala_Lumpur%2C_Malaysia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_812_GTS_in_Kuala_Lumpur,_Malaysia_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Renek78",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/812_superfast/1",
       "name": "Ferrari 812 Superfast, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/812_superfast/g_2017_7680/"
+      "source": "https://www.drom.ru/catalog/ferrari/812_superfast/g_2017_7680/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2019_Ferrari_812_Superfast_S-A_6.5.jpg/330px-2019_Ferrari_812_Superfast_S-A_6.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Ferrari_812_Superfast_S-A_6.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/849_testarossa/1",
       "name": "Ferrari 849 Testarossa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/849_testarossa/g_2025_23337/"
+      "source": "https://www.drom.ru/catalog/ferrari/849_testarossa/g_2025_23337/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ferrari_849_Testarossa_Auto_Zuerich_2026_IMG_8588.jpg/330px-Ferrari_849_Testarossa_Auto_Zuerich_2026_IMG_8588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_849_Testarossa_Auto_Zuerich_2026_IMG_8588.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/amalfi/1",
       "name": "Ferrari Amalfi, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/amalfi/g_2025_23050/"
+      "source": "https://www.drom.ru/catalog/ferrari/amalfi/g_2025_23050/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2026_Ferrari_Amalfi_in_Verde_Costiera%2C_front_right.jpg/330px-2026_Ferrari_Amalfi_in_Verde_Costiera%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Ferrari_Amalfi_in_Verde_Costiera,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/california/1",
       "name": "Ferrari California, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/california/g_2008_1879/"
+      "source": "https://www.drom.ru/catalog/ferrari/california/g_2008_1879/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2013_Ferrari_California_4.3L_Hagerty_parking_lot_6.1.19.jpg/330px-2013_Ferrari_California_4.3L_Hagerty_parking_lot_6.1.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Ferrari_California_4.3L_Hagerty_parking_lot_6.1.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/california/2",
       "name": "Ferrari California, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/california/g_2014_2247/"
+      "source": "https://www.drom.ru/catalog/ferrari/california/g_2014_2247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ferrari_California_T_-_Mondial_de_l%27Automobile_de_Paris_2014_-_003.jpg/330px-Ferrari_California_T_-_Mondial_de_l%27Automobile_de_Paris_2014_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_California_T_-_Mondial_de_l%27Automobile_de_Paris_2014_-_003.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ferrari/daytona_sp3/1",
       "name": "Ferrari Daytona SP3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/daytona_sp3/g_2022_14574/"
+      "source": "https://www.drom.ru/catalog/ferrari/daytona_sp3/g_2022_14574/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ferrari_Daytona_SP3_front_side_at_CF_2022.jpg/330px-Ferrari_Daytona_SP3_front_side_at_CF_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_Daytona_SP3_front_side_at_CF_2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Prova MO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/enzo_ferrari/1",
       "name": "Ferrari Enzo Ferrari, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/enzo_ferrari/g_2002_3063/"
+      "source": "https://www.drom.ru/catalog/ferrari/enzo_ferrari/g_2002_3063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Orange_Enzo_Ferrari_%287191948164%29.jpg/330px-Orange_Enzo_Ferrari_%287191948164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg",
+      "license": "CC BY 2.0",
+      "author": "Axion23",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ferrari/f12_berlinetta/1",
       "name": "Ferrari F12 Berlinetta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f12_berlinetta/g_2012_2240/"
+      "source": "https://www.drom.ru/catalog/ferrari/f12_berlinetta/g_2012_2240/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ferrari_F12berlinetta_IMG_2941.jpg/330px-Ferrari_F12berlinetta_IMG_2941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_F12berlinetta_IMG_2941.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/f12_tdf/1",
       "name": "Ferrari F12 TDF, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f12_tdf/g_2015_7450/"
+      "source": "https://www.drom.ru/catalog/ferrari/f12_tdf/g_2015_7450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ferrari_F12_TDF_at_the_2016_Ferrari_Finali_Mondiali.jpg/330px-Ferrari_F12_TDF_at_the_2016_Ferrari_Finali_Mondiali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_F12_TDF_at_the_2016_Ferrari_Finali_Mondiali.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "350z33",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/f355/1",
       "name": "Ferrari F355, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f355/g_1994_3062/"
+      "source": "https://www.drom.ru/catalog/ferrari/f355/g_1994_3062/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ferrari_F355_Berlinetta_1X7A7333.jpg/330px-Ferrari_F355_Berlinetta_1X7A7333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_F355_Berlinetta_1X7A7333.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/f40/1",
       "name": "Ferrari F40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f40/g_1987_15626/"
+      "source": "https://www.drom.ru/catalog/ferrari/f40/g_1987_15626/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/F40_Ferrari_20090509.jpg/330px-F40_Ferrari_20090509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Will ainsworth",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ferrari/f430/1",
       "name": "Ferrari F430, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f430/g_2004_3059/"
+      "source": "https://www.drom.ru/catalog/ferrari/f430/g_2004_3059/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ferrari_F430_-_Flickr_-_Alexandre_Pr%C3%A9vot_%284%29_%28cropped%29.jpg/330px-Ferrari_F430_-_Flickr_-_Alexandre_Pr%C3%A9vot_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_F430_-_Flickr_-_Alexandre_Pr%C3%A9vot_(4)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ferrari/f50/1",
       "name": "Ferrari F50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f50/g_1995_3057/"
+      "source": "https://www.drom.ru/catalog/ferrari/f50/g_1995_3057/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/1999_Ferrari_F50.jpg/330px-1999_Ferrari_F50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Ferrari_F50.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/f8_spider/1",
       "name": "Ferrari F8 Spider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f8_spider/g_2019_10326/"
+      "source": "https://www.drom.ru/catalog/ferrari/f8_spider/g_2019_10326/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2020_Ferrari_F8_Tributo_3.9.jpg/330px-2020_Ferrari_F8_Tributo_3.9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_3.9.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sam N",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/f8_tributo/1",
       "name": "Ferrari F8 Tributo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f8_tributo/g_2019_9730/"
+      "source": "https://www.drom.ru/catalog/ferrari/f8_tributo/g_2019_9730/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2020_Ferrari_F8_Tributo_3.9.jpg/330px-2020_Ferrari_F8_Tributo_3.9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_3.9.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sam N",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/f80/1",
       "name": "Ferrari F80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/f80/g_2024_21382/"
+      "source": "https://www.drom.ru/catalog/ferrari/f80/g_2024_21382/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/FerrariF80_%28resized%29_%28cropped%29.jpg/330px-FerrariF80_%28resized%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:FerrariF80_(resized)_(cropped).jpg",
+      "license": "CC0",
+      "author": "Pauls.127",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ferrari/ff/1",
       "name": "Ferrari FF, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/ff/g_2011_1881/"
+      "source": "https://www.drom.ru/catalog/ferrari/ff/g_2011_1881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2013_Ferrari_FF%2C_Blu_TdF%2C_front_left.jpg/330px-2013_Ferrari_FF%2C_Blu_TdF%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Ferrari_FF,_Blu_TdF,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ferrari/gtc4lusso/1",
       "name": "Ferrari GTC4Lusso, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/gtc4lusso/g_2016_4607/"
+      "source": "https://www.drom.ru/catalog/ferrari/gtc4lusso/g_2016_4607/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ferrari_GTC4Lusso_IMG_4353.jpg/330px-Ferrari_GTC4Lusso_IMG_4353.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_GTC4Lusso_IMG_4353.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/laferrari/1",
       "name": "Ferrari LaFerrari, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/laferrari/g_2013_2246/"
+      "source": "https://www.drom.ru/catalog/ferrari/laferrari/g_2013_2246/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/LaFerrari_in_Beverly_Hills_%2814563979888%29.jpg/330px-LaFerrari_in_Beverly_Hills_%2814563979888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LaFerrari_in_Beverly_Hills_(14563979888).jpg",
+      "license": "CC BY 2.0",
+      "author": "Axion23",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ferrari/luce/1",
       "name": "Ferrari Luce, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/luce/g_2026_24576/"
+      "source": "https://www.drom.ru/catalog/ferrari/luce/g_2026_24576/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2027_Ferrari_Luce%2C_front_left.jpg/330px-2027_Ferrari_Luce%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2027_Ferrari_Luce,_front_left.jpg",
+      "license": "CC BY 4.0",
+      "author": "Banhada",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "ferrari/monza_sp/1",
       "name": "Ferrari Monza SP, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/monza_sp/g_2018_14384/"
+      "source": "https://www.drom.ru/catalog/ferrari/monza_sp/g_2018_14384/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Festival_automobile_international_2019_-_Ferrari_Monza_SP1_-_005_%28cropped%29.jpg/330px-Festival_automobile_international_2019_-_Ferrari_Monza_SP1_-_005_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2019_-_Ferrari_Monza_SP1_-_005_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/portofino/1",
       "name": "Ferrari Portofino, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/portofino/g_2017_7818/"
+      "source": "https://www.drom.ru/catalog/ferrari/portofino/g_2017_7818/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ferrari_Portofino%2C_Paris_Motor_Show_2018%2C_IMG_0642.jpg/330px-Ferrari_Portofino%2C_Paris_Motor_Show_2018%2C_IMG_0642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_Portofino,_Paris_Motor_Show_2018,_IMG_0642.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/purosangue/1",
       "name": "Ferrari Purosangue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/purosangue/g_2022_16283/"
+      "source": "https://www.drom.ru/catalog/ferrari/purosangue/g_2022_16283/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ferrari_Purosangue_DSC_7008.jpg/330px-Ferrari_Purosangue_DSC_7008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_DSC_7008.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ferrari/roma/1",
       "name": "Ferrari Roma, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/roma/g_2019_10541/"
+      "source": "https://www.drom.ru/catalog/ferrari/roma/g_2019_10541/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2021_Ferrari_Roma_in_Rosso_Fiorano%2C_front_right.jpg/330px-2021_Ferrari_Roma_in_Rosso_Fiorano%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Ferrari_Roma_in_Rosso_Fiorano,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "ferrari/sf90_stradale/1",
       "name": "Ferrari SF90 Stradale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/sf90_stradale/g_2019_9943/"
+      "source": "https://www.drom.ru/catalog/ferrari/sf90_stradale/g_2019_9943/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Red_2019_Ferrari_SF90_Stradale_%2848264238897%29_%28cropped%29.jpg/330px-Red_2019_Ferrari_SF90_Stradale_%2848264238897%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Red_2019_Ferrari_SF90_Stradale_(48264238897)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prevot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "ferrari/testarossa/1",
       "name": "Ferrari Testarossa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ferrari/testarossa/g_1984_15625/"
+      "source": "https://www.drom.ru/catalog/ferrari/testarossa/g_1984_15625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ferrari_Testarossa_IMG_3043.jpg/330px-Ferrari_Testarossa_IMG_3043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

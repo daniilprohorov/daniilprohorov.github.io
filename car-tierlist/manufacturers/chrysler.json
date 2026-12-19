@@ -4,112 +4,215 @@
     {
       "id": "chrysler/180/1",
       "name": "Chrysler 180, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/180/g_1970_13972/"
+      "source": "https://www.drom.ru/catalog/chrysler/180/g_1970_13972/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/1975_Chrysler_180_%286473784117%29.jpg/330px-1975_Chrysler_180_%286473784117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1975_Chrysler_180_(6473784117).jpg",
+      "license": "CC BY 2.0",
+      "author": "Spanish Coches",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/200/1",
       "name": "Chrysler 200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/200/g_2011_3004/"
+      "source": "https://www.drom.ru/catalog/chrysler/200/g_2011_3004/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2011_Chrysler_200_Convertible_at_Canadian_Auto_Show.jpg/330px-2011_Chrysler_200_Convertible_at_Canadian_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Chrysler_200_Convertible_at_Canadian_Auto_Show.jpg",
+      "license": "CC BY 2.0",
+      "author": "Michael Gil from Calgary, AB, Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/200/2",
       "name": "Chrysler 200, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/200/g_2014_3003/"
+      "source": "https://www.drom.ru/catalog/chrysler/200/g_2014_3003/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2015_Chrysler_200_Limited_2.4L_front_1.27.18.jpg/330px-2015_Chrysler_200_Limited_2.4L_front_1.27.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Chrysler_200_Limited_2.4L_front_1.27.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/300/1",
       "name": "Chrysler 300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300/g_1961_14063/"
+      "source": "https://www.drom.ru/catalog/chrysler/300/g_1961_14063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/1964_Chrysler_300_%2835002949772%29_%28cropped%29.jpg/330px-1964_Chrysler_300_%2835002949772%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Chrysler_300_(35002949772)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/300/2",
       "name": "Chrysler 300, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300/g_1964_14070/"
+      "source": "https://www.drom.ru/catalog/chrysler/300/g_1964_14070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Glacial_Ridge_Trail_Car_Cruise_%288037955346%29_%28cropped%29.jpg/330px-Glacial_Ridge_Trail_Car_Cruise_%288037955346%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Glacial_Ridge_Trail_Car_Cruise_(8037955346)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/300/3",
       "name": "Chrysler 300, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300/g_1968_14083/"
+      "source": "https://www.drom.ru/catalog/chrysler/300/g_1968_14083/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chrysler_300%2C_1971_%2840133650191%29_%28cropped%29.jpg/330px-Chrysler_300%2C_1971_%2840133650191%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_300,_1971_(40133650191)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Triple-green",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "chrysler/300_letter_series/1",
       "name": "Chrysler 300 Letter Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1955_14100/"
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1955_14100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/55_Chrysler_C-300_%288940990679%29_%28cropped%29.jpg/330px-55_Chrysler_C-300_%288940990679%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:55_Chrysler_C-300_(8940990679)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/300_letter_series/2",
       "name": "Chrysler 300 Letter Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1956_14102/"
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1956_14102/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1956_Chrysler_300_B_Hardtop_%2816295439436%29_%28cropped%29.jpg/330px-1956_Chrysler_300_B_Hardtop_%2816295439436%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1956_Chrysler_300_B_Hardtop_(16295439436)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/300_letter_series/3",
       "name": "Chrysler 300 Letter Series, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1959_14113/"
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1959_14113/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/1960_Chrysler_300F.JPG/330px-1960_Chrysler_300F.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1960_Chrysler_300F.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "GTHO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "chrysler/300_letter_series/4",
       "name": "Chrysler 300 Letter Series, 4 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1962_14122/"
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1962_14122/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1963_Chrysler_300_%2827814563055%29_%28cropped%29.jpg/330px-1963_Chrysler_300_%2827814563055%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_Chrysler_300_(27814563055)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/300_letter_series/5",
       "name": "Chrysler 300 Letter Series, 5 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1964_14125/"
+      "source": "https://www.drom.ru/catalog/chrysler/300_letter_series/g_1964_14125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1966_Chrysler_300L_convertible.jpg/330px-1966_Chrysler_300L_convertible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1966_Chrysler_300L_convertible.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Latvian98",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/300c/1",
       "name": "Chrysler 300C, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300c/g_2004_8244/"
+      "source": "https://www.drom.ru/catalog/chrysler/300c/g_2004_8244/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Chrysler_300C_.jpg/330px-Chrysler_300C_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/300c/2",
       "name": "Chrysler 300C, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300c/g_2012_1718/"
+      "source": "https://www.drom.ru/catalog/chrysler/300c/g_2012_1718/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chrysler_300_C_LD_Bright_White_%288%29_%28cropped%29.jpg/330px-Chrysler_300_C_LD_Bright_White_%288%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_300_C_LD_Bright_White_(8)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/300m/1",
       "name": "Chrysler 300M, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/300m/g_1998_9023/"
+      "source": "https://www.drom.ru/catalog/chrysler/300m/g_1998_9023/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2002-2004_Chrysler_300M.jpg/330px-2002-2004_Chrysler_300M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-2004_Chrysler_300M.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/aspen/1",
       "name": "Chrysler Aspen, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/aspen/g_2006_18875/"
+      "source": "https://www.drom.ru/catalog/chrysler/aspen/g_2006_18875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/07-Chrysler-Aspen.jpg/330px-07-Chrysler-Aspen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:07-Chrysler-Aspen.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/cirrus/1",
       "name": "Chrysler Cirrus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/cirrus/g_1995_3009/"
+      "source": "https://www.drom.ru/catalog/chrysler/cirrus/g_1995_3009/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2000_Chrysler_Cirrus_LX%2C_front_left%2C_09-09-2023.jpg/330px-2000_Chrysler_Cirrus_LX%2C_front_left%2C_09-09-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Chrysler_Cirrus_LX,_front_left,_09-09-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/concorde/1",
       "name": "Chrysler Concorde, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/concorde/g_1992_3006/"
+      "source": "https://www.drom.ru/catalog/chrysler/concorde/g_1992_3006/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/1st_Chrysler_Concorde.jpg/330px-1st_Chrysler_Concorde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Chrysler_Concorde.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/concorde/2",
       "name": "Chrysler Concorde, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/concorde/g_1998_5906/"
+      "source": "https://www.drom.ru/catalog/chrysler/concorde/g_1998_5906/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2nd_Chrysler_Concorde_%28b%29.jpg/330px-2nd_Chrysler_Concorde_%28b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Chrysler_Concorde_(b).jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/cordoba/1",
       "name": "Chrysler Cordoba, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/cordoba/g_1975_12674/"
+      "source": "https://www.drom.ru/catalog/chrysler/cordoba/g_1975_12674/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/75_Chrysler_Cordoba_%289338793690%29.jpg/330px-75_Chrysler_Cordoba_%289338793690%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:75_Chrysler_Cordoba_(9338793690).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/cordoba/2",
       "name": "Chrysler Cordoba, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/cordoba/g_1980_12675/"
+      "source": "https://www.drom.ru/catalog/chrysler/cordoba/g_1980_12675/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/80ChryslerCordoba.jpg/330px-80ChryslerCordoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:80ChryslerCordoba.jpg",
+      "license": "Public domain",
+      "author": "Hkw2121"
     },
     {
       "id": "chrysler/crossfire/1",
       "name": "Chrysler Crossfire, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/crossfire/g_2003_3008/"
+      "source": "https://www.drom.ru/catalog/chrysler/crossfire/g_2003_3008/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2005_Chrysler_Crossfire_Limited_Roadster%2C_front_left%2C_07-13-2023.jpg/330px-2005_Chrysler_Crossfire_Limited_Roadster%2C_front_left%2C_07-13-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Chrysler_Crossfire_Limited_Roadster,_front_left,_07-13-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/fifth_avenue/1",
       "name": "Chrysler Fifth Avenue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/fifth_avenue/g_1982_13986/"
+      "source": "https://www.drom.ru/catalog/chrysler/fifth_avenue/g_1982_13986/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/84ChryslerFifthAvenue.jpg/330px-84ChryslerFifthAvenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:84ChryslerFifthAvenue.jpg",
+      "license": "Public domain",
+      "author": "Hkw2121"
     },
     {
       "id": "chrysler/grand_voyager/2",
@@ -119,17 +222,31 @@
     {
       "id": "chrysler/grand_voyager/3",
       "name": "Chrysler Grand Voyager, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_1995_7370/"
+      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_1995_7370/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/1998_Chrysler_Grand_Voyager_%28GH%29_LE_van_%282015-07-10%29_01.jpg/330px-1998_Chrysler_Grand_Voyager_%28GH%29_LE_van_%282015-07-10%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Chrysler_Grand_Voyager_(GH)_LE_van_(2015-07-10)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "chrysler/grand_voyager/4",
       "name": "Chrysler Grand Voyager, 4 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_2000_9030/"
+      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_2000_9030/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2007_Chrysler_Grand_Voyager_Signature_CRDA_2.8_Front.jpg/330px-2007_Chrysler_Grand_Voyager_Signature_CRDA_2.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Chrysler_Grand_Voyager_Signature_CRDA_2.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/grand_voyager/5",
       "name": "Chrysler Grand Voyager, 5 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_2008_7376/"
+      "source": "https://www.drom.ru/catalog/chrysler/grand_voyager/g_2008_7376/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Chrysler_Grand_Voyager_front.JPG/330px-Chrysler_Grand_Voyager_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Grand_Voyager_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Luftfahrrad",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "chrysler/imperial/5",
@@ -139,277 +256,536 @@
     {
       "id": "chrysler/imperial/6",
       "name": "Chrysler Imperial, 6 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1949_13990/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1949_13990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1950_Chrysler_Crown_Imperial_limousine_001.jpeg/330px-1950_Chrysler_Crown_Imperial_limousine_001.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1950_Chrysler_Crown_Imperial_limousine_001.jpeg",
+      "license": "CC BY-SA 4.0",
+      "author": "Geraldshields11",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/imperial/7",
       "name": "Chrysler Imperial, 7 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1954_14001/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1954_14001/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chrysler_Imperial_Newport_2-Door_HT_1955.jpg/330px-Chrysler_Imperial_Newport_2-Door_HT_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Imperial_Newport_2-Door_HT_1955.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lars-Göran Lindgren Sweden",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "chrysler/imperial/8",
       "name": "Chrysler Imperial, 8 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1956_14005/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1956_14005/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1957_Imperial_2-door_Southampton%2C_front_left%2C_08-27-2023.jpg/330px-1957_Imperial_2-door_Southampton%2C_front_left%2C_08-27-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1957_Imperial_2-door_Southampton,_front_left,_08-27-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/imperial/9",
       "name": "Chrysler Imperial, 9 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1966_14035/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1966_14035/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/1967_Chrysler_Imperial_Le_Baron_photo-6.JPG/330px-1967_Chrysler_Imperial_Le_Baron_photo-6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1967_Chrysler_Imperial_Le_Baron_photo-6.JPG",
+      "license": "CC0",
+      "author": "AlfvanBeem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "chrysler/imperial/10",
       "name": "Chrysler Imperial, 10 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1968_14041/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1968_14041/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Imperial_2_Door_Hardtop_Coupe%2C_1969_%2839664597561%29.jpg/330px-Imperial_2_Door_Hardtop_Coupe%2C_1969_%2839664597561%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Imperial_2_Door_Hardtop_Coupe,_1969_(39664597561).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Triple-green",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "chrysler/imperial/11",
       "name": "Chrysler Imperial, 11 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1973_14052/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1973_14052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/1974_Imperial_LeBaron_2-door_hardtop_in_green_and_white_at_2021_Macungie_show_1of6.jpg/330px-1974_Imperial_LeBaron_2-door_hardtop_in_green_and_white_at_2021_Macungie_show_1of6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Imperial_LeBaron_2-door_hardtop_in_green_and_white_at_2021_Macungie_show_1of6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "CZmarlin — Christopher Ziemnowicz, a photo credit would be appreciated if this image is used anywhere other than Wikipedia.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/imperial/12",
       "name": "Chrysler Imperial, 12 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1980_14055/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1980_14055/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/1981_Imperial%2C_front_right_%28Cruisin%27_the_River_Lowellville_Car_Show%2C_July_10th%2C_2023%29.jpg/330px-1981_Imperial%2C_front_right_%28Cruisin%27_the_River_Lowellville_Car_Show%2C_July_10th%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1981_Imperial,_front_right_(Cruisin%27_the_River_Lowellville_Car_Show,_July_10th,_2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/imperial/13",
       "name": "Chrysler Imperial, 13 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1989_14056/"
+      "source": "https://www.drom.ru/catalog/chrysler/imperial/g_1989_14056/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1990_Chrysler_Imperial_in_Bright_White%2C_front_left.jpg/330px-1990_Chrysler_Imperial_in_Bright_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Chrysler_Imperial_in_Bright_White,_front_left.jpg",
+      "license": "CC BY 2.0",
+      "author": "File:1990 Chrysler Imperial (34654620511).jpg : Greg Gjerdingen from Willmar, USA derivative work: Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/intrepid/1",
       "name": "Chrysler Intrepid, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/intrepid/g_1992_11553/"
+      "source": "https://www.drom.ru/catalog/chrysler/intrepid/g_1992_11553/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/1995-97_Chrysler_Intrepid.jpg/330px-1995-97_Chrysler_Intrepid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995-97_Chrysler_Intrepid.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "chrysler/intrepid/2",
       "name": "Chrysler Intrepid, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/intrepid/g_1997_3011/"
+      "source": "https://www.drom.ru/catalog/chrysler/intrepid/g_1997_3011/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/1998-2001_Chrysler_Intrepid.jpg/330px-1998-2001_Chrysler_Intrepid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998-2001_Chrysler_Intrepid.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "chrysler/le_baron/1",
       "name": "Chrysler Le Baron, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1977_11545/"
+      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1977_11545/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/1977_Chrysler_LeBaron_%289338938791%29.jpg/330px-1977_Chrysler_LeBaron_%289338938791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Chrysler_LeBaron_(9338938791).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/le_baron/2",
       "name": "Chrysler Le Baron, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1982_10413/"
+      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1982_10413/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/84_Chrysler_LeBaron_%2814132781526%29_%28cropped%29.jpg/330px-84_Chrysler_LeBaron_%2814132781526%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:84_Chrysler_LeBaron_(14132781526)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/le_baron/3",
       "name": "Chrysler Le Baron, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1987_3013/"
+      "source": "https://www.drom.ru/catalog/chrysler/le_baron/g_1987_3013/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/1987_Chrysler_Le_Baron_coupe.jpg/330px-1987_Chrysler_Le_Baron_coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_Chrysler_Le_Baron_coupe.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Distancerunner15",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "chrysler/lhs/1",
       "name": "Chrysler LHS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/lhs/g_1993_10422/"
+      "source": "https://www.drom.ru/catalog/chrysler/lhs/g_1993_10422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/1st_Chrysler_LHS.jpg/330px-1st_Chrysler_LHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_Chrysler_LHS.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/lhs/2",
       "name": "Chrysler LHS, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/lhs/g_1998_3016/"
+      "source": "https://www.drom.ru/catalog/chrysler/lhs/g_1998_3016/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/1999-2001_Chrysler_LHS_--_10-04-2010.jpg/330px-1999-2001_Chrysler_LHS_--_10-04-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2001_Chrysler_LHS_--_10-04-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/neon/1",
       "name": "Chrysler Neon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/neon/g_1994_7113/"
+      "source": "https://www.drom.ru/catalog/chrysler/neon/g_1994_7113/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/1996_Chrysler_Neon_LX_sedan_%2816248096067%29.jpg/330px-1996_Chrysler_Neon_LX_sedan_%2816248096067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Chrysler_Neon_LX_sedan_(16248096067).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/neon/2",
       "name": "Chrysler Neon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/neon/g_1999_3017/"
+      "source": "https://www.drom.ru/catalog/chrysler/neon/g_1999_3017/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%2700-%2701_Chrysler_Neon_%28Orange_Julep_%2708%29.JPG/330px-%2700-%2701_Chrysler_Neon_%28Orange_Julep_%2708%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2700-%2701_Chrysler_Neon_(Orange_Julep_%2708).JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "chrysler/new_yorker/2",
       "name": "Chrysler New Yorker, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1946_18996/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1946_18996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/1948_Chrysler_New_Yorker_Coupe_%2827773088756%29.jpg/330px-1948_Chrysler_New_Yorker_Coupe_%2827773088756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1948_Chrysler_New_Yorker_Coupe_(27773088756).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/new_yorker/3",
       "name": "Chrysler New Yorker, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1949_19002/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1949_19002/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/1949_Chrysler_New_Yorker_Town_%26_Country_Conv._Coup%C3%A9_%28C46N%29.jpg/330px-1949_Chrysler_New_Yorker_Town_%26_Country_Conv._Coup%C3%A9_%28C46N%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1949_Chrysler_New_Yorker_Town_%26_Country_Conv._Coup%C3%A9_(C46N).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "chrysler/new_yorker/4",
       "name": "Chrysler New Yorker, 4 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1954_19037/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1954_19037/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1955_Chrysler_New_Yorker_Deluxe_%289338758237%29.jpg/330px-1955_Chrysler_New_Yorker_Deluxe_%289338758237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1955_Chrysler_New_Yorker_Deluxe_(9338758237).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/new_yorker/5",
       "name": "Chrysler New Yorker, 5 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1956_19073/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1956_19073/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1957_Chrysler_New_Yorker_2-Door_Hardtop_%281957%29.jpg/330px-1957_Chrysler_New_Yorker_2-Door_Hardtop_%281957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1957_Chrysler_New_Yorker_2-Door_Hardtop_(1957).jpg",
+      "license": "CC BY 2.0",
+      "author": "SG2012",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/new_yorker/6",
       "name": "Chrysler New Yorker, 6 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1959_19090/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1959_19090/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1960_Chrysler_New_Yorker_2_door_Hardtop_%2813530584763%29_%28cropped%29.jpg/330px-1960_Chrysler_New_Yorker_2_door_Hardtop_%2813530584763%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1960_Chrysler_New_Yorker_2_door_Hardtop_(13530584763)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/new_yorker/7",
       "name": "Chrysler New Yorker, 7 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1964_19114/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1964_19114/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chrysler_New_Yorker%2C_1965_%2824795482927%29.jpg/330px-Chrysler_New_Yorker%2C_1965_%2824795482927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker,_1965_(24795482927).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Triple-green",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "chrysler/new_yorker/8",
       "name": "Chrysler New Yorker, 8 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1968_19125/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1968_19125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chrysler_New_Yorker%2C_Hardtop_Coupe%2C_1970_%2828041364379%29.jpg/330px-Chrysler_New_Yorker%2C_Hardtop_Coupe%2C_1970_%2828041364379%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker,_Hardtop_Coupe,_1970_(28041364379).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Triple-green",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "chrysler/new_yorker/9",
       "name": "Chrysler New Yorker, 9 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1973_19144/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1973_19144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Chrysler_New_Yorker_Brougham_2d_Hardtop_%28Orange_Julep_2010%29.jpg/330px-Chrysler_New_Yorker_Brougham_2d_Hardtop_%28Orange_Julep_2010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker_Brougham_2d_Hardtop_(Orange_Julep_2010).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "chrysler/new_yorker/10",
       "name": "Chrysler New Yorker, 10 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1978_19152/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1978_19152/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/1979_Chrysler_New_Yorker_%287405338516%29.jpg/330px-1979_Chrysler_New_Yorker_%287405338516%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Chrysler_New_Yorker_(7405338516).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/new_yorker/11",
       "name": "Chrysler New Yorker, 11 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1981_19153/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1981_19153/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/1982_Chrysler_Fifth_Avenue_1.24.18.jpg/330px-1982_Chrysler_Fifth_Avenue_1.24.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Chrysler_Fifth_Avenue_1.24.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/new_yorker/12",
       "name": "Chrysler New Yorker, 12 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1983_12412/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1983_12412/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Chrysler_New_Yorker_1_--_11-25-2009.jpg/330px-Chrysler_New_Yorker_1_--_11-25-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker_1_--_11-25-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/new_yorker/13",
       "name": "Chrysler New Yorker, 13 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1987_12403/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1987_12403/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1990_Chrysler_New_Yorker_Landau_in_Black_Cherry%2C_Front_Left%2C_06-17-2022.jpg/330px-1990_Chrysler_New_Yorker_Landau_in_Black_Cherry%2C_Front_Left%2C_06-17-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1990_Chrysler_New_Yorker_Landau_in_Black_Cherry,_Front_Left,_06-17-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/new_yorker/14",
       "name": "Chrysler New Yorker, 14 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1993_3018/"
+      "source": "https://www.drom.ru/catalog/chrysler/new_yorker/g_1993_3018/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/LHSbright.jpg/330px-LHSbright.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LHSbright.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Karrmann",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "chrysler/newport/1",
       "name": "Chrysler Newport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1960_17846/"
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1960_17846/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1962_Chrysler_-_Flickr_-_dave_7_%281%29.jpg/330px-1962_Chrysler_-_Flickr_-_dave_7_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Chrysler_-_Flickr_-_dave_7_(1).jpg",
+      "license": "CC BY 2.0",
+      "author": "dave_7 from Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/newport/2",
       "name": "Chrysler Newport, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1964_17856/"
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1964_17856/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/1965_Chrysler_Newport_2_door_Hardtop_%2830614432597%29.jpg/330px-1965_Chrysler_Newport_2_door_Hardtop_%2830614432597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Chrysler_Newport_2_door_Hardtop_(30614432597).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/newport/3",
       "name": "Chrysler Newport, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1968_17872/"
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1968_17872/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/1969_Chrysler_Newport_Custom_in_Mystic_Gold%2C_Front_Right%2C_08-14-2022.jpg/330px-1969_Chrysler_Newport_Custom_in_Mystic_Gold%2C_Front_Right%2C_08-14-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969_Chrysler_Newport_Custom_in_Mystic_Gold,_Front_Right,_08-14-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/newport/4",
       "name": "Chrysler Newport, 4 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1973_17883/"
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1973_17883/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/1974_Chrysler_Newport_%2827849936871%29.jpg/330px-1974_Chrysler_Newport_%2827849936871%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Chrysler_Newport_(27849936871).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/newport/5",
       "name": "Chrysler Newport, 5 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1978_17889/"
+      "source": "https://www.drom.ru/catalog/chrysler/newport/g_1978_17889/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/79-81_Chrysler_Newport.jpg/330px-79-81_Chrysler_Newport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:79-81_Chrysler_Newport.jpg",
+      "license": "Public domain",
+      "author": "Taxiguy57"
     },
     {
       "id": "chrysler/pacifica/1",
       "name": "Chrysler Pacifica, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/pacifica/g_2003_3021/"
+      "source": "https://www.drom.ru/catalog/chrysler/pacifica/g_2003_3021/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2004-2006_Chrysler_Pacifica_--_03-21-2012.JPG/330px-2004-2006_Chrysler_Pacifica_--_03-21-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2006_Chrysler_Pacifica_--_03-21-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/pacifica/2",
       "name": "Chrysler Pacifica, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/pacifica/g_2016_7875/"
+      "source": "https://www.drom.ru/catalog/chrysler/pacifica/g_2016_7875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2020_Chrysler_Pacifica_Touring-L_in_Bright_White%2C_front_left.jpg/330px-2020_Chrysler_Pacifica_Touring-L_in_Bright_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Chrysler_Pacifica_Touring-L_in_Bright_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "chrysler/prowler/1",
       "name": "Chrysler Prowler, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/prowler/g_2001_3022/"
+      "source": "https://www.drom.ru/catalog/chrysler/prowler/g_2001_3022/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2002_Chrysler_Prowler%2C_Front_Right%2C_08-03-2021.jpg/330px-2002_Chrysler_Prowler%2C_Front_Right%2C_08-03-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Chrysler_Prowler,_Front_Right,_08-03-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/pt_cruiser/1",
       "name": "Chrysler PT Cruiser, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/pt_cruiser/g_2004_12616/"
+      "source": "https://www.drom.ru/catalog/chrysler/pt_cruiser/g_2004_12616/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chrysler_PT_Cruiser_Convertible_rear_20080517.jpg/330px-Chrysler_PT_Cruiser_Convertible_rear_20080517.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_PT_Cruiser_Convertible_rear_20080517.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "chrysler/saratoga/4",
       "name": "Chrysler Saratoga, 4 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/saratoga/g_1989_3025/"
+      "source": "https://www.drom.ru/catalog/chrysler/saratoga/g_1989_3025/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/1995_Chrysler_Saratoga_%283966783990%29.jpg/330px-1995_Chrysler_Saratoga_%283966783990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Chrysler_Saratoga_(3966783990).jpg",
+      "license": "CC BY 2.0",
+      "author": "Spanish Coches",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "chrysler/sebring/1",
       "name": "Chrysler Sebring, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_1995_3490/"
+      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_1995_3490/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1995-1996_Chrysler_Sebring_LX_coupe.jpg/330px-1995-1996_Chrysler_Sebring_LX_coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995-1996_Chrysler_Sebring_LX_coupe.jpg",
+      "license": "Public domain",
+      "author": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you!"
     },
     {
       "id": "chrysler/sebring/2",
       "name": "Chrysler Sebring, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_2000_9024/"
+      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_2000_9024/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/01-03_Chrysler_Sebring_sedan_2.jpg/330px-01-03_Chrysler_Sebring_sedan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:01-03_Chrysler_Sebring_sedan_2.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/sebring/3",
       "name": "Chrysler Sebring, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_2007_9033/"
+      "source": "https://www.drom.ru/catalog/chrysler/sebring/g_2007_9033/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Chrysler_Sebring_convertible_%28third_generation_-_JS%29_top_down_white_2of3.jpg/330px-Chrysler_Sebring_convertible_%28third_generation_-_JS%29_top_down_white_2of3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Sebring_convertible_(third_generation_-_JS)_top_down_white_2of3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "CZmarlin — Christopher Ziemnowicz — a photo credit is required if this image is used anywhere other than Wikipedia.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/stratus/1",
       "name": "Chrysler Stratus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/stratus/g_1995_3029/"
+      "source": "https://www.drom.ru/catalog/chrysler/stratus/g_1995_3029/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/1997_Chrysler_Stratus_Cabriolet.jpg/330px-1997_Chrysler_Stratus_Cabriolet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Chrysler_Stratus_Cabriolet.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "GerdeeX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/town_country/2",
       "name": "Chrysler Town and Country, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_1990_10499/"
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_1990_10499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2nd-Chrysler-Town-and-Country.jpg/330px-2nd-Chrysler-Town-and-Country.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd-Chrysler-Town-and-Country.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/town_country/3",
       "name": "Chrysler Town and Country, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_1995_10500/"
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_1995_10500/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Chrysler_Town_and_Country_SWB_--_07-09-2009.jpg/330px-Chrysler_Town_and_Country_SWB_--_07-09-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Town_and_Country_SWB_--_07-09-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/town_country/4",
       "name": "Chrysler Town and Country, 4 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_2000_10504/"
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_2000_10504/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/05-07_Chrysler_Town_and_Country_LX_1.jpg/330px-05-07_Chrysler_Town_and_Country_LX_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:05-07_Chrysler_Town_and_Country_LX_1.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/town_country/5",
       "name": "Chrysler Town and Country, 5 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_2007_10506/"
+      "source": "https://www.drom.ru/catalog/chrysler/town_country/g_2007_10506/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2008_Chrysler_Town_%26_Country_LX.jpg/330px-2008_Chrysler_Town_%26_Country_LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Chrysler_Town_%26_Country_LX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/vision/1",
       "name": "Chrysler Vision, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/vision/g_1992_3031/"
+      "source": "https://www.drom.ru/catalog/chrysler/vision/g_1992_3031/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Chrysler_Vision_Solec_Street_Warsaw_Poland-1.jpg/330px-Chrysler_Vision_Solec_Street_Warsaw_Poland-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Vision_Solec_Street_Warsaw_Poland-1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here . Thank you!",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "chrysler/voyager/1",
       "name": "Chrysler Voyager, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1988_7149/"
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1988_7149/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/VoyagerIEuropeLeft.jpg/330px-VoyagerIEuropeLeft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VoyagerIEuropeLeft.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Fridolin freudenfett (Peter Kuley)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "chrysler/voyager/2",
       "name": "Chrysler Voyager, 2 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1991_7148/"
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1991_7148/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Chrysler_Voyager_SE.JPG/330px-Chrysler_Voyager_SE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Voyager_SE.JPG",
+      "license": "CC BY 3.0",
+      "author": "Me",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "chrysler/voyager/3",
       "name": "Chrysler Voyager, 3 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1995_9027/"
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_1995_9027/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2000_Chrysler_Voyager%2C_front_left%2C_09-06-2025.jpg/330px-2000_Chrysler_Voyager%2C_front_left%2C_09-06-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Chrysler_Voyager,_front_left,_09-06-2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "chrysler/voyager/4",
       "name": "Chrysler Voyager, 4 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_2000_9028/"
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_2000_9028/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2001-2003_Chrysler_Voyager_--_04-10-2011.jpg/330px-2001-2003_Chrysler_Voyager_--_04-10-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2003_Chrysler_Voyager_--_04-10-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "chrysler/voyager/6",
       "name": "Chrysler Voyager, 6 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_2019_18873/"
+      "source": "https://www.drom.ru/catalog/chrysler/voyager/g_2019_18873/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2020_Chrysler_Voyager_%28crop%29.jpg/330px-2020_Chrysler_Voyager_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Chrysler_Voyager_(crop).jpg",
+      "license": "CC BY 4.0",
+      "author": "NNXST",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "chrysler/ypsilon/1",
       "name": "Chrysler Ypsilon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/chrysler/ypsilon/g_2012_15260/"
+      "source": "https://www.drom.ru/catalog/chrysler/ypsilon/g_2012_15260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Chrysler_Ypsilon_Gold.jpg/330px-Chrysler_Ypsilon_Gold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chrysler_Ypsilon_Gold.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

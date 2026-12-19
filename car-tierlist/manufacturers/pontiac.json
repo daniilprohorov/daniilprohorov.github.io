@@ -4,277 +4,533 @@
     {
       "id": "pontiac/6000/1",
       "name": "Pontiac 6000, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/6000/g_1982_3152/"
+      "source": "https://www.drom.ru/catalog/pontiac/6000/g_1982_3152/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pontiac_6000.jpg/330px-Pontiac_6000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pontiac_6000.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "pontiac/aztek/1",
       "name": "Pontiac Aztek, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/aztek/g_2000_15049/"
+      "source": "https://www.drom.ru/catalog/pontiac/aztek/g_2000_15049/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2002-05_Pontiac_Aztek.jpg/330px-2002-05_Pontiac_Aztek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002-05_Pontiac_Aztek.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/bonneville/1",
       "name": "Pontiac Bonneville, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1957_21264/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1957_21264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/1957_Pontiac_Bonneville%2C_front_right%2C_06-16-2024.jpg/330px-1957_Pontiac_Bonneville%2C_front_right%2C_06-16-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1957_Pontiac_Bonneville,_front_right,_06-16-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/bonneville/2",
       "name": "Pontiac Bonneville, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1957_21266/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1957_21266/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1958_Pontiac_Bonneville_photo2.JPG/330px-1958_Pontiac_Bonneville_photo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1958_Pontiac_Bonneville_photo2.JPG",
+      "license": "CC0",
+      "author": "AlfvanBeem",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "pontiac/bonneville/3",
       "name": "Pontiac Bonneville, 3 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1958_21269/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1958_21269/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/60_Pontiac_Bonneville_%28cropped%29.jpg/330px-60_Pontiac_Bonneville_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:60_Pontiac_Bonneville_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/bonneville/4",
       "name": "Pontiac Bonneville, 4 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1960_21281/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1960_21281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/1962_Pontiac_Bonneville_Convertible.jpg/330px-1962_Pontiac_Bonneville_Convertible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Pontiac_Bonneville_Convertible.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Pat Durkin",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "pontiac/bonneville/5",
       "name": "Pontiac Bonneville, 5 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1964_21358/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1964_21358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/1965_Pontiac_Bonneville_%2813924689508%29.jpg/330px-1965_Pontiac_Bonneville_%2813924689508%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Pontiac_Bonneville_(13924689508).jpg",
+      "license": "CC BY 2.0",
+      "author": "GPS 56 from New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/bonneville/6",
       "name": "Pontiac Bonneville, 6 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1970_21410/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1970_21410/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/1976_Pontiac_Bonneville_%2829596036185%29.jpg/330px-1976_Pontiac_Bonneville_%2829596036185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1976_Pontiac_Bonneville_(29596036185).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/bonneville/7",
       "name": "Pontiac Bonneville, 7 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1976_21430/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1976_21430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1977_Pontiac_Bonneville_Brougham_%2814926282269%29.jpg/330px-1977_Pontiac_Bonneville_Brougham_%2814926282269%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Pontiac_Bonneville_Brougham_(14926282269).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/bonneville/8",
       "name": "Pontiac Bonneville, 8 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1981_21450/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1981_21450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/6th_Pontiac_Bonneville.jpg/330px-6th_Pontiac_Bonneville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:6th_Pontiac_Bonneville.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/bonneville/9",
       "name": "Pontiac Bonneville, 9 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1986_21460/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1986_21460/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/1989_Pontiac_Bonneville_LE%2C_front_left.jpg/330px-1989_Pontiac_Bonneville_LE%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Pontiac_Bonneville_LE,_front_left.jpg",
+      "license": "Public domain",
+      "author": "Wjcollier07 at English Wikipedia"
     },
     {
       "id": "pontiac/bonneville/10",
       "name": "Pontiac Bonneville, 10 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1991_10401/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1991_10401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1992-1993_Pontiac_Bonneville.jpg/330px-1992-1993_Pontiac_Bonneville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1993_Pontiac_Bonneville.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/bonneville/11",
       "name": "Pontiac Bonneville, 11 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1999_3154/"
+      "source": "https://www.drom.ru/catalog/pontiac/bonneville/g_1999_3154/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pontiac_Bonneville_GXP.jpg/330px-Pontiac_Bonneville_GXP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pontiac_Bonneville_GXP.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/fiero/1",
       "name": "Pontiac Fiero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/fiero/g_1983_3164/"
+      "source": "https://www.drom.ru/catalog/pontiac/fiero/g_1983_3164/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fiero88.JPG/330px-Fiero88.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fiero88.JPG",
+      "license": "Public domain",
+      "author": "Jonrev at English Wikipedia"
     },
     {
       "id": "pontiac/firebird/1",
       "name": "Pontiac Firebird, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1967_15268/"
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1967_15268/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/1967_Pontiac_Firebird_400_%2830250531103%29_%28cropped%29.jpg/330px-1967_Pontiac_Firebird_400_%2830250531103%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1967_Pontiac_Firebird_400_(30250531103)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Riley from Christchurch, New Zealand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/firebird/2",
       "name": "Pontiac Firebird, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1969_15281/"
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1969_15281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/El_Dorado%2C_KS_67042%2C_USA_-_panoramio_%2837%29.jpg/330px-El_Dorado%2C_KS_67042%2C_USA_-_panoramio_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:El_Dorado,_KS_67042,_USA_-_panoramio_(37).jpg",
+      "license": "CC BY 3.0",
+      "author": "Eric Friedebach",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "pontiac/firebird/3",
       "name": "Pontiac Firebird, 3 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1982_15289/"
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1982_15289/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/20th_Anniversary_Turbo_TransAm_Convertible_august_2009_9%2C000_original_miles.png/330px-20th_Anniversary_Turbo_TransAm_Convertible_august_2009_9%2C000_original_miles.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20th_Anniversary_Turbo_TransAm_Convertible_august_2009_9,000_original_miles.png",
+      "license": "CC BY-SA 3.0",
+      "author": "Spiritofecstasy",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "pontiac/firebird/4",
       "name": "Pontiac Firebird, 4 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1992_3165/"
+      "source": "https://www.drom.ru/catalog/pontiac/firebird/g_1992_3165/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1993-97_Pontiac_Firebird.jpg/330px-1993-97_Pontiac_Firebird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-97_Pontiac_Firebird.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/g6/1",
       "name": "Pontiac G6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/g6/g_2005_3156/"
+      "source": "https://www.drom.ru/catalog/pontiac/g6/g_2005_3156/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pontiac_G6.jpg/330px-Pontiac_G6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pontiac_G6.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/grand_am/1",
       "name": "Pontiac Grand Am, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1972_14982/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1972_14982/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/1974_Pontiac_Grand_Am_two-door_Hardtop_in_red%2C_front_right.jpg/330px-1974_Pontiac_Grand_Am_two-door_Hardtop_in_red%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Pontiac_Grand_Am_two-door_Hardtop_in_red,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "pontiac/grand_am/2",
       "name": "Pontiac Grand Am, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1977_14992/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1977_14992/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pontiac_Grand_Am_-_27827328355.jpg/330px-Pontiac_Grand_Am_-_27827328355.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pontiac_Grand_Am_-_27827328355.jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/grand_am/3",
       "name": "Pontiac Grand Am, 3 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1984_12233/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1984_12233/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/89-91_Pontiac_Grand_Am_LE_coupe.jpg/330px-89-91_Pontiac_Grand_Am_LE_coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:89-91_Pontiac_Grand_Am_LE_coupe.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/grand_am/4",
       "name": "Pontiac Grand Am, 4 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1991_12227/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1991_12227/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/96-98_Pontiac_Grand_Am_SE.png/330px-96-98_Pontiac_Grand_Am_SE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:96-98_Pontiac_Grand_Am_SE.png",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/grand_am/5",
       "name": "Pontiac Grand Am, 5 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1998_3159/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_am/g_1998_3159/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2003_Pontiac_Grand_Am_SE1_Sedan_in_Galaxy_Silver_Metallic%2C_Front_Right%2C_10-12-2022.jpg/330px-2003_Pontiac_Grand_Am_SE1_Sedan_in_Galaxy_Silver_Metallic%2C_Front_Right%2C_10-12-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Pontiac_Grand_Am_SE1_Sedan_in_Galaxy_Silver_Metallic,_Front_Right,_10-12-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/grand_prix/1",
       "name": "Pontiac Grand Prix, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1961_15323/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1961_15323/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/1962_Pontiac_Grand_Prix_in_red.jpg/330px-1962_Pontiac_Grand_Prix_in_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Pontiac_Grand_Prix_in_red.jpg",
+      "license": "CC BY 2.0",
+      "author": "Dave Parker from Tracy, CA, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/grand_prix/2",
       "name": "Pontiac Grand Prix, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1964_15334/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1964_15334/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1965_Pontiac_Grand_Prix_2_door_Hardtop_%2830327950914%29.jpg/330px-1965_Pontiac_Grand_Prix_2_door_Hardtop_%2830327950914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Pontiac_Grand_Prix_2_door_Hardtop_(30327950914).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/grand_prix/3",
       "name": "Pontiac Grand Prix, 3 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1968_20578/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1968_20578/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/PontiacGrandPrixSJ.jpg/330px-PontiacGrandPrixSJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:PontiacGrandPrixSJ.jpg",
+      "license": "CC BY 2.0",
+      "author": "dave_7",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/grand_prix/4",
       "name": "Pontiac Grand Prix, 4 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1972_20629/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1972_20629/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/1977_Pontiac_Grand_Prix_in_white%2C_front_right_%28Hershey_2019%29.jpg/330px-1977_Pontiac_Grand_Prix_in_white%2C_front_right_%28Hershey_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1977_Pontiac_Grand_Prix_in_white,_front_right_(Hershey_2019).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "pontiac/grand_prix/5",
       "name": "Pontiac Grand Prix, 5 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1977_20631/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1977_20631/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/1978_Pontiac_Grand_Prix_LJ%2C_front_left_%28Cruisin%27_the_River_Lowellville_Car_Show%2C_July_10th%2C_2023%29.jpg/330px-1978_Pontiac_Grand_Prix_LJ%2C_front_left_%28Cruisin%27_the_River_Lowellville_Car_Show%2C_July_10th%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Pontiac_Grand_Prix_LJ,_front_left_(Cruisin%27_the_River_Lowellville_Car_Show,_July_10th,_2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/grand_prix/6",
       "name": "Pontiac Grand Prix, 6 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1987_20658/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1987_20658/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/1989_Pontiac_Grand_Prix_SE%2C_07-22-2022.jpg/330px-1989_Pontiac_Grand_Prix_SE%2C_07-22-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Pontiac_Grand_Prix_SE,_07-22-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/grand_prix/7",
       "name": "Pontiac Grand Prix, 7 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1996_20663/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_1996_20663/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/1997_Pontiac_Grand_Prix_GT_coupe%2C_front_left%2C_09-09-2023.jpg/330px-1997_Pontiac_Grand_Prix_GT_coupe%2C_front_left%2C_09-09-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Pontiac_Grand_Prix_GT_coupe,_front_left,_09-09-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/grand_prix/8",
       "name": "Pontiac Grand Prix, 8 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_2004_3160/"
+      "source": "https://www.drom.ru/catalog/pontiac/grand_prix/g_2004_3160/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2004_Pontiac_Grand_Prix_--_NHTSA.jpg/330px-2004_Pontiac_Grand_Prix_--_NHTSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Pontiac_Grand_Prix_--_NHTSA.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "pontiac/gto/1",
       "name": "Pontiac GTO, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1963_15120/"
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1963_15120/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1966_Pontiac_GTO_%2814229809133%29_%28cropped%29.jpg/330px-1966_Pontiac_GTO_%2814229809133%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1966_Pontiac_GTO_(14229809133)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/gto/2",
       "name": "Pontiac GTO, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1967_15149/"
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1967_15149/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/69_Pontiac_GTO_%288941756859%29.jpg/330px-69_Pontiac_GTO_%288941756859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:69_Pontiac_GTO_(8941756859).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/gto/3",
       "name": "Pontiac GTO, 3 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1972_15158/"
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1972_15158/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/1973_Pontiac_GTO_%2827755484913%29.jpg/330px-1973_Pontiac_GTO_%2827755484913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Pontiac_GTO_(27755484913).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/gto/4",
       "name": "Pontiac GTO, 4 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1973_15159/"
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_1973_15159/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/1974_Pontiac_GTO_coupe%2C_front_left_%28Cruisin%27_the_River_Lowellville_Car_Cruise%2C_July_17%2C_2023%29.jpg/330px-1974_Pontiac_GTO_coupe%2C_front_left_%28Cruisin%27_the_River_Lowellville_Car_Cruise%2C_July_17%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Pontiac_GTO_coupe,_front_left_(Cruisin%27_the_River_Lowellville_Car_Cruise,_July_17,_2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/gto/5",
       "name": "Pontiac GTO, 5 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/gto/g_2003_15161/"
+      "source": "https://www.drom.ru/catalog/pontiac/gto/g_2003_15161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2006_Pontiac_GTO_%28cropped%29.jpg/330px-2006_Pontiac_GTO_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Pontiac_GTO_(cropped).jpg",
+      "license": "Public domain",
+      "author": "MyName ( Crossley1 ( talk ))"
     },
     {
       "id": "pontiac/lemans/1",
       "name": "Pontiac Lemans, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1961_20333/"
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1961_20333/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/1963_Pontiac_Tempest_LeMans_Convertible_%2827056278460%29_%28cropped%29.jpg/330px-1963_Pontiac_Tempest_LeMans_Convertible_%2827056278460%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_Pontiac_Tempest_LeMans_Convertible_(27056278460)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/lemans/2",
       "name": "Pontiac Lemans, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1963_20337/"
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1963_20337/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1965_Pontiac_Le_Mans_hardtop_coupe%2C_front_left%2C_09-30-2023.jpg/330px-1965_Pontiac_Le_Mans_hardtop_coupe%2C_front_left%2C_09-30-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Pontiac_Le_Mans_hardtop_coupe,_front_left,_09-30-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/lemans/3",
       "name": "Pontiac Lemans, 3 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1967_20378/"
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1967_20378/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1968_Pontiac_Le_Mans_Hardtop_Coupe.JPG/330px-1968_Pontiac_Le_Mans_Hardtop_Coupe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1968_Pontiac_Le_Mans_Hardtop_Coupe.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "GTHO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/lemans/4",
       "name": "Pontiac Lemans, 4 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1972_20532/"
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1972_20532/",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/1973_Pontiac_Lemans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Pontiac_Lemans.jpg",
+      "license": "CC0",
+      "author": "Cast3nr",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "pontiac/lemans/5",
       "name": "Pontiac Lemans, 5 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1977_20548/"
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1977_20548/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/1981_Pontiac_Le_Mans_two-door_coupe%2C_frL.jpg/330px-1981_Pontiac_Le_Mans_two-door_coupe%2C_frL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1981_Pontiac_Le_Mans_two-door_coupe,_frL.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "pontiac/lemans/6",
       "name": "Pontiac Lemans, 6 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1986_3172/"
+      "source": "https://www.drom.ru/catalog/pontiac/lemans/g_1986_3172/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1992_Pontiac_LeMans_SE_Sedan_in_Grey%2C_Front_Left.jpg/330px-1992_Pontiac_LeMans_SE_Sedan_in_Grey%2C_Front_Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Pontiac_LeMans_SE_Sedan_in_Grey,_Front_Left.jpg",
+      "license": "CC BY 2.0",
+      "author": "Mic from Reading - Berkshire, United Kingdom",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "pontiac/montana/1",
       "name": "Pontiac Montana, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/montana/g_1997_18988/"
+      "source": "https://www.drom.ru/catalog/pontiac/montana/g_1997_18988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/1st-Pontiac-Montana.jpg/330px-1st-Pontiac-Montana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Pontiac-Montana.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/montana/2",
       "name": "Pontiac Montana, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/montana/g_2004_3173/"
+      "source": "https://www.drom.ru/catalog/pontiac/montana/g_2004_3173/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pontiac_Montana_SV6_--_10-30-2009.jpg/330px-Pontiac_Montana_SV6_--_10-30-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pontiac_Montana_SV6_--_10-30-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/solstice/1",
       "name": "Pontiac Solstice, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/solstice/g_2008_15114/"
+      "source": "https://www.drom.ru/catalog/pontiac/solstice/g_2008_15114/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2009_Pontiac_Solstice_coupe%2C_front_left%2C_06-15-2024.jpg/330px-2009_Pontiac_Solstice_coupe%2C_front_left%2C_06-15-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Pontiac_Solstice_coupe,_front_left,_06-15-2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/sunbird/1",
       "name": "Pontiac Sunbird, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/sunbird/g_1975_14935/"
+      "source": "https://www.drom.ru/catalog/pontiac/sunbird/g_1975_14935/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/1978_Pontiac_Sunbird_Sport_Coupe.jpg/330px-1978_Pontiac_Sunbird_Sport_Coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1978_Pontiac_Sunbird_Sport_Coupe.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Interstellar07 at English Wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "pontiac/sunbird/2",
       "name": "Pontiac Sunbird, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/sunbird/g_1983_14932/"
+      "source": "https://www.drom.ru/catalog/pontiac/sunbird/g_1983_14932/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%2786_Sunbird_Coupe.jpg/330px-%2786_Sunbird_Coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2786_Sunbird_Coupe.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Bull-Doser",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "pontiac/sunfire/1",
       "name": "Pontiac Sunfire, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/sunfire/g_1994_3162/"
+      "source": "https://www.drom.ru/catalog/pontiac/sunfire/g_1994_3162/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/03-05_Pontiac_Sunfire.jpg/330px-03-05_Pontiac_Sunfire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:03-05_Pontiac_Sunfire.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/torrent/1",
       "name": "Pontiac Torrent, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/torrent/g_2005_3175/"
+      "source": "https://www.drom.ru/catalog/pontiac/torrent/g_2005_3175/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pontiac_Torrent_--_08-28-2009.jpg/330px-Pontiac_Torrent_--_08-28-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pontiac_Torrent_--_08-28-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/trans_sport/1",
       "name": "Pontiac Trans Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/trans_sport/g_1989_10392/"
+      "source": "https://www.drom.ru/catalog/pontiac/trans_sport/g_1989_10392/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/90-93_Pontiac_Trans_Sport.jpg/330px-90-93_Pontiac_Trans_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:90-93_Pontiac_Trans_Sport.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/trans_sport/2",
       "name": "Pontiac Trans Sport, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/trans_sport/g_1996_3174/"
+      "source": "https://www.drom.ru/catalog/pontiac/trans_sport/g_1996_3174/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Pontiac_Trans_Sport.jpg/330px-Pontiac_Trans_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Pontiac_Trans_Sport.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "pontiac/vibe/1",
       "name": "Pontiac Vibe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/vibe/g_2002_6047/"
+      "source": "https://www.drom.ru/catalog/pontiac/vibe/g_2002_6047/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/03-04_Pontiac_Vibe.jpg/330px-03-04_Pontiac_Vibe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:03-04_Pontiac_Vibe.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "pontiac/vibe/2",
       "name": "Pontiac Vibe, 2 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/vibe/g_2008_1903/"
+      "source": "https://www.drom.ru/catalog/pontiac/vibe/g_2008_1903/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2010_Pontiac_Vibe_1.8L_in_Ultra_White%2C_Front_Left%2C_2020-10-16.jpg/330px-2010_Pontiac_Vibe_1.8L_in_Ultra_White%2C_Front_Left%2C_2020-10-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Pontiac_Vibe_1.8L_in_Ultra_White,_Front_Left,_2020-10-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "pontiac/wave/1",
       "name": "Pontiac Wave, 1 поколение",
-      "source": "https://www.drom.ru/catalog/pontiac/wave/g_2004_15554/"
+      "source": "https://www.drom.ru/catalog/pontiac/wave/g_2004_15554/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2005_Pontiac_Wave%2C_Rear_Right%2C_08-03-2021.jpg/330px-2005_Pontiac_Wave%2C_Rear_Right%2C_08-03-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Pontiac_Wave,_Rear_Right,_08-03-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

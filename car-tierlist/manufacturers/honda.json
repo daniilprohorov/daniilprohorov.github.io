@@ -9,97 +9,186 @@
     {
       "id": "honda/1300/1",
       "name": "Honda 1300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/1300/g_1970_3900/"
+      "source": "https://www.drom.ru/catalog/honda/1300/g_1970_3900/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/H1300c_7s.JPG/330px-H1300c_7s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:H1300c_7s.JPG",
+      "license": "Public domain",
+      "author": "intrac_rt_si"
     },
     {
       "id": "honda/accord/1",
       "name": "Honda Accord, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_1977_7661/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1977_7661/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Honda_Accord_Mk1_%2818794188379%29_%28cropped%29.jpg/330px-Honda_Accord_Mk1_%2818794188379%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Accord_Mk1_(18794188379)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Kieran White from Manchester, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/accord/2",
       "name": "Honda Accord, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_1981_7657/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1981_7657/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/1983Accord.jpg/330px-1983Accord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983Accord.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Nslsmith at en.wikipedia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/accord/3",
       "name": "Honda Accord, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_1985_7655/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1985_7655/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/1988_Honda_Accord_LX-i_in_Misty_Beige_Metallic.jpg/330px-1988_Honda_Accord_LX-i_in_Misty_Beige_Metallic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Honda_Accord_LX-i_in_Misty_Beige_Metallic.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "ArroganceandAccords",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/accord/4",
       "name": "Honda Accord, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_1990_67/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1990_67/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/1991_Honda_Accord_EX_in_Pewter_Gray_Metallic%2C_Front_Right%2C_07-15-2022.jpg/330px-1991_Honda_Accord_EX_in_Pewter_Gray_Metallic%2C_Front_Right%2C_07-15-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Honda_Accord_EX_in_Pewter_Gray_Metallic,_Front_Right,_07-15-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/accord/5",
       "name": "Honda Accord, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_1994_68/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1994_68/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/1993-1995_Honda_Accord_EXi_sedan_%282011-06-15%29.jpg/330px-1993-1995_Honda_Accord_EXi_sedan_%282011-06-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-1995_Honda_Accord_EXi_sedan_(2011-06-15).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/accord/6",
       "name": "Honda Accord, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_1998_9081/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_1998_9081/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Honda_Accord_2.0_1998.jpg/330px-Honda_Accord_2.0_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Accord_2.0_1998.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "honda/accord/7",
       "name": "Honda Accord, 7 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_2002_5047/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2002_5047/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2003-2005_Honda_Accord_Euro_sedan_%282011-07-17%29.jpg/330px-2003-2005_Honda_Accord_Euro_sedan_%282011-07-17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2005_Honda_Accord_Euro_sedan_(2011-07-17).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/accord/8",
       "name": "Honda Accord, 8 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_2008_5052/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2008_5052/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2008-2011_Honda_Accord_Euro_sedan_%282011-06-15%29_01.jpg/330px-2008-2011_Honda_Accord_Euro_sedan_%282011-06-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2011_Honda_Accord_Euro_sedan_(2011-06-15)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/accord/9",
       "name": "Honda Accord, 9 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_2012_1992/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2012_1992/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2014_Honda_Accord_2.4_i-VTEC_sedan_%282016-01-07%29_01.jpg/330px-2014_Honda_Accord_2.4_i-VTEC_sedan_%282016-01-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Honda_Accord_2.4_i-VTEC_sedan_(2016-01-07)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/accord/10",
       "name": "Honda Accord, 10 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_2019_10988/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2019_10988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2018_Honda_Accord_front_4.1.18.jpg/330px-2018_Honda_Accord_front_4.1.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Honda_Accord_front_4.1.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/accord/11",
       "name": "Honda Accord, 11 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord/g_2023_19346/"
+      "source": "https://www.drom.ru/catalog/honda/accord/g_2023_19346/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2023_Honda_Accord_EX_in_Platinum_White_Pearl%2C_front_right%2C_04-26-2025.jpg/330px-2023_Honda_Accord_EX_in_Platinum_White_Pearl%2C_front_right%2C_04-26-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Platinum_White_Pearl,_front_right,_04-26-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/accord_inspire/1",
       "name": "Honda Accord Inspire, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/accord_inspire/g_1989_72/"
+      "source": "https://www.drom.ru/catalog/honda/accord_inspire/g_1989_72/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Honda_Inspire_in_Black%2C_front_left.jpg/330px-Honda_Inspire_in_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Inspire_in_Black,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/acty/1",
       "name": "Honda Acty, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/acty/g_1977_15915/"
+      "source": "https://www.drom.ru/catalog/honda/acty/g_1977_15915/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Honda_Acty_Sdx_truck.jpg/330px-Honda_Acty_Sdx_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Acty_Sdx_truck.jpg",
+      "license": "CC BY 2.0",
+      "author": "Joshin Yamada from Portland, USA; cropped by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/acty/2",
       "name": "Honda Acty, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/acty/g_1988_15435/"
+      "source": "https://www.drom.ru/catalog/honda/acty/g_1988_15435/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2nd_Honda_Acty.JPG/330px-2nd_Honda_Acty.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Honda_Acty.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/acty/3",
       "name": "Honda Acty, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/acty/g_1999_1121/"
+      "source": "https://www.drom.ru/catalog/honda/acty/g_1999_1121/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Honda_Acty_Track_1999.jpg/330px-Honda_Acty_Track_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Acty_Track_1999.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/airwave/1",
       "name": "Honda Airwave, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/airwave/g_2005_850/"
+      "source": "https://www.drom.ru/catalog/honda/airwave/g_2005_850/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2005-2008_Honda_Airwave.jpg/330px-2005-2008_Honda_Airwave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2008_Honda_Airwave.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "honda/ascot/1",
       "name": "Honda Ascot, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/ascot/g_1989_73/"
+      "source": "https://www.drom.ru/catalog/honda/ascot/g_1989_73/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/CB_Honda_Ascot_%28cropped%29.jpg/330px-CB_Honda_Ascot_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CB_Honda_Ascot_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/ascot/2",
       "name": "Honda Ascot, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/ascot/g_1993_74/"
+      "source": "https://www.drom.ru/catalog/honda/ascot/g_1993_74/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Honda_Ascot.jpg/330px-Honda_Ascot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Ascot.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "honda/ascot_innova/1",
@@ -134,7 +223,12 @@
     {
       "id": "honda/beat/1",
       "name": "Honda Beat, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/beat/g_1991_132/"
+      "source": "https://www.drom.ru/catalog/honda/beat/g_1991_132/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Honda_Beat_PP1_front.jpg/330px-Honda_Beat_PP1_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Beat_PP1_front.jpg",
+      "license": "CC BY 2.0",
+      "author": "Guyon from Richmond, VA, United States of America",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/breeze/1",
@@ -149,97 +243,186 @@
     {
       "id": "honda/capa/1",
       "name": "Honda Capa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/capa/g_1998_95/"
+      "source": "https://www.drom.ru/catalog/honda/capa/g_1998_95/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Honda_CAPA_001.JPG/330px-Honda_CAPA_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_CAPA_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/city/1",
       "name": "Honda City, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/city/g_1984_7070/"
+      "source": "https://www.drom.ru/catalog/honda/city/g_1984_7070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1983_Honda_City_R.jpg/330px-1983_Honda_City_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Honda_City_R.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/city/2",
       "name": "Honda City, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/city/g_1986_7071/"
+      "source": "https://www.drom.ru/catalog/honda/city/g_1986_7071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Honda_City_1988.jpg/330px-Honda_City_1988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_City_1988.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/city/3",
       "name": "Honda City, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/city/g_1996_6467/"
+      "source": "https://www.drom.ru/catalog/honda/city/g_1996_6467/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Honda_City_%28third_generation%29_%28front%29%2C_Kajang.jpg/330px-Honda_City_%28third_generation%29_%28front%29%2C_Kajang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_City_(third_generation)_(front),_Kajang.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:Two hundred percent .",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/city/4",
       "name": "Honda City, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/city/g_2002_6469/"
+      "source": "https://www.drom.ru/catalog/honda/city/g_2002_6469/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Honda_City_%28fourth_generation%29_%28front%29%2C_Serdang.jpg/330px-Honda_City_%28fourth_generation%29_%28front%29%2C_Serdang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_City_(fourth_generation)_(front),_Serdang.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "User:Two hundred percent .",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/city/5",
       "name": "Honda City, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/city/g_2008_7072/"
+      "source": "https://www.drom.ru/catalog/honda/city/g_2008_7072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2009_Honda_City_%28GM2_MY09%29_VTi-L_sedan_%282011-01-13%29.jpg/330px-2009_Honda_City_%28GM2_MY09%29_VTi-L_sedan_%282011-01-13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Honda_City_(GM2_MY09)_VTi-L_sedan_(2011-01-13).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/city/6",
       "name": "Honda City, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/city/g_2013_7073/"
+      "source": "https://www.drom.ru/catalog/honda/city/g_2013_7073/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Honda_City_1.5_LX_2016_%2833755304134%29.jpg/330px-Honda_City_1.5_LX_2016_%2833755304134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_City_1.5_LX_2016_(33755304134).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "honda/city/7",
       "name": "Honda City, 7 поколение",
-      "source": "https://www.drom.ru/catalog/honda/city/g_2019_25015/"
+      "source": "https://www.drom.ru/catalog/honda/city/g_2019_25015/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2022_Honda_City_1.5_GN2_%2820220317%29_01.jpg/330px-2022_Honda_City_1.5_GN2_%2820220317%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Honda_City_1.5_GN2_(20220317)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "オーバードライブ83",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic/1",
       "name": "Honda Civic, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_1972_15538/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1972_15538/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Honda_Civic_CVCC.jpg/330px-Honda_Civic_CVCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Civic_CVCC.jpg",
+      "license": "CC BY 2.0",
+      "author": "Kzaral [1]",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/civic/2",
       "name": "Honda Civic, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_1980_7675/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1980_7675/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Honda_Civic_arriving_Schaffen-Diest_2018.jpg/330px-Honda_Civic_arriving_Schaffen-Diest_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Civic_arriving_Schaffen-Diest_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic/3",
       "name": "Honda Civic, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_1983_7667/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1983_7667/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1987_Honda_Civic_%28AH%29_GL_hatchback_%282010-10-02%29.jpg/330px-1987_Honda_Civic_%28AH%29_GL_hatchback_%282010-10-02%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_Honda_Civic_(AH)_GL_hatchback_(2010-10-02).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/civic/4",
       "name": "Honda Civic, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_1987_108/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1987_108/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/1989_Honda_Civic_GL_sedan_%28front%29.jpg/330px-1989_Honda_Civic_GL_sedan_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Honda_Civic_GL_sedan_(front).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/civic/5",
       "name": "Honda Civic, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_1991_5526/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1991_5526/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/1992-1995_Honda_Civic_sedan_--_03-21-2012.JPG/330px-1992-1995_Honda_Civic_sedan_--_03-21-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1995_Honda_Civic_sedan_--_03-21-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/civic/6",
       "name": "Honda Civic, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_1996_15883/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_1996_15883/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/96-98_Honda_Civic_LX_sedan.jpg/330px-96-98_Honda_Civic_LX_sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:96-98_Honda_Civic_LX_sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/civic/7",
       "name": "Honda Civic, 7 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_2000_8409/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2000_8409/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2002_Honda_Civic_%28MY02%29_GLi_sedan_%282015-05-29%29_01.jpg/330px-2002_Honda_Civic_%28MY02%29_GLi_sedan_%282015-05-29%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Honda_Civic_(MY02)_GLi_sedan_(2015-05-29)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/civic/8",
       "name": "Honda Civic, 8 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_2005_980/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2005_980/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/06-08_Honda_Civic_Hybrid.jpg/330px-06-08_Honda_Civic_Hybrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:06-08_Honda_Civic_Hybrid.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/civic/9",
       "name": "Honda Civic, 9 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_2012_23329/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2012_23329/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2013_Honda_Civic_%28FB2_MY13%29_VTi-L_sedan_%282018-10-01%29_01.jpg/330px-2013_Honda_Civic_%28FB2_MY13%29_VTi-L_sedan_%282018-10-01%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Honda_Civic_(FB2_MY13)_VTi-L_sedan_(2018-10-01)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic/10",
       "name": "Honda Civic, 10 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_2017_7719/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2017_7719/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2017_Honda_Civic_SR_VTEC_1.0_Front.jpg/330px-2017_Honda_Civic_SR_VTEC_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Honda_Civic_SR_VTEC_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic/11",
       "name": "Honda Civic, 11 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic/g_2021_13881/"
+      "source": "https://www.drom.ru/catalog/honda/civic/g_2021_13881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2022_Honda_Civic_Touring_in_Lunar_Silver_Metallic%2C_Front_Left%2C_05-10-2022.jpg/330px-2022_Honda_Civic_Touring_in_Lunar_Silver_Metallic%2C_Front_Left%2C_05-10-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Honda_Civic_Touring_in_Lunar_Silver_Metallic,_Front_Left,_05-10-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic_ferio/1",
@@ -269,32 +452,62 @@
     {
       "id": "honda/civic_type_r/1",
       "name": "Honda Civic Type R, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_1997_7210/"
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_1997_7210/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1997_Honda_Civic_Type_R_%28EK9%29%2C_front_left.jpg/330px-1997_Honda_Civic_Type_R_%28EK9%29%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Honda_Civic_Type_R_(EK9),_front_left.jpg",
+      "license": "CC BY 2.0",
+      "author": "Guyon from Richmond, VA, United States of America",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/civic_type_r/2",
       "name": "Honda Civic Type R, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2001_9089/"
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2001_9089/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Honda_Civic_Type_R_001.JPG/330px-Honda_Civic_Type_R_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Civic_Type_R_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/civic_type_r/3",
       "name": "Honda Civic Type R, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2006_9093/"
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2006_9093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2008_Honda_Civic_Type-R_2.0_Front.jpg/330px-2008_Honda_Civic_Type-R_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Honda_Civic_Type-R_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic_type_r/4",
       "name": "Honda Civic Type R, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2015_3871/"
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2015_3871/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2017_Honda_Civic_Type-R_I-VTEC_2.0.jpg/330px-2017_Honda_Civic_Type-R_I-VTEC_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Honda_Civic_Type-R_I-VTEC_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic_type_r/5",
       "name": "Honda Civic Type R, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2017_7720/"
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2017_7720/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2018_Honda_Civic_GT_Type_R_VTEC_2.0_Front.jpg/330px-2018_Honda_Civic_GT_Type_R_VTEC_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Honda_Civic_GT_Type_R_VTEC_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/civic_type_r/6",
       "name": "Honda Civic Type R, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2022_15861/"
+      "source": "https://www.drom.ru/catalog/honda/civic_type_r/g_2022_15861/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2023_Honda_Civic_Type_R%2C_front_4.18.25.jpg/330px-2023_Honda_Civic_Type_R%2C_front_4.18.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Honda_Civic_Type_R,_front_4.18.25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/fcx_clarity/2",
@@ -304,92 +517,177 @@
     {
       "id": "honda/concerto/1",
       "name": "Honda Concerto, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/concerto/g_1988_101/"
+      "source": "https://www.drom.ru/catalog/honda/concerto/g_1988_101/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/1989_Honda_Concerto_%28MA2%29_EX-i_hatchback_%282015-07-14%29_01.jpg/330px-1989_Honda_Concerto_%28MA2%29_EX-i_hatchback_%282015-07-14%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Honda_Concerto_(MA2)_EX-i_hatchback_(2015-07-14)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/cr-v/1",
       "name": "Honda CR-V, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-v/g_1995_8447/"
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_1995_8447/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1996_Honda_CR-V_%28RD1%29%2C_front_right.jpg/330px-1996_Honda_CR-V_%28RD1%29%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Honda_CR-V_(RD1),_front_right.jpg",
+      "license": "CC BY 2.0",
+      "author": "Guyon from Richmond, VA, United States of America",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/cr-v/2",
       "name": "Honda CR-V, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2001_970/"
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2001_970/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2002_Honda_CR-V_%28RD7_MY02%29_Sport_wagon_%282015-07-09%29_01.jpg/330px-2002_Honda_CR-V_%28RD7_MY02%29_Sport_wagon_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Honda_CR-V_(RD7_MY02)_Sport_wagon_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/cr-v/3",
       "name": "Honda CR-V, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2007_1004/"
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2007_1004/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2007-2009_Honda_CR-V_%28RE_MY2007%29_Sport_wagon_01.jpg/330px-2007-2009_Honda_CR-V_%28RE_MY2007%29_Sport_wagon_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007-2009_Honda_CR-V_(RE_MY2007)_Sport_wagon_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/cr-v/4",
       "name": "Honda CR-V, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2012_1794/"
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2012_1794/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Honda_CR-V_2.2_i-DTEC_Lifestyle_%28IV%29_%E2%80%93_Frontansicht%2C_25._Januar_2014%2C_D%C3%BCsseldorf.jpg/330px-Honda_CR-V_2.2_i-DTEC_Lifestyle_%28IV%29_%E2%80%93_Frontansicht%2C_25._Januar_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_2.2_i-DTEC_Lifestyle_(IV)_%E2%80%93_Frontansicht,_25._Januar_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "honda/cr-v/5",
       "name": "Honda CR-V, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2016_7608/"
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2016_7608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2019_Honda_CR-V_EX_i-VTEC_1.5.jpg/330px-2019_Honda_CR-V_EX_i-VTEC_1.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Honda_CR-V_EX_i-VTEC_1.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/cr-v/6",
       "name": "Honda CR-V, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2024_20155/"
+      "source": "https://www.drom.ru/catalog/honda/cr-v/g_2024_20155/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Honda_CR-V_e-PHEV_Advance_Tech_2WD_%28VI%29_%E2%80%93_f_05052024.jpg/330px-Honda_CR-V_e-PHEV_Advance_Tech_2WD_%28VI%29_%E2%80%93_f_05052024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-PHEV_Advance_Tech_2WD_(VI)_%E2%80%93_f_05052024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "honda/cr-x/2",
       "name": "Honda CR-X, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-x/g_1987_52/"
+      "source": "https://www.drom.ru/catalog/honda/cr-x/g_1987_52/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/88-91_CRX.jpg/330px-88-91_CRX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:88-91_CRX.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/cr-x_delsol/1",
       "name": "Honda CR-X del Sol, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-x_delsol/g_1992_53/"
+      "source": "https://www.drom.ru/catalog/honda/cr-x_delsol/g_1992_53/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/1994_Honda_Civic_del_Sol_Si.jpg/330px-1994_Honda_Civic_del_Sol_Si.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Honda_Civic_del_Sol_Si.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/cr-z/1",
       "name": "Honda CR-Z, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/cr-z/g_2010_1245/"
+      "source": "https://www.drom.ru/catalog/honda/cr-z/g_2010_1245/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2014_Honda_CR-Z_Sport-T_i-VTEC_1.5_Front.jpg/330px-2014_Honda_CR-Z_Sport-T_i-VTEC_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Honda_CR-Z_Sport-T_i-VTEC_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/crider/1",
       "name": "Honda Crider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/crider/g_2013_17390/"
+      "source": "https://www.drom.ru/catalog/honda/crider/g_2013_17390/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/HONDA_CRIDER_FIRST_GENERATION_China_%288%29_%28cropped%29.jpg/330px-HONDA_CRIDER_FIRST_GENERATION_China_%288%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HONDA_CRIDER_FIRST_GENERATION_China_(8)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/crider/2",
       "name": "Honda Crider, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/crider/g_2018_17376/"
+      "source": "https://www.drom.ru/catalog/honda/crider/g_2018_17376/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2018_GAC-Honda_Crider_180_Turbo_%28front%29.jpg/330px-2018_GAC-Honda_Crider_180_Turbo_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_GAC-Honda_Crider_180_Turbo_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/crossroad/1",
       "name": "Honda Crossroad, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/crossroad/g_1993_9972/"
+      "source": "https://www.drom.ru/catalog/honda/crossroad/g_1993_9972/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/1994_Honda_Crossroad.jpg/330px-1994_Honda_Crossroad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Honda_Crossroad.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/crossroad/2",
       "name": "Honda Crossroad, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/crossroad/g_2007_1122/"
+      "source": "https://www.drom.ru/catalog/honda/crossroad/g_2007_1122/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2007_Honda_Crossroad_01.JPG/330px-2007_Honda_Crossroad_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Honda_Crossroad_01.JPG",
+      "license": "Public domain",
+      "author": "Hatsukari715"
     },
     {
       "id": "honda/crosstour/1",
       "name": "Honda Crosstour, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/crosstour/g_2009_1414/"
+      "source": "https://www.drom.ru/catalog/honda/crosstour/g_2009_1414/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2010_Honda_Accord_Crosstour_EX-L_4WD%2C_front_right%2C_11-13-2022.jpg/330px-2010_Honda_Accord_Crosstour_EX-L_4WD%2C_front_right%2C_11-13-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Honda_Accord_Crosstour_EX-L_4WD,_front_right,_11-13-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/domani/1",
       "name": "Honda Domani, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/domani/g_1992_128/"
+      "source": "https://www.drom.ru/catalog/honda/domani/g_1992_128/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Honda_Domani_1992.jpg/330px-Honda_Domani_1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Domani_1992.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/domani/2",
       "name": "Honda Domani, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/domani/g_1997_129/"
+      "source": "https://www.drom.ru/catalog/honda/domani/g_1997_129/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Honda_Domani_1997_1.jpg/330px-Honda_Domani_1997_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Domani_1997_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/e/1",
       "name": "Honda e, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/e/g_2020_11963/"
+      "source": "https://www.drom.ru/catalog/honda/e/g_2020_11963/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Honda_e_Advance_%E2%80%93_f_18102020.jpg/330px-Honda_e_Advance_%E2%80%93_f_18102020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_e_Advance_%E2%80%93_f_18102020.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "honda/e-np1/1",
@@ -409,7 +707,12 @@
     {
       "id": "honda/e-ns2/1",
       "name": "Honda e:NS2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/e-ns2/g_2023_20933/"
+      "source": "https://www.drom.ru/catalog/honda/e-ns2/g_2023_20933/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2024_Dongfeng-Honda_e%D7%83NS2_%28front%29.jpg/330px-2024_Dongfeng-Honda_e%D7%83NS2_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Dongfeng-Honda_e%D7%83NS2_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/e_ny1/1",
@@ -424,17 +727,32 @@
     {
       "id": "honda/element/1",
       "name": "Honda Element, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/element/g_2003_90/"
+      "source": "https://www.drom.ru/catalog/honda/element/g_2003_90/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/HondaElement-001.jpg/330px-HondaElement-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HondaElement-001.jpg",
+      "license": "CC BY 2.0",
+      "author": "phototram",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/elysion/1",
       "name": "Honda Elysion, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/elysion/g_2004_89/"
+      "source": "https://www.drom.ru/catalog/honda/elysion/g_2004_89/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Honda_ELYSION_G_AERO.JPG/330px-Honda_ELYSION_G_AERO.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_ELYSION_G_AERO.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/elysion/2",
       "name": "Honda Elysion, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/elysion/g_2015_20626/"
+      "source": "https://www.drom.ru/catalog/honda/elysion/g_2015_20626/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/HONDA_ELYSION_%28RC%29_CHINA_%2815%29_%28cropped%29.jpg/330px-HONDA_ELYSION_%28RC%29_CHINA_%2815%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HONDA_ELYSION_(RC)_CHINA_(15)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/envix/1",
@@ -449,7 +767,11 @@
     {
       "id": "honda/fit/1",
       "name": "Honda Fit, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/fit/g_2001_134/"
+      "source": "https://www.drom.ru/catalog/honda/fit/g_2001_134/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2001-2004_Honda_Fit.jpg/330px-2001-2004_Honda_Fit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2004_Honda_Fit.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "honda/fit/2",
@@ -479,22 +801,42 @@
     {
       "id": "honda/fr-v/1",
       "name": "Honda FR-V, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/fr-v/g_2005_975/"
+      "source": "https://www.drom.ru/catalog/honda/fr-v/g_2005_975/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2007_Honda_FR-V_ES_i-CTDi_2.2.jpg/330px-2007_Honda_FR-V_ES_i-CTDi_2.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Honda_FR-V_ES_i-CTDi_2.2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/freed/1",
       "name": "Honda Freed, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/freed/g_2008_1039/"
+      "source": "https://www.drom.ru/catalog/honda/freed/g_2008_1039/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2009-2011_Honda_Freed_E_1.5_GB3_%2820191020%29.jpg/330px-2009-2011_Honda_Freed_E_1.5_GB3_%2820191020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009-2011_Honda_Freed_E_1.5_GB3_(20191020).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "オーバードライブ83",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/freed/2",
       "name": "Honda Freed, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/freed/g_2016_7093/"
+      "source": "https://www.drom.ru/catalog/honda/freed/g_2016_7093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Honda_Freed_front.jpg/330px-Honda_Freed_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Freed_front.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/freed/3",
       "name": "Honda Freed, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/freed/g_2024_20521/"
+      "source": "https://www.drom.ru/catalog/honda/freed/g_2024_20521/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Honda_FREED_e-HEV_AIR_2WD%E3%83%BB6-Seater.jpg/330px-Honda_FREED_e-HEV_AIR_2WD%E3%83%BB6-Seater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_FREED_e-HEV_AIR_2WD%E3%83%BB6-Seater.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/freed_spike/1",
@@ -519,12 +861,22 @@
     {
       "id": "honda/hr-v/1",
       "name": "Honda HR-V, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/hr-v/g_1999_8805/"
+      "source": "https://www.drom.ru/catalog/honda/hr-v/g_1999_8805/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/1999_Honda_HR-V_Automatic_1.6_Front.jpg/330px-1999_Honda_HR-V_Automatic_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Honda_HR-V_Automatic_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/hr-v/2",
       "name": "Honda HR-V, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/hr-v/g_2014_24978/"
+      "source": "https://www.drom.ru/catalog/honda/hr-v/g_2014_24978/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2018_Honda_HR-V_VTi-S_wagon_%282018-08-27%29_01.jpg/330px-2018_Honda_HR-V_VTi-S_wagon_%282018-08-27%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Honda_HR-V_VTi-S_wagon_(2018-08-27)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/hr-v/3",
@@ -539,22 +891,41 @@
     {
       "id": "honda/insight/1",
       "name": "Honda Insight, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/insight/g_1999_77/"
+      "source": "https://www.drom.ru/catalog/honda/insight/g_1999_77/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/HondaInsight.jpg/330px-HondaInsight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HondaInsight.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "dave_7",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "honda/insight/2",
       "name": "Honda Insight, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/insight/g_2009_1030/"
+      "source": "https://www.drom.ru/catalog/honda/insight/g_2009_1030/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2nd_Honda_Insight_EX_--_05-13-2011.jpg/330px-2nd_Honda_Insight_EX_--_05-13-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Honda_Insight_EX_--_05-13-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/insight/3",
       "name": "Honda Insight, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/insight/g_2018_8995/"
+      "source": "https://www.drom.ru/catalog/honda/insight/g_2018_8995/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2020_Honda_Insight_Touring%2C_front_1.1.21.jpg/330px-2020_Honda_Insight_Touring%2C_front_1.1.21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Honda_Insight_Touring,_front_1.1.21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/insight/4",
       "name": "Honda Insight, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/insight/g_2026_24233/"
+      "source": "https://www.drom.ru/catalog/honda/insight/g_2026_24233/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Honda_INSIGHT_%28ZAA-RM7%29_front.jpg/330px-Honda_INSIGHT_%28ZAA-RM7%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_INSIGHT_(ZAA-RM7)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/inspire/1",
@@ -564,52 +935,98 @@
     {
       "id": "honda/inspire/2",
       "name": "Honda Inspire, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/inspire/g_1995_79/"
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_1995_79/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Honda_Inspire.jpg/330px-Honda_Inspire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Inspire.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "honda/inspire/3",
       "name": "Honda Inspire, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/inspire/g_1998_80/"
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_1998_80/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/3rd_generation_Honda_Inspire.jpg/330px-3rd_generation_Honda_Inspire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd_generation_Honda_Inspire.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "honda/inspire/4",
       "name": "Honda Inspire, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/inspire/g_2003_81/"
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2003_81/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Honda_Inspire_2003_1.jpg/330px-Honda_Inspire_2003_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Inspire_2003_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/inspire/5",
       "name": "Honda Inspire, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/inspire/g_2007_1173/"
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2007_1173/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2008_Honda_Inspire_01.JPG/330px-2008_Honda_Inspire_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Honda_Inspire_01.JPG",
+      "license": "Public domain",
+      "author": "Hatsukari715"
     },
     {
       "id": "honda/inspire/6",
       "name": "Honda Inspire, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/inspire/g_2018_19405/"
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2018_19405/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Honda_Inspire_CV_01_China_2019-04-03.jpg/330px-Honda_Inspire_CV_01_China_2019-04-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Inspire_CV_01_China_2019-04-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/inspire/7",
       "name": "Honda Inspire, 7 поколение",
-      "source": "https://www.drom.ru/catalog/honda/inspire/g_2023_19407/"
+      "source": "https://www.drom.ru/catalog/honda/inspire/g_2023_19407/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/HONDA_INSPIRE_%28CY%29_China_%285%29.jpg/330px-HONDA_INSPIRE_%28CY%29_China_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HONDA_INSPIRE_(CY)_China_(5).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/integra/1",
       "name": "Honda Integra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/integra/g_1985_6387/"
+      "source": "https://www.drom.ru/catalog/honda/integra/g_1985_6387/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/1989_Honda_Integra_%28DA3%29_SX16_3-door_hatchback_%282015-07-14%29_01.jpg/330px-1989_Honda_Integra_%28DA3%29_SX16_3-door_hatchback_%282015-07-14%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Honda_Integra_(DA3)_SX16_3-door_hatchback_(2015-07-14)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/integra/2",
       "name": "Honda Integra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/integra/g_1989_85/"
+      "source": "https://www.drom.ru/catalog/honda/integra/g_1989_85/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/1992_Honda_Integra_%28DA9%29_LS_hatchback_%2824674052289%29.jpg/330px-1992_Honda_Integra_%28DA9%29_LS_hatchback_%2824674052289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Honda_Integra_(DA9)_LS_hatchback_(24674052289).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/integra/3",
       "name": "Honda Integra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/integra/g_1993_86/"
+      "source": "https://www.drom.ru/catalog/honda/integra/g_1993_86/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Honda_Integra_1996_3door.jpg/330px-Honda_Integra_1996_3door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Integra_1996_3door.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/integra/4",
       "name": "Honda Integra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/integra/g_2001_84/"
+      "source": "https://www.drom.ru/catalog/honda/integra/g_2001_84/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Honda_integra_dc5_types_1_f_%28cropped%29.jpg/330px-Honda_integra_dc5_types_1_f_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_integra_dc5_types_1_f_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/integra/5",
@@ -639,17 +1056,31 @@
     {
       "id": "honda/jazz/2",
       "name": "Honda Jazz, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/jazz/g_2009_6929/"
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_2009_6929/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2008-2010_Honda_Jazz_%28GE%29_hatchback_%282011-10-25%29.jpg/330px-2008-2010_Honda_Jazz_%28GE%29_hatchback_%282011-10-25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2010_Honda_Jazz_(GE)_hatchback_(2011-10-25).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/jazz/3",
       "name": "Honda Jazz, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/jazz/g_2015_6095/"
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_2015_6095/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/2017_Honda_Jazz_EX_Navi_i-VTEC_CVT_1.3_Front.jpg/330px-2017_Honda_Jazz_EX_Navi_i-VTEC_CVT_1.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Honda_Jazz_EX_Navi_i-VTEC_CVT_1.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/jazz/4",
       "name": "Honda Jazz, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/jazz/g_2019_12754/"
+      "source": "https://www.drom.ru/catalog/honda/jazz/g_2019_12754/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2020_Honda_Jazz_SE_i-MMD_CVT_1.5_Front.jpg/330px-2020_Honda_Jazz_SE_i-MMD_CVT_1.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Honda_Jazz_SE_i-MMD_CVT_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/lagreat/1",
@@ -659,52 +1090,98 @@
     {
       "id": "honda/legend/1",
       "name": "Honda Legend, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/legend/g_1987_6698/"
+      "source": "https://www.drom.ru/catalog/honda/legend/g_1987_6698/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1989_Honda_Legend_%28KA4%29_sedan_%282015-07-15%29_01.jpg/330px-1989_Honda_Legend_%28KA4%29_sedan_%282015-07-15%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Honda_Legend_(KA4)_sedan_(2015-07-15)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/legend/2",
       "name": "Honda Legend, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/legend/g_1991_150/"
+      "source": "https://www.drom.ru/catalog/honda/legend/g_1991_150/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1994_Honda_Legend_%28KA7%29_sedan_%282010-09-23%29_01.jpg/330px-1994_Honda_Legend_%28KA7%29_sedan_%282010-09-23%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Honda_Legend_(KA7)_sedan_(2010-09-23)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/legend/3",
       "name": "Honda Legend, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/legend/g_1996_149/"
+      "source": "https://www.drom.ru/catalog/honda/legend/g_1996_149/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/1996-1998_Honda_Legend_%28KA9%29_sedan_%282011-05-26%29.jpg/330px-1996-1998_Honda_Legend_%28KA9%29_sedan_%282011-05-26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996-1998_Honda_Legend_(KA9)_sedan_(2011-05-26).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/legend/4",
       "name": "Honda Legend, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/legend/g_2004_973/"
+      "source": "https://www.drom.ru/catalog/honda/legend/g_2004_973/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2007_Honda_Legend.JPG/330px-2007_Honda_Legend.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Honda_Legend.JPG",
+      "license": "Public domain",
+      "author": "Hatsukari715"
     },
     {
       "id": "honda/legend/5",
       "name": "Honda Legend, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/legend/g_2015_3326/"
+      "source": "https://www.drom.ru/catalog/honda/legend/g_2015_3326/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2015-2018_Honda_Legend_Hybrid_EX_4WD_3.5_DAA-KC2_%2820220911%29.jpg/330px-2015-2018_Honda_Legend_Hybrid_EX_4WD_3.5_DAA-KC2_%2820220911%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015-2018_Honda_Legend_Hybrid_EX_4WD_3.5_DAA-KC2_(20220911).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "オーバードライブ83",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/life/1",
       "name": "Honda Life, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/life/g_1971_15489/"
+      "source": "https://www.drom.ru/catalog/honda/life/g_1971_15489/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Honda_Life_SA_Super_Deluxe.jpg/330px-Honda_Life_SA_Super_Deluxe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Life_SA_Super_Deluxe.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/life/2",
       "name": "Honda Life, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/life/g_1997_142/"
+      "source": "https://www.drom.ru/catalog/honda/life/g_1997_142/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Honda_Life_001.JPG/330px-Honda_Life_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Life_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "天然ガス",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/life/3",
       "name": "Honda Life, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/life/g_1998_143/"
+      "source": "https://www.drom.ru/catalog/honda/life/g_1998_143/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Honda_Life_1998.jpg/330px-Honda_Life_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Life_1998.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/life/4",
       "name": "Honda Life, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/life/g_2003_144/"
+      "source": "https://www.drom.ru/catalog/honda/life/g_2003_144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2003-2006_Honda_Life_D-Type.jpg/330px-2003-2006_Honda_Life_D-Type.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2006_Honda_Life_D-Type.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/life/5",
       "name": "Honda Life, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/life/g_2008_1106/"
+      "source": "https://www.drom.ru/catalog/honda/life/g_2008_1106/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Honda_Life_G_in_Sirius_Blue_Metallic%2C_front_left.jpg/330px-Honda_Life_G_in_Sirius_Blue_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Life_G_in_Sirius_Blue_Metallic,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/life/6",
@@ -719,7 +1196,12 @@
     {
       "id": "honda/logo/1",
       "name": "Honda Logo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/logo/g_1996_10066/"
+      "source": "https://www.drom.ru/catalog/honda/logo/g_1996_10066/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/1996_Honda_Logo_01.jpg/330px-1996_Honda_Logo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Honda_Logo_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/mn-v/1",
@@ -734,12 +1216,22 @@
     {
       "id": "honda/mobilio/1",
       "name": "Honda Mobilio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/mobilio/g_2001_140/"
+      "source": "https://www.drom.ru/catalog/honda/mobilio/g_2001_140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Honda_Mobilio_2001.JPG/330px-Honda_Mobilio_2001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Mobilio_2001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/mobilio/2",
       "name": "Honda Mobilio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/mobilio/g_2013_7024/"
+      "source": "https://www.drom.ru/catalog/honda/mobilio/g_2013_7024/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2016_Honda_Mobilio_E_%28Indonesia%29_front_view.jpg/330px-2016_Honda_Mobilio_E_%28Indonesia%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Honda_Mobilio_E_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Andra Febrian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/mobilio_spike/1",
@@ -749,22 +1241,42 @@
     {
       "id": "honda/n-box/1",
       "name": "Honda N-BOX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-box/g_2011_1525/"
+      "source": "https://www.drom.ru/catalog/honda/n-box/g_2011_1525/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2011-2012_Honda_N_BOX_G_L_Package.jpg/330px-2011-2012_Honda_N_BOX_G_L_Package.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011-2012_Honda_N_BOX_G_L_Package.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/n-box/2",
       "name": "Honda N-BOX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-box/g_2017_7714/"
+      "source": "https://www.drom.ru/catalog/honda/n-box/g_2017_7714/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2017-2020_Honda_N-BOX.jpg/330px-2017-2020_Honda_N-BOX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017-2020_Honda_N-BOX.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/n-box/3",
       "name": "Honda N-BOX, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-box/g_2023_18956/"
+      "source": "https://www.drom.ru/catalog/honda/n-box/g_2023_18956/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Honda_N-BOX_Fashion_Style.jpg/330px-Honda_N-BOX_Fashion_Style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_N-BOX_Fashion_Style.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/n_box_slash/1",
       "name": "Honda N-BOX Slash, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n_box_slash/g_2014_3508/"
+      "source": "https://www.drom.ru/catalog/honda/n_box_slash/g_2014_3508/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Honda_N-BOX_Slash.jpg/330px-Honda_N-BOX_Slash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_N-BOX_Slash.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/n-box_plus/1",
@@ -774,72 +1286,140 @@
     {
       "id": "honda/n-one/1",
       "name": "Honda N-ONE, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-one/g_2012_1940/"
+      "source": "https://www.drom.ru/catalog/honda/n-one/g_2012_1940/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Honda_N-One_in_Premium_Yellow_Pearl_II%2C_front_left.jpg/330px-Honda_N-One_in_Premium_Yellow_Pearl_II%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_N-One_in_Premium_Yellow_Pearl_II,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/n-one/2",
       "name": "Honda N-ONE, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-one/g_2020_12069/"
+      "source": "https://www.drom.ru/catalog/honda/n-one/g_2020_12069/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Honda_N-ONE_Original_2WD_%286BA-JG3%29_front.jpg/330px-Honda_N-ONE_Original_2WD_%286BA-JG3%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_N-ONE_Original_2WD_(6BA-JG3)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/n-van/1",
       "name": "Honda N-VAN, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-van/g_2018_8392/"
+      "source": "https://www.drom.ru/catalog/honda/n-van/g_2018_8392/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_front_right.jpg/330px-2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/n-wgn/1",
       "name": "Honda N-WGN, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-wgn/g_2013_2072/"
+      "source": "https://www.drom.ru/catalog/honda/n-wgn/g_2013_2072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Honda_N-WGN_G_%28DBA-JH1%29_front.jpg/330px-Honda_N-WGN_G_%28DBA-JH1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_N-WGN_G_(DBA-JH1)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/n-wgn/2",
       "name": "Honda N-WGN, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/n-wgn/g_2019_10121/"
+      "source": "https://www.drom.ru/catalog/honda/n-wgn/g_2019_10121/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Honda_N-WGN_%28JH3%29_in_Lunar_Silver_Metallic.jpg/330px-Honda_N-WGN_%28JH3%29_in_Lunar_Silver_Metallic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_N-WGN_(JH3)_in_Lunar_Silver_Metallic.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/nsx/1",
       "name": "Honda NSX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/nsx/g_1990_56/"
+      "source": "https://www.drom.ru/catalog/honda/nsx/g_1990_56/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/AcuraNSX-05-cropped.jpg/330px-AcuraNSX-05-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AcuraNSX-05-cropped.jpg",
+      "license": "CC BY 2.0",
+      "author": "Travis Rigel Lukas Hornung",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/nsx/2",
       "name": "Honda NSX, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/nsx/g_2017_6956/"
+      "source": "https://www.drom.ru/catalog/honda/nsx/g_2017_6956/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2019_Honda_NSX_Auto.jpg/330px-2019_Honda_NSX_Auto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Honda_NSX_Auto.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/odyssey/1",
       "name": "Honda Odyssey, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/odyssey/g_1994_91/"
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_1994_91/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/1996_Honda_Odyssey_van_%282015-08-07%29_01.jpg/330px-1996_Honda_Odyssey_van_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Honda_Odyssey_van_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/odyssey/2",
       "name": "Honda Odyssey, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/odyssey/g_1999_92/"
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_1999_92/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2000-2002_Honda_Odyssey_van_%282011-11-17%29_01.jpg/330px-2000-2002_Honda_Odyssey_van_%282011-11-17%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2002_Honda_Odyssey_van_(2011-11-17)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/odyssey/3",
       "name": "Honda Odyssey, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2003_93/"
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2003_93/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/HONDA_ODYSSEY_%28RB1%2CRB2%29_China_%2815%29_%28cropped%29.jpg/330px-HONDA_ODYSSEY_%28RB1%2CRB2%29_China_%2815%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HONDA_ODYSSEY_(RB1,RB2)_China_(15)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/odyssey/4",
       "name": "Honda Odyssey, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2008_1162/"
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2008_1162/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2008%E2%80%932011_Honda_Odyssey_Absolute_in_Premium_White_Pearl%2C_front_left.jpg/330px-2008%E2%80%932011_Honda_Odyssey_Absolute_in_Premium_White_Pearl%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008%E2%80%932011_Honda_Odyssey_Absolute_in_Premium_White_Pearl,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/odyssey/5",
       "name": "Honda Odyssey, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2013_2070/"
+      "source": "https://www.drom.ru/catalog/honda/odyssey/g_2013_2070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/HONDA_ODYSSEY_RC_China_%2826%29_%28cropped%29.jpg/330px-HONDA_ODYSSEY_RC_China_%2826%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HONDA_ODYSSEY_RC_China_(26)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/orthia/1",
       "name": "Honda Orthia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/orthia/g_1996_94/"
+      "source": "https://www.drom.ru/catalog/honda/orthia/g_1996_94/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Honda_Orthia.jpg/330px-Honda_Orthia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Orthia.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/p7/1",
       "name": "Honda P7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/p7/g_2024_22438/"
+      "source": "https://www.drom.ru/catalog/honda/p7/g_2024_22438/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Honda_Ye_P7_003.jpg/330px-Honda_Ye_P7_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Ye_P7_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/partner/1",
@@ -854,112 +1434,215 @@
     {
       "id": "honda/passport/1",
       "name": "Honda Passport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/passport/g_1993_12721/"
+      "source": "https://www.drom.ru/catalog/honda/passport/g_1993_12721/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/1st-Honda-Passport.jpg/330px-1st-Honda-Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st-Honda-Passport.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/passport/2",
       "name": "Honda Passport, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/passport/g_1997_12722/"
+      "source": "https://www.drom.ru/catalog/honda/passport/g_1997_12722/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Honda_Passport_V6.jpg/330px-Honda_Passport_V6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Passport_V6.jpg",
+      "license": "CC BY 2.0",
+      "author": "dave_7 from Lethbridge, Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/passport/3",
       "name": "Honda Passport, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/passport/g_2018_12723/"
+      "source": "https://www.drom.ru/catalog/honda/passport/g_2018_12723/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2019_Honda_Passport_EX-L_3.5L%2C_front_8.27.19.jpg/330px-2019_Honda_Passport_EX-L_3.5L%2C_front_8.27.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Honda_Passport_EX-L_3.5L,_front_8.27.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/passport/4",
       "name": "Honda Passport, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/passport/g_2024_21635/"
+      "source": "https://www.drom.ru/catalog/honda/passport/g_2024_21635/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2025_Honda_Passport_TrailSport%2C_front_4.26.25.jpg/330px-2025_Honda_Passport_TrailSport%2C_front_4.26.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Honda_Passport_TrailSport,_front_4.26.25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/pilot/1",
       "name": "Honda Pilot, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/pilot/g_2002_6497/"
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2002_6497/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2003-2005_Honda_Pilot_--_10-19-2011.jpg/330px-2003-2005_Honda_Pilot_--_10-19-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2005_Honda_Pilot_--_10-19-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/pilot/2",
       "name": "Honda Pilot, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/pilot/g_2008_6930/"
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2008_6930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2011_Honda_Pilot_--_LX_NHTSA.jpg/330px-2011_Honda_Pilot_--_LX_NHTSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Honda_Pilot_--_LX_NHTSA.jpg",
+      "license": "Public domain",
+      "author": "U.S. National Highway Traffic Safety Administration"
     },
     {
       "id": "honda/pilot/3",
       "name": "Honda Pilot, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/pilot/g_2016_4745/"
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2016_4745/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Honda_Pilot_%28third_generation%29_DSC_6080.jpg/330px-Honda_Pilot_%28third_generation%29_DSC_6080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Pilot_(third_generation)_DSC_6080.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/pilot/4",
       "name": "Honda Pilot, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/pilot/g_2022_16660/"
+      "source": "https://www.drom.ru/catalog/honda/pilot/g_2022_16660/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2023_Honda_Pilot_Touring%2C_front.jpg/330px-2023_Honda_Pilot_Touring%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Honda_Pilot_Touring,_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/prelude/1",
       "name": "Honda Prelude, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/prelude/g_1978_7665/"
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1978_7665/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Honda_Prelude_1978.jpg/330px-Honda_Prelude_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Prelude_1978.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rikita",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/prelude/2",
       "name": "Honda Prelude, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/prelude/g_1982_7664/"
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1982_7664/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/1984_Honda_Prelude_EX_coupe_%2818235608554%29.jpg/330px-1984_Honda_Prelude_EX_coupe_%2818235608554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984_Honda_Prelude_EX_coupe_(18235608554).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/prelude/3",
       "name": "Honda Prelude, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/prelude/g_1987_136/"
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1987_136/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/1988_Honda_Prelude_Si_4WS_coupe_%282015-08-07%29_01.jpg/330px-1988_Honda_Prelude_Si_4WS_coupe_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Honda_Prelude_Si_4WS_coupe_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/prelude/4",
       "name": "Honda Prelude, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/prelude/g_1991_137/"
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1991_137/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1996_Honda_Prelude_Si_coupe_%282015-07-09%29_01.jpg/330px-1996_Honda_Prelude_Si_coupe_%282015-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Honda_Prelude_Si_coupe_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "honda/prelude/5",
       "name": "Honda Prelude, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/prelude/g_1996_9082/"
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_1996_9082/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/1997_Honda_Prelude_Si_%28cropped%29.jpg/330px-1997_Honda_Prelude_Si_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Honda_Prelude_Si_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "tdm911",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "honda/prelude/6",
       "name": "Honda Prelude, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/prelude/g_2025_23246/"
+      "source": "https://www.drom.ru/catalog/honda/prelude/g_2025_23246/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Honda_Prelude_e-HEV_Advance_%28VI%29_%E2%80%93_f_03042026.jpg/330px-Honda_Prelude_e-HEV_Advance_%28VI%29_%E2%80%93_f_03042026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Prelude_e-HEV_Advance_(VI)_%E2%80%93_f_03042026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "honda/prologue/1",
       "name": "Honda Prologue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/prologue/g_2024_20580/"
+      "source": "https://www.drom.ru/catalog/honda/prologue/g_2024_20580/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2024_Honda_Prologue_Touring%2C_front_7.11.25.jpg/330px-2024_Honda_Prologue_Touring%2C_front_7.11.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Honda_Prologue_Touring,_front_7.11.25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/quint/1",
       "name": "Honda Quint, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/quint/g_1980_20478/"
+      "source": "https://www.drom.ru/catalog/honda/quint/g_1980_20478/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1983_Honda_Quintet_1.6_01.jpg/330px-1983_Honda_Quintet_1.6_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Honda_Quintet_1.6_01.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/rafaga/1",
       "name": "Honda Rafaga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/rafaga/g_1993_147/"
+      "source": "https://www.drom.ru/catalog/honda/rafaga/g_1993_147/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Honda_Rafaga.jpg/330px-Honda_Rafaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Rafaga.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/ridgeline/1",
       "name": "Honda Ridgeline, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/ridgeline/g_2005_3469/"
+      "source": "https://www.drom.ru/catalog/honda/ridgeline/g_2005_3469/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2006-2008_Honda_Ridgeline.jpg/330px-2006-2008_Honda_Ridgeline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2008_Honda_Ridgeline.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "honda/ridgeline/2",
       "name": "Honda Ridgeline, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/ridgeline/g_2015_13625/"
+      "source": "https://www.drom.ru/catalog/honda/ridgeline/g_2015_13625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/2017_Honda_Ridgeline_RTL-FWD.jpg/330px-2017_Honda_Ridgeline_RTL-FWD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_RTL-FWD.jpg",
+      "license": "Public domain",
+      "author": "User:McChizzle"
     },
     {
       "id": "honda/s-mx/1",
       "name": "Honda S-MX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/s-mx/g_1996_57/"
+      "source": "https://www.drom.ru/catalog/honda/s-mx/g_1996_57/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Honda_S_MX_1999.jpg/330px-Honda_S_MX_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_S_MX_1999.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/s2000/1",
       "name": "Honda S2000, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/s2000/g_1999_9083/"
+      "source": "https://www.drom.ru/catalog/honda/s2000/g_1999_9083/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/HondaS2000-004.jpg/330px-HondaS2000-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HondaS2000-004.jpg",
+      "license": "CC BY 2.5",
+      "author": "Rich Niewiroski Jr.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
     },
     {
       "id": "honda/s660/1",
       "name": "Honda S660, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/s660/g_2015_3596/"
+      "source": "https://www.drom.ru/catalog/honda/s660/g_2015_3596/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2015_Honda_S660.jpg/330px-2015_Honda_S660.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Honda_S660.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/s7/1",
@@ -974,7 +1657,12 @@
     {
       "id": "honda/saber/2",
       "name": "Honda Saber, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/saber/g_1998_123/"
+      "source": "https://www.drom.ru/catalog/honda/saber/g_1998_123/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Honda_Saber_UA4_2_%28cropped%29.jpg/330px-Honda_Saber_UA4_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Saber_UA4_2_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/shuttle/1",
@@ -989,42 +1677,80 @@
     {
       "id": "honda/stepwgn/1",
       "name": "Honda Stepwgn, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_1996_117/"
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_1996_117/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Honda_Step_WGN_001_%28cropped%29.jpg/330px-Honda_Step_WGN_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Step_WGN_001_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/stepwgn/2",
       "name": "Honda Stepwgn, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2001_118/"
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2001_118/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Honda_StepWGN_2001.JPG/330px-Honda_StepWGN_2001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_StepWGN_2001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/stepwgn/3",
       "name": "Honda Stepwgn, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2005_851/"
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2005_851/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/2005-2007_Honda_Step_WGN.jpg/330px-2005-2007_Honda_Step_WGN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2007_Honda_Step_WGN.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "honda/stepwgn/4",
       "name": "Honda Stepwgn, 4 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2009_1163/"
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2009_1163/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/4th_generation_Honda_Step_WGN_%28cropped%29.jpg/330px-4th_generation_Honda_Step_WGN_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:4th_generation_Honda_Step_WGN_(cropped).jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "honda/stepwgn/5",
       "name": "Honda Stepwgn, 5 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2015_3618/"
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2015_3618/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2015_Honda_Stepwgn_%28front%29.jpg/330px-2015_Honda_Stepwgn_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Honda_Stepwgn_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/stepwgn/6",
       "name": "Honda Stepwgn, 6 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2022_14842/"
+      "source": "https://www.drom.ru/catalog/honda/stepwgn/g_2022_14842/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Honda_Step_WGN_e_HEV_Air_RP8.jpg/330px-Honda_Step_WGN_e_HEV_Air_RP8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Step_WGN_e_HEV_Air_RP8.jpg",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/stream/1",
       "name": "Honda Stream, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stream/g_2000_7870/"
+      "source": "https://www.drom.ru/catalog/honda/stream/g_2000_7870/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2000%E2%80%932003_Honda_Stream_1.7_L_in_Shoreline_Beige_Metallic%2C_front_left.jpg/330px-2000%E2%80%932003_Honda_Stream_1.7_L_in_Shoreline_Beige_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000%E2%80%932003_Honda_Stream_1.7_L_in_Shoreline_Beige_Metallic,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/stream/2",
       "name": "Honda Stream, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/stream/g_2006_1161/"
+      "source": "https://www.drom.ru/catalog/honda/stream/g_2006_1161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2006-2009_Honda_Stream.jpg/330px-2006-2009_Honda_Stream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2009_Honda_Stream.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/street/1",
@@ -1044,17 +1770,32 @@
     {
       "id": "honda/today/1",
       "name": "Honda Today, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/today/g_1985_8881/"
+      "source": "https://www.drom.ru/catalog/honda/today/g_1985_8881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1985-1988_Honda_Today_G.jpg/330px-1985-1988_Honda_Today_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985-1988_Honda_Today_G.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "honda/today/2",
       "name": "Honda Today, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/today/g_1993_125/"
+      "source": "https://www.drom.ru/catalog/honda/today/g_1993_125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Honda_Today_011.JPG/330px-Honda_Today_011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Today_011.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/torneo/1",
       "name": "Honda Torneo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/torneo/g_1997_127/"
+      "source": "https://www.drom.ru/catalog/honda/torneo/g_1997_127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Honda_Torneo.jpg/330px-Honda_Torneo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Torneo.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/ur-v/1",
@@ -1064,7 +1805,12 @@
     {
       "id": "honda/vamos/2",
       "name": "Honda Vamos, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/vamos/g_1999_130/"
+      "source": "https://www.drom.ru/catalog/honda/vamos/g_1999_130/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Honda_Vamos_1999.jpg/330px-Honda_Vamos_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Vamos_1999.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/vamos_hobio/1",
@@ -1089,17 +1835,32 @@
     {
       "id": "honda/vigor/2",
       "name": "Honda Vigor, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/vigor/g_1985_7199/"
+      "source": "https://www.drom.ru/catalog/honda/vigor/g_1985_7199/",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Honda_Vigor_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Vigor_Front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Tomopolta",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "honda/vigor/3",
       "name": "Honda Vigor, 3 поколение",
-      "source": "https://www.drom.ru/catalog/honda/vigor/g_1989_133/"
+      "source": "https://www.drom.ru/catalog/honda/vigor/g_1989_133/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/1991_Honda_Vigor_%28CB5%29.jpg/330px-1991_Honda_Vigor_%28CB5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Honda_Vigor_(CB5).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "NZ Car Freak",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "honda/wr-v/2",
       "name": "Honda WR-V, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/wr-v/g_2023_19609/"
+      "source": "https://www.drom.ru/catalog/honda/wr-v/g_2023_19609/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Honda_WR-V_1.5_i-VTEC_E_%28II%29_%E2%80%93_f_20032025.jpg/330px-Honda_WR-V_1.5_i-VTEC_E_%28II%29_%E2%80%93_f_20032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_WR-V_1.5_i-VTEC_E_(II)_%E2%80%93_f_20032025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "honda/x-nv/1",
@@ -1119,22 +1880,42 @@
     {
       "id": "honda/z/1",
       "name": "Honda Z, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/z/g_1970_11318/"
+      "source": "https://www.drom.ru/catalog/honda/z/g_1970_11318/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Honda_600.jpg/330px-Honda_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_600.jpg",
+      "license": "CC BY 2.0",
+      "author": "ocean yamaha",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "honda/z/2",
       "name": "Honda Z, 2 поколение",
-      "source": "https://www.drom.ru/catalog/honda/z/g_1998_59/"
+      "source": "https://www.drom.ru/catalog/honda/z/g_1998_59/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Honda_Z_1998.JPG/330px-Honda_Z_1998.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Z_1998.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/zest/1",
       "name": "Honda Zest, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/zest/g_2006_1078/"
+      "source": "https://www.drom.ru/catalog/honda/zest/g_2006_1078/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Honda_Zest_001_%28cropped%29.JPG/330px-Honda_Zest_001_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_Zest_001_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "honda/zr-v/1",
       "name": "Honda ZR-V, 1 поколение",
-      "source": "https://www.drom.ru/catalog/honda/zr-v/g_2022_15803/"
+      "source": "https://www.drom.ru/catalog/honda/zr-v/g_2022_15803/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Honda_ZR-V_e-HEV_Advance_%E2%80%93_f_14072024.jpg/330px-Honda_ZR-V_e-HEV_Advance_%E2%80%93_f_14072024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Honda_ZR-V_e-HEV_Advance_%E2%80%93_f_14072024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     }
   ]
 }

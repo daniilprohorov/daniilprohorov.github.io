@@ -4,112 +4,219 @@
     {
       "id": "suzuki/across/1",
       "name": "Suzuki Across, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/across/g_2020_18309/"
+      "source": "https://www.drom.ru/catalog/suzuki/across/g_2020_18309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2020_Suzuki_Across_E-Four_2.5.jpg/330px-2020_Suzuki_Across_E-Four_2.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_Across_E-Four_2.5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/across/2",
       "name": "Suzuki Across, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/across/g_2026_24116/"
+      "source": "https://www.drom.ru/catalog/suzuki/across/g_2026_24116/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Suzuki_Across_%28XA60%29_Auto_Zuerich_2026_IMG_8517.jpg/330px-Suzuki_Across_%28XA60%29_Auto_Zuerich_2026_IMG_8517.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Across_(XA60)_Auto_Zuerich_2026_IMG_8517.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/aerio/1",
       "name": "Suzuki Aerio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/aerio/g_2001_581/"
+      "source": "https://www.drom.ru/catalog/suzuki/aerio/g_2001_581/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/02-04_Suzuki_Aerio_sedan.jpg/330px-02-04_Suzuki_Aerio_sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:02-04_Suzuki_Aerio_sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "suzuki/alivio/1",
       "name": "Suzuki Alivio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alivio/g_2014_24734/"
+      "source": "https://www.drom.ru/catalog/suzuki/alivio/g_2014_24734/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Suzuki_Alivio_01_China_2017-03-19.jpg/330px-Suzuki_Alivio_01_China_2017-03-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alivio_01_China_2017-03-19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/alto/1",
       "name": "Suzuki Alto, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1979_18157/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1979_18157/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Suzuki_Alto_101.JPG/330px-Suzuki_Alto_101.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_101.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/alto/2",
       "name": "Suzuki Alto, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1984_18153/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1984_18153/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Suzuki_Alto_Juna.jpg/330px-Suzuki_Alto_Juna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_Juna.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/alto/3",
       "name": "Suzuki Alto, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1988_562/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1988_562/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_front_right.jpg/330px-Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_five-door_(CN21S)_in_Dark_Silver_Metallic,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/alto/4",
       "name": "Suzuki Alto, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1994_563/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1994_563/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Suzuki_Alto_1994.jpg/330px-Suzuki_Alto_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_1994.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/alto/5",
       "name": "Suzuki Alto, 5 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1998_10084/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_1998_10084/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Suzuki_Alto_003.JPG/330px-Suzuki_Alto_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_003.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/alto/6",
       "name": "Suzuki Alto, 6 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2004_874/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2004_874/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2004-2006_Suzuki_Alto_HA24S.jpg/330px-2004-2006_Suzuki_Alto_HA24S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2006_Suzuki_Alto_HA24S.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/alto/7",
       "name": "Suzuki Alto, 7 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2009_1148/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2009_1148/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/7th_Suzuki_Alto.jpg/330px-7th_Suzuki_Alto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:7th_Suzuki_Alto.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/alto/8",
       "name": "Suzuki Alto, 8 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2014_3533/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2014_3533/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2018-2020_Suzuki_Alto_X.jpg/330px-2018-2020_Suzuki_Alto_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018-2020_Suzuki_Alto_X.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/alto/9",
       "name": "Suzuki Alto, 9 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2021_14608/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto/g_2021_14608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Suzuki_Alto_HA37S_A.jpg/330px-Suzuki_Alto_HA37S_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_HA37S_A.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/alto_lapin/1",
       "name": "Suzuki Alto Lapin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2002_1084/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2002_1084/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2002_Suzuki_Alto-Lapin_01.jpg/330px-2002_Suzuki_Alto-Lapin_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Suzuki_Alto-Lapin_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/alto_lapin/2",
       "name": "Suzuki Alto Lapin, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2008_1149/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2008_1149/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Suzuki_Alto_Lapin_X_2009-2013_%281%29.jpg/330px-Suzuki_Alto_Lapin_X_2009-2013_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_Lapin_X_2009-2013_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/alto_lapin/3",
       "name": "Suzuki Alto Lapin, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2015_3713/"
+      "source": "https://www.drom.ru/catalog/suzuki/alto_lapin/g_2015_3713/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2015-2022_Suzuki_Alto_Lapin_X.jpg/330px-2015-2022_Suzuki_Alto_Lapin_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015-2022_Suzuki_Alto_Lapin_X.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/baleno/1",
       "name": "Suzuki Baleno, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_1995_2315/"
+      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_1995_2315/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Suzuki_Baleno_front_20071004.jpg/330px-Suzuki_Baleno_front_20071004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Baleno_front_20071004.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/baleno/2",
       "name": "Suzuki Baleno, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_2016_4163/"
+      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_2016_4163/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2017_Suzuki_Baleno_SZ3_Dualjet_1.2_Front.jpg/330px-2017_Suzuki_Baleno_SZ3_Dualjet_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Baleno_SZ3_Dualjet_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/baleno/3",
       "name": "Suzuki Baleno, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_2022_17527/"
+      "source": "https://www.drom.ru/catalog/suzuki/baleno/g_2022_17527/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_front_view.jpg/330px-2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Baleno_Alpha_(India)_front_view.jpg",
+      "license": "CC BY 3.0",
+      "author": "Milind Kwatra",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "suzuki/cappuccino/1",
       "name": "Suzuki Cappuccino, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cappuccino/g_1991_582/"
+      "source": "https://www.drom.ru/catalog/suzuki/cappuccino/g_1991_582/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Suzuki_Cappuccino_%28EA11R%29_%2791_%281%29.jpg/330px-Suzuki_Cappuccino_%28EA11R%29_%2791_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Cappuccino_(EA11R)_%2791_(1).jpg",
+      "license": "CC0",
+      "author": "Oq10pass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/cara/1",
       "name": "Suzuki Cara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cara/g_1993_587/"
+      "source": "https://www.drom.ru/catalog/suzuki/cara/g_1993_587/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Suzuki_Cara.jpg/330px-Suzuki_Cara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Cara.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/carry_van/1",
       "name": "Suzuki Carry Van, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1964_18301/"
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1964_18301/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/1964_Suzuki_Carry-Van_01.jpg/330px-1964_Suzuki_Carry-Van_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Suzuki_Carry-Van_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/carry_van/2",
@@ -124,82 +231,160 @@
     {
       "id": "suzuki/carry_van/4",
       "name": "Suzuki Carry Van, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1969_18298/"
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1969_18298/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Suzuki_Carry_Van_401.JPG/330px-Suzuki_Carry_Van_401.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_Van_401.JPG",
+      "license": "CC BY 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "suzuki/carry_van/5",
       "name": "Suzuki Carry Van, 5 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1972_18297/"
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1972_18297/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/SuzukiCarry5thvan.jpg/330px-SuzukiCarry5thvan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SuzukiCarry5thvan.jpg",
+      "license": "Public domain",
+      "author": "Ypy31"
     },
     {
       "id": "suzuki/carry_van/6",
       "name": "Suzuki Carry Van, 6 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1976_18296/"
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1976_18296/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/1979_Suzuki_Carry_ST80V_%28Chile%29.jpg/330px-1979_Suzuki_Carry_ST80V_%28Chile%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Suzuki_Carry_ST80V_(Chile).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "suzuki/carry_van/7",
       "name": "Suzuki Carry Van, 7 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1979_18295/"
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1979_18295/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Suzuki_Carry_ST-90_1980.jpg/330px-Suzuki_Carry_ST-90_1980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Carry_ST-90_1980.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "suzuki/carry_van/9",
       "name": "Suzuki Carry Van, 9 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1991_10795/"
+      "source": "https://www.drom.ru/catalog/suzuki/carry_van/g_1991_10795/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/10th_generation_Suzuki_Carry_Van.jpg/330px-10th_generation_Suzuki_Carry_Van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:10th_generation_Suzuki_Carry_Van.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/celerio/2",
       "name": "Suzuki Celerio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/celerio/g_2014_2318/"
+      "source": "https://www.drom.ru/catalog/suzuki/celerio/g_2014_2318/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Suzuki_Celerio_1.0_Club_%E2%80%93_Frontansicht%2C_26._Juli_2015%2C_D%C3%BCsseldorf.jpg/330px-Suzuki_Celerio_1.0_Club_%E2%80%93_Frontansicht%2C_26._Juli_2015%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Celerio_1.0_Club_%E2%80%93_Frontansicht,_26._Juli_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "suzuki/celerio/3",
       "name": "Suzuki Celerio, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/celerio/g_2021_24529/"
+      "source": "https://www.drom.ru/catalog/suzuki/celerio/g_2021_24529/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2021_Maruti_Suzuki_Celerio_ZXi_%28India%29_front_view_01.png/330px-2021_Maruti_Suzuki_Celerio_ZXi_%28India%29_front_view_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Maruti_Suzuki_Celerio_ZXi_(India)_front_view_01.png",
+      "license": "CC BY 3.0",
+      "author": "Exhibit Magazine",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "suzuki/cervo/1",
       "name": "Suzuki Cervo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1977_18304/"
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1977_18304/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Suzuki_Cervo_501.JPG/330px-Suzuki_Cervo_501.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Cervo_501.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/cervo/2",
       "name": "Suzuki Cervo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1982_18302/"
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1982_18302/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Suzuki-Cervo2nd.jpg/330px-Suzuki-Cervo2nd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki-Cervo2nd.jpg",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/cervo/3",
       "name": "Suzuki Cervo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1988_603/"
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1988_603/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1988_Suzuki_Cervo_CGPL_Gokigen_Pack_in_Superior_White%2C_front_left.jpg/330px-1988_Suzuki_Cervo_CGPL_Gokigen_Pack_in_Superior_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Suzuki_Cervo_CGPL_Gokigen_Pack_in_Superior_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/cervo/4",
       "name": "Suzuki Cervo, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1990_604/"
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_1990_604/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Suzuki_Cervomode_1990.JPG/330px-Suzuki_Cervomode_1990.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Cervomode_1990.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/cervo/5",
       "name": "Suzuki Cervo, 5 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_2006_1113/"
+      "source": "https://www.drom.ru/catalog/suzuki/cervo/g_2006_1113/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/5th_Suzuki_Cervo.jpg/330px-5th_Suzuki_Cervo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:5th_Suzuki_Cervo.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/ciaz/1",
       "name": "Suzuki Ciaz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/ciaz/g_2015_24582/"
+      "source": "https://www.drom.ru/catalog/suzuki/ciaz/g_2015_24582/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Suzuki_Ciaz_1.4_GL_2016_1_%28Chile%29.jpg/330px-Suzuki_Ciaz_1.4_GL_2016_1_%28Chile%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Ciaz_1.4_GL_2016_1_(Chile).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "suzuki/cultus/1",
       "name": "Suzuki Cultus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1983_18305/"
+      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1983_18305/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Suzuki-Cultus1st.JPG/330px-Suzuki-Cultus1st.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki-Cultus1st.JPG",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/cultus/2",
       "name": "Suzuki Cultus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1989_585/"
+      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1989_585/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/1989_Suzuki_Cultus_Eleny_5-door_in_Superior_White%2C_front_left.jpg/330px-1989_Suzuki_Cultus_Eleny_5-door_in_Superior_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Suzuki_Cultus_Eleny_5-door_in_Superior_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/cultus/3",
       "name": "Suzuki Cultus, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1995_586/"
+      "source": "https://www.drom.ru/catalog/suzuki/cultus/g_1995_586/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Suzuki_Cultus_003_%28cropped%29.JPG/330px-Suzuki_Cultus_003_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Cultus_003_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/e_every/7",
@@ -209,122 +394,238 @@
     {
       "id": "suzuki/e_sky/1",
       "name": "Suzuki e Sky, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/e_sky/g_2026_25010/"
+      "source": "https://www.drom.ru/catalog/suzuki/e_sky/g_2026_25010/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Suzuki_e_SKY_X_%28ZAA-KBAAS%29_front.jpg/330px-Suzuki_e_SKY_X_%28ZAA-KBAAS%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_e_SKY_X_(ZAA-KBAAS)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/e_vitara/1",
       "name": "Suzuki e Vitara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/e_vitara/g_2025_23116/"
+      "source": "https://www.drom.ru/catalog/suzuki/e_vitara/g_2025_23116/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Suzuki_e_Vitara_in_Hamamatsu_Sta_front.jpg/330px-Suzuki_e_Vitara_in_Hamamatsu_Sta_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_e_Vitara_in_Hamamatsu_Sta_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "IXTA9839",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/eeco/1",
       "name": "Suzuki Eeco, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/eeco/g_2010_18205/"
+      "source": "https://www.drom.ru/catalog/suzuki/eeco/g_2010_18205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/White_Maruti_Eeco_01.jpg/330px-White_Maruti_Eeco_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:White_Maruti_Eeco_01.jpg",
+      "license": "CC BY 3.0",
+      "author": "Bams siblings",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "suzuki/equator/1",
       "name": "Suzuki Equator, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/equator/g_2008_2321/"
+      "source": "https://www.drom.ru/catalog/suzuki/equator/g_2008_2321/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2009_Suzuki_Equator_extended_cab_Premium.jpg/330px-2009_Suzuki_Equator_extended_cab_Premium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Suzuki_Equator_extended_cab_Premium.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "suzuki/ertiga/1",
       "name": "Suzuki Ertiga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/ertiga/g_2012_15330/"
+      "source": "https://www.drom.ru/catalog/suzuki/ertiga/g_2012_15330/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2013_Suzuki_Ertiga_1.4_GX_wagon_%28ZE81S%3B_01-20-2019%29%2C_South_Tangerang.jpg/330px-2013_Suzuki_Ertiga_1.4_GX_wagon_%28ZE81S%3B_01-20-2019%29%2C_South_Tangerang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Suzuki_Ertiga_1.4_GX_wagon_(ZE81S;_01-20-2019),_South_Tangerang.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Wilzz99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/ertiga/2",
       "name": "Suzuki Ertiga, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/ertiga/g_2018_15327/"
+      "source": "https://www.drom.ru/catalog/suzuki/ertiga/g_2018_15327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2019_Suzuki_Ertiga_GX_%28Indonesia%29_front_view.jpg/330px-2019_Suzuki_Ertiga_GX_%28Indonesia%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Ertiga_GX_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Andra Febrian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/escudo/1",
       "name": "Suzuki Escudo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_1988_9976/"
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_1988_9976/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Suzuki_escudo_nomade2.0_1_f.jpg/330px-Suzuki_escudo_nomade2.0_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_escudo_nomade2.0_1_f.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/escudo/2",
       "name": "Suzuki Escudo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_1997_10011/"
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_1997_10011/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Suzuki_Escudo_201.JPG/330px-Suzuki_Escudo_201.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Escudo_201.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/escudo/3",
       "name": "Suzuki Escudo, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_2006_10013/"
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_2006_10013/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2005-2008_Suzuki_Escudo_5dr_1.png/330px-2005-2008_Suzuki_Escudo_5dr_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2008_Suzuki_Escudo_5dr_1.png",
+      "license": "CC BY-SA 4.0",
+      "author": "Kalmarle",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/escudo/4",
       "name": "Suzuki Escudo, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_2015_3855/"
+      "source": "https://www.drom.ru/catalog/suzuki/escudo/g_2015_3855/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Suzuki_ESCUDO_1.4_TURBO_%28CBA-YEA1S%29.jpg/330px-Suzuki_ESCUDO_1.4_TURBO_%28CBA-YEA1S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_ESCUDO_1.4_TURBO_(CBA-YEA1S).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/esteem/1",
       "name": "Suzuki Esteem, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/esteem/g_1995_24622/"
+      "source": "https://www.drom.ru/catalog/suzuki/esteem/g_1995_24622/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/99-00_Suzuki_Esteem_sedan.jpg/330px-99-00_Suzuki_Esteem_sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:99-00_Suzuki_Esteem_sedan.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "suzuki/every/1",
       "name": "Suzuki Every, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/every/g_1982_18310/"
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_1982_18310/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Suzuki_Every_1st_01.jpg/330px-Suzuki_Every_1st_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Every_1st_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/every/2",
       "name": "Suzuki Every, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/every/g_1985_576/"
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_1985_576/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Suzuki_Every_207.JPG/330px-Suzuki_Every_207.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Every_207.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/every/3",
       "name": "Suzuki Every, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/every/g_1991_577/"
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_1991_577/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Suzuki_Every_007.JPG/330px-Suzuki_Every_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Every_007.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/every/4",
       "name": "Suzuki Every, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/every/g_2001_575/"
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_2001_575/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/4th_generation_Suzuki_Every.jpg/330px-4th_generation_Suzuki_Every.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:4th_generation_Suzuki_Every.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/every/5",
       "name": "Suzuki Every, 5 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/every/g_2005_878/"
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_2005_878/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Suzuki_Every_PA_4WD_DA64V_0371.JPG/330px-Suzuki_Every_PA_4WD_DA64V_0371.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Every_PA_4WD_DA64V_0371.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/every/6",
       "name": "Suzuki Every, 6 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/every/g_2015_3561/"
+      "source": "https://www.drom.ru/catalog/suzuki/every/g_2015_3561/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Suzuki_Every_Van_PC_Limited_%28DA17V%29_in_Silky_Silver_Metallic._front_right.jpg/330px-Suzuki_Every_Van_PC_Limited_%28DA17V%29_in_Silky_Silver_Metallic._front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Every_Van_PC_Limited_(DA17V)_in_Silky_Silver_Metallic._front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/forenza/1",
       "name": "Suzuki Forenza, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/forenza/g_2003_18629/"
+      "source": "https://www.drom.ru/catalog/suzuki/forenza/g_2003_18629/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2006-2008_Suzuki_Forenza_sedan_--_09-03-2010.jpg/330px-2006-2008_Suzuki_Forenza_sedan_--_09-03-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2008_Suzuki_Forenza_sedan_--_09-03-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "suzuki/fronte/1",
       "name": "Suzuki Fronte, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1962_18322/"
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1962_18322/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Suzuki-SuzulightFronteTLA.JPG/330px-Suzuki-SuzulightFronteTLA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki-SuzulightFronteTLA.JPG",
+      "license": "CC0",
+      "author": "Ypy31",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/fronte/2",
       "name": "Suzuki Fronte, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1967_18321/"
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1967_18321/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/1969_Suzuki_Fronte_Super_Deluxe_LC10.jpg/330px-1969_Suzuki_Fronte_Super_Deluxe_LC10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969_Suzuki_Fronte_Super_Deluxe_LC10.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/fronte/3",
       "name": "Suzuki Fronte, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1971_18320/"
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1971_18320/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Suzuki_Fronte_LC10W_002.JPG/330px-Suzuki_Fronte_LC10W_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Fronte_LC10W_002.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/fronte/4",
       "name": "Suzuki Fronte, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1973_18315/"
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1973_18315/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/1973_Suzuki_Fronte.jpg/330px-1973_Suzuki_Fronte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Suzuki_Fronte.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/fronte/5",
       "name": "Suzuki Fronte, 5 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1979_18313/"
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1979_18313/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Suzuki_Fronte_FS-C_%28SS40S-2%29_in_Red%2C_front_left.jpg/330px-Suzuki_Fronte_FS-C_%28SS40S-2%29_in_Red%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Fronte_FS-C_(SS40S-2)_in_Red,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/fronte/6",
       "name": "Suzuki Fronte, 6 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1984_18311/"
+      "source": "https://www.drom.ru/catalog/suzuki/fronte/g_1984_18311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/6th_Suzuki_Fronte.jpg/330px-6th_Suzuki_Fronte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:6th_Suzuki_Fronte.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/fronte/7",
@@ -334,52 +635,100 @@
     {
       "id": "suzuki/fronx/1",
       "name": "Suzuki Fronx, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/fronx/g_2024_20810/"
+      "source": "https://www.drom.ru/catalog/suzuki/fronx/g_2024_20810/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Suzuki_Fronx_Hybrid_%E2%80%93_f_29112026.jpg/330px-Suzuki_Fronx_Hybrid_%E2%80%93_f_29112026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Fronx_Hybrid_%E2%80%93_f_29112026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "suzuki/grand_escudo/1",
       "name": "Suzuki Grand Escudo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/grand_escudo/g_2000_591/"
+      "source": "https://www.drom.ru/catalog/suzuki/grand_escudo/g_2000_591/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Suzuki_Grand_Escudo_L-Edition_0268.JPG/330px-Suzuki_Grand_Escudo_L-Edition_0268.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Grand_Escudo_L-Edition_0268.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/grand_vitara/1",
       "name": "Suzuki Grand Vitara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_1997_5770/"
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_1997_5770/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/99-01_Suzuki_Grand_Vitara.jpg/330px-99-01_Suzuki_Grand_Vitara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:99-01_Suzuki_Grand_Vitara.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "suzuki/grand_vitara/2",
       "name": "Suzuki Grand Vitara, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_2005_950/"
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_2005_950/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Suzuki_Grand_Vitara_front_20070902.jpg/330px-Suzuki_Grand_Vitara_front_20070902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Grand_Vitara_front_20070902.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/grand_vitara/3",
       "name": "Suzuki Grand Vitara, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_2022_18556/"
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara/g_2022_18556/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2022_Suzuki_Grand_Vitara_GX_Smart_Hybrid_%28Indonesia%29_front_view.jpg/330px-2022_Suzuki_Grand_Vitara_GX_Smart_Hybrid_%28Indonesia%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Suzuki_Grand_Vitara_GX_Smart_Hybrid_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Andra Febrian",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/grand_vitara_xl-7/1",
       "name": "Suzuki Grand Vitara XL-7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara_xl-7/g_2000_9065/"
+      "source": "https://www.drom.ru/catalog/suzuki/grand_vitara_xl-7/g_2000_9065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2001-2003_Suzuki_Grand_Vitara_XL-7_%28JA%29_wagon_%282010-02-24%29_02.jpg/330px-2001-2003_Suzuki_Grand_Vitara_XL-7_%28JA%29_wagon_%282010-02-24%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2003_Suzuki_Grand_Vitara_XL-7_(JA)_wagon_(2010-02-24)_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "suzuki/hustler/1",
       "name": "Suzuki Hustler, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/hustler/g_2014_2103/"
+      "source": "https://www.drom.ru/catalog/suzuki/hustler/g_2014_2103/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2015-2019_Suzuki_Hustler_G.jpg/330px-2015-2019_Suzuki_Hustler_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015-2019_Suzuki_Hustler_G.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/hustler/2",
       "name": "Suzuki Hustler, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/hustler/g_2019_10655/"
+      "source": "https://www.drom.ru/catalog/suzuki/hustler/g_2019_10655/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2020-2022_Suzuki_Hustler_Hybrid_X.jpg/330px-2020-2022_Suzuki_Hustler_Hybrid_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020-2022_Suzuki_Hustler_Hybrid_X.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/ignis/1",
       "name": "Suzuki Ignis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/ignis/g_2000_12838/"
+      "source": "https://www.drom.ru/catalog/suzuki/ignis/g_2000_12838/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2002_Suzuki_Ignis_GL_1.3_Front.jpg/330px-2002_Suzuki_Ignis_GL_1.3_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Suzuki_Ignis_GL_1.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/ignis/2",
       "name": "Suzuki Ignis, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/ignis/g_2015_3978/"
+      "source": "https://www.drom.ru/catalog/suzuki/ignis/g_2015_3978/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2016%E2%80%932020_Suzuki_Ignis_Hybrid_MG_in_Premium_Silver_Metallic%2C_front_right.jpg/330px-2016%E2%80%932020_Suzuki_Ignis_Hybrid_MG_in_Premium_Silver_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016%E2%80%932020_Suzuki_Ignis_Hybrid_MG_in_Premium_Silver_Metallic,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/ignis/3",
@@ -389,342 +738,673 @@
     {
       "id": "suzuki/jimny/1",
       "name": "Suzuki Jimny, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1970_18331/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1970_18331/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Suzuki_Jimny_LJ10_001.JPG/330px-Suzuki_Jimny_LJ10_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_LJ10_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/jimny/2",
       "name": "Suzuki Jimny, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1982_882/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1982_882/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Suzuki_Jimny_SJ30_001.JPG/330px-Suzuki_Jimny_SJ30_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_SJ30_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/jimny/3",
       "name": "Suzuki Jimny, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1998_8800/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_1998_8800/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Suzuki_Jimny_JB23_003.JPG/330px-Suzuki_Jimny_JB23_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_JB23_003.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/jimny/4",
       "name": "Suzuki Jimny, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_2018_9408/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny/g_2018_9408/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/JMN18_Suzuki_Jimny_XC_JB64_1.jpg/330px-JMN18_Suzuki_Jimny_XC_JB64_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMN18_Suzuki_Jimny_XC_JB64_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Shirley 501JFW",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/jimny_sierra/2",
       "name": "Suzuki Jimny Sierra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_1993_3604/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_1993_3604/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Suzuki-JimnySierra-2nd_1995-rear.jpg/330px-Suzuki-JimnySierra-2nd_1995-rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki-JimnySierra-2nd_1995-rear.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "TaitaFkm",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/jimny_sierra/3",
       "name": "Suzuki Jimny Sierra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_2002_600/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_2002_600/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Suzuki_Jimny_Sierra_JB43W-Y9_%28front%29.JPG/330px-Suzuki_Jimny_Sierra_JB43W-Y9_%28front%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_Sierra_JB43W-Y9_(front).JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/jimny_sierra/4",
       "name": "Suzuki Jimny Sierra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_2018_8407/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_sierra/g_2018_8407/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2018-2024_Suzuki_Jimny_Sierra_JC.jpg/330px-2018-2024_Suzuki_Jimny_Sierra_JC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018-2024_Suzuki_Jimny_Sierra_JC.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/jimny_wide/3",
       "name": "Suzuki Jimny Wide, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/jimny_wide/g_1998_601/"
+      "source": "https://www.drom.ru/catalog/suzuki/jimny_wide/g_1998_601/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/1998_Suzuki_Jimny_01.jpg/330px-1998_Suzuki_Jimny_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Suzuki_Jimny_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mytho88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/kei/1",
       "name": "Suzuki Kei, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/kei/g_1998_4888/"
+      "source": "https://www.drom.ru/catalog/suzuki/kei/g_1998_4888/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Suzuki_Kei_001_%28cropped%29.JPG/330px-Suzuki_Kei_001_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Kei_001_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/kizashi/1",
       "name": "Suzuki Kizashi, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/kizashi/g_2010_1294/"
+      "source": "https://www.drom.ru/catalog/suzuki/kizashi/g_2010_1294/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Suzuki_Kizashi_2.4_4x4_CVT_%E2%80%93_Frontansicht%2C_8._Juli_2012%2C_D%C3%BCsseldorf.jpg/330px-Suzuki_Kizashi_2.4_4x4_CVT_%E2%80%93_Frontansicht%2C_8._Juli_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Kizashi_2.4_4x4_CVT_%E2%80%93_Frontansicht,_8._Juli_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "suzuki/landy/1",
       "name": "Suzuki Landy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2007_1140/"
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2007_1140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Suzuki_Landy_2007.jpg/330px-Suzuki_Landy_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Landy_2007.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/landy/2",
       "name": "Suzuki Landy, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2010_1379/"
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2010_1379/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Suzuki_LANDY_2.0_S_%28DBA-SNC26%29_front.jpg/330px-Suzuki_LANDY_2.0_S_%28DBA-SNC26%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_LANDY_2.0_S_(DBA-SNC26)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/landy/3",
       "name": "Suzuki Landy, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2016_7410/"
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2016_7410/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2016-2020_Suzuki_Landy_2.0G.jpg/330px-2016-2020_Suzuki_Landy_2.0G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016-2020_Suzuki_Landy_2.0G.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/landy/4",
       "name": "Suzuki Landy, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2022_15910/"
+      "source": "https://www.drom.ru/catalog/suzuki/landy/g_2022_15910/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Suzuki_LANDY_G_2WD_%286BA-MZRA90C-LBGE%29.jpg/330px-Suzuki_LANDY_G_2WD_%286BA-MZRA90C-LBGE%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_LANDY_G_2WD_(6BA-MZRA90C-LBGE).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/liana/1",
       "name": "Suzuki Liana, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/liana/g_2001_9068/"
+      "source": "https://www.drom.ru/catalog/suzuki/liana/g_2001_9068/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2004_Suzuki_Liana_GLX_1.6_Front.jpg/330px-2004_Suzuki_Liana_GLX_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Suzuki_Liana_GLX_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/mighty_boy/1",
       "name": "Suzuki Mighty Boy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/mighty_boy/g_1983_15222/"
+      "source": "https://www.drom.ru/catalog/suzuki/mighty_boy/g_1983_15222/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Suzuki_Mighty_Boy_001.JPG/330px-Suzuki_Mighty_Boy_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Mighty_Boy_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/mr_wagon/1",
       "name": "Suzuki MR Wagon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2001_560/"
+      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2001_560/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2001-2004_Suzuki_MR_Wagon.jpg/330px-2001-2004_Suzuki_MR_Wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2004_Suzuki_MR_Wagon.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/mr_wagon/2",
       "name": "Suzuki MR Wagon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2006_1070/"
+      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2006_1070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Suzuki_Mrwagon_2006.JPG/330px-Suzuki_Mrwagon_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Mrwagon_2006.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/mr_wagon/3",
       "name": "Suzuki MR Wagon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2011_1384/"
+      "source": "https://www.drom.ru/catalog/suzuki/mr_wagon/g_2011_1384/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Suzuki_MR_Wagon_X_4WD_MF33S_ZSF.JPG/330px-Suzuki_MR_Wagon_X_4WD_MF33S_ZSF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_MR_Wagon_X_4WD_MF33S_ZSF.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/palette/1",
       "name": "Suzuki Palette, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/palette/g_2008_1175/"
+      "source": "https://www.drom.ru/catalog/suzuki/palette/g_2008_1175/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Suzuki_Palette_L.jpg/330px-Suzuki_Palette_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Palette_L.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/reno/1",
       "name": "Suzuki Reno, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/reno/g_2004_15628/"
+      "source": "https://www.drom.ru/catalog/suzuki/reno/g_2004_15628/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2005_Suzuki_Reno_LX%2C_white_%28front_left%29.jpg/330px-2005_Suzuki_Reno_LX%2C_white_%28front_left%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Suzuki_Reno_LX,_white_(front_left).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/s-cross/1",
       "name": "Suzuki S-Cross, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/s-cross/g_2021_19745/"
+      "source": "https://www.drom.ru/catalog/suzuki/s-cross/g_2021_19745/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Suzuki_SX4_%283rd_generation%29_1X7A7276.jpg/330px-Suzuki_SX4_%283rd_generation%29_1X7A7276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_SX4_(3rd_generation)_1X7A7276.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/s-presso/1",
       "name": "Suzuki S-Presso, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/s-presso/g_2019_18650/"
+      "source": "https://www.drom.ru/catalog/suzuki/s-presso/g_2019_18650/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Suzuki_S-Presso_%E2%80%93_Dubai_%28cropped%29.jpg/330px-Suzuki_S-Presso_%E2%80%93_Dubai_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_S-Presso_%E2%80%93_Dubai_(cropped).jpg",
+      "license": "CC0",
+      "author": "Abdulla Al Muhairi",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/samurai/1",
       "name": "Suzuki Samurai, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/samurai/g_1988_24012/"
+      "source": "https://www.drom.ru/catalog/suzuki/samurai/g_1988_24012/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1989_Suzuki_Samurai_QJX.jpg/330px-1989_Suzuki_Samurai_QJX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Suzuki_Samurai_QJX.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/sidekick/1",
       "name": "Suzuki Sidekick, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/sidekick/g_1988_22538/"
+      "source": "https://www.drom.ru/catalog/suzuki/sidekick/g_1988_22538/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Suzuki_Sidekick_2-door.jpg/330px-Suzuki_Sidekick_2-door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Sidekick_2-door.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "suzuki/solio/1",
       "name": "Suzuki Solio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2005_884/"
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2005_884/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/MA34S_Suzuki_Solio.jpg/330px-MA34S_Suzuki_Solio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MA34S_Suzuki_Solio.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/solio/2",
       "name": "Suzuki Solio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2010_1381/"
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2010_1381/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Suzuki_Solio_G_MA15S.JPG/330px-Suzuki_Solio_G_MA15S.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Solio_G_MA15S.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/solio/3",
       "name": "Suzuki Solio, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2015_3804/"
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2015_3804/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/The_frontview_of_Suzuki_SOLIO_G_%28DBA-MA26S%29_%28cropped%29.jpg/330px-The_frontview_of_Suzuki_SOLIO_G_%28DBA-MA26S%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Suzuki_SOLIO_G_(DBA-MA26S)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/solio/4",
       "name": "Suzuki Solio, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2020_12511/"
+      "source": "https://www.drom.ru/catalog/suzuki/solio/g_2020_12511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Suzuki_SOLIO_HYBRID_SZ_%285AA-MA47S-FBZH-JN%29_front.jpg/330px-Suzuki_SOLIO_HYBRID_SZ_%285AA-MA47S-FBZH-JN%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_SOLIO_HYBRID_SZ_(5AA-MA47S-FBZH-JN)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/spacia/1",
       "name": "Suzuki Spacia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2013_1974/"
+      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2013_1974/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Suzuki_Spacia_MK32S_02.JPG/330px-Suzuki_Spacia_MK32S_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Spacia_MK32S_02.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "DY5W-sport",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/spacia/2",
       "name": "Suzuki Spacia, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2017_7957/"
+      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2017_7957/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2017-2021_Suzuki_Spacia_Hybrid.jpg/330px-2017-2021_Suzuki_Spacia_Hybrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017-2021_Suzuki_Spacia_Hybrid.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/spacia/3",
       "name": "Suzuki Spacia, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2023_19569/"
+      "source": "https://www.drom.ru/catalog/suzuki/spacia/g_2023_19569/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Suzuki_Spacia_Hybrid_MK94S.jpg/330px-Suzuki_Spacia_Hybrid_MK94S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Spacia_Hybrid_MK94S.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/splash/1",
       "name": "Suzuki Splash, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/splash/g_2007_1418/"
+      "source": "https://www.drom.ru/catalog/suzuki/splash/g_2007_1418/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2010_Suzuki_Splash_GLS_1.0_Front.jpg/330px-2010_Suzuki_Splash_GLS_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Suzuki_Splash_GLS_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/swace/1",
       "name": "Suzuki Swace, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swace/g_2020_23060/"
+      "source": "https://www.drom.ru/catalog/suzuki/swace/g_2020_23060/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Suzuki_Swace_1X7A0433.jpg/330px-Suzuki_Swace_1X7A0433.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Swace_1X7A0433.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/swift/1",
       "name": "Suzuki Swift, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2000_602/"
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2000_602/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Suzuki_Swift_001_%28cropped%29.JPG/330px-Suzuki_Swift_001_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_001_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/swift/2",
       "name": "Suzuki Swift, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swift/g_1989_8730/"
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_1989_8730/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Suzuki_Swift_3-door.jpg/330px-Suzuki_Swift_3-door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_3-door.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/swift/3",
       "name": "Suzuki Swift, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2003_948/"
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2003_948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Suzuki_Swift_front-1.jpg/330px-Suzuki_Swift_front-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_front-1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Luftfahrrad",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/swift/4",
       "name": "Suzuki Swift, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2010_1458/"
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2010_1458/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2012_Suzuki_Swift_SZ4_1.2_Front.jpg/330px-2012_Suzuki_Swift_SZ4_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Suzuki_Swift_SZ4_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/swift/5",
       "name": "Suzuki Swift, 5 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2016_7417/"
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2016_7417/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg/330px-2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/swift/6",
       "name": "Suzuki Swift, 6 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2023_19737/"
+      "source": "https://www.drom.ru/catalog/suzuki/swift/g_2023_19737/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic%2C_front_left%2C_06-06-2025.jpg/330px-2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic%2C_front_left%2C_06-06-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic,_front_left,_06-06-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/swift_plus/1",
       "name": "Suzuki Swift+, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/swift_plus/g_2002_14161/"
+      "source": "https://www.drom.ru/catalog/suzuki/swift_plus/g_2002_14161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Suzuki_Swift%2B_T200_Loaner_%28Sterling_Ford%29.jpg/330px-Suzuki_Swift%2B_T200_Loaner_%28Sterling_Ford%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift%2B_T200_Loaner_(Sterling_Ford).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "suzuki/sx4/1",
       "name": "Suzuki SX4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/sx4/g_2007_1283/"
+      "source": "https://www.drom.ru/catalog/suzuki/sx4/g_2007_1283/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Suzuki_SX4_1.6_GLX_Sport_2009.jpg/330px-Suzuki_SX4_1.6_GLX_Sport_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_SX4_1.6_GLX_Sport_2009.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "suzuki/sx4/2",
       "name": "Suzuki SX4, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/sx4/g_2013_2064/"
+      "source": "https://www.drom.ru/catalog/suzuki/sx4/g_2013_2064/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2013-2016_Suzuki_SX4_%28JY%29_GL_wagon_%282018-08-06%29_01.jpg/330px-2013-2016_Suzuki_SX4_%28JY%29_GL_wagon_%282018-08-06%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013-2016_Suzuki_SX4_(JY)_GL_wagon_(2018-08-06)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/twin/1",
       "name": "Suzuki Twin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/twin/g_2003_605/"
+      "source": "https://www.drom.ru/catalog/suzuki/twin/g_2003_605/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Suzuki_Twin_001.JPG/330px-Suzuki_Twin_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Twin_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/verona/1",
       "name": "Suzuki Verona, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/verona/g_2004_2327/"
+      "source": "https://www.drom.ru/catalog/suzuki/verona/g_2004_2327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2004_Suzuki_Verona%2C_front_7.7.19.jpg/330px-2004_Suzuki_Verona%2C_front_7.7.19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Suzuki_Verona,_front_7.7.19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/vitara/1",
       "name": "Suzuki Vitara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_1988_8830/"
+      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_1988_8830/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1992-1994_Suzuki_Vitara_%28SE416C_Type2%29_JX_softtop_02.jpg/330px-1992-1994_Suzuki_Vitara_%28SE416C_Type2%29_JX_softtop_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992-1994_Suzuki_Vitara_(SE416C_Type2)_JX_softtop_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "suzuki/vitara/2",
       "name": "Suzuki Vitara, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_1999_2328/"
+      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_1999_2328/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2000_Suzuki_Grand_Vitara_GV2000_2.0_Front.jpg/330px-2000_Suzuki_Grand_Vitara_GV2000_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Suzuki_Grand_Vitara_GV2000_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/vitara/4",
       "name": "Suzuki Vitara, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_2014_2760/"
+      "source": "https://www.drom.ru/catalog/suzuki/vitara/g_2014_2760/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2015_Suzuki_Vitara_SZ5_Rugged_Allgrip_1.6.jpg/330px-2015_Suzuki_Vitara_SZ5_Rugged_Allgrip_1.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Suzuki_Vitara_SZ5_Rugged_Allgrip_1.6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/wagon_r/1",
       "name": "Suzuki Wagon R, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_1993_606/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_1993_606/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/1996_Suzuki_Wagon_R_RX_in_Radiant_Red_Mica%2C_front_left.jpg/330px-1996_Suzuki_Wagon_R_RX_in_Radiant_Red_Mica%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Suzuki_Wagon_R_RX_in_Radiant_Red_Mica,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/wagon_r/2",
       "name": "Suzuki Wagon R, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_1998_607/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_1998_607/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Suzuki_Wagon_R_211.JPG/330px-Suzuki_Wagon_R_211.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Wagon_R_211.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/wagon_r/3",
       "name": "Suzuki Wagon R, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2003_608/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2003_608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2003-2005_Suzuki_Wagon_R.jpg/330px-2003-2005_Suzuki_Wagon_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003-2005_Suzuki_Wagon_R.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/wagon_r/4",
       "name": "Suzuki Wagon R, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2008_1051/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2008_1051/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/4th_generation_Suzuki_Wagon_R_02.jpg/330px-4th_generation_Suzuki_Wagon_R_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:4th_generation_Suzuki_Wagon_R_02.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/wagon_r/5",
       "name": "Suzuki Wagon R, 5 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2012_1800/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2012_1800/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Suzuki_Wagon_R_FX_%28MH34S%29_in_Innocent_Pink_Pearl_Metallic%2C_front_right.jpg/330px-Suzuki_Wagon_R_FX_%28MH34S%29_in_Innocent_Pink_Pearl_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Wagon_R_FX_(MH34S)_in_Innocent_Pink_Pearl_Metallic,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/wagon_r/6",
       "name": "Suzuki Wagon R, 6 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2017_7433/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r/g_2017_7433/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2017-2022_Suzuki_Wagon_R_Hybrid_FX.jpg/330px-2017-2022_Suzuki_Wagon_R_Hybrid_FX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017-2022_Suzuki_Wagon_R_Hybrid_FX.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/wagon_r_plus/1",
       "name": "Suzuki Wagon R Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_plus/g_1997_22246/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_plus/g_1997_22246/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/1998_Suzuki_Wagon_R%2B.JPG/330px-1998_Suzuki_Wagon_R%2B.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Suzuki_Wagon_R%2B.JPG",
+      "license": "CC0",
+      "author": "Corvettec6r",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/wagon_r_plus/2",
       "name": "Suzuki Wagon R Plus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_plus/g_2000_13281/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_plus/g_2000_13281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2003_Suzuki_Wagon_R%2B_GL_Automatic_1.2_Front.jpg/330px-2003_Suzuki_Wagon_R%2B_GL_Automatic_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Suzuki_Wagon_R%2B_GL_Automatic_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/wagon_r_smile/1",
       "name": "Suzuki Wagon R Smile, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_smile/g_2021_13924/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_smile/g_2021_13924/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2021-2024_Suzuki_Wagon_R_Smile_G.jpg/330px-2021-2024_Suzuki_Wagon_R_Smile_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021-2024_Suzuki_Wagon_R_Smile_G.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/wagon_r_solio/2",
       "name": "Suzuki Wagon R Solio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_solio/g_2000_609/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_solio/g_2000_609/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Wagonrsolio_1.0swt_f.jpg/330px-Wagonrsolio_1.0swt_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wagonrsolio_1.0swt_f.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Toyotacoronaexsaloon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "suzuki/wagon_r_wide/1",
       "name": "Suzuki Wagon R Wide, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_wide/g_1997_611/"
+      "source": "https://www.drom.ru/catalog/suzuki/wagon_r_wide/g_1997_611/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Suzuki_Wagon_R_Wide_001.JPG/330px-Suzuki_Wagon_R_Wide_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Wagon_R_Wide_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/works/1",
       "name": "Suzuki Works, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/works/g_1987_24660/"
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1987_24660/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Suzuki_Alto_Works_RS-R.jpg/330px-Suzuki_Alto_Works_RS-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_Works_RS-R.jpg",
+      "license": "Public domain",
+      "author": "TTTNIS"
     },
     {
       "id": "suzuki/works/2",
       "name": "Suzuki Works, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/works/g_1988_567/"
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1988_567/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CA21S_Suzuki_Alto_Works_1.jpg/330px-CA21S_Suzuki_Alto_Works_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:CA21S_Suzuki_Alto_Works_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kuha455405",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/works/3",
       "name": "Suzuki Works, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/works/g_1994_568/"
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1994_568/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Suzuki_Alto_Works_001.JPG/330px-Suzuki_Alto_Works_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Alto_Works_001.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Tennen-Gas",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "suzuki/works/4",
       "name": "Suzuki Works, 4 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/works/g_1998_10083/"
+      "source": "https://www.drom.ru/catalog/suzuki/works/g_1998_10083/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/HA12S_ALTO_works.jpg/330px-HA12S_ALTO_works.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HA12S_ALTO_works.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Z-panta",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "suzuki/x-90/1",
       "name": "Suzuki X-90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/x-90/g_1994_561/"
+      "source": "https://www.drom.ru/catalog/suzuki/x-90/g_1994_561/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1996-1997_Suzuki_X-90_coupe_%282009-09-04%29.jpg/330px-1996-1997_Suzuki_X-90_coupe_%282009-09-04%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996-1997_Suzuki_X-90_coupe_(2009-09-04).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "suzuki/xbee/1",
       "name": "Suzuki Xbee, 1 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/xbee/g_2017_7958/"
+      "source": "https://www.drom.ru/catalog/suzuki/xbee/g_2017_7958/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2017-2022_Suzuki_Xbee.jpg/330px-2017-2022_Suzuki_Xbee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017-2022_Suzuki_Xbee.jpg",
+      "license": "CC0",
+      "author": "TTTNIS",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/xbee/2",
       "name": "Suzuki Xbee, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/xbee/g_2025_23420/"
+      "source": "https://www.drom.ru/catalog/suzuki/xbee/g_2025_23420/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Suzuki_XBEE_HYBRID_MZ_2WD_%285AA-MND1S-CBZB%29_front.jpg/330px-Suzuki_XBEE_HYBRID_MZ_2WD_%285AA-MND1S-CBZB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_XBEE_HYBRID_MZ_2WD_(5AA-MND1S-CBZB)_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "suzuki/xl7/2",
       "name": "Suzuki XL7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/xl7/g_2006_2304/"
+      "source": "https://www.drom.ru/catalog/suzuki/xl7/g_2006_2304/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Suzuki_XL7.jpg/330px-Suzuki_XL7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_XL7.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "suzuki/xl7/3",
       "name": "Suzuki XL7, 3 поколение",
-      "source": "https://www.drom.ru/catalog/suzuki/xl7/g_2020_24630/"
+      "source": "https://www.drom.ru/catalog/suzuki/xl7/g_2020_24630/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2020_Suzuki_XL7_Zeta_1.5_NC22S_%2820210307%29_01.jpg/330px-2020_Suzuki_XL7_Zeta_1.5_NC22S_%2820210307%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Suzuki_XL7_Zeta_1.5_NC22S_(20210307)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "オーバードライブ83",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

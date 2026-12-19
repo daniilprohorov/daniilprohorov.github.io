@@ -4,102 +4,202 @@
     {
       "id": "byd/atto_3/1",
       "name": "BYD Atto 3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/atto_3/g_2022_24914/"
+      "source": "https://www.drom.ru/catalog/byd/atto_3/g_2022_24914/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Atto_3_1X7A6491.jpg/330px-BYD_Atto_3_1X7A6491.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_1X7A6491.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/d1/1",
       "name": "BYD D1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/d1/g_2020_22852/"
+      "source": "https://www.drom.ru/catalog/byd/d1/g_2020_22852/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2020_BYD_D1_%28front%29.jpg/330px-2020_BYD_D1_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_BYD_D1_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/dahan/1",
       "name": "BYD Dahan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/dahan/g_2026_24669/"
+      "source": "https://www.drom.ru/catalog/byd/dahan/g_2026_24669/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BYD_Dahan_001.jpg/330px-BYD_Dahan_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Dahan_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/datang/1",
       "name": "BYD Datang, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/datang/g_2026_24118/"
+      "source": "https://www.drom.ru/catalog/byd/datang/g_2026_24118/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/BYD_Datang_004.jpg/330px-BYD_Datang_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Datang_004.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/destroyer_05/1",
       "name": "BYD Destroyer 05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/destroyer_05/g_2021_16850/"
+      "source": "https://www.drom.ru/catalog/byd/destroyer_05/g_2021_16850/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2022_BYD_Destroyer_05.jpg/330px-2022_BYD_Destroyer_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_BYD_Destroyer_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/dolphin/1",
       "name": "BYD Dolphin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/dolphin/g_2022_24910/"
+      "source": "https://www.drom.ru/catalog/byd/dolphin/g_2022_24910/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2021_BYD_Dolphin_EV_%28front%29.jpg/330px-2021_BYD_Dolphin_EV_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_BYD_Dolphin_EV_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/e1/1",
       "name": "BYD e1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/e1/g_2019_16849/"
+      "source": "https://www.drom.ru/catalog/byd/e1/g_2019_16849/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BYD_e1_02_China_2019-04-04.jpg/330px-BYD_e1_02_China_2019-04-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_e1_02_China_2019-04-04.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/e2/1",
       "name": "BYD e2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/e2/g_2019_16867/"
+      "source": "https://www.drom.ru/catalog/byd/e2/g_2019_16867/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/BYD_e2_facelift_003.jpg/330px-BYD_e2_facelift_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_e2_facelift_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/e3/1",
       "name": "BYD e3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/e3/g_2019_18170/"
+      "source": "https://www.drom.ru/catalog/byd/e3/g_2019_18170/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/BYD_e3_001_%28cropped%29.jpg/330px-BYD_e3_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_e3_001_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/e5/1",
       "name": "BYD e5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/e5/g_2015_16542/"
+      "source": "https://www.drom.ru/catalog/byd/e5/g_2015_16542/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2015_BYD_e5.jpg/330px-2015_BYD_e5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_BYD_e5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/e6/1",
       "name": "BYD e6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/e6/g_2009_22754/"
+      "source": "https://www.drom.ru/catalog/byd/e6/g_2009_22754/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2014_BYD_E6.jpg/330px-2014_BYD_E6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_BYD_E6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/e7/1",
       "name": "BYD e7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/e7/g_2025_21948/"
+      "source": "https://www.drom.ru/catalog/byd/e7/g_2025_21948/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/BYD_e7_002.jpg/330px-BYD_e7_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_e7_002.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/e9/1",
       "name": "BYD e9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/e9/g_2022_22851/"
+      "source": "https://www.drom.ru/catalog/byd/e9/g_2022_22851/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_e9_004_%28cropped%29.jpg/330px-BYD_e9_004_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_e9_004_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/f0/1",
       "name": "BYD F0, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/f0/g_2007_2955/"
+      "source": "https://www.drom.ru/catalog/byd/f0/g_2007_2955/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BYD_F0_facelift_China_2018-03-20.jpg/330px-BYD_F0_facelift_China_2018-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_F0_facelift_China_2018-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/f3/1",
       "name": "BYD F3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/f3/g_2005_1863/"
+      "source": "https://www.drom.ru/catalog/byd/f3/g_2005_1863/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2009_BYD_F3_1.5L%2C_front_8.3.18.jpg/330px-2009_BYD_F3_1.5L%2C_front_8.3.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_BYD_F3_1.5L,_front_8.3.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/f5/1",
       "name": "BYD F5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/f5/g_2014_2570/"
+      "source": "https://www.drom.ru/catalog/byd/f5/g_2014_2570/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BYD_Surui_--_Auto_China_--_2014-04-23.jpg/330px-BYD_Surui_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Surui_--_Auto_China_--_2014-04-23.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "byd/f6/1",
       "name": "BYD F6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/f6/g_2007_2956/"
+      "source": "https://www.drom.ru/catalog/byd/f6/g_2007_2956/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_F6_01_China_2012-04-08.JPG/330px-BYD_F6_01_China_2012-04-08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_F6_01_China_2012-04-08.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "byd/f7/1",
       "name": "BYD F7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/f7/g_2013_2957/"
+      "source": "https://www.drom.ru/catalog/byd/f7/g_2013_2957/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2013_BYD_Sirui_1.5L_TID%2C_front_8.4.18.jpg/330px-2013_BYD_Sirui_1.5L_TID%2C_front_8.4.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_BYD_Sirui_1.5L_TID,_front_8.4.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/fangchengbao_formula_s/1",
       "name": "BYD FangChengBao Formula S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/fangchengbao_formula_s/g_2026_24671/"
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_formula_s/g_2026_24671/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fangchengbao_Formula_S_007.jpg/330px-Fangchengbao_Formula_S_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fangchengbao_Formula_S_007.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/fangchengbao_formula_s_gt/1",
       "name": "BYD FangChengBao Formula S GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/fangchengbao_formula_s_gt/g_2026_24672/"
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_formula_s_gt/g_2026_24672/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Fangchengbao_Formula_S_GT_001.jpg/330px-Fangchengbao_Formula_S_GT_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fangchengbao_Formula_S_GT_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/fangchengbao_formula_sl/1",
@@ -109,12 +209,22 @@
     {
       "id": "byd/fangchengbao_leopard_5/1",
       "name": "BYD FangChengBao Leopard 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/fangchengbao_leopard_5/g_2023_19785/"
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_leopard_5/g_2023_19785/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2024_Fangchengbao_Bao_5.jpg/330px-2024_Fangchengbao_Bao_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Fangchengbao_Bao_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/fangchengbao_leopard_8/1",
       "name": "BYD FangChengBao Leopard 8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/fangchengbao_leopard_8/g_2024_20425/"
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_leopard_8/g_2024_20425/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2025_Fangchengbao_Bao_8_%28front%29.jpg/330px-2025_Fangchengbao_Bao_8_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Fangchengbao_Bao_8_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/fangchengbao_shark/1",
@@ -124,42 +234,82 @@
     {
       "id": "byd/fangchengbao_titanium_3/1",
       "name": "BYD FangChengBao Titanium 3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_3/g_2024_21880/"
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_3/g_2024_21880/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Fangchengbao_Tai_3_004.jpg/330px-Fangchengbao_Tai_3_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fangchengbao_Tai_3_004.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/fangchengbao_titanium_7/1",
       "name": "BYD FangChengBao Titanium 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_7/g_2025_23008/"
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_7/g_2025_23008/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Fangchengbao_Ti7_006.jpg/330px-Fangchengbao_Ti7_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fangchengbao_Ti7_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/fangchengbao_titanium_9/1",
       "name": "BYD FangChengBao Titanium 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_9/g_2026_25028/"
+      "source": "https://www.drom.ru/catalog/byd/fangchengbao_titanium_9/g_2026_25028/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fangchengbao_Ti9_001.jpg/330px-Fangchengbao_Ti9_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fangchengbao_Ti9_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/flyer/1",
       "name": "BYD Flyer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/flyer/g_2005_2959/"
+      "source": "https://www.drom.ru/catalog/byd/flyer/g_2005_2959/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/BYD_Flyer_facelift_China_2016-04-06.jpg/330px-BYD_Flyer_facelift_China_2016-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Flyer_facelift_China_2016-04-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/frigate_07/1",
       "name": "BYD Frigate 07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/frigate_07/g_2022_16874/"
+      "source": "https://www.drom.ru/catalog/byd/frigate_07/g_2022_16874/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_BYD_Frigate_07.jpg/330px-2022_BYD_Frigate_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_BYD_Frigate_07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/g3/1",
       "name": "BYD G3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/g3/g_2009_2960/"
+      "source": "https://www.drom.ru/catalog/byd/g3/g_2009_2960/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/BYD_G3_01_China_2012-05-20.JPG/330px-BYD_G3_01_China_2012-05-20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_G3_01_China_2012-05-20.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "byd/g6/1",
       "name": "BYD G6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/g6/g_2010_2961/"
+      "source": "https://www.drom.ru/catalog/byd/g6/g_2010_2961/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2011_BYD_G6_2.0L%2C_front_8.16.18.jpg/330px-2011_BYD_G6_2.0L%2C_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_BYD_G6_2.0L,_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/han/1",
       "name": "BYD Han, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/han/g_2020_15018/"
+      "source": "https://www.drom.ru/catalog/byd/han/g_2020_15018/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/BYD_Han_EV_IAA_2023_1X7A0645.jpg/330px-BYD_Han_EV_IAA_2023_1X7A0645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Han_EV_IAA_2023_1X7A0645.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/han/2",
@@ -169,12 +319,22 @@
     {
       "id": "byd/han_l/1",
       "name": "BYD Han L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/han_l/g_2025_21932/"
+      "source": "https://www.drom.ru/catalog/byd/han_l/g_2025_21932/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/BYD_Han_L_EV_005.jpg/330px-BYD_Han_L_EV_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Han_L_EV_005.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/l3/1",
       "name": "BYD L3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/l3/g_2010_22815/"
+      "source": "https://www.drom.ru/catalog/byd/l3/g_2010_22815/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2010_BYD_L3.jpg/330px-2010_BYD_L3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_BYD_L3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/linghui_e5/1",
@@ -199,32 +359,62 @@
     {
       "id": "byd/m6/1",
       "name": "BYD M6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/m6/g_2010_2962/"
+      "source": "https://www.drom.ru/catalog/byd/m6/g_2010_2962/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/BYD_M6_China_2012-04-28.JPG/330px-BYD_M6_China_2012-04-28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_M6_China_2012-04-28.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "byd/qin/1",
       "name": "BYD Qin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/qin/g_2013_2963/"
+      "source": "https://www.drom.ru/catalog/byd/qin/g_2013_2963/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2019_BYD_Qin_EV_%28facelift%29.jpg/330px-2019_BYD_Qin_EV_%28facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BYD_Qin_EV_(facelift).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/qin_l/1",
       "name": "BYD Qin L DM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/qin_l/g_2024_21639/"
+      "source": "https://www.drom.ru/catalog/byd/qin_l/g_2024_21639/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2024_BYD_Qin_L_DM-i.jpg/330px-2024_BYD_Qin_L_DM-i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_BYD_Qin_L_DM-i.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/qin_l_ev/1",
       "name": "BYD Qin L EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/qin_l_ev/g_2025_23096/"
+      "source": "https://www.drom.ru/catalog/byd/qin_l_ev/g_2025_23096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Qin_L_EV_003.jpg/330px-BYD_Qin_L_EV_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Qin_L_EV_003.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/qin_max/1",
       "name": "BYD Qin Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/qin_max/g_2025_23765/"
+      "source": "https://www.drom.ru/catalog/byd/qin_max/g_2025_23765/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/BYD_Qin_Max_001.jpg/330px-BYD_Qin_Max_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Qin_Max_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/qin_plus/1",
       "name": "BYD Qin Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/qin_plus/g_2020_16872/"
+      "source": "https://www.drom.ru/catalog/byd/qin_plus/g_2020_16872/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/BYD_Qin_Plus_DM-i_facelift_001_%28cropped%29.jpg/330px-BYD_Qin_Plus_DM-i_facelift_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Qin_Plus_DM-i_facelift_001_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/qin_plus/2",
@@ -234,7 +424,12 @@
     {
       "id": "byd/qin_pro/1",
       "name": "BYD Qin Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/qin_pro/g_2018_15823/"
+      "source": "https://www.drom.ru/catalog/byd/qin_pro/g_2018_15823/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2019_BYD_Qin_%28front%29.jpg/330px-2019_BYD_Qin_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_BYD_Qin_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/racco/1",
@@ -244,87 +439,172 @@
     {
       "id": "byd/s6/1",
       "name": "BYD S6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/s6/g_2014_2563/"
+      "source": "https://www.drom.ru/catalog/byd/s6/g_2014_2563/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2014_BYD_S6%2C_front_8.16.18.jpg/330px-2014_BYD_S6%2C_front_8.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_BYD_S6,_front_8.16.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/s7/1",
       "name": "BYD S7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/s7/g_2014_2965/"
+      "source": "https://www.drom.ru/catalog/byd/s7/g_2014_2965/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/BYD_S7_Sanming_01_2022-08-12.jpg/330px-BYD_S7_Sanming_01_2022-08-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_S7_Sanming_01_2022-08-12.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/sea-lion-05/1",
       "name": "BYD Sea Lion 05 DM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/sea-lion-05/g_2024_21198/"
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-05/g_2024_21198/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/BYD_Sealion_05_DM-i_facelift_001.jpg/330px-BYD_Sealion_05_DM-i_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_05_DM-i_facelift_001.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/sea-lion-05/2",
       "name": "BYD Sea Lion 05 DM, 2 поколение",
-      "source": "https://www.drom.ru/catalog/byd/sea-lion-05/g_2026_23980/"
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-05/g_2026_23980/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/BYD_Sealion_05_DM-i_II_001.jpg/330px-BYD_Sealion_05_DM-i_II_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_05_DM-i_II_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/sea-lion-05-ev/1",
       "name": "BYD Sea Lion 05 EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/sea-lion-05-ev/g_2025_22274/"
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-05-ev/g_2025_22274/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/BYD_Sealion_05_EV_001.jpg/330px-BYD_Sealion_05_EV_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_05_EV_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/sea-lion-06/1",
       "name": "BYD Sea Lion 06, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/sea-lion-06/g_2025_22398/"
+      "source": "https://www.drom.ru/catalog/byd/sea-lion-06/g_2025_22398/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/BYD_Sealion_06_EV_001_%28cropped%29.jpg/330px-BYD_Sealion_06_EV_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_06_EV_001_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/sea_lion_07_dm/1",
       "name": "BYD Sea Lion 07 DM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/sea_lion_07_dm/g_2025_22353/"
+      "source": "https://www.drom.ru/catalog/byd/sea_lion_07_dm/g_2025_22353/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2025_BYD_Sealion_07_DM-i_front_view.png/330px-2025_BYD_Sealion_07_DM-i_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_BYD_Sealion_07_DM-i_front_view.png",
+      "license": "CC BY 3.0",
+      "author": "iMoD Official",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "byd/sea_lion_07/1",
       "name": "BYD Sea Lion 07 EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/sea_lion_07/g_2025_25057/"
+      "source": "https://www.drom.ru/catalog/byd/sea_lion_07/g_2025_25057/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/BYD_Sealion_7%2C_RWD%2C_Japan%2C_2025%2C_front.jpg/330px-BYD_Sealion_7%2C_RWD%2C_Japan%2C_2025%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_7,_RWD,_Japan,_2025,_front.jpg",
+      "license": "CC0",
+      "author": "Kazyakuruma",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/sea_lion_08/1",
       "name": "BYD Sea Lion 08, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/sea_lion_08/g_2026_24428/"
+      "source": "https://www.drom.ru/catalog/byd/sea_lion_08/g_2026_24428/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/BYD_Sealion_08_004.jpg/330px-BYD_Sealion_08_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_08_004.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/seagull/1",
       "name": "BYD Seagull, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seagull/g_2023_18198/"
+      "source": "https://www.drom.ru/catalog/byd/seagull/g_2023_18198/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/BYD_Seagull_facelift_001.jpg/330px-BYD_Seagull_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Seagull_facelift_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/seagull/2",
       "name": "BYD Seagull, 2 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seagull/g_2026_24803/"
+      "source": "https://www.drom.ru/catalog/byd/seagull/g_2026_24803/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Seagull_II_001.jpg/330px-BYD_Seagull_II_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Seagull_II_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/seal/1",
       "name": "BYD Seal, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seal/g_2022_24896/"
+      "source": "https://www.drom.ru/catalog/byd/seal/g_2022_24896/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2022_BYD_Seal.jpg/330px-2022_BYD_Seal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/seal_5/1",
       "name": "BYD Seal 05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seal_5/g_2025_22010/"
+      "source": "https://www.drom.ru/catalog/byd/seal_5/g_2025_22010/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/BYD_Seal_05_DM-i_%28cropped%29.jpg/330px-BYD_Seal_05_DM-i_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Seal_05_DM-i_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/seal_06/1",
       "name": "BYD Seal 06 DM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seal_06/g_2024_21423/"
+      "source": "https://www.drom.ru/catalog/byd/seal_06/g_2024_21423/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2024_BYD_Seal_06_DM-i.jpg/330px-2024_BYD_Seal_06_DM-i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_BYD_Seal_06_DM-i.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/seal_06_ev/1",
       "name": "BYD Seal 06 EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seal_06_ev/g_2025_22478/"
+      "source": "https://www.drom.ru/catalog/byd/seal_06_ev/g_2025_22478/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/BYD_Seal_06_EV_001.jpg/330px-BYD_Seal_06_EV_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Seal_06_EV_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/seal_06_gt/1",
       "name": "BYD Seal 06 GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seal_06_gt/g_2024_21422/"
+      "source": "https://www.drom.ru/catalog/byd/seal_06_gt/g_2024_21422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BYD_Seal_06_GT_006.jpg/330px-BYD_Seal_06_GT_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Seal_06_GT_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/seal_07/1",
       "name": "BYD Seal 07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seal_07/g_2023_21424/"
+      "source": "https://www.drom.ru/catalog/byd/seal_07/g_2023_21424/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_07_facelift_003.jpg/330px-BYD_Seal_07_facelift_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Seal_07_facelift_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/seal_07/2",
@@ -334,57 +614,112 @@
     {
       "id": "byd/seal_08/1",
       "name": "BYD Seal 08, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/seal_08/g_2026_24262/"
+      "source": "https://www.drom.ru/catalog/byd/seal_08/g_2026_24262/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/BYD_Seal_08_001.jpg/330px-BYD_Seal_08_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Seal_08_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/shark/1",
       "name": "BYD Shark, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/shark/g_2024_20554/"
+      "source": "https://www.drom.ru/catalog/byd/shark/g_2024_20554/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2025_BYD_Shark_6_front.jpg/330px-2025_BYD_Shark_6_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_BYD_Shark_6_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/song/1",
       "name": "BYD Song, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song/g_2015_13086/"
+      "source": "https://www.drom.ru/catalog/byd/song/g_2015_13086/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/BYD_Song_IMG001.jpg/330px-BYD_Song_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Song_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/song_l_dm/1",
       "name": "BYD Song L DM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song_l_dm/g_2024_21640/"
+      "source": "https://www.drom.ru/catalog/byd/song_l_dm/g_2024_21640/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/BYD_Song_L_DM-i_007_%28cropped%29.jpg/330px-BYD_Song_L_DM-i_007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Song_L_DM-i_007_(cropped).jpg",
+      "license": "CC0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/song_l/1",
       "name": "BYD Song L EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song_l/g_2023_20078/"
+      "source": "https://www.drom.ru/catalog/byd/song_l/g_2023_20078/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/BYD_Song_L_EV_001.jpg/330px-BYD_Song_L_EV_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Song_L_EV_001.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/song_max/1",
       "name": "BYD Song Max, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song_max/g_2017_16857/"
+      "source": "https://www.drom.ru/catalog/byd/song_max/g_2017_16857/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/BYD_Song_Max_DM-i_IMG003_%28cropped%29.jpg/330px-BYD_Song_Max_DM-i_IMG003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Song_Max_DM-i_IMG003_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/song_plus/1",
       "name": "BYD Song Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song_plus/g_2020_16682/"
+      "source": "https://www.drom.ru/catalog/byd/song_plus/g_2020_16682/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2023_BYD_Song_Plus_DM-i_%28front%29.jpg/330px-2023_BYD_Song_Plus_DM-i_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_BYD_Song_Plus_DM-i_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/song_pro/1",
       "name": "BYD Song Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song_pro/g_2019_16852/"
+      "source": "https://www.drom.ru/catalog/byd/song_pro/g_2019_16852/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/BYD_Song_Pro_DM-i_2023_facelift_001_%28cropped%29.jpg/330px-BYD_Song_Pro_DM-i_2023_facelift_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Song_Pro_DM-i_2023_facelift_001_(cropped).jpg",
+      "license": "CC0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/song_pro/2",
       "name": "BYD Song Pro, 2 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song_pro/g_2024_21199/"
+      "source": "https://www.drom.ru/catalog/byd/song_pro/g_2024_21199/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/BYD_Song_Pro_DM-i_2024_facelift_007.jpg/330px-BYD_Song_Pro_DM-i_2024_facelift_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Song_Pro_DM-i_2024_facelift_007.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/song_ultra/1",
       "name": "BYD Song Ultra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/song_ultra/g_2026_23967/"
+      "source": "https://www.drom.ru/catalog/byd/song_ultra/g_2026_23967/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BYD_Song_Ultra_%28%E5%AE%8BUltra%29_EV_01_China_2026-04-01.jpg/330px-BYD_Song_Ultra_%28%E5%AE%8BUltra%29_EV_01_China_2026-04-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Song_Ultra_(%E5%AE%8BUltra)_EV_01_China_2026-04-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/tang/2",
       "name": "BYD Tang, 2 поколение",
-      "source": "https://www.drom.ru/catalog/byd/tang/g_2018_16868/"
+      "source": "https://www.drom.ru/catalog/byd/tang/g_2018_16868/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/BYD_Tang_DM-p_front_quarter_trimmed_2.jpg/330px-BYD_Tang_DM-p_front_quarter_trimmed_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Tang_DM-p_front_quarter_trimmed_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "BYD Tang DM-p front quarter.jpg : Taylormilan3216 derivative work: Mariordo (Mario Roberto Durán Ortiz)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/tang/3",
@@ -394,12 +729,22 @@
     {
       "id": "byd/tang_l/1",
       "name": "BYD Tang L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/tang_l/g_2025_21931/"
+      "source": "https://www.drom.ru/catalog/byd/tang_l/g_2025_21931/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg/330px-BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/xia/1",
       "name": "BYD Xia, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/xia/g_2024_21658/"
+      "source": "https://www.drom.ru/catalog/byd/xia/g_2024_21658/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/BYD_Xia_001.jpg/330px-BYD_Xia_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Xia_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/yangwang_dingyao/1",
@@ -409,42 +754,82 @@
     {
       "id": "byd/yangwang_u7/1",
       "name": "BYD Yangwang U7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yangwang_u7/g_2024_21673/"
+      "source": "https://www.drom.ru/catalog/byd/yangwang_u7/g_2024_21673/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2024_Yangwang_U7_%28China%29_front_view.png/330px-2024_Yangwang_U7_%28China%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Yangwang_U7_(China)_front_view.png",
+      "license": "CC BY 3.0",
+      "author": "Autosdeprimera",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "byd/yangwang_u8/1",
       "name": "BYD Yangwang U8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yangwang_u8/g_2023_18770/"
+      "source": "https://www.drom.ru/catalog/byd/yangwang_u8/g_2023_18770/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2024_Yangwang_U8_%28front%29.jpg/330px-2024_Yangwang_U8_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Yangwang_U8_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/yangwang_u9/1",
       "name": "BYD Yangwang U9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yangwang_u9/g_2023_20079/"
+      "source": "https://www.drom.ru/catalog/byd/yangwang_u9/g_2023_20079/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2024_Yangwang_U9_front_view_03.png/330px-2024_Yangwang_U9_front_view_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Yangwang_U9_front_view_03.png",
+      "license": "CC BY 3.0",
+      "author": "iMoD Official",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "byd/yuan/1",
       "name": "BYD Yuan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yuan/g_2016_15021/"
+      "source": "https://www.drom.ru/catalog/byd/yuan/g_2016_15021/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2017_BYD_Yuan_Sport%2C_front_8.8.18.jpg/330px-2017_BYD_Yuan_Sport%2C_front_8.8.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_BYD_Yuan_Sport,_front_8.8.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/yuan_plus/1",
       "name": "BYD Yuan Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yuan_plus/g_2021_15020/"
+      "source": "https://www.drom.ru/catalog/byd/yuan_plus/g_2021_15020/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/BYD_YUAN_PLUS_EV_%28front%29.png/330px-BYD_YUAN_PLUS_EV_%28front%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_YUAN_PLUS_EV_(front).png",
+      "license": "CC BY 3.0",
+      "author": "Autosdeprimera",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "byd/yuan_plus/2",
       "name": "BYD Yuan Plus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yuan_plus/g_2026_24263/"
+      "source": "https://www.drom.ru/catalog/byd/yuan_plus/g_2026_24263/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/BYD_Yuan_Plus_II_003.jpg/330px-BYD_Yuan_Plus_II_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Yuan_Plus_II_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "byd/yuan_pro/1",
       "name": "BYD Yuan Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yuan_pro/g_2021_15022/"
+      "source": "https://www.drom.ru/catalog/byd/yuan_pro/g_2021_15022/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2021_BYD_Yuan_Pro_%28facelift%2C_front%29.jpg/330px-2021_BYD_Yuan_Pro_%28facelift%2C_front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_BYD_Yuan_Pro_(facelift,_front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "byd/yuan_up/1",
       "name": "BYD Yuan Up, 1 поколение",
-      "source": "https://www.drom.ru/catalog/byd/yuan_up/g_2024_20166/"
+      "source": "https://www.drom.ru/catalog/byd/yuan_up/g_2024_20166/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/BYD_Atto_2_IAA_2025_DSC_2131.jpg/330px-BYD_Atto_2_IAA_2025_DSC_2131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BYD_Atto_2_IAA_2025_DSC_2131.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

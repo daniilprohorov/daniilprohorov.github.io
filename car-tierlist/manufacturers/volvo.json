@@ -4,247 +4,483 @@
     {
       "id": "volvo/260/1",
       "name": "Volvo 260, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/260/g_1974_20651/"
+      "source": "https://www.drom.ru/catalog/volvo/260/g_1974_20651/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/1976_Volvo_264_GL_sedan_%2818208847793%29.jpg/330px-1976_Volvo_264_GL_sedan_%2818208847793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1976_Volvo_264_GL_sedan_(18208847793).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volvo/340/1",
       "name": "Volvo 340, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/340/g_1982_16536/"
+      "source": "https://www.drom.ru/catalog/volvo/340/g_1982_16536/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/1986_Volvo_340_DL_1.4_in_Light_Green.jpg/330px-1986_Volvo_340_DL_1.4_in_Light_Green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Volvo_340_DL_1.4_in_Light_Green.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/343/1",
       "name": "Volvo 343, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/343/g_1976_16103/"
+      "source": "https://www.drom.ru/catalog/volvo/343/g_1976_16103/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Volvo_343_DL_1.4.jpg/330px-Volvo_343_DL_1.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_343_DL_1.4.jpg",
+      "license": "CC BY 2.0",
+      "author": "joost j. bakker from ijmuiden, the netherlands Cropped, plates blurred by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volvo/345/1",
       "name": "Volvo 345, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/345/g_1979_16104/"
+      "source": "https://www.drom.ru/catalog/volvo/345/g_1979_16104/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Volvo_345.jpg/330px-Volvo_345.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_345.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Bene Riobó",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/360/1",
       "name": "Volvo 360, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/360/g_1982_20990/"
+      "source": "https://www.drom.ru/catalog/volvo/360/g_1982_20990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1985_Volvo_360_2.0_front.jpg/330px-1985_Volvo_360_2.0_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Volvo_360_2.0_front.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volvo/440/1",
       "name": "Volvo 440, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/440/g_1988_12256/"
+      "source": "https://www.drom.ru/catalog/volvo/440/g_1988_12256/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/1991_Volvo_440_1.8i_%2853480021339%29.jpg/330px-1991_Volvo_440_1.8i_%2853480021339%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Volvo_440_1.8i_(53480021339).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volvo/460/1",
       "name": "Volvo 460, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/460/g_1988_3216/"
+      "source": "https://www.drom.ru/catalog/volvo/460/g_1988_3216/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/1992_Volvo_460_GL_%2815364658763%29.jpg/330px-1992_Volvo_460_GL_%2815364658763%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Volvo_460_GL_(15364658763).jpg",
+      "license": "CC BY 2.0",
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volvo/480/1",
       "name": "Volvo 480, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/480/g_1986_16481/"
+      "source": "https://www.drom.ru/catalog/volvo/480/g_1986_16481/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Volvo_480_hatchback.jpg/330px-Volvo_480_hatchback.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_480_hatchback.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Christian A. Schröder ( ChristianSchd )",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/850/1",
       "name": "Volvo 850, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/850/g_1991_3224/"
+      "source": "https://www.drom.ru/catalog/volvo/850/g_1991_3224/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Volvo-850.jpg/330px-Volvo-850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo-850.jpg",
+      "license": "Public domain",
+      "author": "User Ksnaden on en.wikipedia"
     },
     {
       "id": "volvo/960/1",
       "name": "Volvo 960, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/960/g_1990_12282/"
+      "source": "https://www.drom.ru/catalog/volvo/960/g_1990_12282/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Volvo_960_front_20080331.jpg/330px-Volvo_960_front_20080331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_960_front_20080331.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "volvo/c30/1",
       "name": "Volvo C30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/c30/g_2006_6615/"
+      "source": "https://www.drom.ru/catalog/volvo/c30/g_2006_6615/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volvo_C30_D5_%282007%29_%2853126253342%29.jpg/330px-Volvo_C30_D5_%282007%29_%2853126253342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_C30_D5_(2007)_(53126253342).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volvo/c40/1",
       "name": "Volvo C40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/c40/g_2021_24081/"
+      "source": "https://www.drom.ru/catalog/volvo/c40/g_2021_24081/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Volvo_C40_Recharge_2021_P01_front.jpg/330px-Volvo_C40_Recharge_2021_P01_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_C40_Recharge_2021_P01_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Fallaner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/c70/1",
       "name": "Volvo C70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/c70/g_1996_3342/"
+      "source": "https://www.drom.ru/catalog/volvo/c70/g_1996_3342/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1998_Volvo_C70_2.3_T5_Intro-Line.jpg/330px-1998_Volvo_C70_2.3_T5_Intro-Line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Volvo_C70_2.3_T5_Intro-Line.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "volvo/c70/2",
       "name": "Volvo C70, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/c70/g_2005_24002/"
+      "source": "https://www.drom.ru/catalog/volvo/c70/g_2005_24002/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2006_Volvo_C70_SE_LUX_T5_Automatic_2.5_Front.jpg/330px-2006_Volvo_C70_SE_LUX_T5_Automatic_2.5_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Volvo_C70_SE_LUX_T5_Automatic_2.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/ec40/1",
       "name": "Volvo EC40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/ec40/g_2024_25450/"
+      "source": "https://www.drom.ru/catalog/volvo/ec40/g_2024_25450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Volvo_EC40_Crystal_White_Pearl_-_front.jpg/330px-Volvo_EC40_Crystal_White_Pearl_-_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_EC40_Crystal_White_Pearl_-_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/em90/1",
       "name": "Volvo EM90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/em90/g_2023_19811/"
+      "source": "https://www.drom.ru/catalog/volvo/em90/g_2023_19811/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Volvo_EM90_008_%28cropped%29.jpg/330px-Volvo_EM90_008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_EM90_008_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volvo/es90/1",
       "name": "Volvo ES90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/es90/g_2026_25259/"
+      "source": "https://www.drom.ru/catalog/volvo/es90/g_2026_25259/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Volvo_ES90_Ultra_%E2%80%93_f_29032026.jpg/330px-Volvo_ES90_Ultra_%E2%80%93_f_29032026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_ES90_Ultra_%E2%80%93_f_29032026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volvo/ex30/1",
       "name": "Volvo EX30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/ex30/g_2023_23997/"
+      "source": "https://www.drom.ru/catalog/volvo/ex30/g_2023_23997/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volvo_EX30_IMG_8923.jpg/330px-Volvo_EX30_IMG_8923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_IMG_8923.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/ex40/1",
       "name": "Volvo EX40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/ex40/g_2024_23996/"
+      "source": "https://www.drom.ru/catalog/volvo/ex40/g_2024_23996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Volvo_EX40_Auto_Zuerich_2024_DSC_6718.jpg/330px-Volvo_EX40_Auto_Zuerich_2024_DSC_6718.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Auto_Zuerich_2024_DSC_6718.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/ex60/1",
       "name": "Volvo EX60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/ex60/g_2026_24041/"
+      "source": "https://www.drom.ru/catalog/volvo/ex60/g_2026_24041/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Volvo_EX60_Auto_Zuerich_2026_IMG_9058.jpg/330px-Volvo_EX60_Auto_Zuerich_2026_IMG_9058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_EX60_Auto_Zuerich_2026_IMG_9058.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/ex90/1",
       "name": "Volvo EX90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/ex90/g_2026_25260/"
+      "source": "https://www.drom.ru/catalog/volvo/ex90/g_2026_25260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Volvo_EX90_autoMOBIL_T%C3%BCbingen_2025_DSC_2740.jpg/330px-Volvo_EX90_autoMOBIL_T%C3%BCbingen_2025_DSC_2740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_EX90_autoMOBIL_T%C3%BCbingen_2025_DSC_2740.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/s40/1",
       "name": "Volvo S40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s40/g_1995_6180/"
+      "source": "https://www.drom.ru/catalog/volvo/s40/g_1995_6180/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1997_Volvo_S40_1.8_Front_%281%29.jpg/330px-1997_Volvo_S40_1.8_Front_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Volvo_S40_1.8_Front_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/s40/2",
       "name": "Volvo S40, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s40/g_2003_6186/"
+      "source": "https://www.drom.ru/catalog/volvo/s40/g_2003_6186/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2nd-Volvo-S40-T5.jpg/330px-2nd-Volvo-S40-T5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd-Volvo-S40-T5.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "volvo/s60/1",
       "name": "Volvo S60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s60/g_2000_6150/"
+      "source": "https://www.drom.ru/catalog/volvo/s60/g_2000_6150/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2002_Volvo_S60_S_T_2.0_Front.jpg/330px-2002_Volvo_S60_S_T_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Volvo_S60_S_T_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/s60/2",
       "name": "Volvo S60, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s60/g_2010_4544/"
+      "source": "https://www.drom.ru/catalog/volvo/s60/g_2010_4544/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2nd_Volvo_S60_T5_--_03-30-2012.JPG/330px-2nd_Volvo_S60_T5_--_03-30-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Volvo_S60_T5_--_03-30-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "volvo/s60/3",
       "name": "Volvo S60, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s60/g_2018_8416/"
+      "source": "https://www.drom.ru/catalog/volvo/s60/g_2018_8416/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2019_Volvo_S60_R-Design_Edition_T5_Automatic_2.0_Front.jpg/330px-2019_Volvo_S60_R-Design_Edition_T5_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Volvo_S60_R-Design_Edition_T5_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/s70/1",
       "name": "Volvo S70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s70/g_1996_3234/"
+      "source": "https://www.drom.ru/catalog/volvo/s70/g_1996_3234/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Volvo_S70_--_02-29-2012.JPG/330px-Volvo_S70_--_02-29-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_S70_--_02-29-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "volvo/s80/1",
       "name": "Volvo S80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s80/g_1998_6055/"
+      "source": "https://www.drom.ru/catalog/volvo/s80/g_1998_6055/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2004_Volvo_S80_in_Ice_White%2C_front_right.jpg/330px-2004_Volvo_S80_in_Ice_White%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Volvo_S80_in_Ice_White,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "volvo/s80/2",
       "name": "Volvo S80, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s80/g_2006_6071/"
+      "source": "https://www.drom.ru/catalog/volvo/s80/g_2006_6071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/07-Volvo-S80-3.2.jpg/330px-07-Volvo-S80-3.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:07-Volvo-S80-3.2.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "volvo/s90/1",
       "name": "Volvo S90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s90/g_2016_23016/"
+      "source": "https://www.drom.ru/catalog/volvo/s90/g_2016_23016/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Volvo_S90_II_01_China_2017-03-19.jpg/330px-Volvo_S90_II_01_China_2017-03-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_S90_II_01_China_2017-03-19.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/s90/2",
       "name": "Volvo S90, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/s90/g_2016_5072/"
+      "source": "https://www.drom.ru/catalog/volvo/s90/g_2016_5072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2016_Volvo_S90_Inscription_front.jpg/330px-2016_Volvo_S90_Inscription_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Volvo_S90_Inscription_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Herranderssvensson",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "volvo/v40/1",
       "name": "Volvo V40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v40/g_1997_16656/"
+      "source": "https://www.drom.ru/catalog/volvo/v40/g_1997_16656/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/1998_Volvo_V40_CD_2.0_Front.jpg/330px-1998_Volvo_V40_CD_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Volvo_V40_CD_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/v40/2",
       "name": "Volvo V40, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v40/g_2012_1982/"
+      "source": "https://www.drom.ru/catalog/volvo/v40/g_2012_1982/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2nd_generation_VOLVO_V40_T4_SE_front.JPG/330px-2nd_generation_VOLVO_V40_T4_SE_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_generation_VOLVO_V40_T4_SE_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volvo/v50/1",
       "name": "Volvo V50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v50/g_2003_9275/"
+      "source": "https://www.drom.ru/catalog/volvo/v50/g_2003_9275/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2005_Volvo_V50_SE_1.8_Front.jpg/330px-2005_Volvo_V50_SE_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Volvo_V50_SE_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/v60/1",
       "name": "Volvo V60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v60/g_2010_1553/"
+      "source": "https://www.drom.ru/catalog/volvo/v60/g_2010_1553/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Volvo_V60_%E2%80%93_Frontansicht%2C_12._Juni_2011%2C_D%C3%BCsseldorf.jpg/330px-Volvo_V60_%E2%80%93_Frontansicht%2C_12._Juni_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_V60_%E2%80%93_Frontansicht,_12._Juni_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "volvo/v60/2",
       "name": "Volvo V60, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v60/g_2018_8209/"
+      "source": "https://www.drom.ru/catalog/volvo/v60/g_2018_8209/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2018_Volvo_V60_Inscription_PRO_D3_Automatic_2.0.jpg/330px-2018_Volvo_V60_Inscription_PRO_D3_Automatic_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V60_Inscription_PRO_D3_Automatic_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/v70/1",
       "name": "Volvo V70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v70/g_1996_13140/"
+      "source": "https://www.drom.ru/catalog/volvo/v70/g_1996_13140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1998_Volvo_V70_GLT.jpg/330px-1998_Volvo_V70_GLT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Volvo_V70_GLT.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/v70/2",
       "name": "Volvo V70, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v70/g_2000_9276/"
+      "source": "https://www.drom.ru/catalog/volvo/v70/g_2000_9276/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2001_Volvo_V70_%28MY01%29_2.4_20V_SE_station_wagon_%282015-08-07%29_01.jpg/330px-2001_Volvo_V70_%28MY01%29_2.4_20V_SE_station_wagon_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Volvo_V70_(MY01)_2.4_20V_SE_station_wagon_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volvo/v70/3",
       "name": "Volvo V70, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v70/g_2007_12413/"
+      "source": "https://www.drom.ru/catalog/volvo/v70/g_2007_12413/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/3rd_Volvo_V70_--_03-21-2012.JPG/330px-3rd_Volvo_V70_--_03-21-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:3rd_Volvo_V70_--_03-21-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "volvo/v90/1",
       "name": "Volvo V90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v90/g_1996_3341/"
+      "source": "https://www.drom.ru/catalog/volvo/v90/g_1996_3341/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Volvo_V90_%2844775415622%29.jpg/330px-Volvo_V90_%2844775415622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_V90_(44775415622).jpg",
+      "license": "CC0",
+      "author": "Guillaume Vachey from Chalon sur Saone, France",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volvo/v90/2",
       "name": "Volvo V90, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/v90/g_2016_7094/"
+      "source": "https://www.drom.ru/catalog/volvo/v90/g_2016_7094/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2016_Volvo_V90_Inscription_D5_PP_AWD_2.0_Front.jpg/330px-2016_Volvo_V90_Inscription_D5_PP_AWD_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Volvo_V90_Inscription_D5_PP_AWD_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Makizox",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/xc40/1",
       "name": "Volvo XC40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc40/g_2017_7858/"
+      "source": "https://www.drom.ru/catalog/volvo/xc40/g_2017_7858/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic%2C_front_left%2C_2025-09-22.jpg/330px-2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic%2C_front_left%2C_2025-09-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Volvo_XC40_T5_Momentum_in_Bright_Silver_Metallic,_front_left,_2025-09-22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/xc60/1",
       "name": "Volvo XC60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc60/g_2008_4602/"
+      "source": "https://www.drom.ru/catalog/volvo/xc60/g_2008_4602/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2013_Volvo_XC60_%28MY13%29_T6_R-Design_wagon_%282016-01-04%29_01.jpg/330px-2013_Volvo_XC60_%28MY13%29_T6_R-Design_wagon_%282016-01-04%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Volvo_XC60_(MY13)_T6_R-Design_wagon_(2016-01-04)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volvo/xc60/2",
       "name": "Volvo XC60, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc60/g_2017_7513/"
+      "source": "https://www.drom.ru/catalog/volvo/xc60/g_2017_7513/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/JAIA18_Volvo_XC60_T5_AWD_Inscription_1.jpg/330px-JAIA18_Volvo_XC60_T5_AWD_Inscription_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JAIA18_Volvo_XC60_T5_AWD_Inscription_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Shirley 501JFW",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/xc70/2",
       "name": "Volvo XC70, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2002_6310/"
+      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2002_6310/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Volvo_V70_XC_2.4_Cross_Country_2002_%2817873808788%29.jpg/330px-Volvo_V70_XC_2.4_Cross_Country_2002_%2817873808788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volvo_V70_XC_2.4_Cross_Country_2002_(17873808788).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "volvo/xc70/3",
       "name": "Volvo XC70, 3 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2007_6319/"
+      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2007_6319/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/2008_Volvo_XC70_in_Seashell_Metallic%2C_front_left%2C_03-25-2023.jpg/330px-2008_Volvo_XC70_in_Seashell_Metallic%2C_front_left%2C_03-25-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Volvo_XC70_in_Seashell_Metallic,_front_left,_03-25-2023.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "volvo/xc70/4",
       "name": "Volvo XC70, 4 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2025_24078/"
+      "source": "https://www.drom.ru/catalog/volvo/xc70/g_2025_24078/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/VOLVO_XC70_V446K_China.jpg/330px-VOLVO_XC70_V446K_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:VOLVO_XC70_V446K_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "volvo/xc90/1",
       "name": "Volvo XC90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc90/g_2002_5201/"
+      "source": "https://www.drom.ru/catalog/volvo/xc90/g_2002_5201/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2005_Volvo_XC90_%28P28_MY05%29_2.5_T_wagon_%282011-11-18%29_01.jpg/330px-2005_Volvo_XC90_%28P28_MY05%29_2.5_T_wagon_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Volvo_XC90_(P28_MY05)_2.5_T_wagon_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "volvo/xc90/2",
       "name": "Volvo XC90, 2 поколение",
-      "source": "https://www.drom.ru/catalog/volvo/xc90/g_2014_2612/"
+      "source": "https://www.drom.ru/catalog/volvo/xc90/g_2014_2612/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2018_Volvo_XC90_2.0.jpg/330px-2018_Volvo_XC90_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC90_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

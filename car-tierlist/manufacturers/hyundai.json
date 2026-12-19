@@ -4,702 +4,1372 @@
     {
       "id": "hyundai/accent/1",
       "name": "Hyundai Accent, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/accent/g_1994_5342/"
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_1994_5342/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/1996_Hyundai_Excel_%28X3%29_GLX_sedan_%282015-06-25%29_01_%28cropped%29.jpg/330px-1996_Hyundai_Excel_%28X3%29_GLX_sedan_%282015-06-25%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1996_Hyundai_Excel_(X3)_GLX_sedan_(2015-06-25)_01_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/accent/2",
       "name": "Hyundai Accent, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/accent/g_1999_5146/"
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_1999_5146/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2000-2003_Hyundai_Accent_%28LC%29_GL_3-door_hatchback_%282011-04-22%29.jpg/330px-2000-2003_Hyundai_Accent_%28LC%29_GL_3-door_hatchback_%282011-04-22%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2003_Hyundai_Accent_(LC)_GL_3-door_hatchback_(2011-04-22).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/accent/3",
       "name": "Hyundai Accent, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2006_5381/"
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2006_5381/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Hyundai_Accent_GLS_--_10-30-2009.jpg/330px-Hyundai_Accent_GLS_--_10-30-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Accent_GLS_--_10-30-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/accent/4",
       "name": "Hyundai Accent, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2010_18914/"
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2010_18914/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2012_Hyundai_Accent_%28RB%29_Premium_sedan_%282018-10-01%29_01.jpg/330px-2012_Hyundai_Accent_%28RB%29_Premium_sedan_%282018-10-01%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Accent_(RB)_Premium_sedan_(2018-10-01)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/accent/5",
       "name": "Hyundai Accent, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2017_16039/"
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2017_16039/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2021_Hyundai_Accent_SE_in_Olympus_Silver%2C_front_left%2C_08-30-2026.jpg/330px-2021_Hyundai_Accent_SE_in_Olympus_Silver%2C_front_left%2C_08-30-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Accent_SE_in_Olympus_Silver,_front_left,_08-30-2026.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "hyundai/accent/6",
       "name": "Hyundai Accent, 6 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2023_23746/"
+      "source": "https://www.drom.ru/catalog/hyundai/accent/g_2023_23746/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hyundai_Accent_1.5_MPI_Smart%2B_%28VI%29_%E2%80%93_f_08032025.jpg/330px-Hyundai_Accent_1.5_MPI_Smart%2B_%28VI%29_%E2%80%93_f_08032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Accent_1.5_MPI_Smart%2B_(VI)_%E2%80%93_f_08032025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/atos/1",
       "name": "Hyundai Atos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/atos/g_1997_10616/"
+      "source": "https://www.drom.ru/catalog/hyundai/atos/g_1997_10616/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Hyundai_Atos_1.0_GL_2000.jpg/330px-Hyundai_Atos_1.0_GL_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Atos_1.0_GL_2000.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "hyundai/avante/1",
       "name": "Hyundai Avante, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_1995_10621/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_1995_10621/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/1998_Hyundai_Lantra_%28J2%29_SE_sedan_%282015-06-08%29_01.jpg/330px-1998_Hyundai_Lantra_%28J2%29_SE_sedan_%282015-06-08%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Hyundai_Lantra_(J2)_SE_sedan_(2015-06-08)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/avante/2",
       "name": "Hyundai Avante, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_1998_10625/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_1998_10625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/1999-2000_Hyundai_Lantra_%28J3%29_SE_sedan_01.jpg/330px-1999-2000_Hyundai_Lantra_%28J3%29_SE_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999-2000_Hyundai_Lantra_(J3)_SE_sedan_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/avante/3",
       "name": "Hyundai Avante, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2000_5103/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2000_5103/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2003_Hyundai_Elantra_%28XD%29_GLS_sedan_%282015-07-03%29_02_%28cropped%29.jpg/330px-2003_Hyundai_Elantra_%28XD%29_GLS_sedan_%282015-07-03%29_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Hyundai_Elantra_(XD)_GLS_sedan_(2015-07-03)_02_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/avante/4",
       "name": "Hyundai Avante, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2006_5100/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2006_5100/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/00_Hyundai_Avante_Hybrid_1.jpg/330px-00_Hyundai_Avante_Hybrid_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:00_Hyundai_Avante_Hybrid_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benespit",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/avante/5",
       "name": "Hyundai Avante, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2010_2769/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2010_2769/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2012_Hyundai_Elantra_%28MD2%29_Elite_sedan_%282015-07-03%29_01.jpg/330px-2012_Hyundai_Elantra_%28MD2%29_Elite_sedan_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Elantra_(MD2)_Elite_sedan_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/avante/6",
       "name": "Hyundai Avante, 6 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2015_2770/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2015_2770/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Hyundai_Avante_1.6_AD_PE_Polar_White_%285%29_%28cropped%29.jpg/330px-Hyundai_Avante_1.6_AD_PE_Polar_White_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_1.6_AD_PE_Polar_White_(5)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/avante/7",
       "name": "Hyundai Avante, 7 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2020_16433/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2020_16433/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hyundai_Avante_Inspiration_CN7_PE_Cyber_Gray_Metallic_%28front%29.jpg/330px-Hyundai_Avante_Inspiration_CN7_PE_Cyber_Gray_Metallic_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_Inspiration_CN7_PE_Cyber_Gray_Metallic_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/avante/8",
       "name": "Hyundai Avante, 8 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2026_24715/"
+      "source": "https://www.drom.ru/catalog/hyundai/avante/g_2026_24715/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hyundai_Avante_2.0_Inspiration_CN8_Atlas_White_%287%29.jpg/330px-Hyundai_Avante_2.0_Inspiration_CN8_Atlas_White_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Avante_2.0_Inspiration_CN8_Atlas_White_(7).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/azera/1",
       "name": "Hyundai Azera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2005_20780/"
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2005_20780/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hyundai_Azera%2C_Front_Left.jpg/330px-Hyundai_Azera%2C_Front_Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Azera,_Front_Left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SsmIntrigue",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/azera/2",
       "name": "Hyundai Azera, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2011_20782/"
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2011_20782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Hyundai_Azera_%28HG%29_%28facelift%29.jpg/330px-Hyundai_Azera_%28HG%29_%28facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Azera_(HG)_(facelift).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jason Lawrence from New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/azera/3",
       "name": "Hyundai Azera, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2017_25271/"
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2017_25271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hyundai_Grandeur_Hybrid_IG_HEV_White_Cream_%28front%29.jpg/330px-Hyundai_Grandeur_Hybrid_IG_HEV_White_Cream_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grandeur_Hybrid_IG_HEV_White_Cream_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/azera/4",
       "name": "Hyundai Azera, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2022_23756/"
+      "source": "https://www.drom.ru/catalog/hyundai/azera/g_2022_23756/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hyundai_Grandeur_Calligraphy_GN7_Yugi_Bronze_Matte_%2827%29.jpg/330px-Hyundai_Grandeur_Calligraphy_GN7_Yugi_Bronze_Matte_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grandeur_Calligraphy_GN7_Yugi_Bronze_Matte_(27).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/bayon/1",
       "name": "Hyundai Bayon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/bayon/g_2021_16742/"
+      "source": "https://www.drom.ru/catalog/hyundai/bayon/g_2021_16742/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hyundai_Bayon_IMG_6653.jpg/330px-Hyundai_Bayon_IMG_6653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Bayon_IMG_6653.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/casper/1",
       "name": "Hyundai Casper, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/casper/g_2021_16285/"
+      "source": "https://www.drom.ru/catalog/hyundai/casper/g_2021_16285/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hyundai_Casper_Active_Inspiration_AX1_PE_Tomboy_Khaki_%285%29_%28cropped%29.jpg/330px-Hyundai_Casper_Active_Inspiration_AX1_PE_Tomboy_Khaki_%285%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Casper_Active_Inspiration_AX1_PE_Tomboy_Khaki_(5)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/celesta/1",
       "name": "Hyundai Celesta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/celesta/g_2016_19234/"
+      "source": "https://www.drom.ru/catalog/hyundai/celesta/g_2016_19234/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/HYUNDAI_CELESTA_China_%2814%29.jpg/330px-HYUNDAI_CELESTA_China_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HYUNDAI_CELESTA_China_(14).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/centennial/1",
       "name": "Hyundai Centennial, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/centennial/g_2003_2772/"
+      "source": "https://www.drom.ru/catalog/hyundai/centennial/g_2003_2772/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/20100801_hyundai_equus_01.jpg/330px-20100801_hyundai_equus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100801_hyundai_equus_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/coupe-model/1",
       "name": "Hyundai Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/coupe-model/g_1996_9311/"
+      "source": "https://www.drom.ru/catalog/hyundai/coupe-model/g_1996_9311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/1998_Hyundai_Coupe_%28RD%29_FX_coupe_%282015-08-07%29_01.jpg/330px-1998_Hyundai_Coupe_%28RD%29_FX_coupe_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Hyundai_Coupe_(RD)_FX_coupe_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/coupe-model/2",
       "name": "Hyundai Coupe, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/coupe-model/g_2002_9316/"
+      "source": "https://www.drom.ru/catalog/hyundai/coupe-model/g_2002_9316/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2004_Hyundai_Coupe_SE_1.6_Front.jpg/330px-2004_Hyundai_Coupe_SE_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Hyundai_Coupe_SE_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/creta/1",
       "name": "Hyundai Creta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/creta/g_2015_4314/"
+      "source": "https://www.drom.ru/catalog/hyundai/creta/g_2015_4314/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hyundai_Creta_India.jpg/330px-Hyundai_Creta_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_India.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nikhilb239",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/creta/2",
       "name": "Hyundai Creta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/creta/g_2020_13608/"
+      "source": "https://www.drom.ru/catalog/hyundai/creta/g_2020_13608/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2021_Hyundai_Creta_SX%28O%29_CRDi_%28India%29_front_view.jpg/330px-2021_Hyundai_Creta_SX%28O%29_CRDi_%28India%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Creta_SX(O)_CRDi_(India)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dairokkan9",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/custin/1",
       "name": "Hyundai Custin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/custin/g_2021_20412/"
+      "source": "https://www.drom.ru/catalog/hyundai/custin/g_2021_20412/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/HYUNDAI_CUSTO_China_%2810%29.jpg/330px-HYUNDAI_CUSTO_China_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HYUNDAI_CUSTO_China_(10).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/custo/1",
       "name": "Hyundai Custo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/custo/g_2021_18819/"
+      "source": "https://www.drom.ru/catalog/hyundai/custo/g_2021_18819/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/HYUNDAI_CUSTO_China_%2810%29.jpg/330px-HYUNDAI_CUSTO_China_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HYUNDAI_CUSTO_China_(10).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/elantra/1",
       "name": "Hyundai Elantra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_1990_5700/"
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_1990_5700/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hyundai_Lantra_1.8_GT_16V_%28cropped%29.jpg/330px-Hyundai_Lantra_1.8_GT_16V_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Lantra_1.8_GT_16V_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/elantra/2",
       "name": "Hyundai Elantra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_1995_10642/"
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_1995_10642/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/1998_Hyundai_Lantra_%28J2%29_SE_sedan_%282015-06-08%29_01.jpg/330px-1998_Hyundai_Lantra_%28J2%29_SE_sedan_%282015-06-08%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Hyundai_Lantra_(J2)_SE_sedan_(2015-06-08)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/elantra/3",
       "name": "Hyundai Elantra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2000_5712/"
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2000_5712/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2003_Hyundai_Elantra_%28XD%29_GLS_hatchback_%282015-07-14%29_01_%28cropped%29.jpg/330px-2003_Hyundai_Elantra_%28XD%29_GLS_hatchback_%282015-07-14%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Hyundai_Elantra_(XD)_GLS_hatchback_(2015-07-14)_01_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/elantra/4",
       "name": "Hyundai Elantra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2006_1351/"
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2006_1351/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2007_Hyundai_Elantra.jpg/330px-2007_Hyundai_Elantra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Hyundai_Elantra.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/elantra/5",
       "name": "Hyundai Elantra, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2010_4127/"
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2010_4127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2012_Hyundai_Elantra_%28MD2%29_Elite_sedan_%282015-07-03%29_01.jpg/330px-2012_Hyundai_Elantra_%28MD2%29_Elite_sedan_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Elantra_(MD2)_Elite_sedan_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/elantra/6",
       "name": "Hyundai Elantra, 6 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2015_5747/"
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2015_5747/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2017_Hyundai_Elantra_%28AD%29_Elite_sedan_%282017-12-09%29_01.jpg/330px-2017_Hyundai_Elantra_%28AD%29_Elite_sedan_%282017-12-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Elantra_(AD)_Elite_sedan_(2017-12-09)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/elantra/7",
       "name": "Hyundai Elantra, 7 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2020_12298/"
+      "source": "https://www.drom.ru/catalog/hyundai/elantra/g_2020_12298/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2021_Hyundai_Elantra_Limited_in_Quartz_White%2C_front_right.jpg/330px-2021_Hyundai_Elantra_Limited_in_Quartz_White%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Elantra_Limited_in_Quartz_White,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/elexio/1",
       "name": "Hyundai Elexio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/elexio/g_2025_23126/"
+      "source": "https://www.drom.ru/catalog/hyundai/elexio/g_2025_23126/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hyundai_Elexio_001.jpg/330px-Hyundai_Elexio_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Elexio_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "hyundai/encino/1",
       "name": "Hyundai Encino, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/encino/g_2017_15781/"
+      "source": "https://www.drom.ru/catalog/hyundai/encino/g_2017_15781/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Hyundai_Encino_Sanming_01_2023-03-30.jpg/330px-Hyundai_Encino_Sanming_01_2023-03-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Encino_Sanming_01_2023-03-30.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/entourage/1",
       "name": "Hyundai Entourage, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/entourage/g_2006_21257/"
+      "source": "https://www.drom.ru/catalog/hyundai/entourage/g_2006_21257/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2007_Hyundai_Entourage_GLS_3.8L_front_6.15.18.jpg/330px-2007_Hyundai_Entourage_GLS_3.8L_front_6.15.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Hyundai_Entourage_GLS_3.8L_front_6.15.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/equus/1",
       "name": "Hyundai Equus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/equus/g_1999_10619/"
+      "source": "https://www.drom.ru/catalog/hyundai/equus/g_1999_10619/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/20100801_hyundai_equus_01.jpg/330px-20100801_hyundai_equus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100801_hyundai_equus_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/equus/2",
       "name": "Hyundai Equus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/equus/g_2010_4850/"
+      "source": "https://www.drom.ru/catalog/hyundai/equus/g_2010_4850/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2011_Hyundai_Equus_--_12-29-2011.jpg/330px-2011_Hyundai_Equus_--_12-29-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Hyundai_Equus_--_12-29-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/galloper/1",
       "name": "Hyundai Galloper, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/galloper/g_1991_10589/"
+      "source": "https://www.drom.ru/catalog/hyundai/galloper/g_1991_10589/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Hyundai_Galloper_XL_2.5d_Turbo_Wagon_1996_%2815767100351%29.jpg/330px-Hyundai_Galloper_XL_2.5d_Turbo_Wagon_1996_%2815767100351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Galloper_XL_2.5d_Turbo_Wagon_1996_(15767100351).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "hyundai/galloper/2",
       "name": "Hyundai Galloper, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/galloper/g_1997_2805/"
+      "source": "https://www.drom.ru/catalog/hyundai/galloper/g_1997_2805/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/20100812_hyundai_galloper2_01.jpg/330px-20100812_hyundai_galloper2_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100812_hyundai_galloper2_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/genesis/1",
       "name": "Hyundai Genesis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/genesis/g_2009_1347/"
+      "source": "https://www.drom.ru/catalog/hyundai/genesis/g_2009_1347/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/09_Hyundai_Genesis.jpg/330px-09_Hyundai_Genesis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:09_Hyundai_Genesis.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/genesis/2",
       "name": "Hyundai Genesis, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/genesis/g_2014_2214/"
+      "source": "https://www.drom.ru/catalog/hyundai/genesis/g_2014_2214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hyundai_Genesis_DH_grey_%281%29_%28cropped%29.jpg/330px-Hyundai_Genesis_DH_grey_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Genesis_DH_grey_(1)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/getz/1",
       "name": "Hyundai Getz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/getz/g_2002_10051/"
+      "source": "https://www.drom.ru/catalog/hyundai/getz/g_2002_10051/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Hyundai_Getz_-_Flickr_-_mick_-_Lumix.jpg/330px-Hyundai_Getz_-_Flickr_-_mick_-_Lumix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Getz_-_Flickr_-_mick_-_Lumix.jpg",
+      "license": "CC BY 2.0",
+      "author": "Mick from Northamptonshire, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/grace/1",
       "name": "Hyundai Grace, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grace/g_1986_2799/"
+      "source": "https://www.drom.ru/catalog/hyundai/grace/g_1986_2799/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Hyundai_Grace_van_front.jpg/330px-Hyundai_Grace_van_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grace_van_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu , edit of 2011-09-09 Levels adjusted by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/grand_creta/1",
       "name": "Hyundai Grand Creta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grand_creta/g_2021_23982/"
+      "source": "https://www.drom.ru/catalog/hyundai/grand_creta/g_2021_23982/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png/330px-2021_Hyundai_Alcazar_2.0_Signature_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Alcazar_2.0_Signature_(India)_front_view.png",
+      "license": "CC BY 3.0",
+      "author": "Hindi DriveSpark",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "hyundai/grand_santa_fe/1",
       "name": "Hyundai Grand Santa Fe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grand_santa_fe/g_2013_2119/"
+      "source": "https://www.drom.ru/catalog/hyundai/grand_santa_fe/g_2013_2119/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hyundai_Grand_Santa_Fe_%282%29.jpg/330px-Hyundai_Grand_Santa_Fe_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grand_Santa_Fe_(2).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jason Lawrence",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/grandeur/1",
       "name": "Hyundai Grandeur, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1986_6564/"
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1986_6564/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Hyundai_Grandeur_L_Silver_%2812%29.jpg/330px-Hyundai_Grandeur_L_Silver_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grandeur_L_Silver_(12).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/grandeur/2",
       "name": "Hyundai Grandeur, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1992_6566/"
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1992_6566/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20100812_hyundai_new_grandeur_01.jpg/330px-20100812_hyundai_new_grandeur_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100812_hyundai_new_grandeur_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/grandeur/3",
       "name": "Hyundai Grandeur, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1998_6596/"
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_1998_6596/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2001_Hyundai_XG300_--_03-16-2012.JPG/330px-2001_Hyundai_XG300_--_03-16-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Hyundai_XG300_--_03-16-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/grandeur/4",
       "name": "Hyundai Grandeur, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2005_6563/"
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2005_6563/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hyundai_Azera%2C_Front_Left.jpg/330px-Hyundai_Azera%2C_Front_Left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Azera,_Front_Left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SsmIntrigue",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/grandeur/5",
       "name": "Hyundai Grandeur, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2012_1664/"
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2012_1664/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Hyundai_Grandeur_%28HG%29.jpg/330px-Hyundai_Grandeur_%28HG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grandeur_(HG).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benespit",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/grandeur/6",
       "name": "Hyundai Grandeur, 6 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2016_14295/"
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2016_14295/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hyundai_Grandeur_Hybrid_IG_HEV_White_Cream_%28front%29.jpg/330px-Hyundai_Grandeur_Hybrid_IG_HEV_White_Cream_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grandeur_Hybrid_IG_HEV_White_Cream_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/grandeur/7",
       "name": "Hyundai Grandeur, 7 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2022_16665/"
+      "source": "https://www.drom.ru/catalog/hyundai/grandeur/g_2022_16665/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hyundai_Grandeur_Calligraphy_GN7_Yugi_Bronze_Matte_%2827%29.jpg/330px-Hyundai_Grandeur_Calligraphy_GN7_Yugi_Bronze_Matte_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Grandeur_Calligraphy_GN7_Yugi_Bronze_Matte_(27).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/h1/1",
       "name": "Hyundai H1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/h1/g_1997_8991/"
+      "source": "https://www.drom.ru/catalog/hyundai/h1/g_1997_8991/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hyundai_H-1_front_20070928.jpg/330px-Hyundai_H-1_front_20070928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_H-1_front_20070928.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "hyundai/h1/2",
       "name": "Hyundai H1, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/h1/g_2007_1361/"
+      "source": "https://www.drom.ru/catalog/hyundai/h1/g_2007_1361/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2012_Hyundai_H-1_%28first_facelift%29.jpg/330px-2012_Hyundai_H-1_%28first_facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_H-1_(first_facelift).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alex Neman",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/h100/1",
       "name": "Hyundai H100, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/h100/g_1993_10708/"
+      "source": "https://www.drom.ru/catalog/hyundai/h100/g_1993_10708/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hyundai_H-100_%28Grace%29_01_Front.jpg/330px-Hyundai_H-100_%28Grace%29_01_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_H-100_(Grace)_01_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Interesting.cars.insta",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/i10/1",
       "name": "Hyundai i10, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2007_12430/"
+      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2007_12430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hyundai_i10_1.1_UEFA_EURO_2012_Edition_%28Facelift%29_%E2%80%93_Frontansicht%2C_17._November_2012%2C_Heiligenhaus.jpg/330px-Hyundai_i10_1.1_UEFA_EURO_2012_Edition_%28Facelift%29_%E2%80%93_Frontansicht%2C_17._November_2012%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_i10_1.1_UEFA_EURO_2012_Edition_(Facelift)_%E2%80%93_Frontansicht,_17._November_2012,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/i10/2",
       "name": "Hyundai i10, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2013_2797/"
+      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2013_2797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hyundai_i10_1.2_Style_%28II%29_%E2%80%93_Frontansicht%2C_26._Dezember_2013%2C_D%C3%BCsseldorf.jpg/330px-Hyundai_i10_1.2_Style_%28II%29_%E2%80%93_Frontansicht%2C_26._Dezember_2013%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_i10_1.2_Style_(II)_%E2%80%93_Frontansicht,_26._Dezember_2013,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/i10/3",
       "name": "Hyundai i10, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2019_17457/"
+      "source": "https://www.drom.ru/catalog/hyundai/i10/g_2019_17457/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2022_Hyundai_i10_SE_Connect_MPi_1.0_Front.jpg/330px-2022_Hyundai_i10_SE_Connect_MPi_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_i10_SE_Connect_MPi_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/i20/1",
       "name": "Hyundai i20, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2008_8356/"
+      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2008_8356/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Hyundai_i20_1.2_Classic_%E2%80%93_Frontansicht_%281%29%2C_21._Juni_2011%2C_Heiligenhaus.jpg/330px-Hyundai_i20_1.2_Classic_%E2%80%93_Frontansicht_%281%29%2C_21._Juni_2011%2C_Heiligenhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_i20_1.2_Classic_%E2%80%93_Frontansicht_(1),_21._Juni_2011,_Heiligenhaus.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/i20/2",
       "name": "Hyundai i20, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2015_10658/"
+      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2015_10658/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2018_Hyundai_i20_SE_MPi_1.2_Front.jpg/330px-2018_Hyundai_i20_SE_MPi_1.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_i20_SE_MPi_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/i20/3",
       "name": "Hyundai i20, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2020_18506/"
+      "source": "https://www.drom.ru/catalog/hyundai/i20/g_2020_18506/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hyundai_i20_%28BC3%29_IMG_4109.jpg/330px-Hyundai_i20_%28BC3%29_IMG_4109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_i20_(BC3)_IMG_4109.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/i20_active/2",
       "name": "Hyundai i20 Active, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i20_active/g_2016_10661/"
+      "source": "https://www.drom.ru/catalog/hyundai/i20_active/g_2016_10661/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2017_Hyundai_i20_Active_T-GDi_1.0_Front.jpg/330px-2017_Hyundai_i20_Active_T-GDi_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_i20_Active_T-GDi_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/i30/1",
       "name": "Hyundai i30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2007_5874/"
+      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2007_5874/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Hyundai_i30_Premium_CRDi_-_Flickr_-_mick_-_Lumix%281%29.jpg/330px-Hyundai_i30_Premium_CRDi_-_Flickr_-_mick_-_Lumix%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_i30_Premium_CRDi_-_Flickr_-_mick_-_Lumix(1).jpg",
+      "license": "CC BY 2.0",
+      "author": "Mick from Northamptonshire, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/i30/2",
       "name": "Hyundai i30, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2011_4174/"
+      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2011_4174/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2014_Hyundai_i30_%28GD2_MY14%29_Trophy_5-door_hatchback_%282015-05-29%29_01_%28cropped%29.jpg/330px-2014_Hyundai_i30_%28GD2_MY14%29_Trophy_5-door_hatchback_%282015-05-29%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Hyundai_i30_(GD2_MY14)_Trophy_5-door_hatchback_(2015-05-29)_01_(cropped).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/i30/3",
       "name": "Hyundai i30, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2017_9786/"
+      "source": "https://www.drom.ru/catalog/hyundai/i30/g_2017_9786/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2017_Hyundai_i30_SE_T-GDi_-_998cc_1.0_%28120PS%29_Petrol_-_Ara_Blue_-_10-2024%2C_Front.jpg/330px-2017_Hyundai_i30_SE_T-GDi_-_998cc_1.0_%28120PS%29_Petrol_-_Ara_Blue_-_10-2024%2C_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_i30_SE_T-GDi_-_998cc_1.0_(120PS)_Petrol_-_Ara_Blue_-_10-2024,_Front.jpg",
+      "license": "CC0",
+      "author": "Harvey Bold",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "hyundai/i40/1",
       "name": "Hyundai i40, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/i40/g_2011_4515/"
+      "source": "https://www.drom.ru/catalog/hyundai/i40/g_2011_4515/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2012-2015_Hyundai_i40_%28VF2%29_Active_2.0_sedan_%282018-10-12%29_01.jpg/330px-2012-2015_Hyundai_i40_%28VF2%29_Active_2.0_sedan_%282018-10-12%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012-2015_Hyundai_i40_(VF2)_Active_2.0_sedan_(2018-10-12)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/inster/1",
       "name": "Hyundai Inster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/inster/g_2025_23734/"
+      "source": "https://www.drom.ru/catalog/hyundai/inster/g_2025_23734/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hyundai_Inster_Prime_%E2%80%93_f_14022026.jpg/330px-Hyundai_Inster_Prime_%E2%80%93_f_14022026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Inster_Prime_%E2%80%93_f_14022026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/ioniq/1",
       "name": "Hyundai Ioniq, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ioniq/g_2016_9511/"
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq/g_2016_9511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hyundai_IONIQ_electric_Premium_%E2%80%93_Frontansicht%2C_7._Mai_2017%2C_D%C3%BCsseldorf.jpg/330px-Hyundai_IONIQ_electric_Premium_%E2%80%93_Frontansicht%2C_7._Mai_2017%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_electric_Premium_%E2%80%93_Frontansicht,_7._Mai_2017,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/ioniq_3/1",
       "name": "Hyundai Ioniq 3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ioniq_3/g_2026_24419/"
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_3/g_2026_24419/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hyundai_Ioniq_3_Auto_Zuerich_2026_IMG_8549.jpg/330px-Hyundai_Ioniq_3_Auto_Zuerich_2026_IMG_8549.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_3_Auto_Zuerich_2026_IMG_8549.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/ioniq_5/1",
       "name": "Hyundai Ioniq 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ioniq_5/g_2021_13909/"
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_5/g_2021_13909/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg/330px-Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/ioniq_6/1",
       "name": "Hyundai Ioniq 6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ioniq_6/g_2022_15821/"
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_6/g_2022_15821/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2023_Hyundai_Ioniq_6_Limited%2C_front_4.27.23.jpg/330px-2023_Hyundai_Ioniq_6_Limited%2C_front_4.27.23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Ioniq_6_Limited,_front_4.27.23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/ioniq_9/1",
       "name": "Hyundai Ioniq 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ioniq_9/g_2024_21663/"
+      "source": "https://www.drom.ru/catalog/hyundai/ioniq_9/g_2024_21663/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hyundai_Ioniq_9_IMG_5950.jpg/330px-Hyundai_Ioniq_9_IMG_5950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_IMG_5950.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/ix25/1",
       "name": "Hyundai ix25, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ix25/g_2014_18784/"
+      "source": "https://www.drom.ru/catalog/hyundai/ix25/g_2014_18784/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/HYUNDAI_iX25_%28GC%29_%28pre-facelift%29.jpg/330px-HYUNDAI_iX25_%28GC%29_%28pre-facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HYUNDAI_iX25_(GC)_(pre-facelift).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/ix25/2",
       "name": "Hyundai ix25, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ix25/g_2019_18782/"
+      "source": "https://www.drom.ru/catalog/hyundai/ix25/g_2019_18782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China_%286%29_%28cropped%29.jpg/330px-HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China_%286%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HYUNDAI_CRETA_,_iX25_(SU2)_China_(6)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/ix35/1",
       "name": "Hyundai ix35, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ix35/g_2009_4165/"
+      "source": "https://www.drom.ru/catalog/hyundai/ix35/g_2009_4165/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2010_Hyundai_ix35_%28LM%29_Elite_wagon_02.jpg/330px-2010_Hyundai_ix35_%28LM%29_Elite_wagon_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Hyundai_ix35_(LM)_Elite_wagon_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/ix35/2",
       "name": "Hyundai ix35, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ix35/g_2017_18424/"
+      "source": "https://www.drom.ru/catalog/hyundai/ix35/g_2017_18424/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2017_Beijing-Hyundai_ix35_%28front%29.jpg/330px-2017_Beijing-Hyundai_ix35_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Beijing-Hyundai_ix35_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/ix55/1",
       "name": "Hyundai ix55, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/ix55/g_2006_1358/"
+      "source": "https://www.drom.ru/catalog/hyundai/ix55/g_2006_1358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2012_Hyundai_Veracruz_GL_AWD_in_Boulder_Gray%2C_Front_Left%2C_08-22-2023.jpg/330px-2012_Hyundai_Veracruz_GL_AWD_in_Boulder_Gray%2C_Front_Left%2C_08-22-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Veracruz_GL_AWD_in_Boulder_Gray,_Front_Left,_08-22-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/kona/1",
       "name": "Hyundai Kona, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/kona/g_2017_16131/"
+      "source": "https://www.drom.ru/catalog/hyundai/kona/g_2017_16131/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2019_Hyundai_Kona_Premium_1.0.jpg/330px-2019_Hyundai_Kona_Premium_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Kona_Premium_1.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/kona/2",
       "name": "Hyundai Kona, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/kona/g_2022_18760/"
+      "source": "https://www.drom.ru/catalog/hyundai/kona/g_2022_18760/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hyundai_Kona_%28SX2%29_IMG_8762_%28cropped%29.jpg/330px-Hyundai_Kona_%28SX2%29_IMG_8762_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Kona_(SX2)_IMG_8762_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/kona_electric/1",
       "name": "Hyundai Kona Electric, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/kona_electric/g_2018_11666/"
+      "source": "https://www.drom.ru/catalog/hyundai/kona_electric/g_2018_11666/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2020_Hyundai_Kona_Electric_in_Chalk_White%2C_front_left.jpg/330px-2020_Hyundai_Kona_Electric_in_Chalk_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Kona_Electric_in_Chalk_White,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/kona_electric/2",
       "name": "Hyundai Kona Electric, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/kona_electric/g_2023_24432/"
+      "source": "https://www.drom.ru/catalog/hyundai/kona_electric/g_2023_24432/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Hyundai_Kona_Elektro_Pime-Paket_%28II%29_%E2%80%93_f_08072024.jpg/330px-Hyundai_Kona_Elektro_Pime-Paket_%28II%29_%E2%80%93_f_08072024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Kona_Elektro_Pime-Paket_(II)_%E2%80%93_f_08072024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/lafesta/1",
       "name": "Hyundai Lafesta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/lafesta/g_2018_14351/"
+      "source": "https://www.drom.ru/catalog/hyundai/lafesta/g_2018_14351/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hyundai_Lafesta_Shishi_01_2022-03-12.jpg/330px-Hyundai_Lafesta_Shishi_01_2022-03-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Lafesta_Shishi_01_2022-03-12.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/lantra/1",
       "name": "Hyundai Lantra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/lantra/g_1990_5697/"
+      "source": "https://www.drom.ru/catalog/hyundai/lantra/g_1990_5697/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hyundai_Lantra_1.8_GT_16V_%28cropped%29.jpg/330px-Hyundai_Lantra_1.8_GT_16V_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Lantra_1.8_GT_16V_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/lantra/2",
       "name": "Hyundai Lantra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/lantra/g_1995_5701/"
+      "source": "https://www.drom.ru/catalog/hyundai/lantra/g_1995_5701/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/1998_Hyundai_Lantra_%28J2%29_SE_sedan_%282015-06-08%29_01.jpg/330px-1998_Hyundai_Lantra_%28J2%29_SE_sedan_%282015-06-08%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Hyundai_Lantra_(J2)_SE_sedan_(2015-06-08)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/lavita/1",
       "name": "Hyundai Lavita, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/lavita/g_2001_12351/"
+      "source": "https://www.drom.ru/catalog/hyundai/lavita/g_2001_12351/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2001-2004_Hyundai_Elantra_LaVita_%28FC%29_GLS_hatchback_%282011-11-18%29_01.jpg/330px-2001-2004_Hyundai_Elantra_LaVita_%28FC%29_GLS_hatchback_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2004_Hyundai_Elantra_LaVita_(FC)_GLS_hatchback_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/matrix/1",
       "name": "Hyundai Matrix, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/matrix/g_2001_6327/"
+      "source": "https://www.drom.ru/catalog/hyundai/matrix/g_2001_6327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2001-2004_Hyundai_Elantra_LaVita_%28FC%29_GLS_hatchback_%282011-11-18%29_01.jpg/330px-2001-2004_Hyundai_Elantra_LaVita_%28FC%29_GLS_hatchback_%282011-11-18%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001-2004_Hyundai_Elantra_LaVita_(FC)_GLS_hatchback_(2011-11-18)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/maxcruze/1",
       "name": "Hyundai Maxcruze, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/maxcruze/g_2013_23602/"
+      "source": "https://www.drom.ru/catalog/hyundai/maxcruze/g_2013_23602/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hyundai_Maxcruz_eVGT_AWD_Ocean_View_%282%29_%28cropped%29.jpg/330px-Hyundai_Maxcruz_eVGT_AWD_Ocean_View_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Maxcruz_eVGT_AWD_Ocean_View_(2)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/mistra/1",
       "name": "Hyundai Mistra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/mistra/g_2013_22025/"
+      "source": "https://www.drom.ru/catalog/hyundai/mistra/g_2013_22025/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2016_Beijing-Hyundai_Mistra%2C_front_8.4.18.jpg/330px-2016_Beijing-Hyundai_Mistra%2C_front_8.4.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Beijing-Hyundai_Mistra,_front_8.4.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/mistra/2",
       "name": "Hyundai Mistra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/mistra/g_2020_22027/"
+      "source": "https://www.drom.ru/catalog/hyundai/mistra/g_2020_22027/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hyundai_Mistra_II_001_%28cropped%29.jpg/330px-Hyundai_Mistra_II_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Mistra_II_001_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/mufasa/1",
       "name": "Hyundai Mufasa, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/mufasa/g_2023_18820/"
+      "source": "https://www.drom.ru/catalog/hyundai/mufasa/g_2023_18820/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/HYUNDAI_MUFASA_China_%285%29.jpg/330px-HYUNDAI_MUFASA_China_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:HYUNDAI_MUFASA_China_(5).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/nexo/1",
       "name": "Hyundai Nexo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/nexo/g_2018_13911/"
+      "source": "https://www.drom.ru/catalog/hyundai/nexo/g_2018_13911/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hyundai_Nexo_%E2%80%93_f_16032019.jpg/330px-Hyundai_Nexo_%E2%80%93_f_16032019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Nexo_%E2%80%93_f_16032019.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/nexo/2",
       "name": "Hyundai Nexo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/nexo/g_2025_25256/"
+      "source": "https://www.drom.ru/catalog/hyundai/nexo/g_2025_25256/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hyundai_Nexo_2WD_Prestige_NH2_Goyo_Copper_Pearl_%2823%29.jpg/330px-Hyundai_Nexo_2WD_Prestige_NH2_Goyo_Copper_Pearl_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Nexo_2WD_Prestige_NH2_Goyo_Copper_Pearl_(23).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/nf/1",
       "name": "Hyundai NF, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/nf/g_2004_2780/"
+      "source": "https://www.drom.ru/catalog/hyundai/nf/g_2004_2780/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/06-08_Hyundai_Sonata.jpg/330px-06-08_Hyundai_Sonata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:06-08_Hyundai_Sonata.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/palisade/1",
       "name": "Hyundai Palisade, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/palisade/g_2018_12343/"
+      "source": "https://www.drom.ru/catalog/hyundai/palisade/g_2018_12343/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hyundai_Palisade_LX2_Steel_Graphite_%287%29.jpg/330px-Hyundai_Palisade_LX2_Steel_Graphite_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Palisade_LX2_Steel_Graphite_(7).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/palisade/2",
       "name": "Hyundai Palisade, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/palisade/g_2025_23294/"
+      "source": "https://www.drom.ru/catalog/hyundai/palisade/g_2025_23294/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hyundai_Palisade_2.5T_Calligraphy_LX3_Creamy_White_Pearl_%2837%29_%28cropped%29.jpg/330px-Hyundai_Palisade_2.5T_Calligraphy_LX3_Creamy_White_Pearl_%2837%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Palisade_2.5T_Calligraphy_LX3_Creamy_White_Pearl_(37)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/presto/1",
       "name": "Hyundai Presto, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/presto/g_1985_16326/"
+      "source": "https://www.drom.ru/catalog/hyundai/presto/g_1985_16326/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/20121201_hyundai_presto_1.jpg/330px-20121201_hyundai_presto_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20121201_hyundai_presto_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/s_coupe/1",
       "name": "Hyundai S Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/s_coupe/g_1989_12323/"
+      "source": "https://www.drom.ru/catalog/hyundai/s_coupe/g_1989_12323/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/1991_Hyundai_Scoupe_1.5i_GTX_Automatic_002_%28cropped%29.jpg/330px-1991_Hyundai_Scoupe_1.5i_GTX_Automatic_002_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Hyundai_Scoupe_1.5i_GTX_Automatic_002_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/santa_cruz/1",
       "name": "Hyundai Santa Cruz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/santa_cruz/g_2021_19233/"
+      "source": "https://www.drom.ru/catalog/hyundai/santa_cruz/g_2021_19233/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2022_Hyundai_Santa_Cruz%2C_Front_Left%2C_10-17-2021.jpg/330px-2022_Hyundai_Santa_Cruz%2C_Front_Left%2C_10-17-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Santa_Cruz,_Front_Left,_10-17-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/santa_fe/1",
       "name": "Hyundai Santa Fe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2000_8988/"
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2000_8988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2001_Hyundai_Santa_Fe_TD_2.0_Front.jpg/330px-2001_Hyundai_Santa_Fe_TD_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Hyundai_Santa_Fe_TD_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/santa_fe/2",
       "name": "Hyundai Santa Fe, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2006_5142/"
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2006_5142/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2006-2007_Hyundai_Santa_Fe_%28CM%29_Elite_wagon_01.jpg/330px-2006-2007_Hyundai_Santa_Fe_%28CM%29_Elite_wagon_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2007_Hyundai_Santa_Fe_(CM)_Elite_wagon_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/santa_fe/3",
       "name": "Hyundai Santa Fe, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2012_4119/"
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2012_4119/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hyundai_Santa_Fe_2.2_CRDi_4WD_Premium_%28III%29_%E2%80%93_Frontansicht%2C_31._Dezember_2012%2C_D%C3%BCsseldorf.jpg/330px-Hyundai_Santa_Fe_2.2_CRDi_4WD_Premium_%28III%29_%E2%80%93_Frontansicht%2C_31._Dezember_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Santa_Fe_2.2_CRDi_4WD_Premium_(III)_%E2%80%93_Frontansicht,_31._Dezember_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/santa_fe/4",
       "name": "Hyundai Santa Fe, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2018_8532/"
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2018_8532/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2019_Hyundai_Santa_Fe_HTRAC_Front.jpg/330px-2019_Hyundai_Santa_Fe_HTRAC_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Santa_Fe_HTRAC_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/santa_fe/5",
       "name": "Hyundai Santa Fe, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2024_23404/"
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe/g_2024_23404/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2024_Hyundai_Santa_Fe_Calligraphy_AWD_in_Rockwood_Green_Pearl%2C_front_right.jpg/330px-2024_Hyundai_Santa_Fe_Calligraphy_AWD_in_Rockwood_Green_Pearl%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_Calligraphy_AWD_in_Rockwood_Green_Pearl,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/santa_fe_classic/1",
       "name": "Hyundai Santa Fe Classic, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/santa_fe_classic/g_2007_1383/"
+      "source": "https://www.drom.ru/catalog/hyundai/santa_fe_classic/g_2007_1383/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2005-2006_Hyundai_Santa_Fe_--_08-16-2010.jpg/330px-2005-2006_Hyundai_Santa_Fe_--_08-16-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2006_Hyundai_Santa_Fe_--_08-16-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/solaris/1",
       "name": "Hyundai Solaris, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/solaris/g_2010_1353/"
+      "source": "https://www.drom.ru/catalog/hyundai/solaris/g_2010_1353/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2014-2017_Hyundai_Solaris_Sedan_%28front%29.jpg/330px-2014-2017_Hyundai_Solaris_Sedan_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014-2017_Hyundai_Solaris_Sedan_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Self-Proclaimed-Car-Enthusiast",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/solaris/2",
       "name": "Hyundai Solaris, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/solaris/g_2017_7440/"
+      "source": "https://www.drom.ru/catalog/hyundai/solaris/g_2017_7440/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hyundai_Solaris_%28HC%29_%28cropped%29.jpg/330px-Hyundai_Solaris_%28HC%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Solaris_(HC)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/sonata/2",
       "name": "Hyundai Sonata, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1988_7971/"
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1988_7971/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1989_Hyunday_Sonata_2.4_GLS_%288181952507%29_%28cropped%29.jpg/330px-1989_Hyunday_Sonata_2.4_GLS_%288181952507%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Hyunday_Sonata_2.4_GLS_(8181952507)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "free photos & art",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/sonata/3",
       "name": "Hyundai Sonata, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1993_5580/"
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1993_5580/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/1993-1996_Hyundai_Sonata_%28Y3%29_GLE_sedan_%2823684766980%29.jpg/330px-1993-1996_Hyundai_Sonata_%28Y3%29_GLE_sedan_%2823684766980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993-1996_Hyundai_Sonata_(Y3)_GLE_sedan_(23684766980).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/sonata/4",
       "name": "Hyundai Sonata, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1998_9310/"
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_1998_9310/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hyundai_Sonata_older.jpg/330px-Hyundai_Sonata_older.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_older.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "hyundai/sonata/5",
       "name": "Hyundai Sonata, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2004_5585/"
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2004_5585/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/06-08_Hyundai_Sonata.jpg/330px-06-08_Hyundai_Sonata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:06-08_Hyundai_Sonata.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "hyundai/sonata/6",
       "name": "Hyundai Sonata, 6 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2010_1350/"
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2010_1350/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2010-2012_Hyundai_i45_%28YF%29_Active_sedan_%282018-08-27%29_01.jpg/330px-2010-2012_Hyundai_i45_%28YF%29_Active_sedan_%282018-08-27%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010-2012_Hyundai_i45_(YF)_Active_sedan_(2018-08-27)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "EurovisionNim",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/sonata/7",
       "name": "Hyundai Sonata, 7 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2015_22515/"
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2015_22515/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2017_hyundai_sonata_front-side_%282%29.png/330px-2017_hyundai_sonata_front-side_%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_hyundai_sonata_front-side_(2).png",
+      "license": "CC BY-SA 4.0",
+      "author": "Ki hoon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/sonata/8",
       "name": "Hyundai Sonata, 8 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2019_9724/"
+      "source": "https://www.drom.ru/catalog/hyundai/sonata/g_2019_9724/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2021_Hyundai_Sonata_1.6T_Luxury%2C_Front_Right%2C_05-24-2021.jpg/330px-2021_Hyundai_Sonata_1.6T_Luxury%2C_Front_Right%2C_05-24-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Sonata_1.6T_Luxury,_Front_Right,_05-24-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SsmIntrigue",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/starex/1",
       "name": "Hyundai Starex, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/starex/g_1997_6495/"
+      "source": "https://www.drom.ru/catalog/hyundai/starex/g_1997_6495/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1998_Hyundai_H200_2.4_TD_panel_van_%28cropped%29.jpg/330px-1998_Hyundai_H200_2.4_TD_panel_van_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Hyundai_H200_2.4_TD_panel_van_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hyundai/starex/2",
       "name": "Hyundai Starex, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/starex/g_2007_2803/"
+      "source": "https://www.drom.ru/catalog/hyundai/starex/g_2007_2803/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2008-2010_Hyundai_iMax_%28TQ-W%29_van_01.jpg/330px-2008-2010_Hyundai_iMax_%28TQ-W%29_van_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2010_Hyundai_iMax_(TQ-W)_van_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/stargazer/1",
       "name": "Hyundai Stargazer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/stargazer/g_2022_23757/"
+      "source": "https://www.drom.ru/catalog/hyundai/stargazer/g_2022_23757/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hyundai_Stargazer_X_KS_Cartenz_1.5_Premium_Creamy_White_Pearl_with_Black_roof.jpg/330px-Hyundai_Stargazer_X_KS_Cartenz_1.5_Premium_Creamy_White_Pearl_with_Black_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Stargazer_X_KS_Cartenz_1.5_Premium_Creamy_White_Pearl_with_Black_roof.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/staria/1",
       "name": "Hyundai Staria, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/staria/g_2021_14888/"
+      "source": "https://www.drom.ru/catalog/hyundai/staria/g_2021_14888/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Hyundai_Staria_1X7A0321.jpg/330px-Hyundai_Staria_1X7A0321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_1X7A0321.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/terracan/1",
       "name": "Hyundai Terracan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/terracan/g_2001_1911/"
+      "source": "https://www.drom.ru/catalog/hyundai/terracan/g_2001_1911/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Hyundai_Terracan_pre-facelift_front.jpg/330px-Hyundai_Terracan_pre-facelift_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Terracan_pre-facelift_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/tiburon/1",
       "name": "Hyundai Tiburon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tiburon/g_1996_7385/"
+      "source": "https://www.drom.ru/catalog/hyundai/tiburon/g_1996_7385/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/1998_Hyundai_Coupe_%28RD%29_FX_coupe_%282015-08-07%29_01.jpg/330px-1998_Hyundai_Coupe_%28RD%29_FX_coupe_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Hyundai_Coupe_(RD)_FX_coupe_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/tiburon/2",
       "name": "Hyundai Tiburon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tiburon/g_2002_7386/"
+      "source": "https://www.drom.ru/catalog/hyundai/tiburon/g_2002_7386/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2004_Hyundai_Coupe_SE_1.6_Front.jpg/330px-2004_Hyundai_Coupe_SE_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Hyundai_Coupe_SE_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/trajet/1",
       "name": "Hyundai Trajet, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/trajet/g_1999_2804/"
+      "source": "https://www.drom.ru/catalog/hyundai/trajet/g_1999_2804/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2003_Hyundai_Trajet_GSi_TD_2.0_Front.jpg/330px-2003_Hyundai_Trajet_GSi_TD_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Hyundai_Trajet_GSi_TD_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/tucson/1",
       "name": "Hyundai Tucson, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2004_5141/"
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2004_5141/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2008-2010_Hyundai_Tucson_City_SX_wagon_01.jpg/330px-2008-2010_Hyundai_Tucson_City_SX_wagon_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008-2010_Hyundai_Tucson_City_SX_wagon_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/tucson/2",
       "name": "Hyundai Tucson, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2009_13940/"
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2009_13940/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2010_Hyundai_ix35_%28LM%29_Elite_wagon_02.jpg/330px-2010_Hyundai_ix35_%28LM%29_Elite_wagon_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Hyundai_ix35_(LM)_Elite_wagon_02.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/tucson/3",
       "name": "Hyundai Tucson, 3 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2015_3559/"
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2015_3559/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hyundai_Tucson_2.0_CRDi_4WD_Premium_%28III%29_%E2%80%93_Frontansicht%2C_5._September_2015%2C_D%C3%BCsseldorf_%28colour_corrected%29.jpg/330px-Hyundai_Tucson_2.0_CRDi_4WD_Premium_%28III%29_%E2%80%93_Frontansicht%2C_5._September_2015%2C_D%C3%BCsseldorf_%28colour_corrected%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_2.0_CRDi_4WD_Premium_(III)_%E2%80%93_Frontansicht,_5._September_2015,_D%C3%BCsseldorf_(colour_corrected).jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/tucson/4",
       "name": "Hyundai Tucson, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2020_12086/"
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2020_12086/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hyundai_Tucscon_1.6_T-GDI_Hybrid_Prime_%28IV%29_%E2%80%93_f_25042024.jpg/330px-Hyundai_Tucscon_1.6_T-GDI_Hybrid_Prime_%28IV%29_%E2%80%93_f_25042024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucscon_1.6_T-GDI_Hybrid_Prime_(IV)_%E2%80%93_f_25042024.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "hyundai/tucson/5",
       "name": "Hyundai Tucson, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2026_25152/"
+      "source": "https://www.drom.ru/catalog/hyundai/tucson/g_2026_25152/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hyundai_Tucson_1.6T_Inspiration_NX5_Driftwood_Gray_Metallic_%2827%29.jpg/330px-Hyundai_Tucson_1.6T_Inspiration_NX5_Driftwood_Gray_Metallic_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_1.6T_Inspiration_NX5_Driftwood_Gray_Metallic_(27).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/tuscani/1",
       "name": "Hyundai Tuscani, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/tuscani/g_2002_12382/"
+      "source": "https://www.drom.ru/catalog/hyundai/tuscani/g_2002_12382/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2004_Hyundai_Coupe_SE_1.6_Front.jpg/330px-2004_Hyundai_Coupe_SE_1.6_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Hyundai_Coupe_SE_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/veloster/1",
       "name": "Hyundai Veloster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/veloster/g_2012_1665/"
+      "source": "https://www.drom.ru/catalog/hyundai/veloster/g_2012_1665/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2013_Hyundai_Veloster_%28FS2%29_%2B_hatchback_%282015-07-03%29_01.jpg/330px-2013_Hyundai_Veloster_%28FS2%29_%2B_hatchback_%282015-07-03%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Hyundai_Veloster_(FS2)_%2B_hatchback_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/veloster/2",
       "name": "Hyundai Veloster, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/veloster/g_2018_8352/"
+      "source": "https://www.drom.ru/catalog/hyundai/veloster/g_2018_8352/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hyundai_Veloster_1.4T_JS_Ignite_Flame_%281%29_%28cropped%29.jpg/330px-Hyundai_Veloster_1.4T_JS_Ignite_Flame_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Veloster_1.4T_JS_Ignite_Flame_(1)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/venue/1",
       "name": "Hyundai Venue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/venue/g_2019_15654/"
+      "source": "https://www.drom.ru/catalog/hyundai/venue/g_2019_15654/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2020_Hyundai_Venue_SE_in_Stellar_Silver%2C_front_right.jpg/330px-2020_Hyundai_Venue_SE_in_Stellar_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Venue_SE_in_Stellar_Silver,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/veracruz/1",
       "name": "Hyundai Veracruz, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/veracruz/g_2006_12879/"
+      "source": "https://www.drom.ru/catalog/hyundai/veracruz/g_2006_12879/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2012_Hyundai_Veracruz_GL_AWD_in_Boulder_Gray%2C_Front_Left%2C_08-22-2023.jpg/330px-2012_Hyundai_Veracruz_GL_AWD_in_Boulder_Gray%2C_Front_Left%2C_08-22-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Hyundai_Veracruz_GL_AWD_in_Boulder_Gray,_Front_Left,_08-22-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/verna/1",
       "name": "Hyundai Verna, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2002_10684/"
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2002_10684/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2000-2003_Hyundai_Accent_%28LC%29_GL_3-door_hatchback_%282011-04-22%29.jpg/330px-2000-2003_Hyundai_Accent_%28LC%29_GL_3-door_hatchback_%282011-04-22%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2003_Hyundai_Accent_(LC)_GL_3-door_hatchback_(2011-04-22).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "hyundai/verna/2",
       "name": "Hyundai Verna, 2 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2005_7817/"
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2005_7817/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/20100812_hyundai_verna_1.jpg/330px-20100812_hyundai_verna_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100812_hyundai_verna_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/verna/4",
       "name": "Hyundai Verna, 4 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2010_7265/"
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2010_7265/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Hyundai_Verna_RC_sedan_China_2012-05-05.jpg/330px-Hyundai_Verna_RC_sedan_China_2012-05-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Verna_RC_sedan_China_2012-05-05.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "hyundai/verna/5",
       "name": "Hyundai Verna, 5 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2016_7264/"
+      "source": "https://www.drom.ru/catalog/hyundai/verna/g_2016_7264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2017_Beijing-Hyundai_Verna%2C_front_8.7.18.jpg/330px-2017_Beijing-Hyundai_Verna%2C_front_8.7.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Beijing-Hyundai_Verna,_front_8.7.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hyundai/hg/1",
       "name": "Hyundai XG, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hyundai/hg/g_1998_2787/"
+      "source": "https://www.drom.ru/catalog/hyundai/hg/g_1998_2787/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2002_Hyundai_Grandeur_%28XG%29_XG_sedan_%2823059195365%29.jpg/330px-2002_Hyundai_Grandeur_%28XG%29_XG_sedan_%2823059195365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Hyundai_Grandeur_(XG)_XG_sedan_(23059195365).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     }
   ]
 }
