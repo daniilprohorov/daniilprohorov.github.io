@@ -14,12 +14,22 @@
     {
       "id": "wuling/bingo/1",
       "name": "Wuling Bingo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/bingo/g_2023_18387/"
+      "source": "https://www.drom.ru/catalog/wuling/bingo/g_2023_18387/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Wuling_Bingo_002.jpg/330px-Wuling_Bingo_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wuling_Bingo_002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/fighting/1",
       "name": "Wuling Fighting, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/fighting/g_2021_18393/"
+      "source": "https://www.drom.ru/catalog/wuling/fighting/g_2021_18393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2021_SAIC-GM-Wuling_Zhengtu_%28front%29.jpg/330px-2021_SAIC-GM-Wuling_Zhengtu_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_SAIC-GM-Wuling_Zhengtu_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/hongguang/1",
@@ -34,12 +44,22 @@
     {
       "id": "wuling/hongguang/3",
       "name": "Wuling Hongguang, 3 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/hongguang/g_2024_24911/"
+      "source": "https://www.drom.ru/catalog/wuling/hongguang/g_2024_24911/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wuling_Hongguang_EV_003.jpg/330px-Wuling_Hongguang_EV_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wuling_Hongguang_EV_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "wuling/mini_ev/1",
       "name": "Wuling Hongguang Mini EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/mini_ev/g_2022_18292/"
+      "source": "https://www.drom.ru/catalog/wuling/mini_ev/g_2022_18292/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2022_Wuling_Hongguang_Mini_EV_GameBoy_Edition_%28front%29.jpg/330px-2022_Wuling_Hongguang_Mini_EV_GameBoy_Edition_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Wuling_Hongguang_Mini_EV_GameBoy_Edition_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/hongguang_plus/1",
@@ -54,7 +74,12 @@
     {
       "id": "wuling/hongguang_s/1",
       "name": "Wuling Hongguang S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/hongguang_s/g_2013_18346/"
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_s/g_2013_18346/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Wuling_Hongguang_S_China_2014-04-16.jpg/330px-Wuling_Hongguang_S_China_2014-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wuling_Hongguang_S_China_2014-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/hongguang_s/2",
@@ -69,7 +94,12 @@
     {
       "id": "wuling/hongguang_s_classic/1",
       "name": "Wuling Hongguang S Classic, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/hongguang_s_classic/g_2018_19534/"
+      "source": "https://www.drom.ru/catalog/wuling/hongguang_s_classic/g_2018_19534/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Wuling_Hongguang_S_Shishi_01_2022-06-10.jpg/330px-Wuling_Hongguang_S_Shishi_01_2022-06-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wuling_Hongguang_S_Shishi_01_2022-06-10.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/hongguang_s1/1",
@@ -134,7 +164,12 @@
     {
       "id": "wuling/rongguang_s/1",
       "name": "Wuling Rongguang S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/rongguang_s/g_2013_18404/"
+      "source": "https://www.drom.ru/catalog/wuling/rongguang_s/g_2013_18404/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2016_Wuling_Rongguang_S%2C_front_8.13.18.jpg/330px-2016_Wuling_Rongguang_S%2C_front_8.13.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Wuling_Rongguang_S,_front_8.13.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/starlight/1",
@@ -159,12 +194,22 @@
     {
       "id": "wuling/starlight_730/1",
       "name": "Wuling Starlight 730, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/starlight_730/g_2025_24898/"
+      "source": "https://www.drom.ru/catalog/wuling/starlight_730/g_2025_24898/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wuling_Starlight_730_001.jpg/330px-Wuling_Starlight_730_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wuling_Starlight_730_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "wuling/sunshine/2",
       "name": "Wuling Sunshine, 2 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/sunshine/g_2013_19409/"
+      "source": "https://www.drom.ru/catalog/wuling/sunshine/g_2013_19409/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wuling_Sunshine_%28Zhiguang%29_facelift_II_front_8.13.18.jpg/330px-Wuling_Sunshine_%28Zhiguang%29_facelift_II_front_8.13.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wuling_Sunshine_(Zhiguang)_facelift_II_front_8.13.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/sunshine/3",
@@ -189,7 +234,12 @@
     {
       "id": "wuling/xingchen/1",
       "name": "Wuling Xingchen, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/xingchen/g_2021_24293/"
+      "source": "https://www.drom.ru/catalog/wuling/xingchen/g_2021_24293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2021_Wuling_Asta_%28front%29.jpg/330px-2021_Wuling_Asta_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Wuling_Asta_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wuling/xingchi/1",
@@ -244,7 +294,12 @@
     {
       "id": "wuling/zhiguang_ev/1",
       "name": "Wuling Zhiguang EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wuling/zhiguang_ev/g_2024_22148/"
+      "source": "https://www.drom.ru/catalog/wuling/zhiguang_ev/g_2024_22148/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wuling_Sunshine_EV_011.jpg/330px-Wuling_Sunshine_EV_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wuling_Sunshine_EV_011.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

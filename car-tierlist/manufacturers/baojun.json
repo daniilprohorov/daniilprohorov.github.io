@@ -4,47 +4,92 @@
     {
       "id": "baojun/310/1",
       "name": "Baojun 310, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/310/g_2017_18445/"
+      "source": "https://www.drom.ru/catalog/baojun/310/g_2017_18445/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2016_Baojun_310_hatchback%2C_front_8.6.18.jpg/330px-2016_Baojun_310_hatchback%2C_front_8.6.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Baojun_310_hatchback,_front_8.6.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/360/1",
       "name": "Baojun 360, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/360/g_2018_18443/"
+      "source": "https://www.drom.ru/catalog/baojun/360/g_2018_18443/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2018_Baojun_360_%28front%29.jpg/330px-2018_Baojun_360_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Baojun_360_(front).jpg",
+      "license": "CC BY 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "baojun/510/1",
       "name": "Baojun 510, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/510/g_2016_18447/"
+      "source": "https://www.drom.ru/catalog/baojun/510/g_2016_18447/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Baojun_510_front.jpg/330px-Baojun_510_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_510_front.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "baojun/530/1",
       "name": "Baojun 530, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/530/g_2017_18450/"
+      "source": "https://www.drom.ru/catalog/baojun/530/g_2017_18450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2018_Baojun_530.jpg/330px-2018_Baojun_530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Baojun_530.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/730/1",
       "name": "Baojun 730, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/730/g_2014_18466/"
+      "source": "https://www.drom.ru/catalog/baojun/730/g_2014_18466/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2015_Baojun_730_1.5L%2C_front_8.5.18.jpg/330px-2015_Baojun_730_1.5L%2C_front_8.5.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Baojun_730_1.5L,_front_8.5.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/730/2",
       "name": "Baojun 730, 2 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/730/g_2017_18468/"
+      "source": "https://www.drom.ru/catalog/baojun/730/g_2017_18468/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Baojun_730_II_China_2017-03-22.jpg/330px-Baojun_730_II_China_2017-03-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_730_II_China_2017-03-22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/e100/1",
       "name": "Baojun E100, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/e100/g_2017_18470/"
+      "source": "https://www.drom.ru/catalog/baojun/e100/g_2017_18470/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/%E5%AE%9D%E9%AA%8F%E7%89%8C%E4%BA%8C%E5%BA%A7%E5%B0%8F%E8%BD%A6_9731_1.jpg/330px-%E5%AE%9D%E9%AA%8F%E7%89%8C%E4%BA%8C%E5%BA%A7%E5%B0%8F%E8%BD%A6_9731_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E9%AA%8F%E7%89%8C%E4%BA%8C%E5%BA%A7%E5%B0%8F%E8%BD%A6_9731_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "David290",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/e200/1",
       "name": "Baojun E200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/e200/g_2018_18472/"
+      "source": "https://www.drom.ru/catalog/baojun/e200/g_2018_18472/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Baojun_E200_IMG001.jpg/330px-Baojun_E200_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_E200_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/e300/1",
       "name": "Baojun E300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/e300/g_2020_18253/"
+      "source": "https://www.drom.ru/catalog/baojun/e300/g_2020_18253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Baojun_E300_Plus_001.jpg/330px-Baojun_E300_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_E300_Plus_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/e6/1",
@@ -54,67 +99,132 @@
     {
       "id": "baojun/kiwi_ev/1",
       "name": "Baojun KiWi EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/kiwi_ev/g_2021_18479/"
+      "source": "https://www.drom.ru/catalog/baojun/kiwi_ev/g_2021_18479/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2021_Baojun_KiWi_EV_%28front%29.jpg/330px-2021_Baojun_KiWi_EV_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Baojun_KiWi_EV_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/rc-5/1",
       "name": "Baojun RC-5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/rc-5/g_2020_18486/"
+      "source": "https://www.drom.ru/catalog/baojun/rc-5/g_2020_18486/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Baojun_RC-5_009.jpg/330px-Baojun_RC-5_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_RC-5_009.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "SAIC GM sucks",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/rc-6/1",
       "name": "Baojun RC-6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/rc-6/g_2019_18487/"
+      "source": "https://www.drom.ru/catalog/baojun/rc-6/g_2019_18487/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Baojun_RC-6_005.jpg/330px-Baojun_RC-6_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_RC-6_005.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/rm-5/1",
       "name": "Baojun RM-5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/rm-5/g_2019_18488/"
+      "source": "https://www.drom.ru/catalog/baojun/rm-5/g_2019_18488/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Baojun_RM-5_004.jpg/330px-Baojun_RM-5_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_RM-5_004.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/rs-3/1",
       "name": "Baojun RS-3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/rs-3/g_2019_18499/"
+      "source": "https://www.drom.ru/catalog/baojun/rs-3/g_2019_18499/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Baojun_RS-3.jpg/330px-Baojun_RS-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_RS-3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/rs-5/1",
       "name": "Baojun RS-5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/rs-5/g_2019_18511/"
+      "source": "https://www.drom.ru/catalog/baojun/rs-5/g_2019_18511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2018_Baojun_RS-5_%28front%29.jpg/330px-2018_Baojun_RS-5_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Baojun_RS-5_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/rs-7/1",
       "name": "Baojun RS-7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/rs-7/g_2020_18510/"
+      "source": "https://www.drom.ru/catalog/baojun/rs-7/g_2020_18510/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Baojun_RS-7_001.jpg/330px-Baojun_RS-7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_RS-7_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/valli/1",
       "name": "Baojun Valli, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/valli/g_2021_18478/"
+      "source": "https://www.drom.ru/catalog/baojun/valli/g_2021_18478/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Baojun_Valli_001.jpg/330px-Baojun_Valli_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_Valli_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/xiangjing/1",
       "name": "Baojun Xiangjing, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/xiangjing/g_2024_25208/"
+      "source": "https://www.drom.ru/catalog/baojun/xiangjing/g_2024_25208/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Baojun_Xiangjing_005.jpg/330px-Baojun_Xiangjing_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_Xiangjing_005.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baojun/yep/1",
       "name": "Baojun Yep, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/yep/g_2023_18477/"
+      "source": "https://www.drom.ru/catalog/baojun/yep/g_2023_18477/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2023_Baojun_Yep.jpg/330px-2023_Baojun_Yep.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Baojun_Yep.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baojun/yep_plus/1",
       "name": "Baojun Yep Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/yep_plus/g_2023_22506/"
+      "source": "https://www.drom.ru/catalog/baojun/yep_plus/g_2023_22506/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Baojun_Yep_Plus_005.jpg/330px-Baojun_Yep_Plus_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_Yep_Plus_005.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baojun/yunduo/1",
       "name": "Baojun Yunduo Cloud, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/yunduo/g_2023_19833/"
+      "source": "https://www.drom.ru/catalog/baojun/yunduo/g_2023_19833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Baojun_Yunduo_010.jpg/330px-Baojun_Yunduo_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_Yunduo_010.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baojun/yunhai/1",
       "name": "Baojun Yunhai, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baojun/yunhai/g_2024_25205/"
+      "source": "https://www.drom.ru/catalog/baojun/yunhai/g_2024_25205/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Baojun_Yunhai_009.jpg/330px-Baojun_Yunhai_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Baojun_Yunhai_009.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

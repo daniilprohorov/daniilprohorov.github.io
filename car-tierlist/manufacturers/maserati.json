@@ -4,92 +4,182 @@
     {
       "id": "maserati/3200gt/1",
       "name": "Maserati 3200 GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/3200gt/g_1998_2291/"
+      "source": "https://www.drom.ru/catalog/maserati/3200gt/g_1998_2291/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Maserati_3200_GT_registered_April_2002_3217cc.jpg/330px-Maserati_3200_GT_registered_April_2002_3217cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_3200_GT_registered_April_2002_3217cc.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maserati/biturbo/1",
       "name": "Maserati Biturbo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/biturbo/g_1981_25144/"
+      "source": "https://www.drom.ru/catalog/maserati/biturbo/g_1981_25144/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/1985_Maserati_Biturbo_E_%2814047229120%29.jpg/330px-1985_Maserati_Biturbo_E_%2814047229120%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Maserati_Biturbo_E_(14047229120).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Vetatur Fumare",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "maserati/biturbo/2",
       "name": "Maserati Biturbo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/biturbo/g_1988_25148/"
+      "source": "https://www.drom.ru/catalog/maserati/biturbo/g_1988_25148/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/1989_Maserati_222_in_silver%2C_right_front.jpg/330px-1989_Maserati_222_in_silver%2C_right_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Maserati_222_in_silver,_right_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "maserati/coupe-model/1",
       "name": "Maserati Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/coupe-model/g_2002_20129/"
+      "source": "https://www.drom.ru/catalog/maserati/coupe-model/g_2002_20129/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2003_%2853%29_Maserati_Coupe_Cambiocorsa.jpg/330px-2003_%2853%29_Maserati_Coupe_Cambiocorsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_(53)_Maserati_Coupe_Cambiocorsa.jpg",
+      "license": "CC BY 4.0",
+      "author": "Aboutdamnavantime.wiki",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "maserati/ghibli/2",
       "name": "Maserati Ghibli, 2 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/ghibli/g_1992_20966/"
+      "source": "https://www.drom.ru/catalog/maserati/ghibli/g_1992_20966/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/1994_Maserati_Ghibli_2.0_V6_Biturbo_%2851705681841%29.jpg/330px-1994_Maserati_Ghibli_2.0_V6_Biturbo_%2851705681841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Maserati_Ghibli_2.0_V6_Biturbo_(51705681841).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "maserati/ghibli/3",
       "name": "Maserati Ghibli, 3 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/ghibli/g_2013_2228/"
+      "source": "https://www.drom.ru/catalog/maserati/ghibli/g_2013_2228/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Maserati_Ghibli_III.jpg/330px-Maserati_Ghibli_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_Ghibli_III.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "A1AA1A",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maserati/grancabrio/1",
       "name": "Maserati GranCabrio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/grancabrio/g_2009_2226/"
+      "source": "https://www.drom.ru/catalog/maserati/grancabrio/g_2009_2226/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/GranSptCnvtCott_%28cropped%29.jpg/330px-GranSptCnvtCott_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GranSptCnvtCott_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jmbjorson",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maserati/grancabrio/2",
       "name": "Maserati GranCabrio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/grancabrio/g_2024_20208/"
+      "source": "https://www.drom.ru/catalog/maserati/grancabrio/g_2024_20208/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Maserati_GranCabrio_Trofeo%2C_Motortreff_Bella_Italia_2024%2C_Munich_%28P1190427%29.jpg/330px-Maserati_GranCabrio_Trofeo%2C_Motortreff_Bella_Italia_2024%2C_Munich_%28P1190427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_GranCabrio_Trofeo,_Motortreff_Bella_Italia_2024,_Munich_(P1190427).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
     },
     {
       "id": "maserati/gransport/1",
       "name": "Maserati GranSport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/gransport/g_2004_2293/"
+      "source": "https://www.drom.ru/catalog/maserati/gransport/g_2004_2293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Maserati_GranSport_front_20071104.jpg/330px-Maserati_GranSport_front_20071104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_GranSport_front_20071104.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "maserati/granturismo/1",
       "name": "Maserati GranTurismo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/granturismo/g_2007_2003/"
+      "source": "https://www.drom.ru/catalog/maserati/granturismo/g_2007_2003/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Maserati_GranTurismo_-_Flickr_-_exfordy_%281%29.jpg/330px-Maserati_GranTurismo_-_Flickr_-_exfordy_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_-_Flickr_-_exfordy_(1).jpg",
+      "license": "CC BY 2.0",
+      "author": "Brian Snelson from Hockley, Essex, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "maserati/granturismo/2",
       "name": "Maserati GranTurismo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/granturismo/g_2022_16488/"
+      "source": "https://www.drom.ru/catalog/maserati/granturismo/g_2022_16488/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Maserati_GranTurismo_Trofeo_IMG_7283.jpg/330px-Maserati_GranTurismo_Trofeo_IMG_7283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_Trofeo_IMG_7283.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maserati/grecale/1",
       "name": "Maserati Grecale, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/grecale/g_2022_15320/"
+      "source": "https://www.drom.ru/catalog/maserati/grecale/g_2022_15320/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Maserati_Grecale_GT_1X7A6371.jpg/330px-Maserati_Grecale_GT_1X7A6371.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_Grecale_GT_1X7A6371.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maserati/levante/1",
       "name": "Maserati Levante, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/levante/g_2016_4835/"
+      "source": "https://www.drom.ru/catalog/maserati/levante/g_2016_4835/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Maserati_Levante_S_%2801%29.jpg/330px-Maserati_Levante_S_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_Levante_S_(01).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "maserati/mc20/1",
       "name": "Maserati MC20, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/mc20/g_2020_12080/"
+      "source": "https://www.drom.ru/catalog/maserati/mc20/g_2020_12080/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Maserati_MC20_IAA_2021_1X7A0087.jpg/330px-Maserati_MC20_IAA_2021_1X7A0087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_IAA_2021_1X7A0087.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maserati/quattroporte/4",
       "name": "Maserati Quattroporte, 4 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_1994_20953/"
+      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_1994_20953/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Maserati_Quattroporte_2.0_V6_1995.jpg/330px-Maserati_Quattroporte_2.0_V6_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Maserati_Quattroporte_2.0_V6_1995.jpg",
+      "license": "CC0",
+      "author": "Lanciatype840",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "maserati/quattroporte/5",
       "name": "Maserati Quattroporte, 5 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_2003_12408/"
+      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_2003_12408/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2006_Maserati_Quattroporte_-_Flickr_-_The_Car_Spy_%281%29_%28cropped%29.jpg/330px-2006_Maserati_Quattroporte_-_Flickr_-_The_Car_Spy_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Maserati_Quattroporte_-_Flickr_-_The_Car_Spy_(1)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "The Car Spy",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "maserati/quattroporte/6",
       "name": "Maserati Quattroporte, 6 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_2012_2227/"
+      "source": "https://www.drom.ru/catalog/maserati/quattroporte/g_2012_2227/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2015_Maserati_Quattroporte_DV6_Automatic_3.0_Front.jpg/330px-2015_Maserati_Quattroporte_DV6_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Maserati_Quattroporte_DV6_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "maserati/spyder/1",
       "name": "Maserati Spyder, 1 поколение",
-      "source": "https://www.drom.ru/catalog/maserati/spyder/g_2001_2290/"
+      "source": "https://www.drom.ru/catalog/maserati/spyder/g_2001_2290/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2002_Maserati_4200GT_Spyder_GT.jpg/330px-2002_Maserati_4200GT_Spyder_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Maserati_4200GT_Spyder_GT.jpg",
+      "license": "CC BY 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

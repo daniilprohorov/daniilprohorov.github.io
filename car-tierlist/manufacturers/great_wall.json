@@ -4,107 +4,212 @@
     {
       "id": "great_wall/coolbear/1",
       "name": "Great Wall Coolbear, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/coolbear/g_2009_2755/"
+      "source": "https://www.drom.ru/catalog/great_wall/coolbear/g_2009_2755/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2010_Great_Wall_Coolbear_%28front%29.jpg/330px-2010_Great_Wall_Coolbear_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Great_Wall_Coolbear_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/cowry/1",
       "name": "Great Wall Cowry, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/cowry/g_2007_14086/"
+      "source": "https://www.drom.ru/catalog/great_wall/cowry/g_2007_14086/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Great_Wall_Cowry_2008_%2812469043235%29.jpg/330px-Great_Wall_Cowry_2008_%2812469043235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Cowry_2008_(12469043235).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "great_wall/florid/1",
       "name": "Great Wall Florid, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/florid/g_2009_2756/"
+      "source": "https://www.drom.ru/catalog/great_wall/florid/g_2009_2756/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Great_Wall_Florid_01_China_2012-05-01.JPG/330px-Great_Wall_Florid_01_China_2012-05-01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Florid_01_China_2012-05-01.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "great_wall/hover/1",
       "name": "Great Wall Hover, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/hover/g_2005_2758/"
+      "source": "https://www.drom.ru/catalog/great_wall/hover/g_2005_2758/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2006_Great_Wall_Hover_%28pre-facelift%29.jpg/330px-2006_Great_Wall_Hover_%28pre-facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Great_Wall_Hover_(pre-facelift).jpg",
+      "license": "CC BY 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "great_wall/hover_h3/1",
       "name": "Great Wall Hover H3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/hover_h3/g_2010_1795/"
+      "source": "https://www.drom.ru/catalog/great_wall/hover_h3/g_2010_1795/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Great_Wall_Haval_H3_China_2012-06-02.JPG/330px-Great_Wall_Haval_H3_China_2012-06-02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Haval_H3_China_2012-06-02.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/hover_h5/1",
       "name": "Great Wall Hover H5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/hover_h5/g_2011_1796/"
+      "source": "https://www.drom.ru/catalog/great_wall/hover_h5/g_2011_1796/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Great_Wall_Haval_H5_2.4L_4WD_2010.jpg/330px-Great_Wall_Haval_H5_2.4L_4WD_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Haval_H5_2.4L_4WD_2010.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "raul",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "great_wall/hover_h6/1",
       "name": "Great Wall Hover H6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/hover_h6/g_2012_1797/"
+      "source": "https://www.drom.ru/catalog/great_wall/hover_h6/g_2012_1797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Great_Wall_Haval_H6_China_2012-06-02.jpg/330px-Great_Wall_Haval_H6_China_2012-06-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Haval_H6_China_2012-06-02.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "great_wall/hover_m2/1",
       "name": "Great Wall Hover M2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/hover_m2/g_2013_2007/"
+      "source": "https://www.drom.ru/catalog/great_wall/hover_m2/g_2013_2007/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2012_Great_Wall_Haval_M2_%28front%29.jpg/330px-2012_Great_Wall_Haval_M2_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Great_Wall_Haval_M2_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/hover_m4/1",
       "name": "Great Wall Hover M4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/hover_m4/g_2013_2032/"
+      "source": "https://www.drom.ru/catalog/great_wall/hover_m4/g_2013_2032/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Great_Wall_Haval_M4_001_China_2012-06-02.jpg/330px-Great_Wall_Haval_M4_001_China_2012-06-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Haval_M4_001_China_2012-06-02.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "great_wall/peri/1",
       "name": "Great Wall Peri, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/peri/g_2008_2757/"
+      "source": "https://www.drom.ru/catalog/great_wall/peri/g_2008_2757/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Great_Wall_Peri_China_2012-04-28.JPG/330px-Great_Wall_Peri_China_2012-04-28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Peri_China_2012-04-28.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "great_wall/poer/1",
       "name": "Great Wall Poer (Pao), 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/poer/g_2021_13599/"
+      "source": "https://www.drom.ru/catalog/great_wall/poer/g_2021_13599/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Great_Wall_Pao_IMG001.jpg/330px-Great_Wall_Pao_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Pao_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/poer_kingkong/1",
       "name": "Great Wall Poer KingKong, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/poer_kingkong/g_2021_17842/"
+      "source": "https://www.drom.ru/catalog/great_wall/poer_kingkong/g_2021_17842/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Great_Wall_King_Kong_Cannon_005.jpg/330px-Great_Wall_King_Kong_Cannon_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_King_Kong_Cannon_005.jpg",
+      "license": "CC0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "great_wall/safe/1",
       "name": "Great Wall Safe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/safe/g_2001_2761/"
+      "source": "https://www.drom.ru/catalog/great_wall/safe/g_2001_2761/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Great_Wall_Safe_China_2014-04-25.JPG/330px-Great_Wall_Safe_China_2014-04-25.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Safe_China_2014-04-25.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/sailor/1",
       "name": "Great Wall Sailor, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/sailor/g_2001_2764/"
+      "source": "https://www.drom.ru/catalog/great_wall/sailor/g_2001_2764/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Great_Wall_Sailor_pickup.JPG/330px-Great_Wall_Sailor_pickup.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Sailor_pickup.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/shanhai_poer/1",
       "name": "Great Wall Shanhai Poer, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/shanhai_poer/g_2022_19290/"
+      "source": "https://www.drom.ru/catalog/great_wall/shanhai_poer/g_2022_19290/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2024_GWM_Poer_Sahar_PHEV_front_view.png/330px-2024_GWM_Poer_Sahar_PHEV_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_GWM_Poer_Sahar_PHEV_front_view.png",
+      "license": "CC BY 3.0",
+      "author": "iMoD Official",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "great_wall/sing/1",
       "name": "Great Wall Sing, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/sing/g_2005_2762/"
+      "source": "https://www.drom.ru/catalog/great_wall/sing/g_2005_2762/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Great_Wall_Sing_China_2012-08-09.JPG/330px-Great_Wall_Sing_China_2012-08-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Sing_China_2012-08-09.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/voleex_c30/1",
       "name": "Great Wall Voleex c30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/voleex_c30/g_2010_3565/"
+      "source": "https://www.drom.ru/catalog/great_wall/voleex_c30/g_2010_3565/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2010_Great_Wall_Voleex_C30.jpg/330px-2010_Great_Wall_Voleex_C30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Great_Wall_Voleex_C30.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "raul;Cropped and minor alterations by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "great_wall/wingle/1",
       "name": "Great Wall Wingle, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2006_13022/"
+      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2006_13022/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/GreatWall_Wingle_2008.jpg/330px-GreatWall_Wingle_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GreatWall_Wingle_2008.jpg",
+      "license": "CC BY 3.0",
+      "author": "Swoolverton (talk)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "great_wall/wingle/2",
       "name": "Great Wall Wingle, 2 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2011_2029/"
+      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2011_2029/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Great_Wall_Wingle_5_2014_%2832296189178%29.jpg/330px-Great_Wall_Wingle_5_2014_%2832296189178%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Wingle_5_2014_(32296189178).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "great_wall/wingle/3",
       "name": "Great Wall Wingle, 3 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2016_20750/"
+      "source": "https://www.drom.ru/catalog/great_wall/wingle/g_2016_20750/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Great_Wall_Wingle_5_facelift_Sanming_01_2022-11-21.jpg/330px-Great_Wall_Wingle_5_facelift_Sanming_01_2022-11-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Wingle_5_facelift_Sanming_01_2022-11-21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "great_wall/wingle_7/1",
       "name": "Great Wall Wingle 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/great_wall/wingle_7/g_2018_10987/"
+      "source": "https://www.drom.ru/catalog/great_wall/wingle_7/g_2018_10987/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Great_Wall_Wingle_7_004.jpg/330px-Great_Wall_Wingle_7_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Great_Wall_Wingle_7_004.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "China Street Shots",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

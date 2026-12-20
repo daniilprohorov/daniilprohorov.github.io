@@ -4,67 +4,132 @@
     {
       "id": "denza/500/1",
       "name": "Denza 500, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/500/g_2018_17988/"
+      "source": "https://www.drom.ru/catalog/denza/500/g_2018_17988/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Denza_500_01_China_2019-03-28.jpg/330px-Denza_500_01_China_2019-03-28.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_500_01_China_2019-03-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "denza/d9/1",
       "name": "Denza D9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/d9/g_2022_17990/"
+      "source": "https://www.drom.ru/catalog/denza/d9/g_2022_17990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Denza_D9_For_Guangzhou_International_Auto_Show_2022_%28cropped%29.jpg/330px-Denza_D9_For_Guangzhou_International_Auto_Show_2022_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_D9_For_Guangzhou_International_Auto_Show_2022_%28cropped%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nissangeniss",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "denza/ev/1",
       "name": "Denza EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/ev/g_2014_17989/"
+      "source": "https://www.drom.ru/catalog/denza/ev/g_2014_17989/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2014_Denza_EV_%28front%29.jpg/330px-2014_Denza_EV_%28front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Denza_EV_%28front%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "denza/n7/1",
       "name": "Denza N7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/n7/g_2023_17991/"
+      "source": "https://www.drom.ru/catalog/denza/n7/g_2023_17991/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2023_Denza_N7_%28front%29.jpg/330px-2023_Denza_N7_%28front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Denza_N7_%28front%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User 3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "denza/n8/1",
       "name": "Denza N8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/n8/g_2023_17992/"
+      "source": "https://www.drom.ru/catalog/denza/n8/g_2023_17992/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Denza_N8_001.jpg/330px-Denza_N8_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_N8_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "denza/n8/2",
       "name": "Denza N8, 2 поколение",
-      "source": "https://www.drom.ru/catalog/denza/n8/g_2026_24801/"
+      "source": "https://www.drom.ru/catalog/denza/n8/g_2026_24801/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Denza_N8_II_001.jpg/330px-Denza_N8_II_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_N8_II_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "denza/n8l/1",
       "name": "Denza N8L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/n8l/g_2025_22904/"
+      "source": "https://www.drom.ru/catalog/denza/n8l/g_2025_22904/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Denza_N8L_005.jpg/330px-Denza_N8L_005.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_N8L_005.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "denza/n9/1",
       "name": "Denza N9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/n9/g_2024_21632/"
+      "source": "https://www.drom.ru/catalog/denza/n9/g_2024_21632/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Denza_N9_005.jpg/330px-Denza_N9_005.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_N9_005.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "denza/x/1",
       "name": "Denza X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/x/g_2019_15817/"
+      "source": "https://www.drom.ru/catalog/denza/x/g_2019_15817/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Denza_X_001.jpg/330px-Denza_X_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_X_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "denza/z/1",
       "name": "Denza Z, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/z/g_2026_24800/"
+      "source": "https://www.drom.ru/catalog/denza/z/g_2026_24800/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Denza_Z_Auto_Zuerich_2026_IMG_8686.jpg/330px-Denza_Z_Auto_Zuerich_2026_IMG_8686.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_Z_Auto_Zuerich_2026_IMG_8686.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "denza/z9/1",
       "name": "Denza Z9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/z9/g_2024_21634/"
+      "source": "https://www.drom.ru/catalog/denza/z9/g_2024_21634/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Denza_Z9_001.jpg/330px-Denza_Z9_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_Z9_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "denza/z9_gt/1",
       "name": "Denza Z9 GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/z9_gt/g_2024_21312/"
+      "source": "https://www.drom.ru/catalog/denza/z9_gt/g_2024_21312/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Denza_Z9_GT_001_%28cropped%29.jpg/330px-Denza_Z9_GT_001_%28cropped%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT_001_%28cropped%29.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "denza/z9s/1",
       "name": "Denza Z9S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/denza/z9s/g_2026_24857/"
+      "source": "https://www.drom.ru/catalog/denza/z9s/g_2026_24857/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Denza_Z9S_001.jpg/330px-Denza_Z9S_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Denza_Z9S_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

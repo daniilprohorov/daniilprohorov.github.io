@@ -9,67 +9,132 @@
     {
       "id": "lifan/breez/1",
       "name": "Lifan Breez, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/breez/g_2007_1892/"
+      "source": "https://www.drom.ru/catalog/lifan/breez/g_2007_1892/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lifan_520_01_China_2012-07-15.JPG/330px-Lifan_520_01_China_2012-07-15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_520_01_China_2012-07-15.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lifan/cebrium/1",
       "name": "Lifan Cebrium, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/cebrium/g_2014_2137/"
+      "source": "https://www.drom.ru/catalog/lifan/cebrium/g_2014_2137/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Lifan_720_001_China_2015-04-06.jpg/330px-Lifan_720_001_China_2015-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_720_001_China_2015-04-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lifan/celliya/1",
       "name": "Lifan Celliya, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/celliya/g_2014_2218/"
+      "source": "https://www.drom.ru/catalog/lifan/celliya/g_2014_2218/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lifan_530_01_China_2015-04-06.jpg/330px-Lifan_530_01_China_2015-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_530_01_China_2015-04-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lifan/foison/1",
       "name": "Lifan Foison, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/foison/g_2011_16800/"
+      "source": "https://www.drom.ru/catalog/lifan/foison/g_2011_16800/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Lifan_Fengshun_2_China_2016-04-06.jpg/330px-Lifan_Fengshun_2_China_2016-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_Fengshun_2_China_2016-04-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lifan/murman/1",
       "name": "Lifan Murman, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/murman/g_2014_7704/"
+      "source": "https://www.drom.ru/catalog/lifan/murman/g_2014_7704/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lifan_820_01_China_2018-03-12.jpg/330px-Lifan_820_01_China_2018-03-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_820_01_China_2018-03-12.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lifan/myway/1",
       "name": "Lifan Myway, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/myway/g_2016_7819/"
+      "source": "https://www.drom.ru/catalog/lifan/myway/g_2016_7819/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Lifan_Maiwei_001.jpg/330px-Lifan_Maiwei_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_Maiwei_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lifan/smily/1",
       "name": "Lifan Smily, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/smily/g_2010_4785/"
+      "source": "https://www.drom.ru/catalog/lifan/smily/g_2010_4785/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Lifan_Smily_%28Lifan_320%29.JPG/330px-Lifan_Smily_%28Lifan_320%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_Smily_(Lifan_320).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lifan/solano/1",
       "name": "Lifan Solano, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/solano/g_2010_4363/"
+      "source": "https://www.drom.ru/catalog/lifan/solano/g_2010_4363/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lifan_620_01_China_2012-05-20.JPG/330px-Lifan_620_01_China_2012-05-20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_620_01_China_2012-05-20.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lifan/solano/2",
       "name": "Lifan Solano, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/solano/g_2016_7090/"
+      "source": "https://www.drom.ru/catalog/lifan/solano/g_2016_7090/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Lifan_650_002.jpg/330px-Lifan_650_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_650_002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lifan/x50/1",
       "name": "Lifan X50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/x50/g_2015_3749/"
+      "source": "https://www.drom.ru/catalog/lifan/x50/g_2015_3749/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Lifan_X50_China_2016-04-11.jpg/330px-Lifan_X50_China_2016-04-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_X50_China_2016-04-11.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lifan/x60/1",
       "name": "Lifan X60, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/x60/g_2012_4514/"
+      "source": "https://www.drom.ru/catalog/lifan/x60/g_2012_4514/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Lifan_X60_--_Auto_Chongqing_--_2012-06-07.jpg/330px-Lifan_X60_--_Auto_Chongqing_--_2012-06-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_X60_--_Auto_Chongqing_--_2012-06-07.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lifan/x70/1",
       "name": "Lifan X70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/x70/g_2017_8241/"
+      "source": "https://www.drom.ru/catalog/lifan/x70/g_2017_8241/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lienina_street%2C_Minsk_%28October_2019%29_p003_%28cropped%29.jpg/330px-Lienina_street%2C_Minsk_%28October_2019%29_p003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lienina_street,_Minsk_(October_2019)_p003_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Homoatrox",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lifan/x80/1",
       "name": "Lifan X80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lifan/x80/g_2016_16797/"
+      "source": "https://www.drom.ru/catalog/lifan/x80/g_2016_16797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lifan_X80_001.jpg/330px-Lifan_X80_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lifan_X80_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

@@ -4,62 +4,122 @@
     {
       "id": "voyah/courage/1",
       "name": "Voyah Courage, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/courage/g_2024_21763/"
+      "source": "https://www.drom.ru/catalog/voyah/courage/g_2024_21763/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lantu_Zhiyin_front_%28November_1%2C_2024%29.jpg/330px-Lantu_Zhiyin_front_%28November_1%2C_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lantu_Zhiyin_front_(November_1,_2024).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "メイド理世",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "voyah/dreamer/1",
       "name": "Voyah Dream, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/dreamer/g_2021_16035/"
+      "source": "https://www.drom.ru/catalog/voyah/dreamer/g_2021_16035/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2021_Voyah_Dreamer_%28front%29.jpg/330px-2021_Voyah_Dreamer_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Voyah_Dreamer_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "voyah/dreamer_9/1",
       "name": "Voyah Dream 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/dreamer_9/g_2026_25072/"
+      "source": "https://www.drom.ru/catalog/voyah/dreamer_9/g_2026_25072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Voyah_Dreamer_9_001.jpg/330px-Voyah_Dreamer_9_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Dreamer_9_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "voyah/dream_plus/1",
       "name": "Voyah Dream Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/dream_plus/g_2024_23553/"
+      "source": "https://www.drom.ru/catalog/voyah/dream_plus/g_2024_23553/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2025_Dongfeng-Voyah_Dream_%28facelift%29%2C_front_7.26.25.jpg/330px-2025_Dongfeng-Voyah_Dream_%28facelift%29%2C_front_7.26.25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Dongfeng-Voyah_Dream_(facelift),_front_7.26.25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "voyah/free/1",
       "name": "Voyah Free, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/free/g_2020_16923/"
+      "source": "https://www.drom.ru/catalog/voyah/free/g_2020_16923/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2021_Voyah_FREE.jpg/330px-2021_Voyah_FREE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Voyah_FREE.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "voyah/free_plus/1",
       "name": "Voyah Free Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/free_plus/g_2025_23209/"
+      "source": "https://www.drom.ru/catalog/voyah/free_plus/g_2025_23209/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Voyah_Free%2B_001.jpg/330px-Voyah_Free%2B_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Free%2B_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "voyah/passion_ev/1",
       "name": "Voyah Passion EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/passion_ev/g_2023_23963/"
+      "source": "https://www.drom.ru/catalog/voyah/passion_ev/g_2023_23963/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Voyah_Zhuiguang_001.jpg/330px-Voyah_Zhuiguang_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Zhuiguang_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zoerides",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "voyah/passion/1",
       "name": "Voyah Passion EVR, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/passion/g_2023_18210/"
+      "source": "https://www.drom.ru/catalog/voyah/passion/g_2023_18210/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Voyah_Zhuiguang_PHEV_001.jpg/330px-Voyah_Zhuiguang_PHEV_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Zhuiguang_PHEV_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "voyah/passion_l/1",
       "name": "Voyah Passion L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/passion_l/g_2025_23965/"
+      "source": "https://www.drom.ru/catalog/voyah/passion_l/g_2025_23965/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Voyah_Zhuiguang_L_001.jpg/330px-Voyah_Zhuiguang_L_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Zhuiguang_L_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "voyah/passion_s/1",
       "name": "Voyah Passion S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/passion_s/g_2026_24913/"
+      "source": "https://www.drom.ru/catalog/voyah/passion_s/g_2026_24913/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Voyah_Passion_S_MY2026_IMG01.jpg/330px-Voyah_Passion_S_MY2026_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Passion_S_MY2026_IMG01.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "voyah/taishan_l9/1",
       "name": "Voyah Taishan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/taishan_l9/g_2025_23550/"
+      "source": "https://www.drom.ru/catalog/voyah/taishan_l9/g_2025_23550/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Voyah_Taishan_001.jpg/330px-Voyah_Taishan_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Taishan_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "voyah/taishan_x8/1",
       "name": "Voyah Taishan X8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/voyah/taishan_x8/g_2026_24706/"
+      "source": "https://www.drom.ru/catalog/voyah/taishan_x8/g_2026_24706/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Voyah_Taishan_X8_002.jpg/330px-Voyah_Taishan_X8_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Voyah_Taishan_X8_002.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

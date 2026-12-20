@@ -4,7 +4,12 @@
     {
       "id": "foton/cavan_lefu/1",
       "name": "Foton Cavan Lefu, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/cavan_lefu/g_2025_24927/"
+      "source": "https://www.drom.ru/catalog/foton/cavan_lefu/g_2025_24927/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Foton_Cavan_Lefu_001.jpg/330px-Foton_Cavan_Lefu_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Cavan_Lefu_001.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "foton/conqueror_3/1",
@@ -29,62 +34,122 @@
     {
       "id": "foton/mars_7/1",
       "name": "Foton Mars 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/mars_7/g_2023_19636/"
+      "source": "https://www.drom.ru/catalog/foton/mars_7/g_2023_19636/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Foton_Mars_7_001.jpg/330px-Foton_Mars_7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Mars_7_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/mars_9/1",
       "name": "Foton Mars 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/mars_9/g_2023_19635/"
+      "source": "https://www.drom.ru/catalog/foton/mars_9/g_2023_19635/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Foton_Mars_9_001.jpg/330px-Foton_Mars_9_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Mars_9_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/midi/1",
       "name": "Foton Midi, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/midi/g_2008_22828/"
+      "source": "https://www.drom.ru/catalog/foton/midi/g_2008_22828/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2012_Foton_Midi_C1.6.jpg/330px-2012_Foton_Midi_C1.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Foton_Midi_C1.6.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "foton/sauvana/1",
       "name": "Foton Sauvana, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/sauvana/g_2014_7563/"
+      "source": "https://www.drom.ru/catalog/foton/sauvana/g_2014_7563/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Foton_Toplander_front_side_view.JPG/330px-Foton_Toplander_front_side_view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Toplander_front_side_view.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Ominae",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/tunland/1",
       "name": "Foton Tunland, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/tunland/g_2012_7439/"
+      "source": "https://www.drom.ru/catalog/foton/tunland/g_2012_7439/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2014_Foton_Tunland_%28P201%29_4x4_4-door_utility_%2820179925270%29.jpg/330px-2014_Foton_Tunland_%28P201%29_4x4_4-door_utility_%2820179925270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Foton_Tunland_(P201)_4x4_4-door_utility_(20179925270).jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "foton/tunland_f9/1",
       "name": "Foton Tunland F9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/tunland_f9/g_2022_19312/"
+      "source": "https://www.drom.ru/catalog/foton/tunland_f9/g_2022_19312/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Foton_Yutu_F9_image01.jpg/330px-Foton_Yutu_F9_image01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Yutu_F9_image01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "East Asia Car Freak",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/tunland_g7/1",
       "name": "Foton Tunland G7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/tunland_g7/g_2023_19373/"
+      "source": "https://www.drom.ru/catalog/foton/tunland_g7/g_2023_19373/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Foton_Tunland_G7_4x4_in_Arequipa%2C_Per%C3%BA_%28front_right_quarter%29.jpg/330px-Foton_Tunland_G7_4x4_in_Arequipa%2C_Per%C3%BA_%28front_right_quarter%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Tunland_G7_4x4_in_Arequipa,_Per%C3%BA_(front_right_quarter).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Cannonball walk",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/tunland_g9/1",
       "name": "Foton Tunland G9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/tunland_g9/g_2021_19304/"
+      "source": "https://www.drom.ru/catalog/foton/tunland_g9/g_2021_19304/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Foton_Grand_General_001.jpg/330px-Foton_Grand_General_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Grand_General_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/v7/1",
       "name": "Foton Tunland V7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/v7/g_2024_22063/"
+      "source": "https://www.drom.ru/catalog/foton/v7/g_2024_22063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/MIAS_2024_-_2024_Foton_Tunland_V7_4x4.jpg/330px-MIAS_2024_-_2024_Foton_Tunland_V7_4x4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MIAS_2024_-_2024_Foton_Tunland_V7_4x4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/v9/1",
       "name": "Foton Tunland V9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/v9/g_2024_22064/"
+      "source": "https://www.drom.ru/catalog/foton/v9/g_2024_22064/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Foton_V9_CRD_Ultimate_2026.jpg/330px-Foton_V9_CRD_Ultimate_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_V9_CRD_Ultimate_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/view/1",
       "name": "Foton View, 1 поколение",
-      "source": "https://www.drom.ru/catalog/foton/view/g_2014_7438/"
+      "source": "https://www.drom.ru/catalog/foton/view/g_2014_7438/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Foton_View_G7_--_Auto_China_--_2014-04-23.jpg/330px-Foton_View_G7_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_View_G7_--_Auto_China_--_2014-04-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "foton/view/2",
       "name": "Foton View, 2 поколение",
-      "source": "https://www.drom.ru/catalog/foton/view/g_2026_25136/"
+      "source": "https://www.drom.ru/catalog/foton/view/g_2026_25136/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Foton_Toano_Grand_V_001.jpg/330px-Foton_Toano_Grand_V_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Foton_Toano_Grand_V_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

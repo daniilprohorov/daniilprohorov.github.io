@@ -9,67 +9,132 @@
     {
       "id": "zotye/domy_x5/1",
       "name": "Zotye Domy X5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/domy_x5/g_2015_22104/"
+      "source": "https://www.drom.ru/catalog/zotye/domy_x5/g_2015_22104/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Zotye_Damai_X5_3_China_2016-03-29.jpg/330px-Zotye_Damai_X5_3_China_2016-03-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_Damai_X5_3_China_2016-03-29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/domy_x7/1",
       "name": "Zotye Domy X7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/domy_x7/g_2017_22843/"
+      "source": "https://www.drom.ru/catalog/zotye/domy_x7/g_2017_22843/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2018_Zotye_Domy_X7%2C_front_8.6.18.jpg/330px-2018_Zotye_Domy_X7%2C_front_8.6.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Zotye_Domy_X7,_front_8.6.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/e200/1",
       "name": "Zotye E200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/e200/g_2015_21000/"
+      "source": "https://www.drom.ru/catalog/zotye/e200/g_2015_21000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Zotye_E200_001.jpg/330px-Zotye_E200_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_E200_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/nomade/1",
       "name": "Zotye Nomade, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/nomade/g_2006_4402/"
+      "source": "https://www.drom.ru/catalog/zotye/nomade/g_2006_4402/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Zotye_2008.jpg/330px-Zotye_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_2008.jpg",
+      "license": "CC BY 3.0",
+      "author": "Swoolverton (talk)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "zotye/nomade/2",
       "name": "Zotye Nomade, 2 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/nomade/g_2008_4401/"
+      "source": "https://www.drom.ru/catalog/zotye/nomade/g_2008_4401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Zotye_5008.jpg/330px-Zotye_5008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_5008.jpg",
+      "license": "CC BY 3.0",
+      "author": "Graeme Bray;Cropped and otherwise altered by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "zotye/sr9/1",
       "name": "Zotye SR9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/sr9/g_2016_22842/"
+      "source": "https://www.drom.ru/catalog/zotye/sr9/g_2016_22842/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Zotye_SR9_2_China_2017-04-05.jpg/330px-Zotye_SR9_2_China_2017-04-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_SR9_2_China_2017-04-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/t300/1",
       "name": "Zotye T300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/t300/g_2017_19904/"
+      "source": "https://www.drom.ru/catalog/zotye/t300/g_2017_19904/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Zotye_T300_01_China_2018-03-20.jpg/330px-Zotye_T300_01_China_2018-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_T300_01_China_2018-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/t500/1",
       "name": "Zotye T500, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/t500/g_2018_22884/"
+      "source": "https://www.drom.ru/catalog/zotye/t500/g_2018_22884/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Zotye_T500_China_2019-03-14.jpg/330px-Zotye_T500_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_T500_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/t600/1",
       "name": "Zotye T600, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/t600/g_2014_4396/"
+      "source": "https://www.drom.ru/catalog/zotye/t600/g_2014_4396/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2014_Zotye_T600_%28front%29.jpg/330px-2014_Zotye_T600_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Zotye_T600_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/t600_coupe/1",
       "name": "Zotye T600 Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/t600_coupe/g_2017_19381/"
+      "source": "https://www.drom.ru/catalog/zotye/t600_coupe/g_2017_19381/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Zotye_T600_Coupe_01_China_2018-03-20.jpg/330px-Zotye_T600_Coupe_01_China_2018-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_T600_Coupe_01_China_2018-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/t700/1",
       "name": "Zotye T700, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/t700/g_2017_22272/"
+      "source": "https://www.drom.ru/catalog/zotye/t700/g_2017_22272/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Zotye_T700_01_China_2017-03-25.jpg/330px-Zotye_T700_01_China_2017-03-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_T700_01_China_2017-03-25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/z100/1",
       "name": "Zotye Z100, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/z100/g_2013_4407/"
+      "source": "https://www.drom.ru/catalog/zotye/z100/g_2013_4407/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Zotye_Z100_2_China_2014-04-16.jpg/330px-Zotye_Z100_2_China_2014-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zotye_Z100_2_China_2014-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zotye/z300/1",
       "name": "Zotye Z300, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zotye/z300/g_2012_4406/"
+      "source": "https://www.drom.ru/catalog/zotye/z300/g_2012_4406/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/ZOTYE_Z300.jpg/330px-ZOTYE_Z300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ZOTYE_Z300.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dinkun Chen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

@@ -4,77 +4,152 @@
     {
       "id": "jetour/dasheng/1",
       "name": "Jetour Dashing, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/dasheng/g_2022_18612/"
+      "source": "https://www.drom.ru/catalog/jetour/dasheng/g_2022_18612/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Jetour_Dashing_006.jpg/330px-Jetour_Dashing_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Dashing_006.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/f700/1",
       "name": "Jetour F700, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/f700/g_2025_21962/"
+      "source": "https://www.drom.ru/catalog/jetour/f700/g_2025_21962/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Jetour_Zongheng_F700_001.jpg/330px-Jetour_Zongheng_F700_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Zongheng_F700_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/g700/1",
       "name": "Jetour G700, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/g700/g_2025_21960/"
+      "source": "https://www.drom.ru/catalog/jetour/g700/g_2025_21960/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jetour_Zongheng_G700_003.jpg/330px-Jetour_Zongheng_G700_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Zongheng_G700_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/g900/1",
       "name": "Jetour G900, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/g900/g_2025_21961/"
+      "source": "https://www.drom.ru/catalog/jetour/g900/g_2025_21961/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jetour_Zongheng_G900_001.jpg/330px-Jetour_Zongheng_G900_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Zongheng_G900_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/l6/1",
       "name": "Jetour L6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/l6/g_2023_21656/"
+      "source": "https://www.drom.ru/catalog/jetour/l6/g_2023_21656/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jetour_Shanhai_L6_001.jpg/330px-Jetour_Shanhai_L6_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Shanhai_L6_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/l7/1",
       "name": "Jetour L7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/l7/g_2024_21657/"
+      "source": "https://www.drom.ru/catalog/jetour/l7/g_2024_21657/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Jetour_Shanhai_L7_002.jpg/330px-Jetour_Shanhai_L7_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Shanhai_L7_002.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/l9/1",
       "name": "Jetour L9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/l9/g_2023_21655/"
+      "source": "https://www.drom.ru/catalog/jetour/l9/g_2023_21655/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jetour_Shanhai_L9_001.jpg/330px-Jetour_Shanhai_L9_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Shanhai_L9_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/t1/1",
       "name": "Jetour T1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/t1/g_2025_23345/"
+      "source": "https://www.drom.ru/catalog/jetour/t1/g_2025_23345/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Jetour_Freedom_001.jpg/330px-Jetour_Freedom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Freedom_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/t2/1",
       "name": "Jetour T2 (Traveller), 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/t2/g_2024_19959/"
+      "source": "https://www.drom.ru/catalog/jetour/t2/g_2024_19959/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jetour_Traveller_008.jpg/330px-Jetour_Traveller_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Traveller_008.jpg",
+      "license": "CC0",
+      "author": "Zotyefan",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/traveler_cdm/1",
       "name": "Jetour Traveler C-DM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/traveler_cdm/g_2024_25154/"
+      "source": "https://www.drom.ru/catalog/jetour/traveler_cdm/g_2024_25154/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jetour_Shanhai_T2_002.jpg/330px-Jetour_Shanhai_T2_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_Shanhai_T2_002.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/x50/1",
       "name": "Jetour X50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x50/g_2024_21065/"
+      "source": "https://www.drom.ru/catalog/jetour/x50/g_2024_21065/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jetour_X50_in_Chile_-_November_2025.jpg/330px-Jetour_X50_in_Chile_-_November_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X50_in_Chile_-_November_2025.jpg",
+      "license": "CC BY 4.0",
+      "author": "Viva Chile!",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "jetour/x70/1",
       "name": "Jetour X70, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x70/g_2018_17004/"
+      "source": "https://www.drom.ru/catalog/jetour/x70/g_2018_17004/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2018_Chery_Jetour_X70%2C_front_8.7.18.jpg/330px-2018_Chery_Jetour_X70%2C_front_8.7.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Chery_Jetour_X70,_front_8.7.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetour/x70_coupe/1",
       "name": "Jetour X70 Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x70_coupe/g_2019_17010/"
+      "source": "https://www.drom.ru/catalog/jetour/x70_coupe/g_2019_17010/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Jetour_X70_Coupe_facelift_001.jpg/330px-Jetour_X70_Coupe_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X70_Coupe_facelift_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetour/x70_plus/1",
       "name": "Jetour X70 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x70_plus/g_2023_19367/"
+      "source": "https://www.drom.ru/catalog/jetour/x70_plus/g_2023_19367/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2025_Jetour_X70_Plus_1.6T_DCT_Comfort_white_front.jpg/330px-2025_Jetour_X70_Plus_1.6T_DCT_Comfort_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Jetour_X70_Plus_1.6T_DCT_Comfort_white_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/x70_plus/2",
       "name": "Jetour X70 Plus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x70_plus/g_2024_22694/"
+      "source": "https://www.drom.ru/catalog/jetour/x70_plus/g_2024_22694/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Jetour_X70_Plus_2024_facelift_003.jpg/330px-Jetour_X70_Plus_2024_facelift_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X70_Plus_2024_facelift_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/x70_pro/1",
@@ -84,22 +159,42 @@
     {
       "id": "jetour/x70l/1",
       "name": "Jetour X70L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x70l/g_2025_23748/"
+      "source": "https://www.drom.ru/catalog/jetour/x70l/g_2025_23748/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jetour_X70L_003.jpg/330px-Jetour_X70L_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X70L_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/x70m/1",
       "name": "Jetour X70M, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x70m/g_2019_21781/"
+      "source": "https://www.drom.ru/catalog/jetour/x70m/g_2019_21781/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jetour_X70M_001.jpg/330px-Jetour_X70M_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X70M_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetour/x70s/1",
       "name": "Jetour X70S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x70s/g_2018_21782/"
+      "source": "https://www.drom.ru/catalog/jetour/x70s/g_2018_21782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Jetour_X70S_001_China_2019-03-14.jpg/330px-Jetour_X70S_001_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X70S_001_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetour/x90/1",
       "name": "Jetour X90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x90/g_2019_17001/"
+      "source": "https://www.drom.ru/catalog/jetour/x90/g_2019_17001/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Jetour_X90_China_2019-03-14.jpg/330px-Jetour_X90_China_2019-03-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X90_China_2019-03-14.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetour/x90/2",
@@ -109,17 +204,32 @@
     {
       "id": "jetour/x90_plus/1",
       "name": "Jetour X90 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x90_plus/g_2021_18613/"
+      "source": "https://www.drom.ru/catalog/jetour/x90_plus/g_2021_18613/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Jetour_X90_Plus_001.jpg/330px-Jetour_X90_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X90_Plus_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetour/x90_pro/1",
       "name": "Jetour X90 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x90_pro/g_2024_21777/"
+      "source": "https://www.drom.ru/catalog/jetour/x90_pro/g_2024_21777/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jetour_X90_Pro_MY2024_IMG01.jpg/330px-Jetour_X90_Pro_MY2024_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X90_Pro_MY2024_IMG01.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jetour/x95/1",
       "name": "Jetour X95, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetour/x95/g_2019_17000/"
+      "source": "https://www.drom.ru/catalog/jetour/x95/g_2019_17000/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Jetour_X95_003_%28cropped%29.jpg/330px-Jetour_X95_003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetour_X95_003_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetour/x95/2",

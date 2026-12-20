@@ -4,22 +4,40 @@
     {
       "id": "plymouth/barracuda/3",
       "name": "Plymouth Barracuda, 3 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/barracuda/g_1970_23354/"
+      "source": "https://www.drom.ru/catalog/plymouth/barracuda/g_1970_23354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%2770_Plymouth_Barracuda_%28%2712_Les_chauds_vendredis%29.JPG/330px-%2770_Plymouth_Barracuda_%28%2712_Les_chauds_vendredis%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2770_Plymouth_Barracuda_(%2712_Les_chauds_vendredis).JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser at English Wikipedia"
     },
     {
       "id": "plymouth/breeze/1",
       "name": "Plymouth Breeze, 1 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/breeze/g_1995_18990/"
+      "source": "https://www.drom.ru/catalog/plymouth/breeze/g_1995_18990/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%2796_Plymouth_Breeze.JPG/330px-%2796_Plymouth_Breeze.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2796_Plymouth_Breeze.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "plymouth/colt_vista/1",
       "name": "Plymouth Colt Vista, 1 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/colt_vista/g_1983_25184/"
+      "source": "https://www.drom.ru/catalog/plymouth/colt_vista/g_1983_25184/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Plymouth_Colt_Vista_2.0_1988_%2815168580470%29.jpg/330px-Plymouth_Colt_Vista_2.0_1988_%2815168580470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Plymouth_Colt_Vista_2.0_1988_(15168580470).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "plymouth/colt_vista/2",
       "name": "Plymouth Colt Vista, 2 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/colt_vista/g_1991_25186/"
+      "source": "https://www.drom.ru/catalog/plymouth/colt_vista/g_1991_25186/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Plymouth_Colt_Vista_wagon_%286778298518%29.jpg/330px-Plymouth_Colt_Vista_wagon_%286778298518%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Plymouth_Colt_Vista_wagon_(6778298518).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "dave_7 from Lethbridge, Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "plymouth/fury/6",
@@ -29,37 +47,67 @@
     {
       "id": "plymouth/laser/1",
       "name": "Plymouth Laser, 1 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/laser/g_1989_16903/"
+      "source": "https://www.drom.ru/catalog/plymouth/laser/g_1989_16903/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%2790-%2791_Plymouth_Laser.jpg/330px-%2790-%2791_Plymouth_Laser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2790-%2791_Plymouth_Laser.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "plymouth/neon/1",
       "name": "Plymouth Neon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/neon/g_1993_10419/"
+      "source": "https://www.drom.ru/catalog/plymouth/neon/g_1993_10419/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Plymouth-Neon.jpg/330px-Plymouth-Neon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Plymouth-Neon.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "plymouth/neon/2",
       "name": "Plymouth Neon, 2 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/neon/g_1999_10420/"
+      "source": "https://www.drom.ru/catalog/plymouth/neon/g_1999_10420/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2nd_Plymouth_Neon_--_05-22-2010.jpg/330px-2nd_Plymouth_Neon_--_05-22-2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Plymouth_Neon_--_05-22-2010.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "plymouth/prowler/1",
       "name": "Plymouth Prowler, 1 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/prowler/g_1996_18989/"
+      "source": "https://www.drom.ru/catalog/plymouth/prowler/g_1996_18989/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/1997_Plymouth_Prowler_%2831006917273%29.jpg/330px-1997_Plymouth_Prowler_%2831006917273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Plymouth_Prowler_(31006917273).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "plymouth/voyager/1",
       "name": "Plymouth Voyager, 1 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1984_10407/"
+      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1984_10407/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1984-86_Plymouth_Voyager_LE_in_Garnet_Red_Pearl_Coat%2C_front_right.jpg/330px-1984-86_Plymouth_Voyager_LE_in_Garnet_Red_Pearl_Coat%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1984-86_Plymouth_Voyager_LE_in_Garnet_Red_Pearl_Coat,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "plymouth/voyager/2",
       "name": "Plymouth Voyager, 2 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1990_10409/"
+      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1990_10409/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/1991_Plymouth_Voyager.jpg/330px-1991_Plymouth_Voyager.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Plymouth_Voyager.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "plymouth/voyager/3",
       "name": "Plymouth Voyager, 3 поколение",
-      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1995_10410/"
+      "source": "https://www.drom.ru/catalog/plymouth/voyager/g_1995_10410/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%2796_Plymouth_Voyager_4-Door.JPG/330px-%2796_Plymouth_Voyager_4-Door.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2796_Plymouth_Voyager_4-Door.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     }
   ]
 }

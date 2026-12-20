@@ -4,67 +4,132 @@
     {
       "id": "oshan/a600_ev/1",
       "name": "Oshan A600, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/a600_ev/g_2015_22822/"
+      "source": "https://www.drom.ru/catalog/oshan/a600_ev/g_2015_22822/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Chana_Oushang_A600_EV_Facelift_Shishi_01_2022-03-18.jpg/330px-Chana_Oushang_A600_EV_Facelift_Shishi_01_2022-03-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chana_Oushang_A600_EV_Facelift_Shishi_01_2022-03-18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/changxing/1",
       "name": "Oshan Changxing, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/changxing/g_2018_24031/"
+      "source": "https://www.drom.ru/catalog/oshan/changxing/g_2018_24031/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Oshan_Changxing_IMG001.jpg/330px-Oshan_Changxing_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_Changxing_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/cos1/1",
       "name": "Oshan COS1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/cos1/g_2018_17830/"
+      "source": "https://www.drom.ru/catalog/oshan/cos1/g_2018_17830/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2018_Chang%27an_Oushan_COS_1%C2%B0_%28front%29.jpg/330px-2018_Chang%27an_Oushan_COS_1%C2%B0_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Chang%27an_Oushan_COS_1%C2%B0_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/cos1_gt/1",
       "name": "Oshan COS1 GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/cos1_gt/g_2019_17831/"
+      "source": "https://www.drom.ru/catalog/oshan/cos1_gt/g_2019_17831/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2021_Chang%27an_Oshan_COS1%C2%B0_GT_%28front%29.jpg/330px-2021_Chang%27an_Oshan_COS1%C2%B0_GT_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Chang%27an_Oshan_COS1%C2%B0_GT_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/cos1_pro/1",
       "name": "Oshan COS1 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/cos1_pro/g_2020_17832/"
+      "source": "https://www.drom.ru/catalog/oshan/cos1_pro/g_2020_17832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Oshan_COS1%C2%B0_Pro_002.jpg/330px-Oshan_COS1%C2%B0_Pro_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_COS1%C2%B0_Pro_002.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/cos3/1",
       "name": "Oshan COS3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/cos3/g_2019_17839/"
+      "source": "https://www.drom.ru/catalog/oshan/cos3/g_2019_17839/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Oshan_Kesai_3_001.jpg/330px-Oshan_Kesai_3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_Kesai_3_001.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "oshan/cos5/1",
       "name": "Oshan COS5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/cos5/g_2019_17840/"
+      "source": "https://www.drom.ru/catalog/oshan/cos5/g_2019_17840/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Oshan_COS5%C2%B0001.jpg/330px-Oshan_COS5%C2%B0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_COS5%C2%B0001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zoerides",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/cosmos/1",
       "name": "Oshan Cosmos, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/cosmos/g_2018_17792/"
+      "source": "https://www.drom.ru/catalog/oshan/cosmos/g_2018_17792/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Oshan_Cosmos_photo1.jpg/330px-Oshan_Cosmos_photo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_Cosmos_photo1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nico Huet",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/x5/1",
       "name": "Oshan X5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/x5/g_2020_17781/"
+      "source": "https://www.drom.ru/catalog/oshan/x5/g_2020_17781/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2021_Chang%27an_Oshan_X5_%28front%29.jpg/330px-2021_Chang%27an_Oshan_X5_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Chang%27an_Oshan_X5_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/x5_plus/1",
       "name": "Oshan X5 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/x5_plus/g_2022_19162/"
+      "source": "https://www.drom.ru/catalog/oshan/x5_plus/g_2022_19162/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Oshan_X5_Plus_001.jpg/330px-Oshan_X5_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_X5_Plus_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/x7/1",
       "name": "Oshan X7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/x7/g_2019_17783/"
+      "source": "https://www.drom.ru/catalog/oshan/x7/g_2019_17783/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2020_Chang%27an_Oshan_X7_%28front%29.jpg/330px-2020_Chang%27an_Oshan_X7_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Chang%27an_Oshan_X7_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/x7_plus/1",
       "name": "Oshan X7 Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/x7_plus/g_2021_17784/"
+      "source": "https://www.drom.ru/catalog/oshan/x7_plus/g_2021_17784/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Oshan_X7_Plus_IMG001.jpg/330px-Oshan_X7_Plus_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oshan_X7_Plus_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oshan/z6/1",
       "name": "Oshan Z6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oshan/z6/g_2022_17791/"
+      "source": "https://www.drom.ru/catalog/oshan/z6/g_2022_17791/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2022_Chang%E2%80%99an_Oshan_Z6.jpg/330px-2022_Chang%E2%80%99an_Oshan_Z6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Chang%E2%80%99an_Oshan_Z6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

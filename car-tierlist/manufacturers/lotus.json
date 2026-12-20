@@ -4,62 +4,121 @@
     {
       "id": "lotus/2-eleven/1",
       "name": "Lotus 2-Eleven, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/2-eleven/g_2007_18409/"
+      "source": "https://www.drom.ru/catalog/lotus/2-eleven/g_2007_18409/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lotus_2-Eleven_Zolder.jpg/330px-Lotus_2-Eleven_Zolder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotus_2-Eleven_Zolder.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "alaindelaunoy;Cropped and adjusted by Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lotus/eletre/1",
       "name": "Lotus Eletre, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/eletre/g_2022_15332/"
+      "source": "https://www.drom.ru/catalog/lotus/eletre/g_2022_15332/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg/330px-Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lotus/elise/1",
       "name": "Lotus Elise, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/elise/g_1996_18792/"
+      "source": "https://www.drom.ru/catalog/lotus/elise/g_1996_18792/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lotus_Elise_Series_1.jpg/330px-Lotus_Elise_Series_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotus_Elise_Series_1.jpg",
+      "license": "CC BY 2.0",
+      "author": "pyntofmyld (Flickr)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lotus/elise/2",
       "name": "Lotus Elise, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/elise/g_2000_18785/"
+      "source": "https://www.drom.ru/catalog/lotus/elise/g_2000_18785/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%28Series_2%29_Lotus_Elise_%28type_111%29_version_SC_%28SuperCharged%29_2009_%28cropped%29.jpg/330px-%28Series_2%29_Lotus_Elise_%28type_111%29_version_SC_%28SuperCharged%29_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:(Series_2)_Lotus_Elise_(type_111)_version_SC_(SuperCharged)_2009_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Thierry & Didier Descouens",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lotus/elise/3",
       "name": "Lotus Elise, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/elise/g_2010_2223/"
+      "source": "https://www.drom.ru/catalog/lotus/elise/g_2010_2223/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lotus_Elise_Club_Racer_%28front_quarter%29.jpg/330px-Lotus_Elise_Club_Racer_%28front_quarter%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotus_Elise_Club_Racer_(front_quarter).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Overlaet",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lotus/emeya/1",
       "name": "Lotus Emeya, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/emeya/g_2023_19276/"
+      "source": "https://www.drom.ru/catalog/lotus/emeya/g_2023_19276/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lotus_Emeya_IMG_4142.jpg/330px-Lotus_Emeya_IMG_4142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotus_Emeya_IMG_4142.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lotus/emira/1",
       "name": "Lotus Emira, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/emira/g_2022_21015/"
+      "source": "https://www.drom.ru/catalog/lotus/emira/g_2022_21015/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2025_Lotus_Emira_V6_in_Vivid_Red%2C_front_right.jpg/330px-2025_Lotus_Emira_V6_in_Vivid_Red%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Lotus_Emira_V6_in_Vivid_Red,_front_right.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lotus/esprit/5",
       "name": "Lotus Esprit, 5 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/esprit/g_1993_2339/"
+      "source": "https://www.drom.ru/catalog/lotus/esprit/g_1993_2339/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/1995_Lotus_Esprit_S4s_exfordy.jpg/330px-1995_Lotus_Esprit_S4s_exfordy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Lotus_Esprit_S4s_exfordy.jpg",
+      "license": "CC BY 2.0",
+      "author": "Brian Snelson from Hockley, Essex, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lotus/europa_s/1",
       "name": "Lotus Europa S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/europa_s/g_2006_2338/"
+      "source": "https://www.drom.ru/catalog/lotus/europa_s/g_2006_2338/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2007_Lotus_Europa_S_2.0_Front.jpg/330px-2007_Lotus_Europa_S_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Lotus_Europa_S_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lotus/evora/1",
       "name": "Lotus Evora, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/evora/g_2009_2225/"
+      "source": "https://www.drom.ru/catalog/lotus/evora/g_2009_2225/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2009-2010_Lotus_Evora_%28Type_122%29_coupe_%282010-10-16%29_01.jpg/330px-2009-2010_Lotus_Evora_%28Type_122%29_coupe_%282010-10-16%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009-2010_Lotus_Evora_(Type_122)_coupe_(2010-10-16)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lotus/exige/3",
       "name": "Lotus Exige, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/exige/g_2011_1933/"
+      "source": "https://www.drom.ru/catalog/lotus/exige/g_2011_1933/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Lotus_Exige_S_V6_-_Flickr_-_Alexandre_Pr%C3%A9vot_%281%29_%28cropped%29.jpg/330px-Lotus_Exige_S_V6_-_Flickr_-_Alexandre_Pr%C3%A9vot_%281%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotus_Exige_S_V6_-_Flickr_-_Alexandre_Pr%C3%A9vot_(1)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "lotus/for_me/1",
       "name": "Lotus For Me, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lotus/for_me/g_2025_24036/"
+      "source": "https://www.drom.ru/catalog/lotus/for_me/g_2025_24036/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lotus_Eletre_X_H1000%2C_Auto_2026%2C_Zurich_%2820261105-P1110031%29.jpg/330px-Lotus_Eletre_X_H1000%2C_Auto_2026%2C_Zurich_%2820261105-P1110031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_X_H1000,_Auto_2026,_Zurich_(20261105-P1110031).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
     }
   ]
 }

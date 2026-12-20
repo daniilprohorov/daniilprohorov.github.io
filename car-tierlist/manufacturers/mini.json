@@ -4,132 +4,259 @@
     {
       "id": "mini/aceman/1",
       "name": "MINI Aceman, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/aceman/g_2024_24490/"
+      "source": "https://www.drom.ru/catalog/mini/aceman/g_2024_24490/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mini_Aceman_DSC_7114.jpg/330px-Mini_Aceman_DSC_7114.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mini_Aceman_DSC_7114.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/cabrio/1",
       "name": "MINI Cabrio, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2004_9228/"
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2004_9228/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/MINI_Cooper_S_Convertible_2005.jpg/330px-MINI_Cooper_S_Convertible_2005.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MINI_Cooper_S_Convertible_2005.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "SteveBaker at English Wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mini/cabrio/2",
       "name": "MINI Cabrio, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2009_18635/"
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2009_18635/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2009_R57_MINI_Cooper_Convertible.jpg/330px-2009_R57_MINI_Cooper_Convertible.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_R57_MINI_Cooper_Convertible.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Badgernet",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mini/cabrio/3",
       "name": "MINI Cabrio, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2015_3904/"
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2015_3904/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2018_Mini_Cooper_Convertible_1.5_Front.jpg/330px-2018_Mini_Cooper_Convertible_1.5_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Mini_Cooper_Convertible_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/cabrio/4",
       "name": "MINI Cabrio, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2025_24793/"
+      "source": "https://www.drom.ru/catalog/mini/cabrio/g_2025_24793/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Mini_Cabrio_%28F67%29_DSC_7949.jpg/330px-Mini_Cabrio_%28F67%29_DSC_7949.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mini_Cabrio_%28F67%29_DSC_7949.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/classic/1",
       "name": "MINI Classic, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/classic/g_1959_16177/"
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1959_16177/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1959_Morris_Mini-Minor_Heritage_Motor_Centre%2C_Gaydon.jpg/330px-1959_Morris_Mini-Minor_Heritage_Motor_Centre%2C_Gaydon.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1959_Morris_Mini-Minor_Heritage_Motor_Centre%2C_Gaydon.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Mark Brown from Hampton, New Brunswick, Canada",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mini/classic/2",
       "name": "MINI Classic, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mini/classic/g_1967_16178/"
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1967_16178/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/1968_Austin_Mini_Cooper.jpg/330px-1968_Austin_Mini_Cooper.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1968_Austin_Mini_Cooper.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/classic/3",
       "name": "MINI Classic, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mini/classic/g_1969_16179/"
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1969_16179/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1970_Mini_by_Keld_Gydum.jpg/330px-1970_Mini_by_Keld_Gydum.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1970_Mini_by_Keld_Gydum.jpg",
+      "license": "CC BY-SA 2.5 dk",
+      "author": "Keld Gydum, Frederikshavn, Denmark",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/dk/deed.en"
     },
     {
       "id": "mini/classic/4",
       "name": "MINI Classic, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mini/classic/g_1976_16180/"
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1976_16180/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1976_Mini_1000_Front.jpg/330px-1976_Mini_1000_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1976_Mini_1000_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/classic/5",
       "name": "MINI Classic, 5 поколение",
-      "source": "https://www.drom.ru/catalog/mini/classic/g_1985_16181/"
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1985_16181/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/1988_Austin_Mini_Designer.jpg/330px-1988_Austin_Mini_Designer.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_Austin_Mini_Designer.jpg",
+      "license": "CC BY 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "mini/classic/6",
       "name": "MINI Classic, 6 поколение",
-      "source": "https://www.drom.ru/catalog/mini/classic/g_1991_16182/"
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1991_16182/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/1995_Rover_Mini_Cooper.jpg/330px-1995_Rover_Mini_Cooper.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Rover_Mini_Cooper.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/classic/7",
       "name": "MINI Classic, 7 поколение",
-      "source": "https://www.drom.ru/catalog/mini/classic/g_1996_16183/"
+      "source": "https://www.drom.ru/catalog/mini/classic/g_1996_16183/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2000_Mini_Cooper_%28X411_JOP%29_1.3.jpg/330px-2000_Mini_Cooper_%28X411_JOP%29_1.3.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Mini_Cooper_%28X411_JOP%29_1.3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/clubman/1",
       "name": "MINI Clubman, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/clubman/g_2008_14627/"
+      "source": "https://www.drom.ru/catalog/mini/clubman/g_2008_14627/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mini_Clubman_front_20080228.jpg/330px-Mini_Clubman_front_20080228.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mini_Clubman_front_20080228.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mini/clubman/2",
       "name": "MINI Clubman, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mini/clubman/g_2014_3728/"
+      "source": "https://www.drom.ru/catalog/mini/clubman/g_2014_3728/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2017_Mini_Cooper_S_Clubman_front_5.3.18.jpg/330px-2017_Mini_Cooper_S_Clubman_front_5.3.18.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Mini_Cooper_S_Clubman_front_5.3.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/countryman/1",
       "name": "MINI Countryman, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/countryman/g_2010_6959/"
+      "source": "https://www.drom.ru/catalog/mini/countryman/g_2010_6959/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2012_Mini_Countryman_--_03-24-2012_2.JPG/330px-2012_Mini_Countryman_--_03-24-2012_2.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Mini_Countryman_--_03-24-2012_2.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mini/countryman/2",
       "name": "MINI Countryman, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mini/countryman/g_2016_7491/"
+      "source": "https://www.drom.ru/catalog/mini/countryman/g_2016_7491/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2018_Mini_Countryman_Cooper_Automatic_1.5_Front.jpg/330px-2018_Mini_Countryman_Cooper_Automatic_1.5_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Mini_Countryman_Cooper_Automatic_1.5_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/countryman/3",
       "name": "MINI Countryman, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mini/countryman/g_2023_22472/"
+      "source": "https://www.drom.ru/catalog/mini/countryman/g_2023_22472/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mini_Countryman_%28U25%29_IMG_9537.jpg/330px-Mini_Countryman_%28U25%29_IMG_9537.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_%28U25%29_IMG_9537.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/coupe-model/1",
       "name": "MINI Coupe, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/coupe-model/g_2011_1735/"
+      "source": "https://www.drom.ru/catalog/mini/coupe-model/g_2011_1735/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2012_Mini_John_Cooper_Works_Coupe_--_11-26-2011_front.jpg/330px-2012_Mini_John_Cooper_Works_Coupe_--_11-26-2011_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Mini_John_Cooper_Works_Coupe_--_11-26-2011_front.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "mini/crossover/1",
       "name": "MINI Crossover, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/crossover/g_2011_15639/"
+      "source": "https://www.drom.ru/catalog/mini/crossover/g_2011_15639/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/BMW_MINI_COOPER_S_CROSSOVER_%28R60%29_front.JPG/330px-BMW_MINI_COOPER_S_CROSSOVER_%28R60%29_front.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COOPER_S_CROSSOVER_%28R60%29_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mini/crossover/2",
       "name": "MINI Crossover, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mini/crossover/g_2017_15641/"
+      "source": "https://www.drom.ru/catalog/mini/crossover/g_2017_15641/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/BMW_MINI_COOPER_SD_CROSSOVER_%28F60%29_front.jpg/330px-BMW_MINI_COOPER_SD_CROSSOVER_%28F60%29_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COOPER_SD_CROSSOVER_%28F60%29_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/hatch/1",
       "name": "MINI Hatch, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/hatch/g_2001_9229/"
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2001_9229/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2003_Mini_Cooper_Automatic_1.6_Front.jpg/330px-2003_Mini_Cooper_Automatic_1.6_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Mini_Cooper_Automatic_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/hatch/2",
       "name": "MINI Hatch, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mini/hatch/g_2006_1719/"
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2006_1719/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2007-2010_Mini_Hatch_%28R56%29_Cooper_S_hatchback_%282010-07-13%29_01.jpg/330px-2007-2010_Mini_Hatch_%28R56%29_Cooper_S_hatchback_%282010-07-13%29_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007-2010_Mini_Hatch_%28R56%29_Cooper_S_hatchback_%282010-07-13%29_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "mini/hatch/3",
       "name": "MINI Hatch, 3 поколение",
-      "source": "https://www.drom.ru/catalog/mini/hatch/g_2013_12804/"
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2013_12804/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/BMW_MINI_COOPER_%28F56%29_front.JPG/330px-BMW_MINI_COOPER_%28F56%29_front.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COOPER_%28F56%29_front.JPG",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "mini/hatch/4",
       "name": "MINI Hatch, 4 поколение",
-      "source": "https://www.drom.ru/catalog/mini/hatch/g_2024_22476/"
+      "source": "https://www.drom.ru/catalog/mini/hatch/g_2024_22476/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mini_Hatch_%28F66%29_IMG_8786.jpg/330px-Mini_Hatch_%28F66%29_IMG_8786.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_%28F66%29_IMG_8786.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mini/paceman/1",
       "name": "MINI Paceman, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/paceman/g_2012_1738/"
+      "source": "https://www.drom.ru/catalog/mini/paceman/g_2012_1738/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/MINI_Paceman_Cooper_%28R61%2C_2013%29_%2852561505269%29.jpg/330px-MINI_Paceman_Cooper_%28R61%2C_2013%29_%2852561505269%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:MINI_Paceman_Cooper_%28R61%2C_2013%29_%2852561505269%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mini/roadster/1",
       "name": "MINI Roadster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mini/roadster/g_2011_1737/"
+      "source": "https://www.drom.ru/catalog/mini/roadster/g_2011_1737/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/BMW_MINI_COOPER_S_ROADSTER_%28R59%29_front.jpg/330px-BMW_MINI_COOPER_S_ROADSTER_%28R59%29_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COOPER_S_ROADSTER_%28R59%29_front.jpg",
+      "license": "CC0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

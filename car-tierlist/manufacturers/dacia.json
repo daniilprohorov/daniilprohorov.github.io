@@ -4,112 +4,222 @@
     {
       "id": "dacia/bigster/1",
       "name": "Dacia Bigster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/bigster/g_2024_24438/"
+      "source": "https://www.drom.ru/catalog/dacia/bigster/g_2024_24438/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Dacia_Bigster_DSC_8686.jpg/330px-Dacia_Bigster_DSC_8686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_DSC_8686.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/duster/1",
       "name": "Dacia Duster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/duster/g_2010_20361/"
+      "source": "https://www.drom.ru/catalog/dacia/duster/g_2010_20361/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Dacia_Duster_1.5_dCi_F.jpg/330px-Dacia_Duster_1.5_dCi_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_1.5_dCi_F.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KGC626",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/duster/2",
       "name": "Dacia Duster, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/duster/g_2017_20363/"
+      "source": "https://www.drom.ru/catalog/dacia/duster/g_2017_20363/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2018_Dacia_Duster.jpg/330px-2018_Dacia_Duster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Dacia_Duster.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/duster/3",
       "name": "Dacia Duster, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/duster/g_2023_20367/"
+      "source": "https://www.drom.ru/catalog/dacia/duster/g_2023_20367/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dacia_Duster_III_IMG_8973.jpg/330px-Dacia_Duster_III_IMG_8973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_III_IMG_8973.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/lodgy/1",
       "name": "Dacia Lodgy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/lodgy/g_2012_11447/"
+      "source": "https://www.drom.ru/catalog/dacia/lodgy/g_2012_11447/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dacia_Lodgy%2C_Schaffen_Diest_Fly-Drive_2013.JPG/330px-Dacia_Lodgy%2C_Schaffen_Diest_Fly-Drive_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Lodgy,_Schaffen_Diest_Fly-Drive_2013.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Robrob42",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dacia/lodgy_stepway/1",
       "name": "Dacia Lodgy Stepway, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/lodgy_stepway/g_2014_11596/"
+      "source": "https://www.drom.ru/catalog/dacia/lodgy_stepway/g_2014_11596/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Dacia_Lodgy_Stepway_%282014_-_2022%29_%2852060843460%29.jpg/330px-Dacia_Lodgy_Stepway_%282014_-_2022%29_%2852060843460%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Lodgy_Stepway_(2014_-_2022)_(52060843460).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dacia/logan/1",
       "name": "Dacia Logan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/logan/g_2004_8389/"
+      "source": "https://www.drom.ru/catalog/dacia/logan/g_2004_8389/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dacia_Logan_front_20070611.jpg/330px-Dacia_Logan_front_20070611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_front_20070611.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Rudolf Stricker",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "dacia/logan/2",
       "name": "Dacia Logan, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/logan/g_2012_24828/"
+      "source": "https://www.drom.ru/catalog/dacia/logan/g_2012_24828/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Dacia_Logan_2012%E2%80%932017_%28front%29.jpg/330px-Dacia_Logan_2012%E2%80%932017_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2012%E2%80%932017_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "(G)jabz",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/logan/3",
       "name": "Dacia Logan, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/logan/g_2020_24830/"
+      "source": "https://www.drom.ru/catalog/dacia/logan/g_2020_24830/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2021_Dacia_Logan_III_%28front%29.jpg/330px-2021_Dacia_Logan_III_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Dacia_Logan_III_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "ROCostiTheBunnyCZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/logan_mcv/1",
       "name": "Dacia Logan MCV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/logan_mcv/g_2006_10353/"
+      "source": "https://www.drom.ru/catalog/dacia/logan_mcv/g_2006_10353/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dacia_Logan_MCV_Mi%C4%99dzyzdroje1.JPG/330px-Dacia_Logan_MCV_Mi%C4%99dzyzdroje1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_MCV_Mi%C4%99dzyzdroje1.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Matio",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "dacia/logan_mcv/2",
       "name": "Dacia Logan MCV, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/logan_mcv/g_2013_11430/"
+      "source": "https://www.drom.ru/catalog/dacia/logan_mcv/g_2013_11430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2015_Dacia_Logan_MCV_in_Stone%2C_front_left%2C_06-08-2025.jpg/330px-2015_Dacia_Logan_MCV_in_Stone%2C_front_left%2C_06-08-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Dacia_Logan_MCV_in_Stone,_front_left,_06-08-2025.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "dacia/logan_mcv_stepway/2",
       "name": "Dacia Logan MCV Stepway, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/logan_mcv_stepway/g_2017_11582/"
+      "source": "https://www.drom.ru/catalog/dacia/logan_mcv_stepway/g_2017_11582/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2018_Dacia_Logan_MCV_Stepway_Comfort_900cc_Front.jpg/330px-2018_Dacia_Logan_MCV_Stepway_Comfort_900cc_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Dacia_Logan_MCV_Stepway_Comfort_900cc_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/logan_pick-up/1",
       "name": "Dacia Logan Pick-Up, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/logan_pick-up/g_2008_10764/"
+      "source": "https://www.drom.ru/catalog/dacia/logan_pick-up/g_2008_10764/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dacia_Logan_Pickup.JPG/330px-Dacia_Logan_Pickup.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_Pickup.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Thomas doerfer",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "dacia/sandero/1",
       "name": "Dacia Sandero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2008_11494/"
+      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2008_11494/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dacia_Sandero_1.4_MPI_2008.jpg/330px-Dacia_Sandero_1.4_MPI_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Sandero_1.4_MPI_2008.jpg",
+      "license": "CC BY 2.0",
+      "author": "Torsten Maue",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "dacia/sandero/2",
       "name": "Dacia Sandero, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2013_11537/"
+      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2013_11537/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Dacia_Sandero_TCe_90_eco%C2%B2_Laur%C3%A9ate_%28II%29_%E2%80%93_Frontansicht%2C_21._April_2013%2C_M%C3%BCnster.jpg/330px-Dacia_Sandero_TCe_90_eco%C2%B2_Laur%C3%A9ate_%28II%29_%E2%80%93_Frontansicht%2C_21._April_2013%2C_M%C3%BCnster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Sandero_TCe_90_eco%C2%B2_Laur%C3%A9ate_(II)_%E2%80%93_Frontansicht,_21._April_2013,_M%C3%BCnster.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "dacia/sandero/3",
       "name": "Dacia Sandero, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2020_15430/"
+      "source": "https://www.drom.ru/catalog/dacia/sandero/g_2020_15430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dacia_Sandero_III_IMG_4216.jpg/330px-Dacia_Sandero_III_IMG_4216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Sandero_III_IMG_4216.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/sandero_stepway/1",
       "name": "Dacia Sandero Stepway, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2009_11535/"
+      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2009_11535/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2010_Dacia_Sandero_Stepway.jpg/330px-2010_Dacia_Sandero_Stepway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Dacia_Sandero_Stepway.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mohamadfathollahi",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "dacia/sandero_stepway/2",
       "name": "Dacia Sandero Stepway, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2013_11536/"
+      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2013_11536/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2013_Dacia_Sandero_Stepway_Laureate_900cc_Front.jpg/330px-2013_Dacia_Sandero_Stepway_Laureate_900cc_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Dacia_Sandero_Stepway_Laureate_900cc_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/sandero_stepway/3",
       "name": "Dacia Sandero Stepway, 3 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2020_20358/"
+      "source": "https://www.drom.ru/catalog/dacia/sandero_stepway/g_2020_20358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2021_Dacia_Sandero_Stepway_Prestige_TCE_1.0_Front.jpg/330px-2021_Dacia_Sandero_Stepway_Prestige_TCE_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Dacia_Sandero_Stepway_Prestige_TCE_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/spring/1",
       "name": "Dacia Spring, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/spring/g_2020_19979/"
+      "source": "https://www.drom.ru/catalog/dacia/spring/g_2020_19979/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Dacia_Spring_1X7A0191.jpg/330px-Dacia_Spring_1X7A0191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Spring_1X7A0191.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/spring/2",
       "name": "Dacia Spring, 2 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/spring/g_2026_25089/"
+      "source": "https://www.drom.ru/catalog/dacia/spring/g_2026_25089/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2027_Dacia_Spring_Auto_Zuerich_2026_IMG_8582.jpg/330px-2027_Dacia_Spring_Auto_Zuerich_2026_IMG_8582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2027_Dacia_Spring_Auto_Zuerich_2026_IMG_8582.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "dacia/stiker/1",
       "name": "Dacia Stiker, 1 поколение",
-      "source": "https://www.drom.ru/catalog/dacia/stiker/g_2026_24434/"
+      "source": "https://www.drom.ru/catalog/dacia/stiker/g_2026_24434/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dacia_Striker_Hybrid_front.jpg/330px-Dacia_Striker_Hybrid_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dacia_Striker_Hybrid_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Bagstar1990",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

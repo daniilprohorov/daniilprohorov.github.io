@@ -4,137 +4,272 @@
     {
       "id": "aston_martin/ar1/1",
       "name": "Aston Martin AR1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/ar1/g_2003_2974/"
+      "source": "https://www.drom.ru/catalog/aston_martin/ar1/g_2003_2974/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2003_Aston_Martin_DB_AR1_Zagato_in_Roadster_Green%2C_front_right_2.jpg/330px-2003_Aston_Martin_DB_AR1_Zagato_in_Roadster_Green%2C_front_right_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Aston_Martin_DB_AR1_Zagato_in_Roadster_Green,_front_right_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "aston_martin/cygnet/1",
       "name": "Aston Martin Cygnet, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/cygnet/g_2011_2975/"
+      "source": "https://www.drom.ru/catalog/aston_martin/cygnet/g_2011_2975/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2011_Aston_Martin_Cygnet_1_%28cropped%29.jpg/330px-2011_Aston_Martin_Cygnet_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Aston_Martin_Cygnet_1_(cropped).jpg",
+      "license": "CC0",
+      "author": "Calreyn88",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "aston_martin/db11/1",
       "name": "Aston Martin DB11, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/db11/g_2016_5050/"
+      "source": "https://www.drom.ru/catalog/aston_martin/db11/g_2016_5050/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2018_Aston_Martin_DB11_V8_Automatic_4.0_Front.jpg/330px-2018_Aston_Martin_DB11_V8_Automatic_4.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Aston_Martin_DB11_V8_Automatic_4.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/db12/1",
       "name": "Aston Martin DB12, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/db12/g_2023_23197/"
+      "source": "https://www.drom.ru/catalog/aston_martin/db12/g_2023_23197/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Aston_Martin_DB12_1X7A1921.jpg/330px-Aston_Martin_DB12_1X7A1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB12_1X7A1921.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/db5/1",
       "name": "Aston Martin DB5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/db5/g_1963_11771/"
+      "source": "https://www.drom.ru/catalog/aston_martin/db5/g_1963_11771/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/1964_Aston_Martin_DB5_Vantage.jpg/330px-1964_Aston_Martin_DB5_Vantage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Aston_Martin_DB5_Vantage.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/db7/1",
       "name": "Aston Martin DB7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/db7/g_1994_2976/"
+      "source": "https://www.drom.ru/catalog/aston_martin/db7/g_1994_2976/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aston_Martin_DB7_Coup%C3%A9_%281998%29_%2854801256764%29.jpg/330px-Aston_Martin_DB7_Coup%C3%A9_%281998%29_%2854801256764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB7_Coup%C3%A9_(1998)_(54801256764).jpg",
+      "license": "CC0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "aston_martin/db9/1",
       "name": "Aston Martin DB9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/db9/g_2003_11709/"
+      "source": "https://www.drom.ru/catalog/aston_martin/db9/g_2003_11709/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Aston_Martin_DB9_coupe_03_%28cropped%29.jpg/330px-Aston_Martin_DB9_coupe_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB9_coupe_03_(cropped).jpg",
+      "license": "CC BY 3.0",
+      "author": "Maksim Sidorov",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "aston_martin/dbs/1",
       "name": "Aston Martin DBS, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_1967_11712/"
+      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_1967_11712/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/1968_Aston_Martin_DBS_Vantage_LC25.jpg/330px-1968_Aston_Martin_DBS_Vantage_LC25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1968_Aston_Martin_DBS_Vantage_LC25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/dbs/2",
       "name": "Aston Martin DBS, 2 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_2007_1856/"
+      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_2007_1856/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Aston_Martin_DBS_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2811%29_%28cropped%29.jpg/330px-Aston_Martin_DBS_-_Flickr_-_Alexandre_Pr%C3%A9vot_%2811%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DBS_-_Flickr_-_Alexandre_Pr%C3%A9vot_(11)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alexandre Prévot from Nancy, France",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "aston_martin/dbs/3",
       "name": "Aston Martin DBS, 3 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_2018_11713/"
+      "source": "https://www.drom.ru/catalog/aston_martin/dbs/g_2018_11713/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2018_Aston_Martin_DBS_Superleggera_V12_Automatic_5.2_Front.jpg/330px-2018_Aston_Martin_DBS_Superleggera_V12_Automatic_5.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Aston_Martin_DBS_Superleggera_V12_Automatic_5.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/dbx/1",
       "name": "Aston Martin DBX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/dbx/g_2019_10576/"
+      "source": "https://www.drom.ru/catalog/aston_martin/dbx/g_2019_10576/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2021_Aston_Martin_DBX_in_Midnight_Blue%2C_front_left.jpg/330px-2021_Aston_Martin_DBX_in_Midnight_Blue%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Aston_Martin_DBX_in_Midnight_Blue,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "aston_martin/lagonda/1",
       "name": "Aston Martin Lagonda, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/lagonda/g_1976_11714/"
+      "source": "https://www.drom.ru/catalog/aston_martin/lagonda/g_1976_11714/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/1983_Aston_Martin_Lagonda_Series_2_Classic-Gala_2025_DSC_1111_%28cropped%29.jpg/330px-1983_Aston_Martin_Lagonda_Series_2_Classic-Gala_2025_DSC_1111_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1983_Aston_Martin_Lagonda_Series_2_Classic-Gala_2025_DSC_1111_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/lagonda_taraf/1",
       "name": "Aston Martin Lagonda Taraf, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/lagonda_taraf/g_2014_25332/"
+      "source": "https://www.drom.ru/catalog/aston_martin/lagonda_taraf/g_2014_25332/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2015_Aston_Martin_Lagonda_Taraf_%2819406457063%29.jpg/330px-2015_Aston_Martin_Lagonda_Taraf_%2819406457063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Aston_Martin_Lagonda_Taraf_(19406457063).jpg",
+      "license": "CC BY 2.0",
+      "author": "Edvvc from London, UK",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "aston_martin/one-77/1",
       "name": "Aston Martin One-77, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/one-77/g_2009_2977/"
+      "source": "https://www.drom.ru/catalog/aston_martin/one-77/g_2009_2977/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2011_Aston_Martin_One-77_SCD_24.jpg/330px-2011_Aston_Martin_One-77_SCD_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Aston_Martin_One-77_SCD_24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/rapide/1",
       "name": "Aston Martin Rapide, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/rapide/g_2010_1854/"
+      "source": "https://www.drom.ru/catalog/aston_martin/rapide/g_2010_1854/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2010_Aston_Martin_Rapide_%28V12_Auto%29.jpg/330px-2010_Aston_Martin_Rapide_%28V12_Auto%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Aston_Martin_Rapide_(V12_Auto).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/tickford_capri/1",
       "name": "Aston Martin Tickford Capri, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/tickford_capri/g_1985_11870/"
+      "source": "https://www.drom.ru/catalog/aston_martin/tickford_capri/g_1985_11870/",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/1986_Ford_Tickford_Capri_2.8_(18785279913).jpg/330px-1986_Ford_Tickford_Capri_2.8_(18785279913).jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Ford_Tickford_Capri_2.8_(18785279913).jpg",
+      "license": "CC BY 2.0",
+      "author": "Kieran White",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "aston_martin/valen/1",
       "name": "Aston Martin Valen, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/valen/g_2026_25033/"
+      "source": "https://www.drom.ru/catalog/aston_martin/valen/g_2026_25033/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aston_Martin_Valen_Auto_Zuerich_2026_IMG_9259.jpg/330px-Aston_Martin_Valen_Auto_Zuerich_2026_IMG_9259.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Valen_Auto_Zuerich_2026_IMG_9259.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/vanquish/2",
       "name": "Aston Martin Vanquish, 2 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/vanquish/g_2012_1857/"
+      "source": "https://www.drom.ru/catalog/aston_martin/vanquish/g_2012_1857/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/An_2013_Aston_Martin_Vanquish_V12.jpg/330px-An_2013_Aston_Martin_Vanquish_V12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:An_2013_Aston_Martin_Vanquish_V12.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/vanquish/3",
       "name": "Aston Martin Vanquish, 3 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/vanquish/g_2024_22277/"
+      "source": "https://www.drom.ru/catalog/aston_martin/vanquish/g_2024_22277/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Aston_Martin_Vanquish_%282024%29_DSC_7892.jpg/330px-Aston_Martin_Vanquish_%282024%29_DSC_7892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_(2024)_DSC_7892.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/vantage/1",
       "name": "Aston Martin Vantage, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_1977_11803/"
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_1977_11803/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/1985_Aston_Martin_Vantage_V8.jpg/330px-1985_Aston_Martin_Vantage_V8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Aston_Martin_Vantage_V8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/vantage/2",
       "name": "Aston Martin Vantage, 2 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_1993_11805/"
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_1993_11805/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1994_Aston_Martin_Vantage_V550_in_Pentland_Green%2C_front_right.jpg/330px-1994_Aston_Martin_Vantage_V550_in_Pentland_Green%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Aston_Martin_Vantage_V550_in_Pentland_Green,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "aston_martin/vantage/3",
       "name": "Aston Martin Vantage, 3 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_2005_1853/"
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_2005_1853/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Aston_Martin_V8_Vantage_Coup%C3%A9_%282006%29_%2853323145895%29.jpg/330px-Aston_Martin_V8_Vantage_Coup%C3%A9_%282006%29_%2853323145895%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_V8_Vantage_Coup%C3%A9_(2006)_(53323145895).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "aston_martin/vantage/4",
       "name": "Aston Martin Vantage, 4 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_2017_7966/"
+      "source": "https://www.drom.ru/catalog/aston_martin/vantage/g_2017_7966/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2019_Aston_Martin_Vantage_V8_Automatic_4.0_%281%29.jpg/330px-2019_Aston_Martin_Vantage_V8_Automatic_4.0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_Vantage_V8_Automatic_4.0_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aston_martin/virage/1",
       "name": "Aston Martin Virage, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/virage/g_1988_11782/"
+      "source": "https://www.drom.ru/catalog/aston_martin/virage/g_1988_11782/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aston_Martin_Virage.jpg/330px-Aston_Martin_Virage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Virage.jpg",
+      "license": "CC BY 2.0",
+      "author": "Ben from Weert, Netherlands;cropped by uploader Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "aston_martin/virage/2",
       "name": "Aston Martin Virage, 2 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/virage/g_2011_1861/"
+      "source": "https://www.drom.ru/catalog/aston_martin/virage/g_2011_1861/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2012_Aston_Martin_Virage_coup%C3%A9.jpg/330px-2012_Aston_Martin_Virage_coup%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Aston_Martin_Virage_coup%C3%A9.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "aston_martin/zagato/1",
       "name": "Aston Martin Zagato, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/zagato/g_1986_11732/"
+      "source": "https://www.drom.ru/catalog/aston_martin/zagato/g_1986_11732/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/1987_Aston_Martin_V8_Vantage_Zagato_in_Gladiator_Red%2C_front_right_%28Greenwich_2019%29.jpg/330px-1987_Aston_Martin_V8_Vantage_Zagato_in_Gladiator_Red%2C_front_right_%28Greenwich_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_Aston_Martin_V8_Vantage_Zagato_in_Gladiator_Red,_front_right_(Greenwich_2019).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "aston_martin/zagato/2",
       "name": "Aston Martin Zagato, 2 поколение",
-      "source": "https://www.drom.ru/catalog/aston_martin/zagato/g_2011_3347/"
+      "source": "https://www.drom.ru/catalog/aston_martin/zagato/g_2011_3347/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/RM_Sotheby%E2%80%99s_2017_-_Aston_Martin_V12_Zagato_N%C2%B0_zero_-_2012_-_001.jpg/330px-RM_Sotheby%E2%80%99s_2017_-_Aston_Martin_V12_Zagato_N%C2%B0_zero_-_2012_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RM_Sotheby%E2%80%99s_2017_-_Aston_Martin_V12_Zagato_N%C2%B0_zero_-_2012_-_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Thesupermat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

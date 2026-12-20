@@ -4,77 +4,152 @@
     {
       "id": "xpeng/g3/1",
       "name": "Xpeng G3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/g3/g_2018_12046/"
+      "source": "https://www.drom.ru/catalog/xpeng/g3/g_2018_12046/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/XPENG_G3_001.jpg/330px-XPENG_G3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPENG_G3_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/g6/1",
       "name": "Xpeng G6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/g6/g_2026_25297/"
+      "source": "https://www.drom.ru/catalog/xpeng/g6/g_2026_25297/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2025_Xpeng_G6_AWD_Performance_Black_Edition.jpg/330px-2025_Xpeng_G6_AWD_Performance_Black_Edition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Xpeng_G6_AWD_Performance_Black_Edition.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/g7/1",
       "name": "Xpeng G7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/g7/g_2025_21912/"
+      "source": "https://www.drom.ru/catalog/xpeng/g7/g_2025_21912/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/XPeng_G7_in_Chongqing%2C_China_20250826.jpg/330px-XPeng_G7_in_Chongqing%2C_China_20250826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_G7_in_Chongqing,_China_20250826.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/g9/1",
       "name": "Xpeng G9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/g9/g_2026_25298/"
+      "source": "https://www.drom.ru/catalog/xpeng/g9/g_2026_25298/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/XPeng_G9_%282025%29_IAA_2025_DSC_2054_%28cropped%29.jpg/330px-XPeng_G9_%282025%29_IAA_2025_DSC_2054_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_G9_(2025)_IAA_2025_DSC_2054_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/g9l/1",
       "name": "Xpeng G9L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/g9l/g_2026_25293/"
+      "source": "https://www.drom.ru/catalog/xpeng/g9l/g_2026_25293/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/XPeng_G9L_Auto_Zuerich_2026_IMG_8676.jpg/330px-XPeng_G9L_Auto_Zuerich_2026_IMG_8676.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_G9L_Auto_Zuerich_2026_IMG_8676.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/gx/1",
       "name": "Xpeng GX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/gx/g_2026_24565/"
+      "source": "https://www.drom.ru/catalog/xpeng/gx/g_2026_24565/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/XPeng_GX_001.jpg/330px-XPeng_GX_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_GX_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "xpeng/l03/1",
       "name": "Xpeng L03, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/l03/g_2026_25294/"
+      "source": "https://www.drom.ru/catalog/xpeng/l03/g_2026_25294/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/XPeng_MONA_L03_Auto_Zuerich_2026_IMG_9010.jpg/330px-XPeng_MONA_L03_Auto_Zuerich_2026_IMG_9010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_MONA_L03_Auto_Zuerich_2026_IMG_9010.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/l05/1",
       "name": "Xpeng L05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/l05/g_2026_25295/"
+      "source": "https://www.drom.ru/catalog/xpeng/l05/g_2026_25295/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/XPeng_Mona_L05_MY2027_IMG01.jpg/330px-XPeng_Mona_L05_MY2027_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_Mona_L05_MY2027_IMG01.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "xpeng/m03/1",
       "name": "Xpeng M03, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/m03/g_2024_21354/"
+      "source": "https://www.drom.ru/catalog/xpeng/m03/g_2024_21354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/XPeng_Mona_M03.jpg/330px-XPeng_Mona_M03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_Mona_M03.jpg",
+      "license": "CC0",
+      "author": "ArmedCleaner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "xpeng/p5/1",
       "name": "Xpeng P5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/p5/g_2021_17304/"
+      "source": "https://www.drom.ru/catalog/xpeng/p5/g_2021_17304/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2021_XPeng_P5_%28front%29.jpg/330px-2021_XPeng_P5_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_XPeng_P5_(front).jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "xpeng/p7/1",
       "name": "Xpeng P7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/p7/g_2020_12615/"
+      "source": "https://www.drom.ru/catalog/xpeng/p7/g_2020_12615/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2020_XPeng_P7_%28front%29.jpg/330px-2020_XPeng_P7_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_XPeng_P7_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/p7/2",
       "name": "Xpeng P7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/p7/g_2025_22526/"
+      "source": "https://www.drom.ru/catalog/xpeng/p7/g_2025_22526/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/XPeng_P7_%282nd_generation%29_IAA_2025_DSC_1692.jpg/330px-XPeng_P7_%282nd_generation%29_IAA_2025_DSC_1692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_P7_(2nd_generation)_IAA_2025_DSC_1692.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "xpeng/p7plus/1",
       "name": "Xpeng P7+, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/p7plus/g_2024_21352/"
+      "source": "https://www.drom.ru/catalog/xpeng/p7plus/g_2024_21352/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/%28CHN-Hubei%29_Showcar_XPeng_P7%2B_No-plate_2024-12-03.jpg/330px-%28CHN-Hubei%29_Showcar_XPeng_P7%2B_No-plate_2024-12-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:(CHN-Hubei)_Showcar_XPeng_P7%2B_No-plate_2024-12-03.jpg",
+      "license": "CC BY 4.0",
+      "author": "S5A-0043",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "xpeng/p7plus/2",
       "name": "Xpeng P7+, 2 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/p7plus/g_2026_24169/"
+      "source": "https://www.drom.ru/catalog/xpeng/p7plus/g_2026_24169/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/XPeng_P7%2B_facelift_001.jpg/330px-XPeng_P7%2B_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:XPeng_P7%2B_facelift_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "xpeng/x9/1",
       "name": "Xpeng X9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/xpeng/x9/g_2026_25296/"
+      "source": "https://www.drom.ru/catalog/xpeng/x9/g_2026_25296/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2026_Xpeng_X9_Luxury_AWD.jpg/330px-2026_Xpeng_X9_Luxury_AWD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Xpeng_X9_Luxury_AWD.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

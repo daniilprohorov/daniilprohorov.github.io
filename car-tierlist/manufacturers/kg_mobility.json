@@ -4,47 +4,92 @@
     {
       "id": "kg_mobility/actyon/3",
       "name": "KGM Actyon, 3 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/actyon/g_2024_23306/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/actyon/g_2024_23306/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/KGM_Actyon_J120_Grand_White_%281%29.jpg/330px-KGM_Actyon_J120_Grand_White_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Actyon_J120_Grand_White_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/korando/1",
       "name": "KGM Korando, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/korando/g_2023_21792/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/korando/g_2023_21792/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/SsangYong_Korando_C300_Orange_Pop_%282%29.jpg/330px-SsangYong_Korando_C300_Orange_Pop_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SsangYong_Korando_C300_Orange_Pop_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/musso/1",
       "name": "KGM Musso, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/musso/g_2023_20142/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso/g_2023_20142/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/SsangYong_Musso_%282018%29_Facelift_Automesse_Ludwigsburg_2022_1X7A5963.jpg/330px-SsangYong_Musso_%282018%29_Facelift_Automesse_Ludwigsburg_2022_1X7A5963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SsangYong_Musso_(2018)_Facelift_Automesse_Ludwigsburg_2022_1X7A5963.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/musso/2",
       "name": "KGM Musso, 2 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/musso/g_2025_23911/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso/g_2025_23911/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/KGM_Musso_2.2D_LET_Long_Deck_4WD_Grand_Style_M9_Q300_Grand_White_%281%29.jpg/330px-KGM_Musso_2.2D_LET_Long_Deck_4WD_Grand_Style_M9_Q300_Grand_White_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Musso_2.2D_LET_Long_Deck_4WD_Grand_Style_M9_Q300_Grand_White_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/musso_ev/1",
       "name": "KGM Musso EV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/musso_ev/g_2025_22122/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_ev/g_2025_22122/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/KGM_Musso_EV_Auto_Zuerich_2025_DSC_3556.jpg/330px-KGM_Musso_EV_Auto_Zuerich_2025_DSC_3556.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Musso_EV_Auto_Zuerich_2025_DSC_3556.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/musso_grand/1",
       "name": "KGM Musso Grand, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/musso_grand/g_2023_20141/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_grand/g_2023_20141/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ssangyong_Grand_Musso_220_eXDi_GLX_2024_%2854353305921%29.jpg/330px-Ssangyong_Grand_Musso_220_eXDi_GLX_2024_%2854353305921%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ssangyong_Grand_Musso_220_eXDi_GLX_2024_(54353305921).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "kg_mobility/musso_khan/1",
       "name": "KGM Musso Khan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/musso_khan/g_2025_22327/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_khan/g_2025_22327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/KG_Mobility_Rexton_Sports_KHAN_CULMEN_2.2D_4X4_Q250_Sandstone_Beige_%283%29.jpg/330px-KG_Mobility_Rexton_Sports_KHAN_CULMEN_2.2D_4X4_Q250_Sandstone_Beige_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KG_Mobility_Rexton_Sports_KHAN_CULMEN_2.2D_4X4_Q250_Sandstone_Beige_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/musso_sports/1",
       "name": "KGM Musso Sports, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/musso_sports/g_2025_22328/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/musso_sports/g_2025_22328/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/KGM_Rexton_Sports_CULMEN_Q250_Sandstone_Beige_%282%29.jpg/330px-KGM_Rexton_Sports_CULMEN_Q250_Sandstone_Beige_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Rexton_Sports_CULMEN_Q250_Sandstone_Beige_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/rexton/1",
       "name": "KGM Rexton, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/rexton/g_2023_21795/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/rexton/g_2023_21795/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/KGM_Rexton_2.2D_LET_4WD_Noblesse_Black_Edge_Y461_Space_Black_%282%29.jpg/330px-KGM_Rexton_2.2D_LET_4WD_Noblesse_Black_Edge_Y461_Space_Black_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Rexton_2.2D_LET_4WD_Noblesse_Black_Edge_Y461_Space_Black_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/rexton/2",
@@ -54,32 +99,62 @@
     {
       "id": "kg_mobility/rexton_sports/2",
       "name": "KGM Rexton Sports, 2 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/rexton_sports/g_2023_20739/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/rexton_sports/g_2023_20739/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/KGM_Rexton_Sports_CULMEN_Q250_Sandstone_Beige_%281%29.jpg/330px-KGM_Rexton_Sports_CULMEN_Q250_Sandstone_Beige_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Rexton_Sports_CULMEN_Q250_Sandstone_Beige_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/rexton_sports_khan/1",
       "name": "KGM Rexton Sports Khan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/rexton_sports_khan/g_2023_20072/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/rexton_sports_khan/g_2023_20072/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/KG_Mobility_Rexton_Sports_KHAN_CULMEN_2.2D_4X4_Q250_Sandstone_Beige_%284%29.jpg/330px-KG_Mobility_Rexton_Sports_KHAN_CULMEN_2.2D_4X4_Q250_Sandstone_Beige_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KG_Mobility_Rexton_Sports_KHAN_CULMEN_2.2D_4X4_Q250_Sandstone_Beige_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/tivoli/1",
       "name": "KGM Tivoli, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/tivoli/g_2023_21793/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/tivoli/g_2023_21793/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/KGM_Tivoli_Auto_Zuerich_2023_1X7A1040.jpg/330px-KGM_Tivoli_Auto_Zuerich_2023_1X7A1040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Tivoli_Auto_Zuerich_2023_1X7A1040.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/torres/1",
       "name": "KGM Torres, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/torres/g_2023_21794/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/torres/g_2023_21794/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2024_KGM_Torres_K40_Auto.jpg/330px-2024_KGM_Torres_K40_Auto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_KGM_Torres_K40_Auto.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/torres_evx/1",
       "name": "KGM Torres EVX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/torres_evx/g_2023_20074/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/torres_evx/g_2023_20074/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/KGM_Torres_EVX_U100_Latte_Greige_%289%29.jpg/330px-KGM_Torres_EVX_U100_Latte_Greige_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Torres_EVX_U100_Latte_Greige_(9).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kg_mobility/xlv/1",
       "name": "KGM XLV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kg_mobility/xlv/g_2023_20158/"
+      "source": "https://www.drom.ru/catalog/kg_mobility/xlv/g_2023_20158/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/KGM_Tivoli_Grand_Automesse_Ludwigsburg_2024_IMG_1430.jpg/330px-KGM_Tivoli_Grand_Automesse_Ludwigsburg_2024_IMG_1430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:KGM_Tivoli_Grand_Automesse_Ludwigsburg_2024_IMG_1430.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

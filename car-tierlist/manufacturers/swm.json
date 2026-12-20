@@ -4,37 +4,72 @@
     {
       "id": "swm/g01/1",
       "name": "SWM G01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/g01/g_2018_18215/"
+      "source": "https://www.drom.ru/catalog/swm/g01/g_2018_18215/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/SWM_G01_China_2019-03-20.jpg/330px-SWM_G01_China_2019-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_G01_China_2019-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/g01_pro/1",
       "name": "SWM G01 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/g01_pro/g_2025_24232/"
+      "source": "https://www.drom.ru/catalog/swm/g01_pro/g_2025_24232/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/SWM_G01_Pro_front_Pozna%C5%84_Motor_Show_2026.jpg/330px-SWM_G01_Pro_front_Pozna%C5%84_Motor_Show_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_G01_Pro_front_Pozna%C5%84_Motor_Show_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Peżot",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/g01f/1",
       "name": "SWM G01F, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/g01f/g_2018_18216/"
+      "source": "https://www.drom.ru/catalog/swm/g01f/g_2018_18216/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/SWM_G01F_China_2019-03-20.jpg/330px-SWM_G01F_China_2019-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_G01F_China_2019-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/g01ff/1",
       "name": "SWM G01FF, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/g01ff/g_2018_18171/"
+      "source": "https://www.drom.ru/catalog/swm/g01ff/g_2018_18171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/SWM_G01_FF_001.jpg/330px-SWM_G01_FF_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_G01_FF_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "swm/g03f/1",
       "name": "SWM G03F, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/g03f/g_2022_21863/"
+      "source": "https://www.drom.ru/catalog/swm/g03f/g_2022_21863/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/SWM_Tiger_IMG001.jpg/330px-SWM_Tiger_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_Tiger_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/g05/1",
       "name": "SWM G05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/g05/g_2019_18172/"
+      "source": "https://www.drom.ru/catalog/swm/g05/g_2019_18172/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/SWM_G05_IMG001.jpg/330px-SWM_G05_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_G05_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/g05_pro/1",
       "name": "SWM G05 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/g05_pro/g_2020_18214/"
+      "source": "https://www.drom.ru/catalog/swm/g05_pro/g_2020_18214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/SWM_G05_Pro_IMG001.jpg/330px-SWM_G05_Pro_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_G05_Pro_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/iron_man/1",
@@ -44,22 +79,42 @@
     {
       "id": "swm/tiger/1",
       "name": "SWM Tiger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/tiger/g_2022_18174/"
+      "source": "https://www.drom.ru/catalog/swm/tiger/g_2022_18174/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/SWM_Tiger_in_green_front_quarter.jpg/330px-SWM_Tiger_in_green_front_quarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_Tiger_in_green_front_quarter.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Great Wall Motors Shalong",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/x2/1",
       "name": "SWM X2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/x2/g_2020_18175/"
+      "source": "https://www.drom.ru/catalog/swm/x2/g_2020_18175/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SWM_X2_photo1.jpg/330px-SWM_X2_photo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_X2_photo1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nico Huet",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/x3/1",
       "name": "SWM X3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/x3/g_2017_18176/"
+      "source": "https://www.drom.ru/catalog/swm/x3/g_2017_18176/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/SWM_X3_China_2018-03-20.jpg/330px-SWM_X3_China_2018-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_X3_China_2018-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "swm/x7/1",
       "name": "SWM X7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/swm/x7/g_2016_18177/"
+      "source": "https://www.drom.ru/catalog/swm/x7/g_2016_18177/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/SWM_X7_China_2017-03-22.jpg/330px-SWM_X7_China_2017-03-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SWM_X7_China_2017-03-22.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

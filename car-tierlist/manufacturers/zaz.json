@@ -4,32 +4,62 @@
     {
       "id": "zaz/969/1",
       "name": "ЗАЗ 969, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/969/g_1967_25445/"
+      "source": "https://www.drom.ru/catalog/zaz/969/g_1967_25445/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/LuAZ-969_in_Moscow_museum_of_transport.jpg/330px-LuAZ-969_in_Moscow_museum_of_transport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:LuAZ-969_in_Moscow_museum_of_transport.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "DL24",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zaz/vida/1",
       "name": "ЗАЗ Вида, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/vida/g_2012_1896/"
+      "source": "https://www.drom.ru/catalog/zaz/vida/g_2012_1896/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2012_ZAZ_Vida_sedan_silver_front.jpg/330px-2012_ZAZ_Vida_sedan_silver_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_ZAZ_Vida_sedan_silver_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Toreodor",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "zaz/dana/1",
       "name": "ЗАЗ Дана, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/dana/g_1998_11026/"
+      "source": "https://www.drom.ru/catalog/zaz/dana/g_1998_11026/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1995_ZAZ_1105_red_front.jpg/330px-1995_ZAZ_1105_red_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_ZAZ_1105_red_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "zaz/zaporozhets/1",
       "name": "ЗАЗ Запорожец, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1960_11135/"
+      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1960_11135/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Saporosh_%287909259192%29.jpg/330px-Saporosh_%287909259192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saporosh_(7909259192).jpg",
+      "license": "CC BY 2.0",
+      "author": "Torsten Maue",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "zaz/zaporozhets/2",
       "name": "ЗАЗ Запорожец, 2 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1966_11136/"
+      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1966_11136/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/ZAZ-966_front_view.jpg/330px-ZAZ-966_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ZAZ-966_front_view.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Sergey Rodovnichenko",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "zaz/zaporozhets/3",
       "name": "ЗАЗ Запорожец, 3 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1971_11137/"
+      "source": "https://www.drom.ru/catalog/zaz/zaporozhets/g_1971_11137/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/ZAZ_968.jpg/330px-ZAZ_968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ZAZ_968.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Schreibschaf",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "zaz/lanos/1",
@@ -39,32 +69,62 @@
     {
       "id": "zaz/pick-up/1",
       "name": "ЗАЗ Пикап, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/pick-up/g_1998_3361/"
+      "source": "https://www.drom.ru/catalog/zaz/pick-up/g_1998_3361/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tavria_pickup.JPG/330px-Tavria_pickup.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tavria_pickup.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "On tour",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "zaz/sens/1",
       "name": "ЗАЗ Сенс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/sens/g_2007_3350/"
+      "source": "https://www.drom.ru/catalog/zaz/sens/g_2007_3350/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%D0%97%D0%90%D0%97-%D0%A1%D0%B5%D0%BD%D1%81.JPG/330px-%D0%97%D0%90%D0%97-%D0%A1%D0%B5%D0%BD%D1%81.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%90%D0%97-%D0%A1%D0%B5%D0%BD%D1%81.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Вальдимар",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "zaz/slavuta/1",
       "name": "ЗАЗ Славута, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/slavuta/g_1999_3359/"
+      "source": "https://www.drom.ru/catalog/zaz/slavuta/g_1999_3359/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gdansk_ZAZ_Slavuta_1.jpg/330px-Gdansk_ZAZ_Slavuta_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gdansk_ZAZ_Slavuta_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Andrzej Otrębski",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zaz/tavria/1",
       "name": "ЗАЗ Таврия, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/tavria/g_1987_3354/"
+      "source": "https://www.drom.ru/catalog/zaz/tavria/g_1987_3354/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/1993_Zaz_1102_Tavria_%2832236537685%29.jpg/330px-1993_Zaz_1102_Tavria_%2832236537685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Zaz_1102_Tavria_(32236537685).jpg",
+      "license": "CC BY 2.0",
+      "author": "Kieran White from Manchester, England",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "zaz/forza/1",
       "name": "ЗАЗ Форца, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/forza/g_2011_3360/"
+      "source": "https://www.drom.ru/catalog/zaz/forza/g_2011_3360/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2012_ZAZ_Forza_liftback_beige_front.jpg/330px-2012_ZAZ_Forza_liftback_beige_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_ZAZ_Forza_liftback_beige_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Danjer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "zaz/chance/1",
       "name": "ЗАЗ Шанс, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zaz/chance/g_2005_1906/"
+      "source": "https://www.drom.ru/catalog/zaz/chance/g_2005_1906/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2011_ZAZ_Chance_%D0%A2F698%D0%9A02_black_front.jpg/330px-2011_ZAZ_Chance_%D0%A2F698%D0%9A02_black_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_ZAZ_Chance_%D0%A2F698%D0%9A02_black_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

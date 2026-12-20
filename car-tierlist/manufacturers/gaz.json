@@ -4,42 +4,82 @@
     {
       "id": "gaz/12_zim/1",
       "name": "ГАЗ 12 ЗИМ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/12_zim/g_1950_11650/"
+      "source": "https://www.drom.ru/catalog/gaz/12_zim/g_1950_11650/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/GAZ-12_%28ZIM%29_during_%22ProDvizhenie_2026%22.jpg/330px-GAZ-12_%28ZIM%29_during_%22ProDvizhenie_2026%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-12_(ZIM)_during_%22ProDvizhenie_2026%22.jpg",
+      "license": "CC0",
+      "author": "Kirill Borisenko",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gaz/gaz-13_chaika/1",
       "name": "ГАЗ 13 Чайка, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/gaz-13_chaika/g_1959_11658/"
+      "source": "https://www.drom.ru/catalog/gaz/gaz-13_chaika/g_1959_11658/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Chaika-front.jpg/330px-Chaika-front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chaika-front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Liftarn",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "gaz/gaz-14_chaika/1",
       "name": "ГАЗ 14 Чайка, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/gaz-14_chaika/g_1977_11659/"
+      "source": "https://www.drom.ru/catalog/gaz/gaz-14_chaika/g_1977_11659/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%D0%A7%D0%B0%D0%B9%D0%BA%D0%B0_Humo_Arena.jpg/330px-%D0%A7%D0%B0%D0%B9%D0%BA%D0%B0_Humo_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D0%B9%D0%BA%D0%B0_Humo_Arena.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mysportedit",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gaz/18/1",
       "name": "ГАЗ 18, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/18/g_1958_13983/"
+      "source": "https://www.drom.ru/catalog/gaz/18/g_1958_13983/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/GAZ-18.jpg/330px-GAZ-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-18.jpg",
+      "license": "CC0",
+      "author": "DL24",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gaz/21_volga/1",
       "name": "ГАЗ 21 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1956_3693/"
+      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1956_3693/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/GAZ-21_%281st_generation%29_%22Volga%22_in_Moscow_%28left_front_view%29.jpg/330px-GAZ-21_%281st_generation%29_%22Volga%22_in_Moscow_%28left_front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-21_(1st_generation)_%22Volga%22_in_Moscow_(left_front_view).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Sergey Rodovnichenko from Moscow, Russia",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "gaz/21_volga/2",
       "name": "ГАЗ 21 Волга, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1958_3694/"
+      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1958_3694/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/GAZ-21_%282nd_series_%22i%22%29_%22Volga%22_%28left_side_front_view%29.jpg/330px-GAZ-21_%282nd_series_%22i%22%29_%22Volga%22_%28left_side_front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-21_(2nd_series_%22i%22)_%22Volga%22_(left_side_front_view).jpg",
+      "license": "CC BY 2.0",
+      "author": "Maarten from Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "gaz/21_volga/3",
       "name": "ГАЗ 21 Волга, 3 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1962_3695/"
+      "source": "https://www.drom.ru/catalog/gaz/21_volga/g_1962_3695/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/GAZ-M-21_%22Volga%22_%283rd_series%29.jpg/330px-GAZ-M-21_%22Volga%22_%283rd_series%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-M-21_%22Volga%22_(3rd_series).jpg",
+      "license": "CC BY 2.0",
+      "author": "Lee Fenner",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "gaz/22_volga/1",
       "name": "ГАЗ 22 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/22_volga/g_1962_3696/"
+      "source": "https://www.drom.ru/catalog/gaz/22_volga/g_1962_3696/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%D0%93%D0%90%D0%97-22_GAZ-22_OLD_CAR_LAND.jpg/330px-%D0%93%D0%90%D0%97-22_GAZ-22_OLD_CAR_LAND.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%90%D0%97-22_GAZ-22_OLD_CAR_LAND.jpg",
+      "license": "CC0",
+      "author": "Novoklimov",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gaz/gaz-2330_tigr/1",
@@ -49,62 +89,115 @@
     {
       "id": "gaz/24_volga/1",
       "name": "ГАЗ 24 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1967_3698/"
+      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1967_3698/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/GAZ-24_%281st_generation%29_%22Volga%22_%28front_view%29.jpg/330px-GAZ-24_%281st_generation%29_%22Volga%22_%28front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-24_(1st_generation)_%22Volga%22_(front_view).jpg",
+      "license": "Public domain",
+      "author": "DL24"
     },
     {
       "id": "gaz/24_volga/2",
       "name": "ГАЗ 24 Волга, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1977_6623/"
+      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1977_6623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/GAZ-24_%282nd_generation%29_%22Volga%22_%28front_view%29.jpg/330px-GAZ-24_%282nd_generation%29_%22Volga%22_%28front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-24_(2nd_generation)_%22Volga%22_(front_view).jpg",
+      "license": "Public domain",
+      "author": "Stanislav S. Alexeyev / DL24 at en.wikipedia"
     },
     {
       "id": "gaz/24_volga/3",
       "name": "ГАЗ 24 Волга, 3 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1985_6625/"
+      "source": "https://www.drom.ru/catalog/gaz/24_volga/g_1985_6625/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/W1-_%287%29.JPG/330px-W1-_%287%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:W1-_(7).JPG",
+      "license": "Public domain",
+      "author": "No machine-readable author provided. Cristalker assumed (based on copyright claims)."
     },
     {
       "id": "gaz/3102_volga/1",
       "name": "ГАЗ 3102 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/3102_volga/g_1981_3701/"
+      "source": "https://www.drom.ru/catalog/gaz/3102_volga/g_1981_3701/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/GAZ-3102_as_a_Police_Car_in_Bulgaria.jpg/330px-GAZ-3102_as_a_Police_Car_in_Bulgaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-3102_as_a_Police_Car_in_Bulgaria.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Felix O",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "gaz/3102_volga/2",
       "name": "ГАЗ 3102 Волга, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/3102_volga/g_1992_3702/"
+      "source": "https://www.drom.ru/catalog/gaz/3102_volga/g_1992_3702/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/GAZ-3102-mid-1990s.jpg/330px-GAZ-3102-mid-1990s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-3102-mid-1990s.jpg",
+      "license": "Public domain",
+      "author": "DL24"
     },
     {
       "id": "gaz/31029_volga/1",
       "name": "ГАЗ 31029 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/31029_volga/g_1992_3703/"
+      "source": "https://www.drom.ru/catalog/gaz/31029_volga/g_1992_3703/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Gaz31029szadi.jpg/330px-Gaz31029szadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gaz31029szadi.jpg",
+      "license": "Public domain",
+      "author": "Алексеев Станислав Сергеевич. The original uploader was DL24 at Russian Wikipedia."
     },
     {
       "id": "gaz/3105_volga/1",
       "name": "ГАЗ 3105 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/3105_volga/g_1992_11748/"
+      "source": "https://www.drom.ru/catalog/gaz/3105_volga/g_1992_11748/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/GAZ-3105_Volga_%28black%29_-_GAZ_museum.jpg/330px-GAZ-3105_Volga_%28black%29_-_GAZ_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-3105_Volga_(black)_-_GAZ_museum.jpg",
+      "license": "CC0",
+      "author": "Лапоть",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "gaz/3110_volga/1",
       "name": "ГАЗ 3110 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/3110_volga/g_1997_3706/"
+      "source": "https://www.drom.ru/catalog/gaz/3110_volga/g_1997_3706/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/GAZ-3110_%281997-2004%29.jpg/330px-GAZ-3110_%281997-2004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-3110_(1997-2004).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Automobile_in_Monchegorsk.jpg: kallerna\nderivative work:",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "gaz/31105_volga/1",
       "name": "ГАЗ 31105 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/31105_volga/g_2003_1820/"
+      "source": "https://www.drom.ru/catalog/gaz/31105_volga/g_2003_1820/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Volga_31105.jpg/330px-Volga_31105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volga_31105.jpg",
+      "license": "Public domain",
+      "author": "No machine-readable author provided. Ilya p assumed (based on copyright claims)."
     },
     {
       "id": "gaz/3111_volga/1",
       "name": "ГАЗ 3111 Волга, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/3111_volga/g_1999_11664/"
+      "source": "https://www.drom.ru/catalog/gaz/3111_volga/g_1999_11664/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Etmr_15_%E2%80%93_GAZ.jpg/330px-Etmr_15_%E2%80%93_GAZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Etmr_15_%E2%80%93_GAZ.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Herranderssvensson",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "gaz/67/1",
       "name": "ГАЗ 67, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/67/g_1943_11669/"
+      "source": "https://www.drom.ru/catalog/gaz/67/g_1943_11669/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gaz67b_museumautoreview.jpg/330px-Gaz67b_museumautoreview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Gaz67b_museumautoreview.jpg",
+      "license": "Public domain",
+      "author": "Jeka3000"
     },
     {
       "id": "gaz/69/1",
       "name": "ГАЗ 69, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/69/g_1953_5661/"
+      "source": "https://www.drom.ru/catalog/gaz/69/g_1953_5661/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/GAZ-69_%28front%29.jpg/330px-GAZ-69_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-69_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Fiver, der Hellseher"
     },
     {
       "id": "gaz/avrora/1",
@@ -114,17 +207,32 @@
     {
       "id": "gaz/volga_siber/1",
       "name": "ГАЗ Волга Сайбер, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/volga_siber/g_2008_3707/"
+      "source": "https://www.drom.ru/catalog/gaz/volga_siber/g_2008_3707/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Volga_Siber_front_Moscow_autoshow_2008_26_08.jpg/330px-Volga_Siber_front_Moscow_autoshow_2008_26_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Volga_Siber_front_Moscow_autoshow_2008_26_08.jpg",
+      "license": "CC BY 3.0",
+      "author": "Basilex",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "gaz/m-72/1",
       "name": "ГАЗ М-72, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/m-72/g_1955_11672/"
+      "source": "https://www.drom.ru/catalog/gaz/m-72/g_1955_11672/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%D0%93%D0%90%D0%97_%D0%9C-72_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%D0%94%D0%B5%D0%BD%D1%8C_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0.JPG/330px-%D0%93%D0%90%D0%97_%D0%9C-72_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%D0%94%D0%B5%D0%BD%D1%8C_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%90%D0%97_%D0%9C-72_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%D0%94%D0%B5%D0%BD%D1%8C_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Andshel",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "gaz/m1/1",
       "name": "ГАЗ М1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/m1/g_1936_11673/"
+      "source": "https://www.drom.ru/catalog/gaz/m1/g_1936_11673/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/GAZ-M1_in_the_UMMC_museum_%282026-02-28%29_-_0.jpg/330px-GAZ-M1_in_the_UMMC_museum_%282026-02-28%29_-_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GAZ-M1_in_the_UMMC_museum_(2026-02-28)_-_0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vyacheslav Bukharov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gaz/pobeda/1",
@@ -134,22 +242,42 @@
     {
       "id": "gaz/pobeda/2",
       "name": "ГАЗ Победа, 2 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/pobeda/g_1949_11159/"
+      "source": "https://www.drom.ru/catalog/gaz/pobeda/g_1949_11159/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Fotothek_df_roe-neg_0006713_004_PKW_sowjetischer_Produktion_auf_der_Leipziger_Herbstmesse_1954.jpg/330px-Fotothek_df_roe-neg_0006713_004_PKW_sowjetischer_Produktion_auf_der_Leipziger_Herbstmesse_1954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fotothek_df_roe-neg_0006713_004_PKW_sowjetischer_Produktion_auf_der_Leipziger_Herbstmesse_1954.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "Roger Rössing / Renate Rössing",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "gaz/pobeda/3",
       "name": "ГАЗ Победа, 3 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/pobeda/g_1955_11158/"
+      "source": "https://www.drom.ru/catalog/gaz/pobeda/g_1955_11158/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%D0%93%D0%B0%D0%B7-%D0%BC-20%D0%B2_%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0_3.JPG/330px-%D0%93%D0%B0%D0%B7-%D0%BC-20%D0%B2_%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D0%B7-%D0%BC-20%D0%B2_%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D0%B0_3.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Sergey Korovkin 84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "gaz/sobol_nn/1",
       "name": "ГАЗ Соболь НН, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/sobol_nn/g_2023_19265/"
+      "source": "https://www.drom.ru/catalog/gaz/sobol_nn/g_2023_19265/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2025_GAZ_Sobol_NN_A31S12_cyan_front.jpg/330px-2025_GAZ_Sobol_NN_A31S12_cyan_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_GAZ_Sobol_NN_A31S12_cyan_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "gaz/trofim/1",
       "name": "ГАЗ Трофим, 1 поколение",
-      "source": "https://www.drom.ru/catalog/gaz/trofim/g_2004_11016/"
+      "source": "https://www.drom.ru/catalog/gaz/trofim/g_2004_11016/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2005_%D0%93%D0%90%D0%97_%D0%A2%D1%80%D0%BE%D1%84%D0%B8%D0%BC_17310%D0%92_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8.jpg/330px-2005_%D0%93%D0%90%D0%97_%D0%A2%D1%80%D0%BE%D1%84%D0%B8%D0%BC_17310%D0%92_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_%D0%93%D0%90%D0%97_%D0%A2%D1%80%D0%BE%D1%84%D0%B8%D0%BC_17310%D0%92_%D1%81%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B8.jpg",
+      "license": "CC BY 4.0",
+      "author": "Клементин Аркадьевич",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

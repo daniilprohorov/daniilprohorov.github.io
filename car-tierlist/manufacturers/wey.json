@@ -4,37 +4,72 @@
     {
       "id": "wey/03/1",
       "name": "WEY 03, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/03/g_2024_19739/"
+      "source": "https://www.drom.ru/catalog/wey/03/g_2024_19739/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/GWM_Wey_03_DSC_7112.jpg/330px-GWM_Wey_03_DSC_7112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:GWM_Wey_03_DSC_7112.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/05/1",
       "name": "WEY 05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/05/g_2023_19740/"
+      "source": "https://www.drom.ru/catalog/wey/05/g_2023_19740/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Moscow%2C_Wey_05_%28Mocha%29%2C_Apr_2026_01.jpg/330px-Moscow%2C_Wey_05_%28Mocha%29%2C_Apr_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Wey_05_(Mocha),_Apr_2026_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "wey/07/1",
       "name": "WEY 07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/07/g_2024_21136/"
+      "source": "https://www.drom.ru/catalog/wey/07/g_2024_21136/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Moscow_car_show_2026-08-01_Wey_O7_01.jpg/330px-Moscow_car_show_2026-08-01_Wey_O7_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow_car_show_2026-08-01_Wey_O7_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "wey/80/1",
       "name": "WEY 80, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/80/g_2024_21279/"
+      "source": "https://www.drom.ru/catalog/wey/80/g_2024_21279/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Moscow%2C_Prechistenka_10%2C_Wey_80_%28Gaoshan%29_Sept_2025_01.jpg/330px-Moscow%2C_Prechistenka_10%2C_Wey_80_%28Gaoshan%29_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Prechistenka_10,_Wey_80_(Gaoshan)_Sept_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "wey/coffee_01/1",
       "name": "WEY Coffee 01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/coffee_01/g_2021_19736/"
+      "source": "https://www.drom.ru/catalog/wey/coffee_01/g_2021_19736/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wey_Coffee_01_PHEV_IAA_2021_1X7A0222.jpg/330px-Wey_Coffee_01_PHEV_IAA_2021_1X7A0222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wey_Coffee_01_PHEV_IAA_2021_1X7A0222.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/gaoshan/1",
       "name": "WEY Gaoshan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/gaoshan/g_2023_21278/"
+      "source": "https://www.drom.ru/catalog/wey/gaoshan/g_2023_21278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/WEY_Gaoshan_003.jpg/330px-WEY_Gaoshan_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WEY_Gaoshan_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/lanshan/1",
       "name": "WEY Lanshan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/lanshan/g_2022_18937/"
+      "source": "https://www.drom.ru/catalog/wey/lanshan/g_2022_18937/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/WEY_Lanshan_01_China_2023-04-18.jpg/330px-WEY_Lanshan_01_China_2023-04-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WEY_Lanshan_01_China_2023-04-18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/lanshan/2",
@@ -44,47 +79,92 @@
     {
       "id": "wey/latte/1",
       "name": "WEY Latte, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/latte/g_2021_18940/"
+      "source": "https://www.drom.ru/catalog/wey/latte/g_2021_18940/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/WEY_Latte_001.jpg/330px-WEY_Latte_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WEY_Latte_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/macchiato/1",
       "name": "WEY Macchiato, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/macchiato/g_2021_18938/"
+      "source": "https://www.drom.ru/catalog/wey/macchiato/g_2021_18938/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2022_WEY_Macchiato.jpg/330px-2022_WEY_Macchiato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_WEY_Macchiato.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/mocha/1",
       "name": "WEY Mocha, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/mocha/g_2021_18939/"
+      "source": "https://www.drom.ru/catalog/wey/mocha/g_2021_18939/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2021_WEY_Mocha_%28front%29.jpg/330px-2021_WEY_Mocha_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_WEY_Mocha_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/p8/1",
       "name": "WEY P8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/p8/g_2017_19947/"
+      "source": "https://www.drom.ru/catalog/wey/p8/g_2017_19947/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/WEY_P8.jpg/330px-WEY_P8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WEY_P8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/v8x/1",
       "name": "WEY V8X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/v8x/g_2026_24369/"
+      "source": "https://www.drom.ru/catalog/wey/v8x/g_2026_24369/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Wey_V8X_001.jpg/330px-Wey_V8X_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wey_V8X_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "wey/v9x/1",
       "name": "WEY V9X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/v9x/g_2026_24514/"
+      "source": "https://www.drom.ru/catalog/wey/v9x/g_2026_24514/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Wey_V9X_001.jpg/330px-Wey_V9X_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Wey_V9X_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "wey/vv5/1",
       "name": "WEY VV5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/vv5/g_2017_21649/"
+      "source": "https://www.drom.ru/catalog/wey/vv5/g_2017_21649/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/WEY_VV5_Shishi_01_2022-03-03.jpg/330px-WEY_VV5_Shishi_01_2022-03-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:WEY_VV5_Shishi_01_2022-03-03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JamesYoung8167",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/vv6/1",
       "name": "WEY VV6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/vv6/g_2018_19291/"
+      "source": "https://www.drom.ru/catalog/wey/vv6/g_2018_19291/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2018_WEY_VV6.jpg/330px-2018_WEY_VV6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_WEY_VV6.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "wey/vv7/1",
       "name": "WEY VV7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/wey/vv7/g_2017_19048/"
+      "source": "https://www.drom.ru/catalog/wey/vv7/g_2017_19048/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2021_Great_Wall_WEY_VV7.jpg/330px-2021_Great_Wall_WEY_VV7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Great_Wall_WEY_VV7.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

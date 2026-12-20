@@ -4,42 +4,82 @@
     {
       "id": "leapmotor/a05/1",
       "name": "Leapmotor A05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/a05/g_2026_24264/"
+      "source": "https://www.drom.ru/catalog/leapmotor/a05/g_2026_24264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Leapmotor_A05_004.jpg/330px-Leapmotor_A05_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_A05_004.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "leapmotor/a10/1",
       "name": "Leapmotor A10, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/a10/g_2025_23630/"
+      "source": "https://www.drom.ru/catalog/leapmotor/a10/g_2025_23630/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Leapmotor_A10_001_China_2026-04-16.jpg/330px-Leapmotor_A10_001_China_2026-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_A10_001_China_2026-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "leapmotor/b01/1",
       "name": "Leapmotor B01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/b01/g_2025_22397/"
+      "source": "https://www.drom.ru/catalog/leapmotor/b01/g_2025_22397/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Leapmotor_B01_009.jpg/330px-Leapmotor_B01_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_B01_009.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "leapmotor/b10/1",
       "name": "Leapmotor B10, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/b10/g_2025_22130/"
+      "source": "https://www.drom.ru/catalog/leapmotor/b10/g_2025_22130/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Leapmotor_B10_Design_Pro_Max_%E2%80%93_f_25012026.jpg/330px-Leapmotor_B10_Design_Pro_Max_%E2%80%93_f_25012026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_B10_Design_Pro_Max_%E2%80%93_f_25012026.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "© M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "leapmotor/c01/1",
       "name": "Leapmotor C01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/c01/g_2022_17127/"
+      "source": "https://www.drom.ru/catalog/leapmotor/c01/g_2022_17127/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Leapmotor_C01_at_Auto_Guangzhou_2023_20231126.jpg/330px-Leapmotor_C01_at_Auto_Guangzhou_2023_20231126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_C01_at_Auto_Guangzhou_2023_20231126.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "leapmotor/c10/1",
       "name": "Leapmotor C10, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/c10/g_2023_20104/"
+      "source": "https://www.drom.ru/catalog/leapmotor/c10/g_2023_20104/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Leapmotor_C10_at_Auto_Guangzhou_2023_20231126.jpg/330px-Leapmotor_C10_at_Auto_Guangzhou_2023_20231126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_C10_at_Auto_Guangzhou_2023_20231126.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "leapmotor/c11/1",
       "name": "Leapmotor C11, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/c11/g_2020_17126/"
+      "source": "https://www.drom.ru/catalog/leapmotor/c11/g_2020_17126/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2021_Leapmotor_C11%2C_front_8.17.23.jpg/330px-2021_Leapmotor_C11%2C_front_8.17.23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Leapmotor_C11,_front_8.17.23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "leapmotor/c16/1",
       "name": "Leapmotor C16, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/c16/g_2024_20723/"
+      "source": "https://www.drom.ru/catalog/leapmotor/c16/g_2024_20723/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Leapmotor_C16_MY2024_IMG01.jpg/330px-Leapmotor_C16_MY2024_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_C16_MY2024_IMG01.jpg",
+      "license": "CC0",
+      "author": "Poprace",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "leapmotor/c19/1",
@@ -49,12 +89,22 @@
     {
       "id": "leapmotor/d19/1",
       "name": "Leapmotor D19, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/d19/g_2025_23450/"
+      "source": "https://www.drom.ru/catalog/leapmotor/d19/g_2025_23450/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Leapmotor_D19_005.jpg/330px-Leapmotor_D19_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_D19_005.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "leapmotor/d99/1",
       "name": "Leapmotor D99, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/d99/g_2025_23938/"
+      "source": "https://www.drom.ru/catalog/leapmotor/d99/g_2025_23938/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2026_Leapmotor_D99_%28front%29.jpg/330px-2026_Leapmotor_D99_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Leapmotor_D99_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "leapmotor/dx/1",
@@ -64,17 +114,32 @@
     {
       "id": "leapmotor/lafa_5/1",
       "name": "Leapmotor Lafa 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/lafa_5/g_2025_23349/"
+      "source": "https://www.drom.ru/catalog/leapmotor/lafa_5/g_2025_23349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Leapmotor_Lafa_5_003.jpg/330px-Leapmotor_Lafa_5_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_Lafa_5_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "leapmotor/s01/1",
       "name": "Leapmotor S01, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/s01/g_2019_17125/"
+      "source": "https://www.drom.ru/catalog/leapmotor/s01/g_2019_17125/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Leapmotor_S01_001_%28cropped%29.jpg/330px-Leapmotor_S01_001_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Leapmotor_S01_001_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "leapmotor/t03/1",
       "name": "Leapmotor T03, 1 поколение",
-      "source": "https://www.drom.ru/catalog/leapmotor/t03/g_2020_17124/"
+      "source": "https://www.drom.ru/catalog/leapmotor/t03/g_2020_17124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2020_Leapmotor_T03_%28front%29.jpg/330px-2020_Leapmotor_T03_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Leapmotor_T03_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

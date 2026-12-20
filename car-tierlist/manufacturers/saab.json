@@ -4,97 +4,188 @@
     {
       "id": "saab/9-2x/1",
       "name": "Saab 9-2X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9-2x/g_2004_15146/"
+      "source": "https://www.drom.ru/catalog/saab/9-2x/g_2004_15146/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2005_Saab_9-2X_in_Midnight_Black_Mica%2C_front_left%2C_08-17-2023.jpg/330px-2005_Saab_9-2X_in_Midnight_Black_Mica%2C_front_left%2C_08-17-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Saab_9-2X_in_Midnight_Black_Mica,_front_left,_08-17-2023.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "saab/9-3/1",
       "name": "Saab 9-3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9-3/g_1998_12919/"
+      "source": "https://www.drom.ru/catalog/saab/9-3/g_1998_12919/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/1999_Saab_9-3_S_2.0_Front.jpg/330px-1999_Saab_9-3_S_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Saab_9-3_S_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "saab/9-3/2",
       "name": "Saab 9-3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9-3/g_2003_9767/"
+      "source": "https://www.drom.ru/catalog/saab/9-3/g_2003_9767/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2005-2006_Saab_9-3_Linear_1.8t_convertible_%282011-06-15%29.jpg/330px-2005-2006_Saab_9-3_Linear_1.8t_convertible_%282011-06-15%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2006_Saab_9-3_Linear_1.8t_convertible_(2011-06-15).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "saab/9-4x/1",
       "name": "Saab 9-4X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9-4x/g_2010_15170/"
+      "source": "https://www.drom.ru/catalog/saab/9-4x/g_2010_15170/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Saab_9-4X_--_04-08-2011.jpg/330px-Saab_9-4X_--_04-08-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saab_9-4X_--_04-08-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saab/9-5/1",
       "name": "Saab 9-5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9-5/g_1997_12121/"
+      "source": "https://www.drom.ru/catalog/saab/9-5/g_1997_12121/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Saab_9-5_I_SE_1998_front.JPG/330px-Saab_9-5_I_SE_1998_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saab_9-5_I_SE_1998_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Lukasz19930915",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "saab/9-5/2",
       "name": "Saab 9-5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9-5/g_2009_15169/"
+      "source": "https://www.drom.ru/catalog/saab/9-5/g_2009_15169/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2011_Saab_9-5_UWS.jpg/330px-2011_Saab_9-5_UWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Saab_9-5_UWS.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "saab/9-7x/1",
       "name": "Saab 9-7X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9-7x/g_2004_15171/"
+      "source": "https://www.drom.ru/catalog/saab/9-7x/g_2004_15171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Saab_9-7X_--_03-19-2012.JPG/330px-Saab_9-7X_--_03-19-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saab_9-7X_--_03-19-2012.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saab/90/1",
       "name": "Saab 90, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/90/g_1984_15172/"
+      "source": "https://www.drom.ru/catalog/saab/90/g_1984_15172/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Saab_90.jpg/330px-Saab_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saab_90.jpg",
+      "license": "Public domain",
+      "author": "José Teixeira"
     },
     {
       "id": "saab/92/1",
       "name": "Saab 92, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/92/g_1949_15255/"
+      "source": "https://www.drom.ru/catalog/saab/92/g_1949_15255/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/SAAB_92_De_Luxe_1951.jpg/330px-SAAB_92_De_Luxe_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SAAB_92_De_Luxe_1951.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lars-Göran Lindgren Sweden",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "saab/93/1",
       "name": "Saab 93, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/93/g_1955_15256/"
+      "source": "https://www.drom.ru/catalog/saab/93/g_1955_15256/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Saab_93A_%281957%29_%2852458465560%29.jpg/330px-Saab_93A_%281957%29_%2852458465560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saab_93A_(1957)_(52458465560).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "saab/95/1",
       "name": "Saab 95, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/95/g_1959_15261/"
+      "source": "https://www.drom.ru/catalog/saab/95/g_1959_15261/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/SAAB_95_De_Luxe_1961.jpg/330px-SAAB_95_De_Luxe_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SAAB_95_De_Luxe_1961.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lars-Göran Lindgren Sweden",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "saab/96/1",
       "name": "Saab 96, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/96/g_1960_15264/"
+      "source": "https://www.drom.ru/catalog/saab/96/g_1960_15264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/SAAB_96_De_Luxe_1961.jpg/330px-SAAB_96_De_Luxe_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SAAB_96_De_Luxe_1961.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Lars-Göran Lindgren Sweden",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "saab/99/1",
       "name": "Saab 99, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/99/g_1967_15174/"
+      "source": "https://www.drom.ru/catalog/saab/99/g_1967_15174/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/1969-SAAB99.jpg/330px-1969-SAAB99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969-SAAB99.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Liftarn",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "saab/900/1",
       "name": "Saab 900, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/900/g_1985_24412/"
+      "source": "https://www.drom.ru/catalog/saab/900/g_1985_24412/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/1986_Saab_900_Aero_%287872467126%29.jpg/330px-1986_Saab_900_Aero_%287872467126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Saab_900_Aero_(7872467126).jpg",
+      "license": "CC BY 2.0",
+      "author": "free photos & art",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "saab/900/2",
       "name": "Saab 900, 2 поколение",
-      "source": "https://www.drom.ru/catalog/saab/900/g_1993_12319/"
+      "source": "https://www.drom.ru/catalog/saab/900/g_1993_12319/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1993_Saab_900_SE_Turbo_2.0_Front.jpg/330px-1993_Saab_900_SE_Turbo_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1993_Saab_900_SE_Turbo_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "saab/9000/1",
       "name": "Saab 9000, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/9000/g_1984_12199/"
+      "source": "https://www.drom.ru/catalog/saab/9000/g_1984_12199/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1985_Saab_9000_%289192309363%29.jpg/330px-1985_Saab_9000_%289192309363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Saab_9000_(9192309363).jpg",
+      "license": "CC BY 2.0",
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "saab/sonett/1",
       "name": "Saab Sonett, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saab/sonett/g_1955_15278/"
+      "source": "https://www.drom.ru/catalog/saab/sonett/g_1955_15278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Old_Saab.jpg/330px-Old_Saab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Old_Saab.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Emilia Raiskio",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "saab/sonett/2",
       "name": "Saab Sonett, 2 поколение",
-      "source": "https://www.drom.ru/catalog/saab/sonett/g_1966_15276/"
+      "source": "https://www.drom.ru/catalog/saab/sonett/g_1966_15276/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Saab_%2897%29_Sonett_II_1967.jpg/330px-Saab_%2897%29_Sonett_II_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saab_(97)_Sonett_II_1967.jpg",
+      "license": "CC BY 2.0",
+      "author": "Jelger Groeneveld",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "saab/sonett/3",
       "name": "Saab Sonett, 3 поколение",
-      "source": "https://www.drom.ru/catalog/saab/sonett/g_1970_15275/"
+      "source": "https://www.drom.ru/catalog/saab/sonett/g_1970_15275/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1974_Saab_Sonett_III_in_yellow%2C_front_left_%28Lime_Rock%29.jpg/330px-1974_Saab_Sonett_III_in_yellow%2C_front_left_%28Lime_Rock%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1974_Saab_Sonett_III_in_yellow,_front_left_(Lime_Rock).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   ]
 }

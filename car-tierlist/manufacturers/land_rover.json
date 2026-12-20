@@ -4,112 +4,217 @@
     {
       "id": "land_rover/defender/1",
       "name": "Land Rover Defender, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/defender/g_2001_24258/"
+      "source": "https://www.drom.ru/catalog/land_rover/defender/g_2001_24258/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Land_Rover_Defender_90_Td5_%282001%29_%2852076179855%29.jpg/330px-Land_Rover_Defender_90_Td5_%282001%29_%2852076179855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_90_Td5_(2001)_(52076179855).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "land_rover/defender/2",
       "name": "Land Rover Defender, 2 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/defender/g_2019_10327/"
+      "source": "https://www.drom.ru/catalog/land_rover/defender/g_2019_10327/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2021_Land_Rover_Defender_90_base_front.jpg/330px-2021_Land_Rover_Defender_90_base_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Land_Rover_Defender_90_base_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LuvsMG481",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/discovery/1",
       "name": "Land Rover Discovery, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_1989_10240/"
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_1989_10240/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1989_Land_Rover_Discovery_3.5_%28Early_production%29.jpg/330px-1989_Land_Rover_Discovery_3.5_%28Early_production%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Land_Rover_Discovery_3.5_(Early_production).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/discovery/2",
       "name": "Land Rover Discovery, 2 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_1998_8999/"
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_1998_8999/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1998_Land_Rover_Discovery_II_V8_5-door_wagon_%282010-07-21%29_01.jpg/330px-1998_Land_Rover_Discovery_II_V8_5-door_wagon_%282010-07-21%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1998_Land_Rover_Discovery_II_V8_5-door_wagon_(2010-07-21)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "land_rover/discovery/3",
       "name": "Land Rover Discovery, 3 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2004_5648/"
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2004_5648/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2004_Land_Rover_Discovery_3_TDV6_HSE_2.7_Front.jpg/330px-2004_Land_Rover_Discovery_3_TDV6_HSE_2.7_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Land_Rover_Discovery_3_TDV6_HSE_2.7_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/discovery/4",
       "name": "Land Rover Discovery, 4 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2009_4077/"
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2009_4077/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2012_Land_Rover_Discovery_4_%28L319_MY12%29_TDV6_wagon_%282015-08-07%29_01.jpg/330px-2012_Land_Rover_Discovery_4_%28L319_MY12%29_TDV6_wagon_%282015-08-07%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Land_Rover_Discovery_4_(L319_MY12)_TDV6_wagon_(2015-08-07)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "land_rover/discovery/5",
       "name": "Land Rover Discovery, 5 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2016_7213/"
+      "source": "https://www.drom.ru/catalog/land_rover/discovery/g_2016_7213/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2017_Land_Rover_Discovery_HSE_TD6_Automatic_3.0_Front.jpg/330px-2017_Land_Rover_Discovery_HSE_TD6_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Discovery_HSE_TD6_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/discovery_sport/1",
       "name": "Land Rover Discovery Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/discovery_sport/g_2014_2386/"
+      "source": "https://www.drom.ru/catalog/land_rover/discovery_sport/g_2014_2386/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg/330px-2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/freelander/1",
       "name": "Land Rover Freelander, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/freelander/g_1997_7228/"
+      "source": "https://www.drom.ru/catalog/land_rover/freelander/g_1997_7228/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2000_Land_Rover_Freelander_XEi_-_1795cc_1.8_%28120PS%29_Petrol_-_Wedgewood_Blue_-_10-2024%2C_Front.jpg/330px-2000_Land_Rover_Freelander_XEi_-_1795cc_1.8_%28120PS%29_Petrol_-_Wedgewood_Blue_-_10-2024%2C_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2000_Land_Rover_Freelander_XEi_-_1795cc_1.8_(120PS)_Petrol_-_Wedgewood_Blue_-_10-2024,_Front.jpg",
+      "license": "CC0",
+      "author": "Harvey Bold",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "land_rover/freelander/2",
       "name": "Land Rover Freelander, 2 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/freelander/g_2006_5599/"
+      "source": "https://www.drom.ru/catalog/land_rover/freelander/g_2006_5599/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2008_Land_Rover_Freelander_HSE_TD4_Automatic_2.2_Front.jpg/330px-2008_Land_Rover_Freelander_HSE_TD4_Automatic_2.2_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Land_Rover_Freelander_HSE_TD4_Automatic_2.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/range_rover/1",
       "name": "Land Rover Range Rover, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_1970_10241/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_1970_10241/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/1972_Range_Rover_3-door_wagon_%282010-10-02%29_01.jpg/330px-1972_Range_Rover_3-door_wagon_%282010-10-02%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1972_Range_Rover_3-door_wagon_(2010-10-02)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "land_rover/range_rover/2",
       "name": "Land Rover Range Rover, 2 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_1994_8998/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_1994_8998/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/1995-1998_Land_Rover_Range_Rover_%28P38A%29_4.0_SE_wagon_05.jpg/330px-1995-1998_Land_Rover_Range_Rover_%28P38A%29_4.0_SE_wagon_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995-1998_Land_Rover_Range_Rover_(P38A)_4.0_SE_wagon_05.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "land_rover/range_rover/3",
       "name": "Land Rover Range Rover, 3 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2002_5654/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2002_5654/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2004_Range_Rover_V8_Vogue_by_The_Car_Spy.jpg/330px-2004_Range_Rover_V8_Vogue_by_The_Car_Spy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Range_Rover_V8_Vogue_by_The_Car_Spy.jpg",
+      "license": "CC BY 3.0",
+      "author": "The Car Spy",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "land_rover/range_rover/4",
       "name": "Land Rover Range Rover, 4 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2012_1880/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2012_1880/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2016_Range_Rover_Autobiography_in_Loire_Blue%2C_front_left.jpg/330px-2016_Range_Rover_Autobiography_in_Loire_Blue%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Range_Rover_Autobiography_in_Loire_Blue,_front_left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "DeFacto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/range_rover/5",
       "name": "Land Rover Range Rover, 5 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2021_14316/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover/g_2021_14316/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg/330px-2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/range_rover_evoque/1",
       "name": "Land Rover Range Rover Evoque, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover_evoque/g_2011_9927/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_evoque/g_2011_9927/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Range_Rover_Evoque_coupe.jpg/330px-Range_Rover_Evoque_coupe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Range_Rover_Evoque_coupe.jpg",
+      "license": "CC BY 2.0",
+      "author": "Ed Callow [ torquespeak ]",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "land_rover/range_rover_evoque/2",
       "name": "Land Rover Range Rover Evoque, 2 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover_evoque/g_2018_9274/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_evoque/g_2018_9274/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2019_Land_Rover_Range_Rover_Evoque_First_Edition_D180_Automatic_2.0_Front.jpg/330px-2019_Land_Rover_Range_Rover_Evoque_First_Edition_D180_Automatic_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_First_Edition_D180_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/range_rover_sport/1",
       "name": "Land Rover Range Rover Sport, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2005_5523/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2005_5523/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2005-2008_Range_Rover_Sport_in_Silver%2C_front_right_%282011-03-23%29.jpg/330px-2005-2008_Range_Rover_Sport_in_Silver%2C_front_right_%282011-03-23%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005-2008_Range_Rover_Sport_in_Silver,_front_right_(2011-03-23).jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "land_rover/range_rover_sport/2",
       "name": "Land Rover Range Rover Sport, 2 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2013_2023/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2013_2023/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Range_Rover_Sport_SDV6_HSE_%28II%29_%E2%80%93_Frontansicht%2C_12._Juli_2014%2C_D%C3%BCsseldorf.jpg/330px-Range_Rover_Sport_SDV6_HSE_%28II%29_%E2%80%93_Frontansicht%2C_12._Juli_2014%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SDV6_HSE_(II)_%E2%80%93_Frontansicht,_12._Juli_2014,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "land_rover/range_rover_sport/3",
       "name": "Land Rover Range Rover Sport, 3 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2022_18993/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_sport/g_2022_18993/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Range_Rover_Sport_Series_III_Rasant_Automobilmesse_Metzingen_2024_IMG_2195.jpg/330px-Range_Rover_Sport_Series_III_Rasant_Automobilmesse_Metzingen_2024_IMG_2195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_Series_III_Rasant_Automobilmesse_Metzingen_2024_IMG_2195.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/range_rover_velar/1",
       "name": "Land Rover Range Rover Velar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/range_rover_velar/g_2017_7498/"
+      "source": "https://www.drom.ru/catalog/land_rover/range_rover_velar/g_2017_7498/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg/330px-2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "land_rover/series_3/1",
       "name": "Land Rover Series III, 1 поколение",
-      "source": "https://www.drom.ru/catalog/land_rover/series_3/g_1971_12099/"
+      "source": "https://www.drom.ru/catalog/land_rover/series_3/g_1971_12099/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/1971_Land_Rover_Series_III_88_Hardtop_2.3D.jpg/330px-1971_Land_Rover_Series_III_88_Hardtop_2.3D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1971_Land_Rover_Series_III_88_Hardtop_2.3D.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

@@ -4,67 +4,131 @@
     {
       "id": "renault_samsung/qm3/1",
       "name": "Renault Samsung QM3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/qm3/g_2013_15736/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/qm3/g_2013_15736/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20140525_Renault_Samsung_QM3_01.jpg/330px-20140525_Renault_Samsung_QM3_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20140525_Renault_Samsung_QM3_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault_samsung/qm5/1",
       "name": "Renault Samsung QM5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/qm5/g_2007_15732/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/qm5/g_2007_15732/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/20100731_renault_samsung_qm5_1.jpg/330px-20100731_renault_samsung_qm5_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20100731_renault_samsung_qm5_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault_samsung/qm6/1",
       "name": "Renault Samsung QM6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/qm6/g_2016_13607/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/qm6/g_2016_13607/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/RENAULT_SAMSUNG_QM6_HZG_2016.10_01.jpg/330px-RENAULT_SAMSUNG_QM6_HZG_2016.10_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RENAULT_SAMSUNG_QM6_HZG_2016.10_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault_samsung/sm3/1",
       "name": "Renault Samsung SM3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm3/g_2002_15742/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm3/g_2002_15742/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Renault-Samsung_SM3_2.jpg/330px-Renault-Samsung_SM3_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault-Samsung_SM3_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Damian B Oh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "renault_samsung/sm3/2",
       "name": "Renault Samsung SM3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm3/g_2009_15746/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm3/g_2009_15746/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/RENAULT_SAMSUNG_NEW_SM3.jpg/330px-RENAULT_SAMSUNG_NEW_SM3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:RENAULT_SAMSUNG_NEW_SM3.jpg",
+      "license": "CC BY 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "renault_samsung/sm3_ze/1",
       "name": "Renault Samsung SM3 Z.E., 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm3_ze/g_2011_10915/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm3_ze/g_2011_10915/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/20110402_renault_samsung_sm3_z.e._1.jpg/330px-20110402_renault_samsung_sm3_z.e._1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20110402_renault_samsung_sm3_z.e._1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault_samsung/sm5/1",
       "name": "Renault Samsung SM5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_1998_15752/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_1998_15752/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/1st_SM5.JPG/330px-1st_SM5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1st_SM5.JPG",
+      "license": "CC BY 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "renault_samsung/sm5/2",
       "name": "Renault Samsung SM5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_2005_15754/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_2005_15754/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Samsung_SM5_2.0_LE_2006_%2813681090753%29.jpg/330px-Samsung_SM5_2.0_LE_2006_%2813681090753%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_SM5_2.0_LE_2006_(13681090753).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "renault_samsung/sm5/3",
       "name": "Renault Samsung SM5, 3 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_2010_15756/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm5/g_2010_15756/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/SM5_L43.jpg/330px-SM5_L43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SM5_L43.jpg",
+      "license": "CC BY 3.0",
+      "author": "CEFICEFI",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "renault_samsung/sm6/1",
       "name": "Renault Samsung SM6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm6/g_2016_15796/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm6/g_2016_15796/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20160311_Renault_Samsung_SM6_01.jpg/330px-20160311_Renault_Samsung_SM6_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20160311_Renault_Samsung_SM6_01.jpg",
+      "license": "CC BY 4.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "renault_samsung/sm7/1",
       "name": "Renault Samsung SM7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm7/g_2004_15725/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm7/g_2004_15725/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Renault_Samsung_SM7.jpg/330px-Renault_Samsung_SM7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Samsung_SM7.jpg",
+      "license": "Public domain",
+      "author": "Juanelo242"
     },
     {
       "id": "renault_samsung/sm7/2",
       "name": "Renault Samsung SM7, 2 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/sm7/g_2011_15727/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/sm7/g_2011_15727/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/20110902_renault_samsung_sm7_1.jpg/330px-20110902_renault_samsung_sm7_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20110902_renault_samsung_sm7_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Chu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "renault_samsung/xm3/1",
       "name": "Renault Samsung XM3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/renault_samsung/xm3/g_2019_15793/"
+      "source": "https://www.drom.ru/catalog/renault_samsung/xm3/g_2019_15793/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Renault_Samsung_XM3_%28front_view%29.jpg/330px-Renault_Samsung_XM3_%28front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Renault_Samsung_XM3_(front_view).jpg",
+      "license": "CC BY 3.0",
+      "author": "카이즈유 (Carisyou)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     }
   ]
 }

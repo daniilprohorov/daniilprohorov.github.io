@@ -4,72 +4,142 @@
     {
       "id": "forthing/joyear_s50/1",
       "name": "Forthing Joyear S50, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/joyear_s50/g_2017_17233/"
+      "source": "https://www.drom.ru/catalog/forthing/joyear_s50/g_2017_17233/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Dongfeng_Fengxing_Jingyi_S50_facelift_01_China_2017-04-05.jpg/330px-Dongfeng_Fengxing_Jingyi_S50_facelift_01_China_2017-04-05.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dongfeng_Fengxing_Jingyi_S50_facelift_01_China_2017-04-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/joyear_x3/1",
       "name": "Forthing Joyear X3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/joyear_x3/g_2014_17229/"
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x3/g_2014_17229/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Dongfeng_Fengxing_Joyear_X3.jpg/330px-Dongfeng_Fengxing_Joyear_X3.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dongfeng_Fengxing_Joyear_X3.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "forthing/joyear_x5/1",
       "name": "Forthing Joyear X5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/joyear_x5/g_2013_17226/"
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x5/g_2013_17226/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dongfeng_Fengxing_Jingyi_X5_China_2014-04-28.jpg/330px-Dongfeng_Fengxing_Jingyi_X5_China_2014-04-28.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dongfeng_Fengxing_Jingyi_X5_China_2014-04-28.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/joyear_x5/2",
       "name": "Forthing Joyear X5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/joyear_x5/g_2016_17227/"
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x5/g_2016_17227/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Dongfeng_Fengxing_Jingyi_X5_II_01_China_2017-03-30.jpg/330px-Dongfeng_Fengxing_Jingyi_X5_II_01_China_2017-03-30.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dongfeng_Fengxing_Jingyi_X5_II_01_China_2017-03-30.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/joyear_x6/1",
       "name": "Forthing Joyear X6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/joyear_x6/g_2017_17231/"
+      "source": "https://www.drom.ru/catalog/forthing/joyear_x6/g_2017_17231/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fengxing_Jingyi_X6_001.jpg/330px-Fengxing_Jingyi_X6_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Fengxing_Jingyi_X6_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/lingzhi_plus/1",
       "name": "Forthing Lingzhi Plus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/lingzhi_plus/g_2020_25140/"
+      "source": "https://www.drom.ru/catalog/forthing/lingzhi_plus/g_2020_25140/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Forthing_Lingzhi_Plus_IMG001.jpg/330px-Forthing_Lingzhi_Plus_IMG001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_Lingzhi_Plus_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Anonymousfox36",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/yacht/1",
       "name": "Forthing M4 Yacht, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/yacht/g_2022_20542/"
+      "source": "https://www.drom.ru/catalog/forthing/yacht/g_2022_20542/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Forthing_Yacht_010.jpg/330px-Forthing_Yacht_010.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_Yacht_010.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/forthing_m5/1",
       "name": "Forthing M5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/forthing_m5/g_2016_17336/"
+      "source": "https://www.drom.ru/catalog/forthing/forthing_m5/g_2016_17336/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Dongfeng_Fengxing_Lingzhi_M5_facelift_01_China_2017-04-05.jpg/330px-Dongfeng_Fengxing_Lingzhi_M5_facelift_01_China_2017-04-05.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Dongfeng_Fengxing_Lingzhi_M5_facelift_01_China_2017-04-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/m7/1",
       "name": "Forthing M7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/m7/g_2020_18130/"
+      "source": "https://www.drom.ru/catalog/forthing/m7/g_2020_18130/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Forthing_M7_IMG003.jpg/330px-Forthing_M7_IMG003.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_M7_IMG003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/s7/1",
       "name": "Forthing S7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/s7/g_2024_22514/"
+      "source": "https://www.drom.ru/catalog/forthing/s7/g_2024_22514/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Forthing_Xinghai_S7_009.jpg/330px-Forthing_Xinghai_S7_009.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_Xinghai_S7_009.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "forthing/forthing_t5/1",
       "name": "Forthing T5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/forthing_t5/g_2018_17031/"
+      "source": "https://www.drom.ru/catalog/forthing/forthing_t5/g_2018_17031/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Forthing_T5_001.jpg/330px-Forthing_T5_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_T5_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/forthing_t5_evo/1",
       "name": "Forthing T5 EVO, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/forthing_t5_evo/g_2020_20541/"
+      "source": "https://www.drom.ru/catalog/forthing/forthing_t5_evo/g_2020_20541/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Forthing_T5_Evo_IMG001.jpg/330px-Forthing_T5_Evo_IMG001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_T5_Evo_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/thunder/1",
       "name": "Forthing Thunder, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/thunder/g_2023_22330/"
+      "source": "https://www.drom.ru/catalog/forthing/thunder/g_2023_22330/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Forthing_Leiting_001.jpg/330px-Forthing_Leiting_001.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_Leiting_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "forthing/v6/1",
       "name": "Forthing V6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/v6/g_2026_25389/"
+      "source": "https://www.drom.ru/catalog/forthing/v6/g_2026_25389/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Forthing_Xinghai_V6_010.jpg/330px-Forthing_Xinghai_V6_010.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_Xinghai_V6_010.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "forthing/v6_plus/1",
@@ -79,12 +149,22 @@
     {
       "id": "forthing/v9/1",
       "name": "Forthing V9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/v9/g_2024_21789/"
+      "source": "https://www.drom.ru/catalog/forthing/v9/g_2024_21789/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Forthing_Xinghai_V9_008.jpg/330px-Forthing_Xinghai_V9_008.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_Xinghai_V9_008.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "forthing/xinghai_t5/1",
       "name": "Forthing Xinghai T5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/forthing/xinghai_t5/g_2026_25388/"
+      "source": "https://www.drom.ru/catalog/forthing/xinghai_t5/g_2026_25388/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Forthing_Xinghai_T5_003.jpg/330px-Forthing_Xinghai_T5_003.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Forthing_Xinghai_T5_003.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

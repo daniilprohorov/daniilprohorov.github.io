@@ -4,127 +4,252 @@
     {
       "id": "bentley/arnage/1",
       "name": "Bentley Arnage, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/arnage/g_2002_16357/"
+      "source": "https://www.drom.ru/catalog/bentley/arnage/g_2002_16357/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2002_%2852%29_Bentley_Arnage_T_Auto.jpg/330px-2002_%2852%29_Bentley_Arnage_T_Auto.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_%2852%29_Bentley_Arnage_T_Auto.jpg",
+      "license": "CC BY 4.0",
+      "author": "Aboutdamnavantime.wiki",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "bentley/arnage/2",
       "name": "Bentley Arnage, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/arnage/g_2004_2620/"
+      "source": "https://www.drom.ru/catalog/bentley/arnage/g_2004_2620/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bentley_Arnage_R_%28Facelift%29_%E2%80%93_Frontansicht_%281%29%2C_3._September_2012%2C_D%C3%BCsseldorf.jpg/330px-Bentley_Arnage_R_%28Facelift%29_%E2%80%93_Frontansicht_%281%29%2C_3._September_2012%2C_D%C3%BCsseldorf.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Arnage_R_%28Facelift%29_%E2%80%93_Frontansicht_%281%29%2C_3._September_2012%2C_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bentley/azure/1",
       "name": "Bentley Azure, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/azure/g_1994_2621/"
+      "source": "https://www.drom.ru/catalog/bentley/azure/g_1994_2621/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bentley_Continental_R_Azure_1995-2003_frontleft.jpg/330px-Bentley_Continental_R_Azure_1995-2003_frontleft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_R_Azure_1995-2003_frontleft.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Detectandpreserve",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bentley/azure/2",
       "name": "Bentley Azure, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/azure/g_2006_16360/"
+      "source": "https://www.drom.ru/catalog/bentley/azure/g_2006_16360/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2007_Bentley_Azure_Auto.jpg/330px-2007_Bentley_Azure_Auto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Bentley_Azure_Auto.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/bentayga/1",
       "name": "Bentley Bentayga, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/bentayga/g_2016_4283/"
+      "source": "https://www.drom.ru/catalog/bentley/bentayga/g_2016_4283/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2016_Bentley_Bentayga_W12_Automatic_6.0_Front.jpg/330px-2016_Bentley_Bentayga_W12_Automatic_6.0_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Bentley_Bentayga_W12_Automatic_6.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/brooklands/1",
       "name": "Bentley Brooklands, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/brooklands/g_1992_16363/"
+      "source": "https://www.drom.ru/catalog/bentley/brooklands/g_1992_16363/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1995_Bentley_Brooklands_LWB%2C_fL_%28Lime_Rock%29.jpg/330px-1995_Bentley_Brooklands_LWB%2C_fL_%28Lime_Rock%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1995_Bentley_Brooklands_LWB,_fL_(Lime_Rock).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bentley/brooklands/2",
       "name": "Bentley Brooklands, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/brooklands/g_2007_16365/"
+      "source": "https://www.drom.ru/catalog/bentley/brooklands/g_2007_16365/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2009_Bentley_Brooklands_Auto_6.8.jpg/330px-2009_Bentley_Brooklands_Auto_6.8.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2009_Bentley_Brooklands_Auto_6.8.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/continental/1",
       "name": "Bentley Continental, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/continental/g_1984_2623/"
+      "source": "https://www.drom.ru/catalog/bentley/continental/g_1984_2623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/1985_Bentley_Continental_convertible_HCC25.jpg/330px-1985_Bentley_Continental_convertible_HCC25.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1985_Bentley_Continental_convertible_HCC25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/continental_gt/1",
       "name": "Bentley Continental GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2002_15461/"
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2002_15461/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2004_Bentley_Continental_%283W%29_GT_coupe_%2821697332528%29.jpg/330px-2004_Bentley_Continental_%283W%29_GT_coupe_%2821697332528%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Bentley_Continental_%283W%29_GT_coupe_%2821697332528%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bentley/continental_gt/2",
       "name": "Bentley Continental GT, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2012_1869/"
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2012_1869/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bentley_Continental_GT_%28II%29_%E2%80%93_Frontansicht_%285%29%2C_30._August_2011%2C_D%C3%BCsseldorf.jpg/330px-Bentley_Continental_GT_%28II%29_%E2%80%93_Frontansicht_%285%29%2C_30._August_2011%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_(II)_%E2%80%93_Frontansicht_(5),_30._August_2011,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bentley/continental_gt/3",
       "name": "Bentley Continental GT, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2017_7811/"
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2017_7811/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2019_Bentley_Continental_GT_Coupe_6.0_Front.jpg/330px-2019_Bentley_Continental_GT_Coupe_6.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Bentley_Continental_GT_Coupe_6.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/continental_gt/4",
       "name": "Bentley Continental GT, 4 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2024_21964/"
+      "source": "https://www.drom.ru/catalog/bentley/continental_gt/g_2024_21964/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bentley_Continental_GT_%284th_gen.%29_IMG_0556.jpg/330px-Bentley_Continental_GT_%284th_gen.%29_IMG_0556.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_(4th_gen.)_IMG_0556.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/eight/1",
       "name": "Bentley Eight, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/eight/g_1984_16371/"
+      "source": "https://www.drom.ru/catalog/bentley/eight/g_1984_16371/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1987_Bentley_Eight_with_Euro_headlamps.jpg/330px-1987_Bentley_Eight_with_Euro_headlamps.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1987_Bentley_Eight_with_Euro_headlamps.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bentley/flying_spur/1",
       "name": "Bentley Flying Spur, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2005_1868/"
+      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2005_1868/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2005_Bentley_Continental_Flying_Spur_Automatic_6.0_Front.jpg/330px-2005_Bentley_Continental_Flying_Spur_Automatic_6.0_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2005_Bentley_Continental_Flying_Spur_Automatic_6.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/flying_spur/2",
       "name": "Bentley Flying Spur, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2013_3457/"
+      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2013_3457/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bentley_Flying_Spur_%E2%80%93_Frontansicht_%282%29%2C_12._August_2013%2C_D%C3%BCsseldorf.jpg/330px-Bentley_Flying_Spur_%E2%80%93_Frontansicht_%282%29%2C_12._August_2013%2C_D%C3%BCsseldorf.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_%E2%80%93_Frontansicht_%282%29%2C_12._August_2013%2C_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bentley/flying_spur/3",
       "name": "Bentley Flying Spur, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2019_9930/"
+      "source": "https://www.drom.ru/catalog/bentley/flying_spur/g_2019_9930/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2019_Bentley_Flying_Spur_W12_Front.jpg/330px-2019_Bentley_Flying_Spur_W12_Front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Bentley_Flying_Spur_W12_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/mulsanne/1",
       "name": "Bentley Mulsanne, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/mulsanne/g_1980_16393/"
+      "source": "https://www.drom.ru/catalog/bentley/mulsanne/g_1980_16393/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1986_Bentley_Mulsanne.jpg/330px-1986_Bentley_Mulsanne.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1986_Bentley_Mulsanne.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "bentley/mulsanne/2",
       "name": "Bentley Mulsanne, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/mulsanne/g_2010_1860/"
+      "source": "https://www.drom.ru/catalog/bentley/mulsanne/g_2010_1860/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bentley_Mulsanne_%E2%80%93_Frontansicht_%285%29%2C_30._August_2011%2C_D%C3%BCsseldorf.jpg/330px-Bentley_Mulsanne_%E2%80%93_Frontansicht_%285%29%2C_30._August_2011%2C_D%C3%BCsseldorf.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Mulsanne_%E2%80%93_Frontansicht_%285%29%2C_30._August_2011%2C_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "author": "M 93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "bentley/r-type/1",
       "name": "Bentley R-Type, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/r-type/g_1952_16869/"
+      "source": "https://www.drom.ru/catalog/bentley/r-type/g_1952_16869/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bentley_R-type_4820274477.jpg/330px-Bentley_R-type_4820274477.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_R-type_4820274477.jpg",
+      "license": "CC BY 2.0",
+      "author": "Anton van Luijk",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bentley/s/1",
       "name": "Bentley S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/s/g_1955_16880/"
+      "source": "https://www.drom.ru/catalog/bentley/s/g_1955_16880/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1956_Bentley_Continental_S1_Park_Ward_%2821859295666%29.jpg/330px-1956_Bentley_Continental_S1_Park_Ward_%2821859295666%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1956_Bentley_Continental_S1_Park_Ward_%2821859295666%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "Jeremy from Sydney, Australia",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bentley/s/2",
       "name": "Bentley S, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/s/g_1959_16910/"
+      "source": "https://www.drom.ru/catalog/bentley/s/g_1959_16910/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bentley_Continental_S2_3157641144.jpg/330px-Bentley_Continental_S2_3157641144.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_S2_3157641144.jpg",
+      "license": "CC BY 2.0",
+      "author": "Craig Howell",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bentley/s/3",
       "name": "Bentley S, 3 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/s/g_1962_16913/"
+      "source": "https://www.drom.ru/catalog/bentley/s/g_1962_16913/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bentley_S3_Continental_Coupe_by_Mulliner_Park_Ward_%2823110314275%29.jpg/330px-Bentley_S3_Continental_Coupe_by_Mulliner_Park_Ward_%2823110314275%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_S3_Continental_Coupe_by_Mulliner_Park_Ward_%2823110314275%29.jpg",
+      "license": "CC0",
+      "author": "先従隗始",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "bentley/t-series/1",
       "name": "Bentley T-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/t-series/g_1966_16855/"
+      "source": "https://www.drom.ru/catalog/bentley/t-series/g_1966_16855/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Bentley_T_Coup%C3%A9_6230cc_registered_January_1967.JPG/330px-Bentley_T_Coup%C3%A9_6230cc_registered_January_1967.JPG",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_T_Coup%C3%A9_6230cc_registered_January_1967.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "bentley/t-series/2",
       "name": "Bentley T-Series, 2 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/t-series/g_1977_16859/"
+      "source": "https://www.drom.ru/catalog/bentley/t-series/g_1977_16859/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1979_Bentley_T2_%2823485553438%29.jpg/330px-1979_Bentley_T2_%2823485553438%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Bentley_T2_%2823485553438%29.jpg",
+      "license": "CC BY 2.0",
+      "author": "davocano",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "bentley/turbo_r/1",
       "name": "Bentley Turbo R, 1 поколение",
-      "source": "https://www.drom.ru/catalog/bentley/turbo_r/g_1985_2622/"
+      "source": "https://www.drom.ru/catalog/bentley/turbo_r/g_1985_2622/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bentley_Turbo_R_green_vr_1987_TCE.jpg/330px-Bentley_Turbo_R_green_vr_1987_TCE.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bentley_Turbo_R_green_vr_1987_TCE.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Stahlkocher",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     }
   ]
 }
