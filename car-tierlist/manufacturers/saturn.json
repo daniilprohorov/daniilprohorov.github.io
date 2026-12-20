@@ -4,52 +4,95 @@
     {
       "id": "saturn/astra/1",
       "name": "Saturn Astra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/astra/g_2006_14453/"
+      "source": "https://www.drom.ru/catalog/saturn/astra/g_2006_14453/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2008_Saturn_Astra_3-door.jpg/330px-2008_Saturn_Astra_3-door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Saturn_Astra_3-door.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saturn/aura/1",
       "name": "Saturn Aura, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/aura/g_2006_14451/"
+      "source": "https://www.drom.ru/catalog/saturn/aura/g_2006_14451/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Saturn_Aura_2007.jpg/330px-Saturn_Aura_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saturn_Aura_2007.jpg",
+      "license": "CC BY 2.0",
+      "author": "resedabear",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "saturn/ion/1",
       "name": "Saturn Ion, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/ion/g_2002_14440/"
+      "source": "https://www.drom.ru/catalog/saturn/ion/g_2002_14440/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Saturn_Ion_--_07-09-2009.jpg/330px-Saturn_Ion_--_07-09-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saturn_Ion_--_07-09-2009.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saturn/l-series/1",
       "name": "Saturn L-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/l-series/g_1999_14478/"
+      "source": "https://www.drom.ru/catalog/saturn/l-series/g_1999_14478/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Saturn-L-Series.jpg/330px-Saturn-L-Series.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saturn-L-Series.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saturn/outlook/1",
       "name": "Saturn Outlook, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/outlook/g_2006_14454/"
+      "source": "https://www.drom.ru/catalog/saturn/outlook/g_2006_14454/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/07-Saturn-Outlook-XR.jpg/330px-07-Saturn-Outlook-XR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:07-Saturn-Outlook-XR.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saturn/relay/1",
       "name": "Saturn Relay, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/relay/g_2004_14312/"
+      "source": "https://www.drom.ru/catalog/saturn/relay/g_2004_14312/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Saturn_Relay.jpg/330px-Saturn_Relay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saturn_Relay.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saturn/s-series/1",
       "name": "Saturn S-Series, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/s-series/g_1990_14457/"
+      "source": "https://www.drom.ru/catalog/saturn/s-series/g_1990_14457/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/1992_Saturn_SC2%2C_front_right_side_%28Hershey_2019%29.jpg/330px-1992_Saturn_SC2%2C_front_right_side_%28Hershey_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992_Saturn_SC2,_front_right_side_(Hershey_2019).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "saturn/sky/1",
       "name": "Saturn Sky, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/sky/g_2006_14311/"
+      "source": "https://www.drom.ru/catalog/saturn/sky/g_2006_14311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2007_Saturn_Sky_Base_in_Silver_Graphite%2C_Front_Right%2C_09-06-2022.jpg/330px-2007_Saturn_Sky_Base_in_Silver_Graphite%2C_Front_Right%2C_09-06-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2007_Saturn_Sky_Base_in_Silver_Graphite,_Front_Right,_09-06-2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "saturn/vue/1",
       "name": "Saturn Vue, 1 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/vue/g_2001_12386/"
+      "source": "https://www.drom.ru/catalog/saturn/vue/g_2001_12386/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Saturn-VUE.jpg/330px-Saturn-VUE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Saturn-VUE.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "saturn/vue/2",
       "name": "Saturn Vue, 2 поколение",
-      "source": "https://www.drom.ru/catalog/saturn/vue/g_2007_12388/"
+      "source": "https://www.drom.ru/catalog/saturn/vue/g_2007_12388/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2008_Saturn_Vue.jpg/330px-2008_Saturn_Vue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Saturn_Vue.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     }
   ]
 }

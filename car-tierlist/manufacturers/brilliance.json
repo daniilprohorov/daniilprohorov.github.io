@@ -4,52 +4,102 @@
     {
       "id": "brilliance/h230/1",
       "name": "Brilliance H230, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/h230/g_2015_3719/"
+      "source": "https://www.drom.ru/catalog/brilliance/h230/g_2015_3719/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2013_Brilliance_H230_sedan_%28front%29.jpg/330px-2013_Brilliance_H230_sedan_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Brilliance_H230_sedan_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "brilliance/h3/1",
       "name": "Brilliance H3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/h3/g_2016_24620/"
+      "source": "https://www.drom.ru/catalog/brilliance/h3/g_2016_24620/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brilliance_H3_001.jpg/330px-Brilliance_H3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brilliance_H3_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "brilliance/h530/1",
       "name": "Brilliance H530, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/h530/g_2014_2972/"
+      "source": "https://www.drom.ru/catalog/brilliance/h530/g_2014_2972/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Brilliance_H530_China_2013-03-04.JPG/330px-Brilliance_H530_China_2013-03-04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brilliance_H530_China_2013-03-04.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "brilliance/m1/1",
       "name": "Brilliance M1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/m1/g_2006_2966/"
+      "source": "https://www.drom.ru/catalog/brilliance/m1/g_2006_2966/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Brilliance_BS6%2C_front_view.jpg/330px-Brilliance_BS6%2C_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brilliance_BS6,_front_view.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "brilliance/m2/1",
       "name": "Brilliance M2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/m2/g_2007_2967/"
+      "source": "https://www.drom.ru/catalog/brilliance/m2/g_2007_2967/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Brilliance_BS4_sedan_%28front%29.jpg/330px-Brilliance_BS4_sedan_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brilliance_BS4_sedan_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Peterolthof",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "brilliance/m3/1",
       "name": "Brilliance M3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/m3/g_2007_2969/"
+      "source": "https://www.drom.ru/catalog/brilliance/m3/g_2007_2969/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Brilliance_Auto_Coupe_2010_China_%28front%29.jpg/330px-Brilliance_Auto_Coupe_2010_China_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brilliance_Auto_Coupe_2010_China_(front).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Swoolverton",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "brilliance/v3/1",
       "name": "Brilliance V3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/v3/g_2015_8401/"
+      "source": "https://www.drom.ru/catalog/brilliance/v3/g_2015_8401/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Brilliance_V3.jpg/330px-Brilliance_V3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Brilliance_V3.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "brilliance/v5/1",
       "name": "Brilliance V5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/v5/g_2011_2136/"
+      "source": "https://www.drom.ru/catalog/brilliance/v5/g_2011_2136/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2012_Huachen-Brilliance_V5_1.5L%2C_front_8.12.18.jpg/330px-2012_Huachen-Brilliance_V5_1.5L%2C_front_8.12.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Huachen-Brilliance_V5_1.5L,_front_8.12.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "brilliance/v6/1",
       "name": "Brilliance V6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/v6/g_2017_24619/"
+      "source": "https://www.drom.ru/catalog/brilliance/v6/g_2017_24619/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2018_Brilliance_V6_%28front%29.jpg/330px-2018_Brilliance_V6_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Brilliance_V6_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "brilliance/v7/1",
       "name": "Brilliance V7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/brilliance/v7/g_2017_24618/"
+      "source": "https://www.drom.ru/catalog/brilliance/v7/g_2017_24618/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2018_Brilliance_V7.jpg/330px-2018_Brilliance_V7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Brilliance_V7.jpg",
+      "license": "CC BY 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

@@ -9,42 +9,80 @@
     {
       "id": "austin-healey/100/2",
       "name": "Austin-Healey 100, 2 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/100/g_1958_24822/"
+      "source": "https://www.drom.ru/catalog/austin-healey/100/g_1958_24822/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/1958_Austin_Healey_100-6_BN6_%2814314990214%29.jpg/330px-1958_Austin_Healey_100-6_BN6_%2814314990214%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1958_Austin_Healey_100-6_BN6_(14314990214).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "austin-healey/3000/1",
       "name": "Austin-Healey 3000, 1 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1959_24806/"
+      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1959_24806/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Austin_Healey_3000_Mk_I_BT7_1960_%2815876942338%29.jpg/330px-Austin_Healey_3000_Mk_I_BT7_1960_%2815876942338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Austin_Healey_3000_Mk_I_BT7_1960_(15876942338).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "austin-healey/3000/2",
       "name": "Austin-Healey 3000, 2 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1962_24809/"
+      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1962_24809/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/1962_Austin_Healey_3000_MkII_BJ7_%2814315630835a%29.jpg/330px-1962_Austin_Healey_3000_MkII_BJ7_%2814315630835a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Austin_Healey_3000_MkII_BJ7_(14315630835a).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "austin-healey/3000/3",
       "name": "Austin-Healey 3000, 3 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1964_24810/"
+      "source": "https://www.drom.ru/catalog/austin-healey/3000/g_1964_24810/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%2764_Austin-Healey_3000_BJ8_%28Hudson%29.JPG/330px-%2764_Austin-Healey_3000_BJ8_%28Hudson%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2764_Austin-Healey_3000_BJ8_(Hudson).JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "austin-healey/sprite/1",
       "name": "Austin-Healey Sprite, 1 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1958_24795/"
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1958_24795/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1958_Austin-Healey_Sprite_Mark_I_Roadster.jpg/330px-1958_Austin-Healey_Sprite_Mark_I_Roadster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1958_Austin-Healey_Sprite_Mark_I_Roadster.jpg",
+      "license": "CC BY 4.0",
+      "author": "Coolalabright",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "austin-healey/sprite/2",
       "name": "Austin-Healey Sprite, 2 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1961_24796/"
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1961_24796/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1961_Austin_Healey_Sprite_Mk_II_%2812081052564%29.jpg/330px-1961_Austin_Healey_Sprite_Mk_II_%2812081052564%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1961_Austin_Healey_Sprite_Mk_II_(12081052564).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "austin-healey/sprite/3",
       "name": "Austin-Healey Sprite, 3 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1964_24797/"
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1964_24797/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/1964_Austin_Healey_Sprite_Mk_III_%2812081315006%29.jpg/330px-1964_Austin_Healey_Sprite_Mk_III_%2812081315006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1964_Austin_Healey_Sprite_Mk_III_(12081315006).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "austin-healey/sprite/4",
       "name": "Austin-Healey Sprite, 4 поколение",
-      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1966_24798/"
+      "source": "https://www.drom.ru/catalog/austin-healey/sprite/g_1966_24798/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/1969_Austin_Healey_Sprite.jpg/330px-1969_Austin_Healey_Sprite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1969_Austin_Healey_Sprite.jpg",
+      "license": "Public domain",
+      "author": "AHSprite1969MkIV"
     }
   ]
 }

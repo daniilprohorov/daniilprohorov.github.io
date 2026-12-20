@@ -4,52 +4,97 @@
     {
       "id": "scion/fr-s/1",
       "name": "Scion FR-S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/fr-s/g_2012_14411/"
+      "source": "https://www.drom.ru/catalog/scion/fr-s/g_2012_14411/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2013_Scion_FR-S_in_Ultramarine%2C_front_right%2C_07-04-2026.jpg/330px-2013_Scion_FR-S_in_Ultramarine%2C_front_right%2C_07-04-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Scion_FR-S_in_Ultramarine,_front_right,_07-04-2026.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "scion/ia/1",
       "name": "Scion iA, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/ia/g_2015_14435/"
+      "source": "https://www.drom.ru/catalog/scion/ia/g_2015_14435/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/2016_Scion_iA_in_Frost%2C_front_left%2C_08-11-2023.jpg/330px-2016_Scion_iA_in_Frost%2C_front_left%2C_08-11-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Scion_iA_in_Frost,_front_left,_08-11-2023.jpg",
+      "license": "CC0",
+      "author": "Cutlass",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "scion/im/1",
       "name": "Scion iM, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/im/g_2015_14434/"
+      "source": "https://www.drom.ru/catalog/scion/im/g_2015_14434/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2016_Scion_iM_in_Blizzard_Pearl%2C_front_left.jpg/330px-2016_Scion_iM_in_Blizzard_Pearl%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Scion_iM_in_Blizzard_Pearl,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "scion/iq/1",
       "name": "Scion iQ, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/iq/g_2010_14433/"
+      "source": "https://www.drom.ru/catalog/scion/iq/g_2010_14433/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Scion_iQ_front.jpg/330px-Scion_iQ_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scion_iQ_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Ryou-kun16",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "scion/tc/1",
       "name": "Scion tC, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/tc/g_2004_6158/"
+      "source": "https://www.drom.ru/catalog/scion/tc/g_2004_6158/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Scion-tC.JPG/330px-Scion-tC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scion-tC.JPG",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "scion/tc/2",
       "name": "Scion tC, 2 поколение",
-      "source": "https://www.drom.ru/catalog/scion/tc/g_2010_8904/"
+      "source": "https://www.drom.ru/catalog/scion/tc/g_2010_8904/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2011_Scion_tC_--_04-01-2011.jpg/330px-2011_Scion_tC_--_04-01-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Scion_tC_--_04-01-2011.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "scion/xa/1",
       "name": "Scion xA, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/xa/g_2004_6154/"
+      "source": "https://www.drom.ru/catalog/scion/xa/g_2004_6154/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2004-2005_Scion_xA.jpg/330px-2004-2005_Scion_xA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2005_Scion_xA.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "scion/xb/1",
       "name": "Scion xB, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/xb/g_2003_6159/"
+      "source": "https://www.drom.ru/catalog/scion/xb/g_2003_6159/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2004_Scion_xB.jpg/330px-2004_Scion_xB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_Scion_xB.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "scion/xb/2",
       "name": "Scion xB, 2 поколение",
-      "source": "https://www.drom.ru/catalog/scion/xb/g_2007_6160/"
+      "source": "https://www.drom.ru/catalog/scion/xb/g_2007_6160/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Scion_xB_%28Front%29.jpg/330px-Scion_xB_%28Front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Scion_xB_(Front).jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "scion/xd/1",
       "name": "Scion xD, 1 поколение",
-      "source": "https://www.drom.ru/catalog/scion/xd/g_2007_9593/"
+      "source": "https://www.drom.ru/catalog/scion/xd/g_2007_9593/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2008_Scion_xD_in_Silver%2C_front_right.jpg/330px-2008_Scion_xD_in_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Scion_xD_in_Silver,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   ]
 }

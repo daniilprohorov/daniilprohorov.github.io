@@ -9,47 +9,92 @@
     {
       "id": "mclaren/540c/1",
       "name": "McLaren 540C, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/540c/g_2015_18693/"
+      "source": "https://www.drom.ru/catalog/mclaren/540c/g_2015_18693/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/McLaren_540C_%28M838TE%29_front.jpg/330px-McLaren_540C_%28M838TE%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:McLaren_540C_(M838TE)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mclaren/570gt/1",
       "name": "McLaren 570GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/570gt/g_2016_18700/"
+      "source": "https://www.drom.ru/catalog/mclaren/570gt/g_2016_18700/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2017_McLaren_570GT%2C_Blade_Silver%2C_front_left.jpg/330px-2017_McLaren_570GT%2C_Blade_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_McLaren_570GT,_Blade_Silver,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mclaren/570s/1",
       "name": "McLaren 570S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/570s/g_2015_24203/"
+      "source": "https://www.drom.ru/catalog/mclaren/570s/g_2015_24203/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2017_McLaren_570S%2C_blue%2C_front_left.jpg/330px-2017_McLaren_570S%2C_blue%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_McLaren_570S,_blue,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mclaren/720s/1",
       "name": "McLaren 720S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/720s/g_2017_13863/"
+      "source": "https://www.drom.ru/catalog/mclaren/720s/g_2017_13863/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2018_McLaren_720S_V8_S-A_4.0.jpg/330px-2018_McLaren_720S_V8_S-A_4.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_V8_S-A_4.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mclaren/750s/1",
       "name": "McLaren 750S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/750s/g_2023_24385/"
+      "source": "https://www.drom.ru/catalog/mclaren/750s/g_2023_24385/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2023_McLaren_750S.jpg/330px-2023_McLaren_750S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_McLaren_750S.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mclaren/artura/1",
       "name": "McLaren Artura, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/artura/g_2020_20331/"
+      "source": "https://www.drom.ru/catalog/mclaren/artura/g_2020_20331/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2021_McLaren_Artura_%281%29.jpg/330px-2021_McLaren_Artura_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_McLaren_Artura_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Liam Walker",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mclaren/gt/1",
       "name": "McLaren GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/gt/g_2019_21255/"
+      "source": "https://www.drom.ru/catalog/mclaren/gt/g_2019_21255/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2022_McLaren_GT.jpg/330px-2022_McLaren_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_McLaren_GT.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mclaren/p1/1",
       "name": "McLaren P1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/p1/g_2012_9622/"
+      "source": "https://www.drom.ru/catalog/mclaren/p1/g_2012_9622/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Geneva_MotorShow_2013_-_McLaren_P1_front.jpg/330px-Geneva_MotorShow_2013_-_McLaren_P1_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_McLaren_P1_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Clément Bucco-Lechat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "mclaren/w1/1",
       "name": "McLaren W1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mclaren/w1/g_2024_21380/"
+      "source": "https://www.drom.ru/catalog/mclaren/w1/g_2024_21380/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2024_McLaren_W1_SP25.jpg/330px-2024_McLaren_W1_SP25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_McLaren_W1_SP25.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

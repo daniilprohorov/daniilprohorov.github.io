@@ -4,47 +4,88 @@
     {
       "id": "oldsmobile/98/12",
       "name": "Oldsmobile 98, 12 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/98/g_1990_20080/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/98/g_1990_20080/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/91-96_Oldsmobile_Ninety-Eight.jpg/330px-91-96_Oldsmobile_Ninety-Eight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:91-96_Oldsmobile_Ninety-Eight.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "oldsmobile/achieva/1",
       "name": "Oldsmobile Achieva, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/achieva/g_1991_17161/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/achieva/g_1991_17161/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Oldsmobile_Achieva_SC_at_Radwood_Austin_%28cropped%29.jpg/330px-Oldsmobile_Achieva_SC_at_Radwood_Austin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oldsmobile_Achieva_SC_at_Radwood_Austin_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "TKOIII",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oldsmobile/alero/1",
       "name": "Oldsmobile Alero, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/alero/g_1998_17168/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/alero/g_1998_17168/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oldsmobile_Alero_GL_Coupe.JPG/330px-Oldsmobile_Alero_GL_Coupe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oldsmobile_Alero_GL_Coupe.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "oldsmobile/aurora/1",
       "name": "Oldsmobile Aurora, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/aurora/g_1994_17165/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/aurora/g_1994_17165/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/1997_Oldsmobile_Aurora.jpg/330px-1997_Oldsmobile_Aurora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1997_Oldsmobile_Aurora.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "The Oldsmobile Edge",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "oldsmobile/aurora/2",
       "name": "Oldsmobile Aurora, 2 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/aurora/g_1999_17166/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/aurora/g_1999_17166/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2002_Oldsmobile_Aurora_3.5%2C_front_left%2C_09-30-2023.jpg/330px-2002_Oldsmobile_Aurora_3.5%2C_front_left%2C_09-30-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Oldsmobile_Aurora_3.5,_front_left,_09-30-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oldsmobile/bravada/1",
       "name": "Oldsmobile Bravada, 1 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_1990_17171/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_1990_17171/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1992Bravada.jpg/330px-1992Bravada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1992Bravada.jpg",
+      "license": "Public domain",
+      "author": "User Mokwella on en.wikipedia"
     },
     {
       "id": "oldsmobile/bravada/2",
       "name": "Oldsmobile Bravada, 2 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_1995_17172/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_1995_17172/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/%2795-%2797_Oldsmobile_Bravada_SmartTrak.JPG/330px-%2795-%2797_Oldsmobile_Bravada_SmartTrak.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2795-%2797_Oldsmobile_Bravada_SmartTrak.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "oldsmobile/bravada/3",
       "name": "Oldsmobile Bravada, 3 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_2001_17175/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/bravada/g_2001_17175/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2002_Oldsmobile_Bravada%2C_front_left%2C_12-10-2023.jpg/330px-2002_Oldsmobile_Bravada%2C_front_left%2C_12-10-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Oldsmobile_Bravada,_front_left,_12-10-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "oldsmobile/cutlass/3",
       "name": "Oldsmobile Cutlass, 3 поколение",
-      "source": "https://www.drom.ru/catalog/oldsmobile/cutlass/g_1971_24329/"
+      "source": "https://www.drom.ru/catalog/oldsmobile/cutlass/g_1971_24329/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Oldsmobile_442_Coup%C3%A9_%281972%29_%2853994935285%29.jpg/330px-Oldsmobile_442_Coup%C3%A9_%281972%29_%2853994935285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Oldsmobile_442_Coup%C3%A9_(1972)_(53994935285).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     }
   ]
 }

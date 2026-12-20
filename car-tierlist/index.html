@@ -96,6 +96,7 @@
     const rows = [...document.querySelectorAll('.cars')];
     const cards = new Map();
     const catalog = new Map();
+    const regionalIds = new Map();
     const unranked = document.querySelector('#unranked');
     const carSearch = document.querySelector('#car-search');
     const catalogStatus = document.querySelector('#catalog-status');
@@ -145,7 +146,10 @@
     }
 
     async function loadCatalog() {
-      const manufacturers = await fetchJson('./manufacturers.json');
+      const [manufacturers, regionalNames] = await Promise.all([
+        fetchJson('./manufacturers.json'),
+        fetchJson('./regional-names.json'),
+      ]);
       const catalogs = await Promise.all(manufacturers.map(async manufacturer => {
         const { cars } = await fetchJson('./manufacturers/' + manufacturer + '.json');
         if (!Array.isArray(cars)) throw new Error('Invalid car catalog');
@@ -154,8 +158,31 @@
 
       for (const car of catalogs.flat()) {
         catalog.set(car.id, car);
-        addCar(car);
       }
+      for (const { ids: [id, ...aliases], names = [] } of regionalNames) {
+        const car = catalog.get(id);
+        const variants = aliases.map(alias => catalog.get(alias));
+        const generation = /, \d+ поколение$/;
+        const title = [...new Set([car, ...variants]
+          .map(variant => variant.name.replace(generation, ''))
+          .concat(names))].join(' / ');
+        const photo = [car, ...variants].find(variant => variant.image);
+        catalog.set(id, {
+          ...car,
+          name: title + (car.name.match(generation)?.[0] ?? ''),
+          image: photo?.image,
+          imageSource: photo?.imageSource || photo?.source,
+          author: photo?.author,
+          license: photo?.license,
+          licenseUrl: photo?.licenseUrl,
+        });
+        for (const alias of aliases) {
+          regionalIds.set(alias, id);
+          catalog.delete(alias);
+        }
+      }
+
+      for (const car of catalog.values()) addCar(car);
       restoreRanking();
       updateDownloadButton();
       carSearch.disabled = false;
@@ -185,7 +212,9 @@
       for (const row of rows) {
         const ids = ranking?.[row.id];
         if (!Array.isArray(ids)) continue;
-        for (const id of ids) {
+        // Rows are ordered from S to F, with unranked last.
+        for (const savedId of ids) {
+          const id = regionalIds.get(savedId) ?? savedId;
           const card = cards.get(id);
           if (!card || restored.has(id)) continue;
           row.append(card);

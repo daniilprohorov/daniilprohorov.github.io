@@ -4,62 +4,121 @@
     {
       "id": "lamborghini/aventador/1",
       "name": "Lamborghini Aventador, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/aventador/g_2011_1895/"
+      "source": "https://www.drom.ru/catalog/lamborghini/aventador/g_2011_1895/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2012_Lamborghini_Aventador_%28834_MY13%29_LP_700-4_coupe_%282012-10-26%29_01.jpg/330px-2012_Lamborghini_Aventador_%28834_MY13%29_LP_700-4_coupe_%282012-10-26%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Lamborghini_Aventador_(834_MY13)_LP_700-4_coupe_(2012-10-26)_01.jpg",
+      "license": "Public domain",
+      "author": "OSX"
     },
     {
       "id": "lamborghini/countach/1",
       "name": "Lamborghini Countach, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/countach/g_1974_3086/"
+      "source": "https://www.drom.ru/catalog/lamborghini/countach/g_1974_3086/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Countach_Autostadt.jpg/330px-Countach_Autostadt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Countach_Autostadt.jpg",
+      "license": "CC BY 3.0",
+      "author": "Countachinfo.de",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "lamborghini/countach/2",
       "name": "Lamborghini Countach, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/countach/g_2021_13903/"
+      "source": "https://www.drom.ru/catalog/lamborghini/countach/g_2021_13903/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2022_Lamborghini_Countach.jpg/330px-2022_Lamborghini_Countach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Lamborghini_Countach.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lamborghini/diablo/1",
       "name": "Lamborghini Diablo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/diablo/g_1990_11728/"
+      "source": "https://www.drom.ru/catalog/lamborghini/diablo/g_1990_11728/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Lamborghini_Diablo%2C_1991.jpg/330px-Lamborghini_Diablo%2C_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo,_1991.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "stephenhanafin",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "lamborghini/gallardo/1",
       "name": "Lamborghini Gallardo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/gallardo/g_2005_11746/"
+      "source": "https://www.drom.ru/catalog/lamborghini/gallardo/g_2005_11746/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2006_Lamborghini_Gallardo_Coupe_Red_front_three_quarter.jpg/330px-2006_Lamborghini_Gallardo_Coupe_Red_front_three_quarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Lamborghini_Gallardo_Coupe_Red_front_three_quarter.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Trans-nyan"
     },
     {
       "id": "lamborghini/huracan/1",
       "name": "Lamborghini Huracan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/huracan/g_2014_2216/"
+      "source": "https://www.drom.ru/catalog/lamborghini/huracan/g_2014_2216/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2017_Lamborghini_Huracan_LP610.jpg/330px-2017_Lamborghini_Huracan_LP610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lamborghini/lm_002/1",
       "name": "Lamborghini LM 002, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/lm_002/g_1985_3080/"
+      "source": "https://www.drom.ru/catalog/lamborghini/lm_002/g_1985_3080/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Lamborghini_LM002_Gen1_Type129_1986-1993_1988_frontleft_2013-03-17_U_%28cropped%29.JPG/330px-Lamborghini_LM002_Gen1_Type129_1986-1993_1988_frontleft_2013-03-17_U_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_LM002_Gen1_Type129_1986-1993_1988_frontleft_2013-03-17_U_(cropped).JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Detectandpreserve",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lamborghini/murcielago/1",
       "name": "Lamborghini Murcielago, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/murcielago/g_2001_19897/"
+      "source": "https://www.drom.ru/catalog/lamborghini/murcielago/g_2001_19897/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2002_Lamborghini_Murcielago_1.jpg/330px-2002_Lamborghini_Murcielago_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_Lamborghini_Murcielago_1.jpg",
+      "license": "CC BY 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "lamborghini/revuelto/1",
       "name": "Lamborghini Revuelto, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/revuelto/g_2023_17918/"
+      "source": "https://www.drom.ru/catalog/lamborghini/revuelto/g_2023_17918/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamborghini_Revuelto_DSC_6985_%28cropped%29.jpg/330px-Lamborghini_Revuelto_DSC_6985_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6985_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lamborghini/sian/1",
       "name": "Lamborghini Sian, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/sian/g_2019_13904/"
+      "source": "https://www.drom.ru/catalog/lamborghini/sian/g_2019_13904/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lamborghini_Sian_at_IAA_2019_IMG_0332.jpg/330px-Lamborghini_Sian_at_IAA_2019_IMG_0332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_Sian_at_IAA_2019_IMG_0332.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lamborghini/temerario/1",
       "name": "Lamborghini Temerario, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/temerario/g_2024_21124/"
+      "source": "https://www.drom.ru/catalog/lamborghini/temerario/g_2024_21124/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Lamborghini_Temerario_IMG_5361.jpg/330px-Lamborghini_Temerario_IMG_5361.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_IMG_5361.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "lamborghini/urus/1",
       "name": "Lamborghini Urus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lamborghini/urus/g_2017_7982/"
+      "source": "https://www.drom.ru/catalog/lamborghini/urus/g_2017_7982/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2019_Lamborghini_Urus_V8_Automatic_4.0_Front.jpg/330px-2019_Lamborghini_Urus_V8_Automatic_4.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Lamborghini_Urus_V8_Automatic_4.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

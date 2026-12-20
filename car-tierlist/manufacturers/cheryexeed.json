@@ -4,57 +4,112 @@
     {
       "id": "cheryexeed/et5/1",
       "name": "EXEED ET5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/et5/g_2025_24040/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/et5/g_2025_24040/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Exeed_ET5_005.jpg/330px-Exeed_ET5_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Exeed_ET5_005.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cheryexeed/ex7/1",
       "name": "EXEED EX7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/ex7/g_2026_24420/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/ex7/g_2026_24420/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Exeed_EX7_001.jpg/330px-Exeed_EX7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Exeed_EX7_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cheryexeed/exlantix_es/1",
       "name": "EXEED Exlantix ES, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/exlantix_es/g_2025_22510/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/exlantix_es/g_2025_22510/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Moscow%2C_Exlantix_ES%2C_Exlantix_ET%2C_Aug_2025_01_%28cropped%29.jpg/330px-Moscow%2C_Exlantix_ES%2C_Exlantix_ET%2C_Aug_2025_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Exlantix_ES,_Exlantix_ET,_Aug_2025_01_(cropped).jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cheryexeed/exlantix_et/1",
       "name": "EXEED Exlantix ET, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/exlantix_et/g_2025_22511/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/exlantix_et/g_2025_22511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Moscow%2C_Exlantix_ET%2C_May_2026_01.jpg/330px-Moscow%2C_Exlantix_ET%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Exlantix_ET,_May_2026_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cheryexeed/lx/1",
       "name": "EXEED LX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/lx/g_2017_18380/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/lx/g_2017_18380/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Exeed_LX_001.jpg/330px-Exeed_LX_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Exeed_LX_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cheryexeed/rx/1",
       "name": "EXEED RX (Yaoguang), 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/rx/g_2022_18730/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/rx/g_2022_18730/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Moscow%2C_Exeed_RX_%28Exeed_Yaoguang%29_Aug_2025_01.jpg/330px-Moscow%2C_Exeed_RX_%28Exeed_Yaoguang%29_Aug_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Exeed_RX_(Exeed_Yaoguang)_Aug_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "cheryexeed/sterra_es/1",
       "name": "EXEED Sterra ES, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/sterra_es/g_2023_19975/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/sterra_es/g_2023_19975/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Exeed_Sterra_%28Xingjiyuan%29_ES_01_China_2024-03-23.jpg/330px-Exeed_Sterra_%28Xingjiyuan%29_ES_01_China_2024-03-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Exeed_Sterra_(Xingjiyuan)_ES_01_China_2024-03-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cheryexeed/sterra_et/1",
       "name": "EXEED Sterra ET, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/sterra_et/g_2023_21296/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/sterra_et/g_2023_21296/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Exeed_Sterra_%28Xingjiyuan%29_ET_01_China_2024-03-23.jpg/330px-Exeed_Sterra_%28Xingjiyuan%29_ET_01_China_2024-03-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Exeed_Sterra_(Xingjiyuan)_ET_01_China_2024-03-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cheryexeed/tx/1",
       "name": "EXEED TX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/tx/g_2018_21822/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/tx/g_2018_21822/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Exceed_TX_001.jpg/330px-Exceed_TX_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Exceed_TX_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cheryexeed/txl/1",
       "name": "EXEED TXL, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/txl/g_2019_12349/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/txl/g_2019_12349/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chery_Exeed_TXL_en_la_a%C4%89etcentro_Kristall_%28Tjumeno%29.jpg/330px-Chery_Exeed_TXL_en_la_a%C4%89etcentro_Kristall_%28Tjumeno%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Chery_Exeed_TXL_en_la_a%C4%89etcentro_Kristall_(Tjumeno).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "RG72",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cheryexeed/vx/1",
       "name": "EXEED VX, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cheryexeed/vx/g_2020_13178/"
+      "source": "https://www.drom.ru/catalog/cheryexeed/vx/g_2020_13178/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/EXEED_VX_AWD_test_drive_car%2C_Saint_Petersburg_December_2022.i.jpg/330px-EXEED_VX_AWD_test_drive_car%2C_Saint_Petersburg_December_2022.i.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:EXEED_VX_AWD_test_drive_car,_Saint_Petersburg_December_2022.i.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alandislands",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

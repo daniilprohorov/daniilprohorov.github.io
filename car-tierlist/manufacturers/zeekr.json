@@ -4,42 +4,82 @@
     {
       "id": "zeekr/001/1",
       "name": "Zeekr 001, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/001/g_2021_15801/"
+      "source": "https://www.drom.ru/catalog/zeekr/001/g_2021_15801/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2022_Zeekr_001_%28front%29.jpg/330px-2022_Zeekr_001_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Zeekr_001_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zeekr/007/1",
       "name": "Zeekr 007, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/007/g_2023_19623/"
+      "source": "https://www.drom.ru/catalog/zeekr/007/g_2023_19623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ZEEKR_007_front_20231120.jpg/330px-ZEEKR_007_front_20231120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ZEEKR_007_front_20231120.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nissangeniss",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zeekr/009/1",
       "name": "Zeekr 009, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/009/g_2022_16132/"
+      "source": "https://www.drom.ru/catalog/zeekr/009/g_2022_16132/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Zeekr_009_003.jpg/330px-Zeekr_009_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zeekr_009_003.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zeekr/7x/1",
       "name": "Zeekr 7X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/7x/g_2024_21055/"
+      "source": "https://www.drom.ru/catalog/zeekr/7x/g_2024_21055/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Zeekr_7X_005_%28cropped%29.jpg/330px-Zeekr_7X_005_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zeekr_7X_005_(cropped).jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "zeekr/8x/1",
       "name": "Zeekr 8X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/8x/g_2025_24130/"
+      "source": "https://www.drom.ru/catalog/zeekr/8x/g_2025_24130/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Zeekr_8X_007.jpg/330px-Zeekr_8X_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zeekr_8X_007.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "zeekr/9x/1",
       "name": "Zeekr 9X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/9x/g_2025_22527/"
+      "source": "https://www.drom.ru/catalog/zeekr/9x/g_2025_22527/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%28CHN-Hubei%29_Showcar_Zeekr_9X_No-plate_2025-12-16.jpg/330px-%28CHN-Hubei%29_Showcar_Zeekr_9X_No-plate_2025-12-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:(CHN-Hubei)_Showcar_Zeekr_9X_No-plate_2025-12-16.jpg",
+      "license": "CC BY 4.0",
+      "author": "S5A-0043",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "zeekr/mix/1",
       "name": "Zeekr Mix, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/mix/g_2024_21568/"
+      "source": "https://www.drom.ru/catalog/zeekr/mix/g_2024_21568/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Zeekr_Mix%2C_Shanghai_1.jpg/330px-Zeekr_Mix%2C_Shanghai_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Zeekr_Mix,_Shanghai_1.jpg",
+      "license": "CC BY 4.0",
+      "author": "Yuqiao",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "zeekr/x/1",
       "name": "Zeekr X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zeekr/x/g_2023_19485/"
+      "source": "https://www.drom.ru/catalog/zeekr/x/g_2023_19485/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2023_Zeekr_X_%28front%29.jpg/330px-2023_Zeekr_X_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Zeekr_X_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

@@ -4,32 +4,62 @@
     {
       "id": "uaz/469/1",
       "name": "УАЗ 469, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/469/g_1972_6218/"
+      "source": "https://www.drom.ru/catalog/uaz/469/g_1972_6218/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/UAZ-469%2C_12._Internationales_Maritimes-Fahrzeugtreffen%2C_Ribnitz-Damgarten_%28_1060475%29.jpg/330px-UAZ-469%2C_12._Internationales_Maritimes-Fahrzeugtreffen%2C_Ribnitz-Damgarten_%28_1060475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UAZ-469,_12._Internationales_Maritimes-Fahrzeugtreffen,_Ribnitz-Damgarten_(_1060475).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "uaz/3151/1",
       "name": "УАЗ 3151, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/3151/g_1985_2298/"
+      "source": "https://www.drom.ru/catalog/uaz/3151/g_1985_2298/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%D0%A3%D0%90%D0%97-3151_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%D1%843.JPG/330px-%D0%A3%D0%90%D0%97-3151_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%D1%843.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%90%D0%97-3151_%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%D1%843.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Andshel",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "uaz/3153/1",
       "name": "УАЗ 3153, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/3153/g_1996_2299/"
+      "source": "https://www.drom.ru/catalog/uaz/3153/g_1996_2299/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2002_UAZ-3153_blue_front.jpg/330px-2002_UAZ-3153_blue_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2002_UAZ-3153_blue_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "taylorjack",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "uaz/3159/1",
       "name": "УАЗ 3159, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/3159/g_1999_2300/"
+      "source": "https://www.drom.ru/catalog/uaz/3159/g_1999_2300/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/UAZ-3159_Bars.jpg/330px-UAZ-3159_Bars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UAZ-3159_Bars.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Вадим Кондратьев",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "uaz/3160/1",
       "name": "УАЗ 3160, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/3160/g_1997_17384/"
+      "source": "https://www.drom.ru/catalog/uaz/3160/g_1997_17384/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/UAZ-3160_01.jpg/330px-UAZ-3160_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UAZ-3160_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Stolbovsky",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "uaz/patriot/1",
       "name": "УАЗ Патриот, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/patriot/g_2005_16260/"
+      "source": "https://www.drom.ru/catalog/uaz/patriot/g_2005_16260/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/UAZ_Patriot.jpg/330px-UAZ_Patriot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UAZ_Patriot.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Hanna Zelenko",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "uaz/patriot_x/1",
@@ -39,22 +69,42 @@
     {
       "id": "uaz/3164/1",
       "name": "УАЗ Патриот Спорт, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/3164/g_2010_2301/"
+      "source": "https://www.drom.ru/catalog/uaz/3164/g_2010_2301/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/UAZ_Patriot_Sport_01.jpg/330px-UAZ_Patriot_Sport_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UAZ_Patriot_Sport_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Alekc2m",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "uaz/pick-up/1",
       "name": "УАЗ Пикап, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/pick-up/g_2008_2095/"
+      "source": "https://www.drom.ru/catalog/uaz/pick-up/g_2008_2095/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2013_UAZ_Pickup_23632_light_brown_front.jpg/330px-2013_UAZ_Pickup_23632_light_brown_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_UAZ_Pickup_23632_light_brown_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "uaz/simbir/1",
       "name": "УАЗ Симбир, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/simbir/g_1997_2297/"
+      "source": "https://www.drom.ru/catalog/uaz/simbir/g_1997_2297/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2004_UAZ-31622_silver_front.jpg/330px-2004_UAZ-31622_silver_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2004_UAZ-31622_silver_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "uaz/hunter/1",
       "name": "УАЗ Хантер, 1 поколение",
-      "source": "https://www.drom.ru/catalog/uaz/hunter/g_2003_1816/"
+      "source": "https://www.drom.ru/catalog/uaz/hunter/g_2003_1816/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/UAZ_Hunter_%28UAZ-315195%29.jpg/330px-UAZ_Hunter_%28UAZ-315195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:UAZ_Hunter_(UAZ-315195).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Вадим Кондратьев",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }
