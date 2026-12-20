@@ -4,42 +4,82 @@
     {
       "id": "packard/200/1",
       "name": "Packard 200, 1 поколение",
-      "source": "https://www.drom.ru/catalog/packard/200/g_1950_22313/"
+      "source": "https://www.drom.ru/catalog/packard/200/g_1950_22313/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flickr_-_DVS1mn_-_51_Packard_400_%281%29.jpg/330px-Flickr_-_DVS1mn_-_51_Packard_400_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVS1mn_-_51_Packard_400_(1).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "packard/caribbean/1",
       "name": "Packard Caribbean, 1 поколение",
-      "source": "https://www.drom.ru/catalog/packard/caribbean/g_1953_22314/"
+      "source": "https://www.drom.ru/catalog/packard/caribbean/g_1953_22314/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/1953_Packard_Caribbean_convertible%2C_Water_Mill.jpg/330px-1953_Packard_Caribbean_convertible%2C_Water_Mill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1953_Packard_Caribbean_convertible,_Water_Mill.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "packard/caribbean/2",
       "name": "Packard Caribbean, 2 поколение",
-      "source": "https://www.drom.ru/catalog/packard/caribbean/g_1955_22316/"
+      "source": "https://www.drom.ru/catalog/packard/caribbean/g_1955_22316/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/1956_Packard_Caribbean_hardtop_%2810830835773%29.jpg/330px-1956_Packard_Caribbean_hardtop_%2810830835773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1956_Packard_Caribbean_hardtop_(10830835773).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Eric Kilby from Somerville, MA, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "packard/clipper/1",
       "name": "Packard Clipper, 1 поколение",
-      "source": "https://www.drom.ru/catalog/packard/clipper/g_1945_22317/"
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1945_22317/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Packard_Clipper_Super_Coupe_1946_A.JPG/330px-Packard_Clipper_Super_Coupe_1946_A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Packard_Clipper_Super_Coupe_1946_A.JPG",
+      "license": "CC BY-SA 3.0 de",
+      "author": "Buch-t",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
     },
     {
       "id": "packard/clipper/2",
       "name": "Packard Clipper, 2 поколение",
-      "source": "https://www.drom.ru/catalog/packard/clipper/g_1952_22319/"
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1952_22319/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Packard_Clipper_2-door_sedan_1953_at_Schaffen-Diest_Fly-Drive.JPG/330px-Packard_Clipper_2-door_sedan_1953_at_Schaffen-Diest_Fly-Drive.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Packard_Clipper_2-door_sedan_1953_at_Schaffen-Diest_Fly-Drive.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Charles01",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "packard/clipper/3",
       "name": "Packard Clipper, 3 поколение",
-      "source": "https://www.drom.ru/catalog/packard/clipper/g_1954_22321/"
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1954_22321/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/1955_Packard_Clipper_Panama%2C_front_right_%28Wings-n-Wheels_2023%29.jpg/330px-1955_Packard_Clipper_Panama%2C_front_right_%28Wings-n-Wheels_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1955_Packard_Clipper_Panama,_front_right_(Wings-n-Wheels_2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "packard/clipper/4",
       "name": "Packard Clipper, 4 поколение",
-      "source": "https://www.drom.ru/catalog/packard/clipper/g_1957_22323/"
+      "source": "https://www.drom.ru/catalog/packard/clipper/g_1957_22323/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/1957_Packard_Clipper_Town_Sedan%2C_front_right%2C_08-06-2023.jpg/330px-1957_Packard_Clipper_Town_Sedan%2C_front_right%2C_08-06-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1957_Packard_Clipper_Town_Sedan,_front_right,_08-06-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "packard/hawk/1",
       "name": "Packard Hawk, 1 поколение",
-      "source": "https://www.drom.ru/catalog/packard/hawk/g_1957_22311/"
+      "source": "https://www.drom.ru/catalog/packard/hawk/g_1957_22311/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1958_Packard_Hawk_%288942122014%29.jpg/330px-1958_Packard_Hawk_%288942122014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1958_Packard_Hawk_(8942122014).jpg",
+      "license": "CC BY 2.0",
+      "author": "Greg Gjerdingen from Willmar, USA",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     }
   ]
 }

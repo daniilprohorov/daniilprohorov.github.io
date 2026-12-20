@@ -4,17 +4,32 @@
     {
       "id": "baw/ace_m7/1",
       "name": "BAW Ace M7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baw/ace_m7/g_2022_19932/"
+      "source": "https://www.drom.ru/catalog/baw/ace_m7/g_2022_19932/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/BAW_Ruisheng_Wangpai_M7%2C_front_quarter_view_in_Anhui.jpg/330px-BAW_Ruisheng_Wangpai_M7%2C_front_quarter_view_in_Anhui.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BAW_Ruisheng_Wangpai_M7,_front_quarter_view_in_Anhui.jpg",
+      "license": "CC0",
+      "author": "Undept West Africa GH",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baw/bj212/1",
       "name": "BAW BJ 212, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baw/bj212/g_2012_22818/"
+      "source": "https://www.drom.ru/catalog/baw/bj212/g_2012_22818/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/BAW_%28Beijing%29_BJ2023CHB2%2C_front_8.3.18.jpg/330px-BAW_%28Beijing%29_BJ2023CHB2%2C_front_8.3.18.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BAW_(Beijing)_BJ2023CHB2,_front_8.3.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kevauto",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baw/bj212/2",
       "name": "BAW BJ 212, 2 поколение",
-      "source": "https://www.drom.ru/catalog/baw/bj212/g_2024_23119/"
+      "source": "https://www.drom.ru/catalog/baw/bj212/g_2024_23119/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/212_T01_009.jpg/330px-212_T01_009.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:212_T01_009.jpg",
+      "license": "CC0",
+      "author": "Quzhouliulian",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baw/calorie/1",
@@ -29,17 +44,32 @@
     {
       "id": "baw/luba/1",
       "name": "BAW Luba, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baw/luba/g_2001_22109/"
+      "source": "https://www.drom.ru/catalog/baw/luba/g_2001_22109/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/BAW_Luba_China_2014-04-17.jpg/330px-BAW_Luba_China_2014-04-17.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BAW_Luba_China_2014-04-17.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "baw/mpv/1",
       "name": "BAW MPV, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baw/mpv/g_2025_23131/"
+      "source": "https://www.drom.ru/catalog/baw/mpv/g_2025_23131/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/BAW_Wangpai_M7_004.jpg/330px-BAW_Wangpai_M7_004.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BAW_Wangpai_M7_004.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "baw/007/1",
       "name": "BAW Yusheng 007, 1 поколение",
-      "source": "https://www.drom.ru/catalog/baw/007/g_2011_15328/"
+      "source": "https://www.drom.ru/catalog/baw/007/g_2011_15328/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/BAW_Yusheng_007_China_2016-04-07.jpg/330px-BAW_Yusheng_007_China_2016-04-07.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:BAW_Yusheng_007_China_2016-04-07.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

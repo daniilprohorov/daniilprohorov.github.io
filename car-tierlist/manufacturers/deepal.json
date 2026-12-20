@@ -4,37 +4,72 @@
     {
       "id": "deepal/g318/1",
       "name": "Deepal G318, 1 поколение",
-      "source": "https://www.drom.ru/catalog/deepal/g318/g_2024_24276/"
+      "source": "https://www.drom.ru/catalog/deepal/g318/g_2024_24276/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2024_Deepal_G318_%28China%29_front_view_01.png/330px-2024_Deepal_G318_%28China%29_front_view_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Deepal_G318_(China)_front_view_01.png",
+      "license": "CC BY 3.0",
+      "author": "Autosdeprimera",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "id": "deepal/l06/1",
       "name": "Deepal L06, 1 поколение",
-      "source": "https://www.drom.ru/catalog/deepal/l06/g_2025_24279/"
+      "source": "https://www.drom.ru/catalog/deepal/l06/g_2025_24279/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Deepal_L06_001.jpg/330px-Deepal_L06_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Deepal_L06_001.jpg",
+      "license": "CC0",
+      "author": "KitsuneDP",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "deepal/l07/1",
       "name": "Deepal L07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/deepal/l07/g_2024_24280/"
+      "source": "https://www.drom.ru/catalog/deepal/l07/g_2024_24280/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Deepal_L07_001.jpg/330px-Deepal_L07_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Deepal_L07_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "deepal/s05/1",
       "name": "Deepal S05, 1 поколение",
-      "source": "https://www.drom.ru/catalog/deepal/s05/g_2024_24550/"
+      "source": "https://www.drom.ru/catalog/deepal/s05/g_2024_24550/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Deepal_S05_001.jpg/330px-Deepal_S05_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Deepal_S05_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "deepal/s07/1",
       "name": "Deepal S07, 1 поколение",
-      "source": "https://www.drom.ru/catalog/deepal/s07/g_2023_24284/"
+      "source": "https://www.drom.ru/catalog/deepal/s07/g_2023_24284/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Shenlan_S7_001.jpg/330px-Shenlan_S7_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shenlan_S7_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "deepal/s09/1",
       "name": "Deepal S09, 1 поколение",
-      "source": "https://www.drom.ru/catalog/deepal/s09/g_2024_25093/"
+      "source": "https://www.drom.ru/catalog/deepal/s09/g_2024_25093/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Deepal_S09_001.jpg/330px-Deepal_S09_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Deepal_S09_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "deepal/sl03/1",
       "name": "Deepal SL03, 1 поколение",
-      "source": "https://www.drom.ru/catalog/deepal/sl03/g_2022_24286/"
+      "source": "https://www.drom.ru/catalog/deepal/sl03/g_2022_24286/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Deepal_SL03_EREV_001_China_2023-04-21.jpg/330px-Deepal_SL03_EREV_001_China_2023-04-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Deepal_SL03_EREV_001_China_2023-04-21.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

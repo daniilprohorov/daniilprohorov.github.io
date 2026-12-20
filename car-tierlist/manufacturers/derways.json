@@ -9,12 +9,22 @@
     {
       "id": "derways/aurora/1",
       "name": "Derways Aurora, 1 поколение",
-      "source": "https://www.drom.ru/catalog/derways/aurora/g_2006_24070/"
+      "source": "https://www.drom.ru/catalog/derways/aurora/g_2006_24070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Huanghai_Aurora_2.2_4WD_2010_%2813500855093%29.jpg/330px-Huanghai_Aurora_2.2_4WD_2010_%2813500855093%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Huanghai_Aurora_2.2_4WD_2010_(13500855093).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "derways/cowboy/1",
       "name": "Derways Cowboy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/derways/cowboy/g_2004_24071/"
+      "source": "https://www.drom.ru/catalog/derways/cowboy/g_2004_24071/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Derways_Cowboy_Nizhny_Novgorod_20260824_190621_%28cropped%29.JPG/330px-Derways_Cowboy_Nizhny_Novgorod_20260824_190621_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Derways_Cowboy_Nizhny_Novgorod_20260824_190621_(cropped).JPG",
+      "license": "CC BY 4.0",
+      "author": "Svetlov Artem",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "derways/land_crown/1",
@@ -24,7 +34,12 @@
     {
       "id": "derways/plutus/1",
       "name": "Derways Plutus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/derways/plutus/g_2007_12416/"
+      "source": "https://www.drom.ru/catalog/derways/plutus/g_2007_12416/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2011_Huanghai_Plutus.jpg/330px-2011_Huanghai_Plutus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2011_Huanghai_Plutus.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "derways/saladin/1",

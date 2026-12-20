@@ -4,37 +4,72 @@
     {
       "id": "evolute/i-jet/1",
       "name": "Evolute i-Jet, 1 поколение",
-      "source": "https://www.drom.ru/catalog/evolute/i-jet/g_2022_16258/"
+      "source": "https://www.drom.ru/catalog/evolute/i-jet/g_2022_16258/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2025_Evolute_i-Jet_pink_front.jpg/330px-2025_Evolute_i-Jet_pink_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Evolute_i-Jet_pink_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "vipnumber",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "evolute/i-joy/1",
       "name": "Evolute i-Joy, 1 поколение",
-      "source": "https://www.drom.ru/catalog/evolute/i-joy/g_2022_16255/"
+      "source": "https://www.drom.ru/catalog/evolute/i-joy/g_2022_16255/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Evolute_i-Joy.jpg/330px-Evolute_i-Joy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Evolute_i-Joy.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Stolbovsky",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "evolute/i-pro/1",
       "name": "Evolute i-Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/evolute/i-pro/g_2022_16254/"
+      "source": "https://www.drom.ru/catalog/evolute/i-pro/g_2022_16254/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Evolute_i-Pro.jpg/330px-Evolute_i-Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Evolute_i-Pro.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Stolbovsky",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "evolute/i-sky/1",
       "name": "Evolute i-Sky, 1 поколение",
-      "source": "https://www.drom.ru/catalog/evolute/i-sky/g_2023_17890/"
+      "source": "https://www.drom.ru/catalog/evolute/i-sky/g_2023_17890/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2025_Evolute_i-Sky_red_front.jpg/330px-2025_Evolute_i-Sky_red_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Evolute_i-Sky_red_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Danjer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "evolute/i-sky/2",
       "name": "Evolute i-Sky, 2 поколение",
-      "source": "https://www.drom.ru/catalog/evolute/i-sky/g_2026_24521/"
+      "source": "https://www.drom.ru/catalog/evolute/i-sky/g_2026_24521/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Moscow_car_show_2026-07-31_Evolute_I-sky_01.jpg/330px-Moscow_car_show_2026-07-31_Evolute_I-sky_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow_car_show_2026-07-31_Evolute_I-sky_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "evolute/i-space/1",
       "name": "Evolute i-Space, 1 поколение",
-      "source": "https://www.drom.ru/catalog/evolute/i-space/g_2023_19750/"
+      "source": "https://www.drom.ru/catalog/evolute/i-space/g_2023_19750/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2024_Evolute_i-Space_grey_front.jpg/330px-2024_Evolute_i-Space_grey_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Evolute_i-Space_grey_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "MetallIst",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "evolute/i-van/1",
       "name": "Evolute i-Van, 1 поколение",
-      "source": "https://www.drom.ru/catalog/evolute/i-van/g_2022_16257/"
+      "source": "https://www.drom.ru/catalog/evolute/i-van/g_2022_16257/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2024_Evolute_i-Van_white_front.jpg/330px-2024_Evolute_i-Van_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Evolute_i-Van_white_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Danjer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

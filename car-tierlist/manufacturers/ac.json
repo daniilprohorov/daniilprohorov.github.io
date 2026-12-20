@@ -4,22 +4,42 @@
     {
       "id": "ac/cobra/1",
       "name": "AC Cobra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ac/cobra/g_1962_18246/"
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1962_18246/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/1962_Shelby_Cobra_CSX2001_HCC23.jpg/330px-1962_Shelby_Cobra_CSX2001_HCC23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1962_Shelby_Cobra_CSX2001_HCC23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ac/cobra/2",
       "name": "AC Cobra, 2 поколение",
-      "source": "https://www.drom.ru/catalog/ac/cobra/g_1963_18247/"
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1963_18247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/1963_AC_Cobra_Mk_II_289_CSX2105_%2815594534106%29.jpg/330px-1963_AC_Cobra_Mk_II_289_CSX2105_%2815594534106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1963_AC_Cobra_Mk_II_289_CSX2105_(15594534106).jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ac/cobra/3",
       "name": "AC Cobra, 3 поколение",
-      "source": "https://www.drom.ru/catalog/ac/cobra/g_1965_18248/"
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1965_18248/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/C_427_Roadster.jpg/330px-C_427_Roadster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:C_427_Roadster.jpg",
+      "license": "CC BY 2.0",
+      "author": "Sicnag",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "ac/cobra/4",
       "name": "AC Cobra, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ac/cobra/g_1967_18249/"
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_1967_18249/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/1988_AC_Cobra_MK_IV.jpg/330px-1988_AC_Cobra_MK_IV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1988_AC_Cobra_MK_IV.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ac/cobra/5",
@@ -29,12 +49,22 @@
     {
       "id": "ac/cobra/6",
       "name": "AC Cobra, 6 поколение",
-      "source": "https://www.drom.ru/catalog/ac/cobra/g_2009_18251/"
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_2009_18251/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2022_Cobra_MK_VI_GT_%28cropped%29.jpg/330px-2022_Cobra_MK_VI_GT_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Cobra_MK_VI_GT_(cropped).jpg",
+      "license": "CC0",
+      "author": "Calreyn88",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ac/cobra/7",
       "name": "AC Cobra, 7 поколение",
-      "source": "https://www.drom.ru/catalog/ac/cobra/g_2023_18252/"
+      "source": "https://www.drom.ru/catalog/ac/cobra/g_2023_18252/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/AC_Cobra_GT_Roadster_04.jpg/330px-AC_Cobra_GT_Roadster_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:AC_Cobra_GT_Roadster_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Y.Leclercq©",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

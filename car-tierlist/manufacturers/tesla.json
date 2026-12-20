@@ -4,32 +4,62 @@
     {
       "id": "tesla/cybertruck/1",
       "name": "Tesla Cybertruck, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tesla/cybertruck/g_2019_10580/"
+      "source": "https://www.drom.ru/catalog/tesla/cybertruck/g_2019_10580/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2024_Tesla_Cybertruck_Foundation_Series%2C_front_left_%28Greenwich%29.jpg/330px-2024_Tesla_Cybertruck_Foundation_Series%2C_front_left_%28Greenwich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "tesla/model_3/1",
       "name": "Tesla Model 3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tesla/model_3/g_2019_16034/"
+      "source": "https://www.drom.ru/catalog/tesla/model_3/g_2019_16034/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tesla_Model_3_Front_View.jpg/330px-Tesla_Model_3_Front_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Front_View.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ominae",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "tesla/model_s/1",
       "name": "Tesla Model S, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tesla/model_s/g_2014_16030/"
+      "source": "https://www.drom.ru/catalog/tesla/model_s/g_2014_16030/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2014_Tesla_Motors_Model_S_%28front_view%29_Netherlands.jpg/330px-2014_Tesla_Motors_Model_S_%28front_view%29_Netherlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2014_Tesla_Motors_Model_S_(front_view)_Netherlands.jpg",
+      "license": "CC BY 2.0",
+      "author": "free photos & art",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "tesla/model_x/1",
       "name": "Tesla Model X, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tesla/model_x/g_2016_16029/"
+      "source": "https://www.drom.ru/catalog/tesla/model_x/g_2016_16029/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/The_frontview_of_Tesla_Model_X_P90D.jpg/330px-The_frontview_of_Tesla_Model_X_P90D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Tesla_Model_X_P90D.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "tesla/model_y/1",
       "name": "Tesla Model Y, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tesla/model_y/g_2022_16028/"
+      "source": "https://www.drom.ru/catalog/tesla/model_y/g_2022_16028/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tesla_Model_Y_%28front%29_Guangdong%2C_Dongguan%2C_China_%28October_22%2C_2024%29.jpg/330px-Tesla_Model_Y_%28front%29_Guangdong%2C_Dongguan%2C_China_%28October_22%2C_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_(front)_Guangdong,_Dongguan,_China_(October_22,_2024).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "メイド理世",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "tesla/roadster/1",
       "name": "Tesla Roadster, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tesla/roadster/g_2006_9493/"
+      "source": "https://www.drom.ru/catalog/tesla/roadster/g_2006_9493/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2008_Tesla_Roadster_front.jpg/330px-2008_Tesla_Roadster_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2008_Tesla_Roadster_front.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     }
   ]
 }

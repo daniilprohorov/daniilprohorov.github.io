@@ -9,27 +9,52 @@
     {
       "id": "sollers/sf1/1",
       "name": "Sollers SF1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/sollers/sf1/g_2025_24290/"
+      "source": "https://www.drom.ru/catalog/sollers/sf1/g_2025_24290/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2025_Sollers_SF1_test_drive_front.jpg/330px-2025_Sollers_SF1_test_drive_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Sollers_SF1_test_drive_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "DIM68",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "sollers/sp7/1",
       "name": "Sollers SP7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/sollers/sp7/g_2025_23094/"
+      "source": "https://www.drom.ru/catalog/sollers/sp7/g_2025_23094/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sollers_SP7.jpg/330px-Sollers_SP7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Sollers_SP7.jpg",
+      "license": "CC BY 4.0",
+      "author": "Lacherstein",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "sollers/st6/1",
       "name": "Sollers ST6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/sollers/st6/g_2023_19572/"
+      "source": "https://www.drom.ru/catalog/sollers/st6/g_2023_19572/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2024_Sollers_ST6_blue_front.jpg/330px-2024_Sollers_ST6_blue_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Sollers_ST6_blue_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Danjer",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "sollers/st8/1",
       "name": "Sollers ST8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/sollers/st8/g_2024_21875/"
+      "source": "https://www.drom.ru/catalog/sollers/st8/g_2024_21875/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2025_Sollers_ST8_white_front.jpg/330px-2025_Sollers_ST8_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Sollers_ST8_white_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "trolleyfan",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "sollers/st9/1",
       "name": "Sollers ST9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/sollers/st9/g_2025_23097/"
+      "source": "https://www.drom.ru/catalog/sollers/st9/g_2025_23097/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Moscow_car_show_2026-07-31_Sollers_ST9_01.jpg/330px-Moscow_car_show_2026-07-31_Sollers_ST9_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow_car_show_2026-07-31_Sollers_ST9_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

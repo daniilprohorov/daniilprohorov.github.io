@@ -9,22 +9,42 @@
     {
       "id": "tenet/t4/1",
       "name": "TENET T4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tenet/t4/g_2025_23271/"
+      "source": "https://www.drom.ru/catalog/tenet/t4/g_2025_23271/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2025_Tenet_%D0%A24_white_front.jpg/330px-2025_Tenet_%D0%A24_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Tenet_%D0%A24_white_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "tenet/t4l/1",
       "name": "TENET T4L, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tenet/t4l/g_2026_24538/"
+      "source": "https://www.drom.ru/catalog/tenet/t4l/g_2026_24538/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2026_Tenet_T4L_white_front.jpg/330px-2026_Tenet_T4L_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Tenet_T4L_white_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Afroman34",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "tenet/t7/1",
       "name": "TENET T7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tenet/t7/g_2025_23247/"
+      "source": "https://www.drom.ru/catalog/tenet/t7/g_2025_23247/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2025_Tenet_T7_silver_front.jpg/330px-2025_Tenet_T7_silver_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Tenet_T7_silver_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "tenet/t8/1",
       "name": "TENET T8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tenet/t8/g_2025_23214/"
+      "source": "https://www.drom.ru/catalog/tenet/t8/g_2025_23214/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2025_Tenet_T8_grey_front.jpg/330px-2025_Tenet_T8_grey_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Tenet_T8_grey_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "tenet/t9/1",

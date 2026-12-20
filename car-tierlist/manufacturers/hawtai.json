@@ -4,17 +4,32 @@
     {
       "id": "hawtai/a25/1",
       "name": "Hawtai A25, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hawtai/a25/g_2014_18620/"
+      "source": "https://www.drom.ru/catalog/hawtai/a25/g_2014_18620/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hawtai_Shengdafei_II_01_China_2016-04-01.jpg/330px-Hawtai_Shengdafei_II_01_China_2016-04-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hawtai_Shengdafei_II_01_China_2016-04-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hawtai/b21/1",
       "name": "Hawtai B21, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hawtai/b21/g_2013_3849/"
+      "source": "https://www.drom.ru/catalog/hawtai/b21/g_2013_3849/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hawtai_Lusheng_E70_2.0.jpg/330px-Hawtai_Lusheng_E70_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hawtai_Lusheng_E70_2.0.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hawtai/boliger/1",
       "name": "Hawtai Boliger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hawtai/boliger/g_2011_3851/"
+      "source": "https://www.drom.ru/catalog/hawtai/boliger/g_2011_3851/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hawtai_Boliger_1.8T_front.jpg/330px-Hawtai_Boliger_1.8T_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hawtai_Boliger_1.8T_front.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hawtai/iev230/1",
@@ -24,17 +39,32 @@
     {
       "id": "hawtai/laville/1",
       "name": "Hawtai Laville, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hawtai/laville/g_2017_7881/"
+      "source": "https://www.drom.ru/catalog/hawtai/laville/g_2017_7881/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hawtai_Shengdafei_II_China_2017-04-05.jpg/330px-Hawtai_Shengdafei_II_China_2017-04-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hawtai_Shengdafei_II_China_2017-04-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hawtai/shengdafei/1",
       "name": "Hawtai Shengdafei, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hawtai/shengdafei/g_2014_3850/"
+      "source": "https://www.drom.ru/catalog/hawtai/shengdafei/g_2014_3850/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hawtai_Shengdafei_1.5T.jpg/330px-Hawtai_Shengdafei_1.5T.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hawtai_Shengdafei_1.5T.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rutger van der Maar",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "hawtai/shengdafei_5/1",
       "name": "Hawtai Shengdafei 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/hawtai/shengdafei_5/g_2017_18621/"
+      "source": "https://www.drom.ru/catalog/hawtai/shengdafei_5/g_2017_18621/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hawtai_Shengdafei_II_China_2017-04-05.jpg/330px-Hawtai_Shengdafei_II_China_2017-04-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Hawtai_Shengdafei_II_China_2017-04-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "hawtai/xev260/1",

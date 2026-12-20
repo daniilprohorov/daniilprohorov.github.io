@@ -4,37 +4,71 @@
     {
       "id": "izh/2125/1",
       "name": "ИЖ 2125 Комби, 1 поколение",
-      "source": "https://www.drom.ru/catalog/izh/2125/g_1973_15287/"
+      "source": "https://www.drom.ru/catalog/izh/2125/g_1973_15287/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/IZH-Comby-2125-front.jpg/330px-IZH-Comby-2125-front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IZH-Comby-2125-front.jpg",
+      "license": "Public domain",
+      "author": "DL24"
     },
     {
       "id": "izh/2126_oda/1",
       "name": "ИЖ 2126 Ода, 1 поколение",
-      "source": "https://www.drom.ru/catalog/izh/2126_oda/g_1990_8273/"
+      "source": "https://www.drom.ru/catalog/izh/2126_oda/g_1990_8273/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1994_Izh-2126_beige_front.jpg/330px-1994_Izh-2126_beige_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Izh-2126_beige_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "челябинец",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "izh/2126_oda/2",
       "name": "ИЖ 2126 Ода, 2 поколение",
-      "source": "https://www.drom.ru/catalog/izh/2126_oda/g_1999_8096/"
+      "source": "https://www.drom.ru/catalog/izh/2126_oda/g_1999_8096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2003_IZH_ODA_1.7.jpg/330px-2003_IZH_ODA_1.7.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2003_IZH_ODA_1.7.jpg",
+      "license": "CC BY 2.0",
+      "author": "kieranwhite599",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "izh/21261_oda_wagon/1",
       "name": "ИЖ 21261 Фабула, 1 поколение",
-      "source": "https://www.drom.ru/catalog/izh/21261_oda_wagon/g_2002_9326/"
+      "source": "https://www.drom.ru/catalog/izh/21261_oda_wagon/g_2002_9326/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/IZH_Fabula_01.jpg/330px-IZH_Fabula_01.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IZH_Fabula_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Tommi Nummelin",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "izh/2715/1",
       "name": "ИЖ 2715, 1 поколение",
-      "source": "https://www.drom.ru/catalog/izh/2715/g_1972_10725/"
+      "source": "https://www.drom.ru/catalog/izh/2715/g_1972_10725/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/1979_Izh-2715_red_front.jpg/330px-1979_Izh-2715_red_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1979_Izh-2715_red_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Артём_00",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "izh/2715/2",
       "name": "ИЖ 2715, 2 поколение",
-      "source": "https://www.drom.ru/catalog/izh/2715/g_1982_7505/"
+      "source": "https://www.drom.ru/catalog/izh/2715/g_1982_7505/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1994_Izh-2715_beige_front.jpg/330px-1994_Izh-2715_beige_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Izh-2715_beige_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "izh/2717/1",
       "name": "ИЖ 2717, 1 поколение",
-      "source": "https://www.drom.ru/catalog/izh/2717/g_1997_7504/"
+      "source": "https://www.drom.ru/catalog/izh/2717/g_1997_7504/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2001_Izh-2717-230_purple_front.jpg/330px-2001_Izh-2717-230_purple_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2001_Izh-2717-230_purple_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Toreodor",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

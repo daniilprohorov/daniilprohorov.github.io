@@ -4,37 +4,72 @@
     {
       "id": "jmc/baodian/1",
       "name": "JMC Baodian, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jmc/baodian/g_2007_21606/"
+      "source": "https://www.drom.ru/catalog/jmc/baodian/g_2007_21606/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/JMC_Baodian_pickup.jpg/330px-JMC_Baodian_pickup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMC_Baodian_pickup.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jmc/baodian/2",
       "name": "JMC Baodian, 2 поколение",
-      "source": "https://www.drom.ru/catalog/jmc/baodian/g_2020_21623/"
+      "source": "https://www.drom.ru/catalog/jmc/baodian/g_2020_21623/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/JMC_Baodian_II_001.jpg/330px-JMC_Baodian_II_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMC_Baodian_II_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jmc/dadao/1",
       "name": "JMC Dadao, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jmc/dadao/g_2023_19755/"
+      "source": "https://www.drom.ru/catalog/jmc/dadao/g_2023_19755/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/JMC_Dadao_001.jpg/330px-JMC_Dadao_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMC_Dadao_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jmc/vigus/1",
       "name": "JMC Vigus, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jmc/vigus/g_2023_19640/"
+      "source": "https://www.drom.ru/catalog/jmc/vigus/g_2023_19640/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/JMC_Baodian_2023_facelift_001.jpg/330px-JMC_Baodian_2023_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMC_Baodian_2023_facelift_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jmc/yuhu_5/1",
       "name": "JMC Yuhu 5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jmc/yuhu_5/g_2018_19828/"
+      "source": "https://www.drom.ru/catalog/jmc/yuhu_5/g_2018_19828/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/JMC_Yuhu_5_004.jpg/330px-JMC_Yuhu_5_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMC_Yuhu_5_004.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jmc/yuhu_7/1",
       "name": "JMC Yuhu 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jmc/yuhu_7/g_2021_22804/"
+      "source": "https://www.drom.ru/catalog/jmc/yuhu_7/g_2021_22804/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/JMC_Yuhu_7_facelift_001.jpg/330px-JMC_Yuhu_7_facelift_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:JMC_Yuhu_7_facelift_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jmc/yuhu_9/1",
       "name": "JMC Yuhu 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jmc/yuhu_9/g_2020_19832/"
+      "source": "https://www.drom.ru/catalog/jmc/yuhu_9/g_2020_19832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/0_JMC_Yuhu_9_1.jpg/330px-0_JMC_Yuhu_9_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:0_JMC_Yuhu_9_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benespit",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

@@ -4,32 +4,62 @@
     {
       "id": "tagaz/aquila/1",
       "name": "ТагАЗ Aquila, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tagaz/aquila/g_2013_1979/"
+      "source": "https://www.drom.ru/catalog/tagaz/aquila/g_2013_1979/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2013_TagAZ_Aquila_red_front.jpg/330px-2013_TagAZ_Aquila_red_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2013_TagAZ_Aquila_red_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "michel",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "tagaz/vega/1",
       "name": "ТагАЗ Вега, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tagaz/vega/g_2009_2285/"
+      "source": "https://www.drom.ru/catalog/tagaz/vega/g_2009_2285/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tagaz_Vega_front.jpg/330px-Tagaz_Vega_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tagaz_Vega_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Петришин Николай",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "tagaz/road_partner/1",
       "name": "ТагАЗ Роад Партнер, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tagaz/road_partner/g_2008_2096/"
+      "source": "https://www.drom.ru/catalog/tagaz/road_partner/g_2008_2096/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Tagaz_Road_Partner_2009.JPG/330px-Tagaz_Road_Partner_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tagaz_Road_Partner_2009.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "tagaz/c10/1",
       "name": "ТагАЗ С10, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tagaz/c10/g_2011_1920/"
+      "source": "https://www.drom.ru/catalog/tagaz/c10/g_2011_1920/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2012_TagAZ_C10_white_front.jpg/330px-2012_TagAZ_C10_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2012_TagAZ_C10_white_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "Toreodor",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "tagaz/c190/1",
       "name": "ТагАЗ С190, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tagaz/c190/g_2011_1924/"
+      "source": "https://www.drom.ru/catalog/tagaz/c190/g_2011_1924/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/TagAZ_C190_white_front.jpg/330px-TagAZ_C190_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:TagAZ_C190_white_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "tagaz/tager/1",
       "name": "ТагАЗ Тагер, 1 поколение",
-      "source": "https://www.drom.ru/catalog/tagaz/tager/g_2008_9926/"
+      "source": "https://www.drom.ru/catalog/tagaz/tager/g_2008_9926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tagaz_Tager.jpg/330px-Tagaz_Tager.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Tagaz_Tager.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Kruglovsasha",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   ]
 }
