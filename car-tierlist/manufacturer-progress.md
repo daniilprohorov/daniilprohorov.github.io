@@ -239,7 +239,7 @@
 | [VGV](https://www.drom.ru/catalog/vgv/) | Обработана, 8 моделей и 8 поколений |
 | [Volga](https://www.drom.ru/catalog/volga-mark/) | Обработана, 3 модели и 3 поколения |
 | [Volkswagen](https://www.drom.ru/catalog/volkswagen/) | Обработана, 96 моделей и 163 поколения |
-| [Volvo](https://www.drom.ru/catalog/volvo/) | Обработана, 34 модели и 49 поколений |
+| [Volvo](https://www.drom.ru/catalog/volvo/) | Обработана, 35 моделей и 50 поколений |
 | [Vortex](https://www.drom.ru/catalog/vortex/) | Обработана, 3 модели и 3 поколения |
 | [Votour](https://www.drom.ru/catalog/votour/) | Обработана, 2 модели и 2 поколения |
 | [Voyah](https://www.drom.ru/catalog/voyah/) | Обработана, 12 моделей и 12 поколений |

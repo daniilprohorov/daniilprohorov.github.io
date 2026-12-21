@@ -38,6 +38,7 @@
     .garage-search { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
     .garage .rank { padding: 6px 12px; font-size: 1rem; min-height: 36px; }
     .garage .cars { min-height: 42px; }
+    summary.rank { cursor: pointer; }
     .destination.over { background: #2e4569; }
     .car {
       display: grid;
@@ -51,9 +52,24 @@
       text-align: left;
       cursor: grab;
     }
-    .car img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-    .car span { padding: 5px 6px; font-size: .75rem; font-weight: 650; }
-    .car[aria-pressed="true"], button:focus-visible { outline: 3px solid #a6c8ff; outline-offset: 1px; }
+    .car-photo { display: block; overflow: hidden; }
+    .car-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    @media (hover: hover) {
+      .car-photo:hover img { transform: scale(1.3); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .car-photo img { transition: transform 150ms ease-out; }
+    }
+    .car-label {
+      padding: 5px 6px;
+      border: 0;
+      background: transparent;
+      text-align: left;
+      font-size: .75rem;
+      font-weight: 650;
+    }
+    button:focus-visible { outline: 3px solid #a6c8ff; outline-offset: 1px; }
+    .car :focus-visible, .car-label[aria-pressed="true"] { outline: 3px solid #a6c8ff; outline-offset: -3px; }
     .car[hidden] { display: none; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   </style>
@@ -62,7 +78,7 @@
   <main>
     <a href="../">← Home</a>
     <h1>Car Tierlist</h1>
-    <p>Rank your favorite cars from S to F. Drag a car into a tier, or select a car and then a tier.</p>
+    <p>Drag a car into a tier, or select its name and then a tier. Click a photo to open Wikipedia.</p>
     <button id="download-pdf" type="button" disabled>Download PDF</button>
     <p id="pdf-status" role="status" hidden></p>
     <p id="photo-credit" hidden><a></a></p>
@@ -76,6 +92,12 @@
       <div class="destination row"><button class="rank" type="button" style="--color:#b4d8ff">E</button><div class="cars" id="tier-E"></div></div>
       <div class="destination row"><button class="rank" type="button" style="--color:#d6c6fb">F</button><div class="cars" id="tier-F"></div></div>
     </div>
+
+    <details class="destination garage">
+      <summary class="rank" style="--color:#e2e8f4">Trash</summary>
+      <button id="move-to-trash" type="button" disabled>Move selected car to Trash</button>
+      <div class="cars" id="trash"></div>
+    </details>
 
     <label class="garage-search">Search unranked cars <input id="car-search" type="search" disabled></label>
     <div class="destination garage">
@@ -93,47 +115,60 @@
     const status = document.querySelector('output');
     const saveError = document.querySelector('#save-error');
     const storageKey = 'car-tierlist:ranking';
+    const generationSuffix = /, \d+ поколение$/;
     const rows = [...document.querySelectorAll('.cars')];
     const cards = new Map();
     const catalog = new Map();
     const regionalIds = new Map();
     const unranked = document.querySelector('#unranked');
+    const trash = document.querySelector('#trash');
+    const trashDetails = trash.parentElement;
+    const moveToTrash = document.querySelector('#move-to-trash');
     const carSearch = document.querySelector('#car-search');
     const catalogStatus = document.querySelector('#catalog-status');
     const downloadPdf = document.querySelector('#download-pdf');
     const pdfStatus = document.querySelector('#pdf-status');
     const photoCredit = document.querySelector('#photo-credit');
     const photoCreditLink = photoCredit.querySelector('a');
-    const tierRows = rows.filter(row => row !== unranked);
+    const tierRows = rows.filter(row => row.closest('.board'));
     let exportingPdf = false;
 
     function addCar({ id, name, image }) {
-      const car = document.createElement('button');
+      const car = document.createElement('div');
       car.className = 'car';
-      car.type = 'button';
       car.draggable = true;
       car.dataset.car = id;
-      car.setAttribute('aria-pressed', 'false');
 
       if (image) {
+        const model = name.split(' / ', 1)[0].replace(generationSuffix, '');
+        const link = document.createElement('a');
+        link.className = 'car-photo';
+        link.href = 'https://en.wikipedia.org/wiki/Special:Search?go=Go&search=' + encodeURIComponent(model);
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.setAttribute('aria-label', model + ' on Wikipedia (opens in a new tab)');
         const photo = document.createElement('img');
         photo.loading = 'lazy';
         photo.alt = '';
-        photo.draggable = false;
-        photo.addEventListener('error', () => photo.remove(), { once: true });
+        photo.addEventListener('error', () => link.remove(), { once: true });
+        link.append(photo);
+        car.append(link);
         photo.src = image;
-        car.append(photo);
       }
-      const label = document.createElement('span');
+      const label = document.createElement('button');
+      label.type = 'button';
+      label.className = 'car-label';
       label.textContent = name;
+      label.setAttribute('aria-pressed', 'false');
       car.append(label);
       unranked.append(car);
       cards.set(id, car);
 
-      car.addEventListener('click', () => selectCar(selectedCar === car ? null : car));
+      label.addEventListener('click', () => selectCar(selectedCar === car ? null : car));
       car.addEventListener('dragstart', event => {
         draggedCar = car;
         event.dataTransfer.effectAllowed = 'move';
+        event.dataTransfer.clearData();
         event.dataTransfer.setData('text/plain', car.textContent);
       });
       car.addEventListener('dragend', () => { draggedCar = null; });
@@ -162,14 +197,13 @@
       for (const { ids: [id, ...aliases], names = [] } of regionalNames) {
         const car = catalog.get(id);
         const variants = aliases.map(alias => catalog.get(alias));
-        const generation = /, \d+ поколение$/;
         const title = [...new Set([car, ...variants]
-          .map(variant => variant.name.replace(generation, ''))
+          .map(variant => variant.name.replace(generationSuffix, ''))
           .concat(names))].join(' / ');
         const photo = [car, ...variants].find(variant => variant.image);
         catalog.set(id, {
           ...car,
-          name: title + (car.name.match(generation)?.[0] ?? ''),
+          name: title + (car.name.match(generationSuffix)?.[0] ?? ''),
           image: photo?.image,
           imageSource: photo?.imageSource || photo?.source,
           author: photo?.author,
@@ -237,9 +271,10 @@
     }
 
     function selectCar(car) {
-      selectedCar?.setAttribute('aria-pressed', 'false');
+      selectedCar?.querySelector('.car-label').setAttribute('aria-pressed', 'false');
       selectedCar = car;
-      selectedCar?.setAttribute('aria-pressed', 'true');
+      selectedCar?.querySelector('.car-label').setAttribute('aria-pressed', 'true');
+      moveToTrash.disabled = !car || trash.contains(car);
       const entry = catalog.get(car?.dataset.car);
       photoCredit.hidden = !entry?.image;
       if (entry?.image) {
@@ -252,6 +287,7 @@
     function moveCar(car, destination) {
       const row = destination.querySelector('.cars');
       row.append(car);
+      if (row === trash) trashDetails.open = false;
       if (row === unranked) filterUnranked();
       saveRanking();
       updateDownloadButton();
@@ -292,12 +328,20 @@
       }
     });
 
+    moveToTrash.addEventListener('click', () => {
+      moveCar(selectedCar, trashDetails);
+      trashDetails.querySelector('summary').focus();
+    });
+    trashDetails.addEventListener('toggle', () => {
+      if (!trashDetails.open && trash.contains(selectedCar)) selectCar(null);
+    });
+
     document.querySelectorAll('.destination').forEach(destination => {
       destination.addEventListener('click', event => {
-        if (selectedCar && !event.target.closest('.car')) {
+        if (destination !== trashDetails && selectedCar && !event.target.closest('.car')) {
           const car = selectedCar;
           moveCar(car, destination);
-          car.focus();
+          car.querySelector('.car-label').focus();
         }
       });
       destination.addEventListener('dragover', event => {
