@@ -137,6 +137,7 @@
     const photoCreditLink = photoCredit.querySelector('a');
     const photoPreview = document.querySelector('#photo-preview');
     const tierRows = rows.filter(row => row.closest('.board'));
+    let photoPreviewTimer;
     let exportingPdf = false;
 
     function showPhotoPreview(link, photo) {
@@ -158,6 +159,7 @@
     }
 
     function hidePhotoPreview() {
+      clearTimeout(photoPreviewTimer);
       photoPreview.hidden = true;
     }
 
@@ -189,7 +191,9 @@
         car.append(link);
         photo.src = image;
         link.addEventListener('pointerenter', event => {
-          if (event.pointerType === 'mouse') showPhotoPreview(link, photo);
+          if (event.pointerType === 'mouse') {
+            photoPreviewTimer = setTimeout(() => showPhotoPreview(link, photo), 500);
+          }
         });
         link.addEventListener('pointerleave', hidePhotoPreview);
         link.addEventListener('focus', () => {
