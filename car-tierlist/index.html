@@ -54,11 +54,15 @@
     }
     .car-photo { display: block; overflow: hidden; }
     .car-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-    @media (hover: hover) {
-      .car-photo:hover img { transform: scale(1.3); }
-    }
-    @media (prefers-reduced-motion: no-preference) {
-      .car-photo img { transition: transform 150ms ease-out; }
+    #photo-preview {
+      position: fixed;
+      z-index: 1;
+      object-fit: contain;
+      background: #10141c;
+      border: 1px solid #526179;
+      border-radius: 6px;
+      box-shadow: 0 6px 24px #0009;
+      pointer-events: none;
     }
     .car-label {
       padding: 5px 6px;
@@ -108,6 +112,7 @@
     <output class="sr-only"></output>
     <p id="save-error" role="status" hidden>Your browser could not save your ranking.</p>
   </main>
+  <img id="photo-preview" alt="" hidden>
 
   <script>
     let selectedCar = null;
@@ -130,8 +135,37 @@
     const pdfStatus = document.querySelector('#pdf-status');
     const photoCredit = document.querySelector('#photo-credit');
     const photoCreditLink = photoCredit.querySelector('a');
+    const photoPreview = document.querySelector('#photo-preview');
     const tierRows = rows.filter(row => row.closest('.board'));
     let exportingPdf = false;
+
+    function showPhotoPreview(link, photo) {
+      if (draggedCar || !photo.naturalWidth) return;
+      const { left, right, top, bottom } = link.getBoundingClientRect();
+      const viewportWidth = document.documentElement.clientWidth;
+      const heightBelow = innerHeight - bottom;
+      const showAbove = top > heightBelow;
+      const gap = 12;
+      const width = Math.min(480, viewportWidth - gap * 2);
+
+      photoPreview.src = photo.currentSrc;
+      photoPreview.style.width = width + 'px';
+      photoPreview.style.left = Math.max(gap, Math.min((left + right - width) / 2, viewportWidth - width - gap)) + 'px';
+      photoPreview.style.maxHeight = Math.max(0, Math.max(top, heightBelow) - gap * 2) + 'px';
+      photoPreview.style.top = showAbove ? 'auto' : bottom + gap + 'px';
+      photoPreview.style.bottom = showAbove ? innerHeight - top + gap + 'px' : 'auto';
+      photoPreview.hidden = false;
+    }
+
+    function hidePhotoPreview() {
+      photoPreview.hidden = true;
+    }
+
+    window.addEventListener('scroll', hidePhotoPreview);
+    window.addEventListener('resize', hidePhotoPreview);
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') hidePhotoPreview();
+    });
 
     function addCar({ id, name, image }) {
       const car = document.createElement('div');
@@ -154,6 +188,15 @@
         link.append(photo);
         car.append(link);
         photo.src = image;
+        link.addEventListener('pointerenter', event => {
+          if (event.pointerType === 'mouse') showPhotoPreview(link, photo);
+        });
+        link.addEventListener('pointerleave', hidePhotoPreview);
+        link.addEventListener('focus', () => {
+          if (link.matches(':focus-visible')) showPhotoPreview(link, photo);
+        });
+        link.addEventListener('blur', hidePhotoPreview);
+        link.addEventListener('click', hidePhotoPreview);
       }
       const label = document.createElement('button');
       label.type = 'button';
@@ -166,6 +209,7 @@
 
       label.addEventListener('click', () => selectCar(selectedCar === car ? null : car));
       car.addEventListener('dragstart', event => {
+        hidePhotoPreview();
         draggedCar = car;
         event.dataTransfer.effectAllowed = 'move';
         event.dataTransfer.clearData();
