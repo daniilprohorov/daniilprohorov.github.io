@@ -9,7 +9,12 @@
     {
       "id": "huanghai/landscape_f1/1",
       "name": "Huanghai Landscape F1, 1 поколение",
-      "source": "https://www.drom.ru/catalog/huanghai/landscape_f1/g_2008_22833/"
+      "source": "https://www.drom.ru/catalog/huanghai/landscape_f1/g_2008_22833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Huanghai_Landscape_01_China_2014-04-24.jpg/330px-Huanghai_Landscape_01_China_2014-04-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Huanghai_Landscape_01_China_2014-04-24.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "huanghai/n2/1",
@@ -19,17 +24,32 @@
     {
       "id": "huanghai/n3/1",
       "name": "Huanghai N3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/huanghai/n3/g_2017_22794/"
+      "source": "https://www.drom.ru/catalog/huanghai/n3/g_2017_22794/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Huanghai_N3A_01_China_2018-03-20.jpg/330px-Huanghai_N3A_01_China_2018-03-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Huanghai_N3A_01_China_2018-03-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "huanghai/n7/1",
       "name": "Huanghai N7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/huanghai/n7/g_2019_23153/"
+      "source": "https://www.drom.ru/catalog/huanghai/n7/g_2019_23153/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Huanghai_N7_green_front.jpg/330px-Huanghai_N7_green_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Huanghai_N7_green_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "huanghai/plutus/2",
       "name": "Huanghai Plutus, 2 поколение",
-      "source": "https://www.drom.ru/catalog/huanghai/plutus/g_2011_22832/"
+      "source": "https://www.drom.ru/catalog/huanghai/plutus/g_2011_22832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Huanghai_Dachaishen_02_China_2014-04-16.jpg/330px-Huanghai_Dachaishen_02_China_2014-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Huanghai_Dachaishen_02_China_2014-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

@@ -4,7 +4,12 @@
     {
       "id": "shineray/e3/1",
       "name": "SRM Shineray E3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/shineray/e3/g_2024_24921/"
+      "source": "https://www.drom.ru/catalog/shineray/e3/g_2024_24921/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2024_Brilliance-Shineray_%28SRM%29_E3L%2C_front.jpg/330px-2024_Brilliance-Shineray_%28SRM%29_E3L%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Brilliance-Shineray_(SRM)_E3L,_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "CVCC-2001",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "shineray/good_luck/1",
@@ -14,17 +19,32 @@
     {
       "id": "shineray/jinhaishi/1",
       "name": "SRM Shineray Jinhaishi, 1 поколение",
-      "source": "https://www.drom.ru/catalog/shineray/jinhaishi/g_2021_22236/"
+      "source": "https://www.drom.ru/catalog/shineray/jinhaishi/g_2021_22236/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Shineray_Jinhaishi_at_the_dealership_left_front.jpg/330px-Shineray_Jinhaishi_at_the_dealership_left_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shineray_Jinhaishi_at_the_dealership_left_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Randolph1981",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "shineray/x30/1",
       "name": "SRM Shineray X30, 1 поколение",
-      "source": "https://www.drom.ru/catalog/shineray/x30/g_2020_19070/"
+      "source": "https://www.drom.ru/catalog/shineray/x30/g_2020_19070/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jinbei_Xiaohaishi_X30_001.jpg/330px-Jinbei_Xiaohaishi_X30_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jinbei_Xiaohaishi_X30_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "shineray/xiangshang_v6/1",
       "name": "SRM Shineray Xiangshang V6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/shineray/xiangshang_v6/g_2026_25447/"
+      "source": "https://www.drom.ru/catalog/shineray/xiangshang_v6/g_2026_25447/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Shineray_Xiangshang_V6_001.jpg/330px-Shineray_Xiangshang_V6_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Shineray_Xiangshang_V6_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

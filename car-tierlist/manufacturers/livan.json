@@ -4,27 +4,52 @@
     {
       "id": "livan/7/1",
       "name": "Livan 7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/livan/7/g_2023_20400/"
+      "source": "https://www.drom.ru/catalog/livan/7/g_2023_20400/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2023_Livan_7_%28front%29.jpg/330px-2023_Livan_7_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Livan_7_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "livan/9/1",
       "name": "Livan 9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/livan/9/g_2022_20424/"
+      "source": "https://www.drom.ru/catalog/livan/9/g_2022_20424/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Livan_RL9_01_China_2023-04-23.jpg/330px-Livan_RL9_01_China_2023-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Livan_RL9_01_China_2023-04-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "livan/s6_pro/1",
       "name": "Livan S6 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/livan/s6_pro/g_2023_19463/"
+      "source": "https://www.drom.ru/catalog/livan/s6_pro/g_2023_19463/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2023_Livan_S6_Pro_grey_front.jpg/330px-2023_Livan_S6_Pro_grey_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Livan_S6_Pro_grey_front.jpg",
+      "license": "CC BY 4.0",
+      "author": "gleb",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "livan/x3_pro/1",
       "name": "Livan X3 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/livan/x3_pro/g_2022_18344/"
+      "source": "https://www.drom.ru/catalog/livan/x3_pro/g_2022_18344/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Livan_X3_Pro_test_drive_car_in_Tomsk_01.jpg/330px-Livan_X3_Pro_test_drive_car_in_Tomsk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Livan_X3_Pro_test_drive_car_in_Tomsk_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ilya Plekhanov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "livan/x6_pro/1",
       "name": "Livan X6 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/livan/x6_pro/g_2023_19466/"
+      "source": "https://www.drom.ru/catalog/livan/x6_pro/g_2023_19466/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2023_Livan_X6_Pro_Premium_grey_front.jpg/330px-2023_Livan_X6_Pro_Premium_grey_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Livan_X6_Pro_Premium_grey_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
   ]
 }

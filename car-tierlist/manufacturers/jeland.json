@@ -19,12 +19,22 @@
     {
       "id": "jeland/j6/1",
       "name": "Jeland J6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeland/j6/g_2026_24375/"
+      "source": "https://www.drom.ru/catalog/jeland/j6/g_2026_24375/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2026_Jeland_J6_grey_rear.jpg/330px-2026_Jeland_J6_grey_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Jeland_J6_grey_rear.jpg",
+      "license": "CC BY 4.0",
+      "author": "Afroman34",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "jeland/j7/1",
       "name": "Jeland J7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jeland/j7/g_2026_24702/"
+      "source": "https://www.drom.ru/catalog/jeland/j7/g_2026_24702/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Moscow%2C_Jeland_J7_white%2C_Oct_2026_01.jpg/330px-Moscow%2C_Jeland_J7_white%2C_Oct_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Jeland_J7_white,_Oct_2026_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "jeland/j8/1",

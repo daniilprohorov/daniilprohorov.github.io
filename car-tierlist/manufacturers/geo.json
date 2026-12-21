@@ -4,32 +4,58 @@
     {
       "id": "geo/metro/1",
       "name": "Geo Metro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geo/metro/g_1990_15240/"
+      "source": "https://www.drom.ru/catalog/geo/metro/g_1990_15240/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%2790_Geo_Metro_LSi_Convertible.JPG/330px-%2790_Geo_Metro_LSi_Convertible.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:%2790_Geo_Metro_LSi_Convertible.JPG",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "geo/metro/2",
       "name": "Geo Metro, 2 поколение",
-      "source": "https://www.drom.ru/catalog/geo/metro/g_1994_15237/"
+      "source": "https://www.drom.ru/catalog/geo/metro/g_1994_15237/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Geo_Metro_Sedan_2nd_Gen.jpg/330px-Geo_Metro_Sedan_2nd_Gen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geo_Metro_Sedan_2nd_Gen.jpg",
+      "license": "Public domain",
+      "author": "Bull-Doser"
     },
     {
       "id": "geo/prizm/1",
       "name": "Geo Prizm, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geo/prizm/g_1989_18916/"
+      "source": "https://www.drom.ru/catalog/geo/prizm/g_1989_18916/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/90-92_Geo_Prizm.jpg/330px-90-92_Geo_Prizm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:90-92_Geo_Prizm.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "geo/prizm/2",
       "name": "Geo Prizm, 2 поколение",
-      "source": "https://www.drom.ru/catalog/geo/prizm/g_1992_18917/"
+      "source": "https://www.drom.ru/catalog/geo/prizm/g_1992_18917/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2nd_Geo_Prizm_.jpg/330px-2nd_Geo_Prizm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2nd_Geo_Prizm_.jpg",
+      "license": "Public domain",
+      "author": "IFCAR"
     },
     {
       "id": "geo/storm/1",
       "name": "Geo Storm, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geo/storm/g_1990_14528/"
+      "source": "https://www.drom.ru/catalog/geo/storm/g_1990_14528/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Geo_Storm_1990_%2810392677844%29.jpg/330px-Geo_Storm_1990_%2810392677844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geo_Storm_1990_(10392677844).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "geo/tracker/1",
       "name": "Geo Tracker, 1 поколение",
-      "source": "https://www.drom.ru/catalog/geo/tracker/g_1988_18897/"
+      "source": "https://www.drom.ru/catalog/geo/tracker/g_1988_18897/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Geo_Tracker_1.6_LSi_Hardtop_1989_%2814461783220%29.jpg/330px-Geo_Tracker_1.6_LSi_Hardtop_1989_%2814461783220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Geo_Tracker_1.6_LSi_Hardtop_1989_(14461783220).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     }
   ]
 }

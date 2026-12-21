@@ -4,27 +4,52 @@
     {
       "id": "weltmeister/e5/1",
       "name": "Weltmeister E5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/weltmeister/e5/g_2021_16063/"
+      "source": "https://www.drom.ru/catalog/weltmeister/e5/g_2021_16063/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2021_Weltmeister_E5.jpg/330px-2021_Weltmeister_E5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Weltmeister_E5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "weltmeister/ex5/1",
       "name": "Weltmeister EX5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/weltmeister/ex5/g_2018_13064/"
+      "source": "https://www.drom.ru/catalog/weltmeister/ex5/g_2018_13064/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2019_Weltmeister_EX5.jpg/330px-2019_Weltmeister_EX5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Weltmeister_EX5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "weltmeister/ex5-z/1",
       "name": "Weltmeister EX5-Z, 1 поколение",
-      "source": "https://www.drom.ru/catalog/weltmeister/ex5-z/g_2020_15464/"
+      "source": "https://www.drom.ru/catalog/weltmeister/ex5-z/g_2020_15464/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Weltmeister_EX5_%28Fully_Charged_2022%29.jpg/330px-Weltmeister_EX5_%28Fully_Charged_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Weltmeister_EX5_(Fully_Charged_2022).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ogidya",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "weltmeister/ex6/1",
       "name": "Weltmeister EX6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/weltmeister/ex6/g_2019_22430/"
+      "source": "https://www.drom.ru/catalog/weltmeister/ex6/g_2019_22430/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Weltmeister_EX6_Plus_001.jpg/330px-Weltmeister_EX6_Plus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Weltmeister_EX6_Plus_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "weltmeister/w6/1",
       "name": "Weltmeister W6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/weltmeister/w6/g_2020_15511/"
+      "source": "https://www.drom.ru/catalog/weltmeister/w6/g_2020_15511/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Weltmeister_W6_001.jpg/330px-Weltmeister_W6_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Weltmeister_W6_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "JustAnotherCarDesigner",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

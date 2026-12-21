@@ -4,32 +4,62 @@
     {
       "id": "cupra/ateca/1",
       "name": "Cupra Ateca, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cupra/ateca/g_2018_17942/"
+      "source": "https://www.drom.ru/catalog/cupra/ateca/g_2018_17942/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2019_SEAT_Ateca_Cupra_300_C%26S_4Drive_2.0_Front.jpg/330px-2019_SEAT_Ateca_Cupra_300_C%26S_4Drive_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_SEAT_Ateca_Cupra_300_C%26S_4Drive_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cupra/born/1",
       "name": "Cupra Born, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cupra/born/g_2021_17944/"
+      "source": "https://www.drom.ru/catalog/cupra/born/g_2021_17944/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cupra_Born_IAA_2021_1X7A0212.jpg/330px-Cupra_Born_IAA_2021_1X7A0212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cupra_Born_IAA_2021_1X7A0212.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cupra/formentor/1",
       "name": "Cupra Formentor, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cupra/formentor/g_2020_17939/"
+      "source": "https://www.drom.ru/catalog/cupra/formentor/g_2020_17939/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2020_Cupra_Formentor_VZ2_TSi_4Drive_S-A_2.0_Front.jpg/330px-2020_Cupra_Formentor_VZ2_TSi_4Drive_S-A_2.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Cupra_Formentor_VZ2_TSi_4Drive_S-A_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cupra/leon/1",
       "name": "Cupra Leon, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cupra/leon/g_2020_17950/"
+      "source": "https://www.drom.ru/catalog/cupra/leon/g_2020_17950/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Cupra_Leon_Mk4_ST_1X7A6812.jpg/330px-Cupra_Leon_Mk4_ST_1X7A6812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cupra_Leon_Mk4_ST_1X7A6812.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cupra/tavascan/1",
       "name": "Cupra Tavascan, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cupra/tavascan/g_2023_18191/"
+      "source": "https://www.drom.ru/catalog/cupra/tavascan/g_2023_18191/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cupra_Tavascan_Leonberg_2024_IMG_1060.jpg/330px-Cupra_Tavascan_Leonberg_2024_IMG_1060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Leonberg_2024_IMG_1060.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "cupra/terramar/1",
       "name": "Cupra Terramar, 1 поколение",
-      "source": "https://www.drom.ru/catalog/cupra/terramar/g_2024_21902/"
+      "source": "https://www.drom.ru/catalog/cupra/terramar/g_2024_21902/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Cupra_Terramar_VZ_DSC_8241.jpg/330px-Cupra_Terramar_VZ_DSC_8241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cupra_Terramar_VZ_DSC_8241.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

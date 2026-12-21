@@ -4,7 +4,12 @@
     {
       "id": "ravon/gentra/1",
       "name": "Ravon Gentra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ravon/gentra/g_2015_3992/"
+      "source": "https://www.drom.ru/catalog/ravon/gentra/g_2015_3992/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ravon_Gentra.jpg/330px-Ravon_Gentra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ravon_Gentra.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ravon/matiz/1",
@@ -14,17 +19,32 @@
     {
       "id": "ravon/nexia_r3/1",
       "name": "Ravon Nexia R3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ravon/nexia_r3/g_2016_3994/"
+      "source": "https://www.drom.ru/catalog/ravon/nexia_r3/g_2016_3994/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ravon_Nexia_R3.jpg/330px-Ravon_Nexia_R3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ravon_Nexia_R3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ravon/r2/1",
       "name": "Ravon R2, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ravon/r2/g_2016_3995/"
+      "source": "https://www.drom.ru/catalog/ravon/r2/g_2016_3995/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ravon_R2.jpg/330px-Ravon_R2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ravon_R2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ravon/r4/1",
       "name": "Ravon R4, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ravon/r4/g_2016_3996/"
+      "source": "https://www.drom.ru/catalog/ravon/r4/g_2016_3996/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ravon_R4.jpg/330px-Ravon_R4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ravon_R4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Milhouse35",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

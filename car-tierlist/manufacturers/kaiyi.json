@@ -4,27 +4,52 @@
     {
       "id": "kaiyi/e5/1",
       "name": "Kaiyi E5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kaiyi/e5/g_2021_17704/"
+      "source": "https://www.drom.ru/catalog/kaiyi/e5/g_2021_17704/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kaiyi_E5.jpg/330px-Kaiyi_E5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kaiyi_E5.jpg",
+      "license": "CC BY 4.0",
+      "author": "S. Kleinmichel",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "kaiyi/x3/1",
       "name": "Kaiyi X3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kaiyi/x3/g_2016_18167/"
+      "source": "https://www.drom.ru/catalog/kaiyi/x3/g_2016_18167/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Cowin_X3_China_2017-03-30.jpg/330px-Cowin_X3_China_2017-03-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Cowin_X3_China_2017-03-30.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kaiyi/x3/2",
       "name": "Kaiyi X3, 2 поколение",
-      "source": "https://www.drom.ru/catalog/kaiyi/x3/g_2023_19147/"
+      "source": "https://www.drom.ru/catalog/kaiyi/x3/g_2023_19147/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Moscow%2C_Kaiyi_X3%2C_Aug_2025_01.jpg/330px-Moscow%2C_Kaiyi_X3%2C_Aug_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Kaiyi_X3,_Aug_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "kaiyi/x3_pro/1",
       "name": "Kaiyi X3 Pro, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kaiyi/x3_pro/g_2023_19148/"
+      "source": "https://www.drom.ru/catalog/kaiyi/x3_pro/g_2023_19148/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Kaiyi_Showjet_Pro_IMG001.jpg/330px-Kaiyi_Showjet_Pro_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kaiyi_Showjet_Pro_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Zotyefan",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "kaiyi/x7_kunlun/1",
       "name": "Kaiyi X7 Kunlun, 1 поколение",
-      "source": "https://www.drom.ru/catalog/kaiyi/x7_kunlun/g_2024_19943/"
+      "source": "https://www.drom.ru/catalog/kaiyi/x7_kunlun/g_2024_19943/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kaiyi_Kyx7_2.0T_Lux_2026.jpg/330px-Kaiyi_Kyx7_2.0T_Lux_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Kaiyi_Kyx7_2.0T_Lux_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

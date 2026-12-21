@@ -4,32 +4,62 @@
     {
       "id": "lancia/dedra/1",
       "name": "Lancia Dedra, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lancia/dedra/g_1989_20965/"
+      "source": "https://www.drom.ru/catalog/lancia/dedra/g_1989_20965/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lancia_Dedra_Sedan.jpg/330px-Lancia_Dedra_Sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lancia_Dedra_Sedan.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "https://www.flickr.com/photos/tonysphotos/",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "lancia/delta/1",
       "name": "Lancia Delta, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lancia/delta/g_1979_20972/"
+      "source": "https://www.drom.ru/catalog/lancia/delta/g_1979_20972/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/1982_Lancia_Delta_1500_LX_-_Beige_Chiaro_Metallizzato%2C_front_left2.jpg/330px-1982_Lancia_Delta_1500_LX_-_Beige_Chiaro_Metallizzato%2C_front_left2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Lancia_Delta_1500_LX_-_Beige_Chiaro_Metallizzato,_front_left2.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "id": "lancia/delta/2",
       "name": "Lancia Delta, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lancia/delta/g_1995_20976/"
+      "source": "https://www.drom.ru/catalog/lancia/delta/g_1995_20976/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Lancia_Delta_HPE_2.0_HF_%2840342282071%29.jpg/330px-Lancia_Delta_HPE_2.0_HF_%2840342282071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lancia_Delta_HPE_2.0_HF_(40342282071).jpg",
+      "license": "CC BY 2.0",
+      "author": "Dennis Elzinga",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lancia/delta/3",
       "name": "Lancia Delta, 3 поколение",
-      "source": "https://www.drom.ru/catalog/lancia/delta/g_2008_20981/"
+      "source": "https://www.drom.ru/catalog/lancia/delta/g_2008_20981/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/-_01_Lancia_Delta_%282008%29.jpg/330px--_01_Lancia_Delta_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:-_01_Lancia_Delta_(2008).jpg",
+      "license": "CC0",
+      "author": "Pava",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "lancia/thema/1",
       "name": "Lancia Thema, 1 поколение",
-      "source": "https://www.drom.ru/catalog/lancia/thema/g_1987_12264/"
+      "source": "https://www.drom.ru/catalog/lancia/thema/g_1987_12264/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1989_Lancia_Thema_i.e._Turbo_%288870393533%29_%28cropped%29.jpg/330px-1989_Lancia_Thema_i.e._Turbo_%288870393533%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1989_Lancia_Thema_i.e._Turbo_(8870393533)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "author": "Niels de Wit from Lunteren, The Netherlands",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "lancia/thema/2",
       "name": "Lancia Thema, 2 поколение",
-      "source": "https://www.drom.ru/catalog/lancia/thema/g_2011_21254/"
+      "source": "https://www.drom.ru/catalog/lancia/thema/g_2011_21254/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lancia_Thema_Bologna_cut.jpg/330px-Lancia_Thema_Bologna_cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Lancia_Thema_Bologna_cut.jpg",
+      "license": "CC BY-SA 3.0 it",
+      "author": "Pava",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/it/deed.en"
     }
   ]
 }

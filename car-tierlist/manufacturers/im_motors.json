@@ -4,27 +4,52 @@
     {
       "id": "im_motors/l7/1",
       "name": "IM Motors L7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/im_motors/l7/g_2022_18822/"
+      "source": "https://www.drom.ru/catalog/im_motors/l7/g_2022_18822/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2022_IM_L7_%28front%29.jpg/330px-2022_IM_L7_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2022_IM_L7_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "im_motors/ls6/1",
       "name": "IM Motors LS6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/im_motors/ls6/g_2023_22959/"
+      "source": "https://www.drom.ru/catalog/im_motors/ls6/g_2023_22959/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/IM_LS6_IMG01.jpg/330px-IM_LS6_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IM_LS6_IMG01.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Baizerserens",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "im_motors/ls7/1",
       "name": "IM Motors LS7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/im_motors/ls7/g_2023_18821/"
+      "source": "https://www.drom.ru/catalog/im_motors/ls7/g_2023_18821/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2021_IM_LS7.jpg/330px-2021_IM_LS7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_IM_LS7.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "im_motors/ls8/1",
       "name": "IM Motors LS8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/im_motors/ls8/g_2026_24050/"
+      "source": "https://www.drom.ru/catalog/im_motors/ls8/g_2026_24050/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/IM_LS8_01_China_2026-04-16.jpg/330px-IM_LS8_01_China_2026-04-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IM_LS8_01_China_2026-04-16.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "im_motors/ls9/1",
       "name": "IM Motors LS9, 1 поколение",
-      "source": "https://www.drom.ru/catalog/im_motors/ls9/g_2025_24049/"
+      "source": "https://www.drom.ru/catalog/im_motors/ls9/g_2025_24049/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/IM_LS9_at_Auto_Guangzhou_2025_20251123.jpg/330px-IM_LS9_at_Auto_Guangzhou_2025_20251123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IM_LS9_at_Auto_Guangzhou_2025_20251123.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tim Wu",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

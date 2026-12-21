@@ -4,27 +4,52 @@
     {
       "id": "omoda/c5/1",
       "name": "OMODA C5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/omoda/c5/g_2021_16309/"
+      "source": "https://www.drom.ru/catalog/omoda/c5/g_2021_16309/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Omoda_C5_230T_in_Moscow_2024_Front.jpg/330px-Omoda_C5_230T_in_Moscow_2024_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Omoda_C5_230T_in_Moscow_2024_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Nord794ub",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "omoda/c5/2",
       "name": "OMODA C5, 2 поколение",
-      "source": "https://www.drom.ru/catalog/omoda/c5/g_2026_24253/"
+      "source": "https://www.drom.ru/catalog/omoda/c5/g_2026_24253/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2026_Omoda_C5_grey_rear.jpg/330px-2026_Omoda_C5_grey_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Omoda_C5_grey_rear.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "omoda/c7/1",
       "name": "OMODA C7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/omoda/c7/g_2025_22422/"
+      "source": "https://www.drom.ru/catalog/omoda/c7/g_2025_22422/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Omoda_C7_white_front.jpg/330px-Omoda_C7_white_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Omoda_C7_white_front.jpg",
+      "license": "CC0",
+      "author": "Throwawayacc222",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "omoda/s5/1",
       "name": "OMODA S5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/omoda/s5/g_2023_17987/"
+      "source": "https://www.drom.ru/catalog/omoda/s5/g_2023_17987/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Moscow%2C_Omoda_S5%2C_Sept_2025_01.jpg/330px-Moscow%2C_Omoda_S5%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow,_Omoda_S5,_Sept_2025_01.jpg",
+      "license": "CC0",
+      "author": "Retired electrician",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "omoda/s5_gt/1",
       "name": "OMODA S5 GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/omoda/s5_gt/g_2023_19278/"
+      "source": "https://www.drom.ru/catalog/omoda/s5_gt/g_2023_19278/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/20251125_Omoda_S5_GT_near_Zelenopark.jpg/330px-20251125_Omoda_S5_GT_near_Zelenopark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:20251125_Omoda_S5_GT_near_Zelenopark.jpg",
+      "license": "CC BY 4.0",
+      "author": "Sergey A.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     }
   ]
 }

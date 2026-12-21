@@ -9,27 +9,52 @@
     {
       "id": "jetta/va3/1",
       "name": "Jetta VA3, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetta/va3/g_2019_17131/"
+      "source": "https://www.drom.ru/catalog/jetta/va3/g_2019_17131/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2019_FAW-VW_Jetta_VA3.jpg/330px-2019_FAW-VW_Jetta_VA3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_FAW-VW_Jetta_VA3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetta/va7/1",
       "name": "Jetta VA7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetta/va7/g_2024_23624/"
+      "source": "https://www.drom.ru/catalog/jetta/va7/g_2024_23624/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jetta_VA7_01_China_2025-04-02.jpg/330px-Jetta_VA7_01_China_2025-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetta_VA7_01_China_2025-04-02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetta/vs5/1",
       "name": "Jetta VS5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetta/vs5/g_2019_17123/"
+      "source": "https://www.drom.ru/catalog/jetta/vs5/g_2019_17123/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2019_FAW-VW_Jetta_VS5.jpg/330px-2019_FAW-VW_Jetta_VS5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2019_FAW-VW_Jetta_VS5.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetta/vs7/1",
       "name": "Jetta VS7, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetta/vs7/g_2019_17128/"
+      "source": "https://www.drom.ru/catalog/jetta/vs7/g_2019_17128/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Jetta_VS7_008_%28cropped%29.jpg/330px-Jetta_VS7_008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetta_VS7_008_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jengtingchen",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "jetta/vs8/1",
       "name": "Jetta VS8, 1 поколение",
-      "source": "https://www.drom.ru/catalog/jetta/vs8/g_2025_23562/"
+      "source": "https://www.drom.ru/catalog/jetta/vs8/g_2025_23562/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Jetta_VS8_01_China_2026-04-02.jpg/330px-Jetta_VS8_01_China_2026-04-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Jetta_VS8_01_China_2026-04-02.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Navigator84",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

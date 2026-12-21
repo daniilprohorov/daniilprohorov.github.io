@@ -4,27 +4,52 @@
     {
       "id": "iran_khodro/dena/1",
       "name": "Iran Khodro Dena, 1 поколение",
-      "source": "https://www.drom.ru/catalog/iran_khodro/dena/g_2011_16832/"
+      "source": "https://www.drom.ru/catalog/iran_khodro/dena/g_2011_16832/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/IKCO_Dena_001.jpg/330px-IKCO_Dena_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IKCO_Dena_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "قندون",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "iran_khodro/reera/1",
       "name": "Iran Khodro Reera, 1 поколение",
-      "source": "https://www.drom.ru/catalog/iran_khodro/reera/g_2022_21815/"
+      "source": "https://www.drom.ru/catalog/iran_khodro/reera/g_2022_21815/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Reera_01.jpg/330px-Reera_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Reera_01.jpg",
+      "license": "CC BY 4.0",
+      "author": "ماشین باز",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "id": "iran_khodro/runna/1",
       "name": "Iran Khodro Runna, 1 поколение",
-      "source": "https://www.drom.ru/catalog/iran_khodro/runna/g_2009_16833/"
+      "source": "https://www.drom.ru/catalog/iran_khodro/runna/g_2009_16833/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/IKCO_Runna_IMG001.jpg/330px-IKCO_Runna_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IKCO_Runna_IMG001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "قندون",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "iran_khodro/samand/1",
       "name": "Iran Khodro Samand, 1 поколение",
-      "source": "https://www.drom.ru/catalog/iran_khodro/samand/g_2003_6179/"
+      "source": "https://www.drom.ru/catalog/iran_khodro/samand/g_2003_6179/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/SamandLX2006.jpg/330px-SamandLX2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:SamandLX2006.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Wikilo12 at English Wikipedia",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "iran_khodro/tara/1",
       "name": "Iran Khodro Tara, 1 поколение",
-      "source": "https://www.drom.ru/catalog/iran_khodro/tara/g_2020_16281/"
+      "source": "https://www.drom.ru/catalog/iran_khodro/tara/g_2020_16281/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/IKCO_Tara_001.jpg/330px-IKCO_Tara_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:IKCO_Tara_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "قندون",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

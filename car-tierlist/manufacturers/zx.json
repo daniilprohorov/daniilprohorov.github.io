@@ -9,22 +9,42 @@
     {
       "id": "zx/weishi_1949/1",
       "name": "ZX Grand Lion Weishi 1949, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zx/weishi_1949/g_2021_19563/"
+      "source": "https://www.drom.ru/catalog/zx/weishi_1949/g_2021_19563/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/ZX_Auto_1949_in_the_showroom_front_quarter.jpg/330px-ZX_Auto_1949_in_the_showroom_front_quarter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ZX_Auto_1949_in_the_showroom_front_quarter.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "GZrex",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zx/grandtiger/1",
       "name": "ZX GrandTiger, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zx/grandtiger/g_2006_12417/"
+      "source": "https://www.drom.ru/catalog/zx/grandtiger/g_2006_12417/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/ZX_Auto_Grandtiger_4WD_2009_%289790340136%29.jpg/330px-ZX_Auto_Grandtiger_4WD_2009_%289790340136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:ZX_Auto_Grandtiger_4WD_2009_(9790340136).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "order_242 from Chile",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "zx/landmark/1",
       "name": "ZX Landmark, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zx/landmark/g_2005_12359/"
+      "source": "https://www.drom.ru/catalog/zx/landmark/g_2005_12359/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2006_Zhongxing_Landmark_%28front%29.jpg/330px-2006_Zhongxing_Landmark_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2006_Zhongxing_Landmark_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "User3204",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "zx/terralord/1",
       "name": "ZX Terralord, 1 поколение",
-      "source": "https://www.drom.ru/catalog/zx/terralord/g_2020_22882/"
+      "source": "https://www.drom.ru/catalog/zx/terralord/g_2020_22882/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2020_ZX_Auto_Terralord.jpg/330px-2020_ZX_Auto_Terralord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2020_ZX_Auto_Terralord.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "RL GNZLZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     }
   ]
 }
