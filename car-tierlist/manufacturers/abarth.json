@@ -4,17 +4,32 @@
     {
       "id": "abarth/124_spider/1",
       "name": "Abarth 124 Spider, 1 поколение",
-      "source": "https://www.drom.ru/catalog/abarth/124_spider/g_2016_24299/"
+      "source": "https://www.drom.ru/catalog/abarth/124_spider/g_2016_24299/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2018_Abarth_124_Spider_Multiair_1.4.jpg/960px-2018_Abarth_124_Spider_Multiair_1.4.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Abarth_124_Spider_Multiair_1.4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "abarth/500/1",
       "name": "Abarth 500, 1 поколение",
-      "source": "https://www.drom.ru/catalog/abarth/500/g_2010_21196/"
+      "source": "https://www.drom.ru/catalog/abarth/500/g_2010_21196/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2010_Abarth_500_front.jpg/960px-2010_Abarth_500_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Abarth_500_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Sjoerd95",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "abarth/595/1",
       "name": "Abarth 595, 1 поколение",
-      "source": "https://www.drom.ru/catalog/abarth/595/g_2011_21225/"
+      "source": "https://www.drom.ru/catalog/abarth/595/g_2011_21225/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abarth_595_%28front%29.jpg/500px-Abarth_595_%28front%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Abarth_595_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Fiver, der Hellseher",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "abarth/695/1",

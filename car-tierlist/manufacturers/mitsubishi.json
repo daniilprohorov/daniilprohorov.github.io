@@ -4,7 +4,12 @@
     {
       "id": "mitsubishi/3000gt/1",
       "name": "Mitsubishi 3000GT, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/3000gt/g_1990_2926/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/3000gt/g_1990_2926/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/1991_Mitsubishi_GTO_%2836949085656%29.jpg/330px-1991_Mitsubishi_GTO_%2836949085656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180701163226",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991_Mitsubishi_GTO_%2836949085656%29.jpg",
+      "author": "Riley from Christchurch, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "id": "mitsubishi/3000gt/2",
@@ -64,7 +69,12 @@
     {
       "id": "mitsubishi/carisma/1",
       "name": "Mitsubishi Carisma, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/carisma/g_1999_5163/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/carisma/g_1999_5163/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mitsubishi_Carisma_front_20071205.jpg/330px-Mitsubishi_Carisma_front_20071205.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20071205195240",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Carisma_front_20071205.jpg",
+      "author": "Rudolf Stricker",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/celeste/1",
@@ -106,7 +116,11 @@
     {
       "id": "mitsubishi/chariot_grandis/1",
       "name": "Mitsubishi Chariot Grandis, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/chariot_grandis/g_1997_4716/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/chariot_grandis/g_1997_4716/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1999_Mitsubishi_Nimbus_%28UG%29_GLX_van_%282015-11-13%29_01.jpg/330px-1999_Mitsubishi_Nimbus_%28UG%29_GLX_van_%282015-11-13%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20160528134836",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1999_Mitsubishi_Nimbus_%28UG%29_GLX_van_%282015-11-13%29_01.jpg",
+      "author": "OSX",
+      "license": "Public domain"
     },
     {
       "id": "mitsubishi/colt/1",
@@ -850,12 +864,22 @@
     {
       "id": "mitsubishi/l300/2",
       "name": "Mitsubishi L300, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l300/g_1987_2933/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l300/g_1987_2933/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mitsubishi_Delica_Van_003.JPG/330px-Mitsubishi_Delica_Van_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080801090719",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_Van_003.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/l400/1",
       "name": "Mitsubishi L400, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/l400/g_1994_2935/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/l400/g_1994_2935/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Mitsubishi_Delica_Cargo_001.JPG/330px-Mitsubishi_Delica_Cargo_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20090208011556",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_Cargo_001.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/lancer/1",
@@ -1595,7 +1619,12 @@
     {
       "id": "mitsubishi/rvr/1",
       "name": "Mitsubishi RVR, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_1991_4316/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/rvr/g_1991_4316/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mitsubishi_RVR_1997_2.jpg/330px-Mitsubishi_RVR_1997_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20200917055646",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_RVR_1997_2.jpg",
+      "author": "Hsggg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mitsubishi/rvr/2",
@@ -1620,12 +1649,22 @@
     {
       "id": "mitsubishi/sapporo/1",
       "name": "Mitsubishi Sapporo, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/sapporo/g_1978_2923/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/sapporo/g_1978_2923/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/1982_Mitsubishi_Sapporo_2000_GSL_coup%C3%A9.jpg/330px-1982_Mitsubishi_Sapporo_2000_GSL_coup%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140814010543",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1982_Mitsubishi_Sapporo_2000_GSL_coup%C3%A9.jpg",
+      "author": "order_242 from Chile, cropped and lightly adjusted by uploader Mr.choppers",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "id": "mitsubishi/sapporo/2",
       "name": "Mitsubishi Sapporo, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/sapporo/g_1987_2922/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/sapporo/g_1987_2922/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mitsubishi_Sapporo_rear_20080301.jpg/330px-Mitsubishi_Sapporo_rear_20080301.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080301171516",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Sapporo_rear_20080301.jpg",
+      "author": "Rudolf Stricker",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/savrin/1",
@@ -1650,7 +1689,12 @@
     {
       "id": "mitsubishi/sigma/1",
       "name": "Mitsubishi Sigma, 1 поколение",
-      "source": "https://www.drom.ru/catalog/mitsubishi/sigma/g_1990_286/"
+      "source": "https://www.drom.ru/catalog/mitsubishi/sigma/g_1990_286/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1991-1996_Mitsubishi_Sigma_sedan_01.jpg/330px-1991-1996_Mitsubishi_Sigma_sedan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20090130223336",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1991-1996_Mitsubishi_Sigma_sedan_01.jpg",
+      "author": "The original uploader was Automodeller at German Wikipedia .",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "id": "mitsubishi/space_gear/1",

@@ -4,17 +4,32 @@
     {
       "id": "aurus/arsenal/1",
       "name": "Aurus Арсенал, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aurus/arsenal/g_2018_13984/"
+      "source": "https://www.drom.ru/catalog/aurus/arsenal/g_2018_13984/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ob%C3%A8ques_Pr%C3%A9sident_Chirac_30_IX_2019_-_Paris_%2848820689326%29.jpg/960px-Ob%C3%A8ques_Pr%C3%A9sident_Chirac_30_IX_2019_-_Paris_%2848820689326%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ob%C3%A8ques_Pr%C3%A9sident_Chirac_30_IX_2019_-_Paris_(48820689326).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Olivier CABARET from PARIS, FRANCE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aurus/komendant/1",
       "name": "Aurus Комендант, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aurus/komendant/g_2022_16358/"
+      "source": "https://www.drom.ru/catalog/aurus/komendant/g_2022_16358/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Moscow_car_show_2025-08-03_Aurus_Komendant_03.jpg/960px-Moscow_car_show_2025-08-03_Aurus_Komendant_03.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Moscow_car_show_2025-08-03_Aurus_Komendant_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Retired electrician",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aurus/senat/1",
       "name": "Aurus Сенат, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aurus/senat/g_2019_9814/"
+      "source": "https://www.drom.ru/catalog/aurus/senat/g_2019_9814/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aurus_Senat_Genf_2019_1Y7A5897.jpg/960px-Aurus_Senat_Genf_2019_1Y7A5897.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aurus_Senat_Genf_2019_1Y7A5897.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

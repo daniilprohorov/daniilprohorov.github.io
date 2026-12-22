@@ -4,12 +4,22 @@
     {
       "id": "aiways/u5/1",
       "name": "Aiways U5, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aiways/u5/g_2019_19905/"
+      "source": "https://www.drom.ru/catalog/aiways/u5/g_2019_19905/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Aiways_U5_IMG_4448.jpg/960px-Aiways_U5_IMG_4448.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aiways_U5_IMG_4448.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "aiways/u6/1",
       "name": "Aiways U6, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aiways/u6/g_2021_19906/"
+      "source": "https://www.drom.ru/catalog/aiways/u6/g_2021_19906/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Aiways_U6_Auto_Zuerich_2023_1X7A1153.jpg/960px-Aiways_U6_Auto_Zuerich_2023_1X7A1153.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aiways_U6_Auto_Zuerich_2023_1X7A1153.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

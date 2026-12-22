@@ -4,7 +4,12 @@
     {
       "id": "ambertruck/work/1",
       "name": "Ambertruck Work, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ambertruck/work/g_2024_20154/"
+      "source": "https://www.drom.ru/catalog/ambertruck/work/g_2024_20154/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2023_Ambertruck_Work_front.jpg/960px-2023_Ambertruck_Work_front.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Ambertruck_Work_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Danjer",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

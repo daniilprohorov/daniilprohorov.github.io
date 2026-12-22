@@ -233,7 +233,12 @@
     {
       "id": "alfa_romeo/junior/1",
       "name": "Alfa Romeo Junior, 1 поколение",
-      "source": "https://www.drom.ru/catalog/alfa_romeo/junior/g_2025_25237/"
+      "source": "https://www.drom.ru/catalog/alfa_romeo/junior/g_2025_25237/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Alfa_Romeo_Junior_Ibrida_DSC_7219.jpg/960px-Alfa_Romeo_Junior_Ibrida_DSC_7219.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Junior_Ibrida_DSC_7219.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "alfa_romeo/junior/2",

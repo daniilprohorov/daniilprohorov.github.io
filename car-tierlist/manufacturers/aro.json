@@ -4,7 +4,12 @@
     {
       "id": "aro/24/1",
       "name": "Aro 24, 1 поколение",
-      "source": "https://www.drom.ru/catalog/aro/24/g_1972_13117/"
+      "source": "https://www.drom.ru/catalog/aro/24/g_1972_13117/",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Aro_24_colombia.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Aro_24_colombia.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "bavareze",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ]
 }

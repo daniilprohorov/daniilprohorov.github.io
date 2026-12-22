@@ -568,7 +568,12 @@
     {
       "id": "mazda/capella/2",
       "name": "Mazda Capella, 2 поколение",
-      "source": "https://www.drom.ru/catalog/mazda/capella/g_1974_11368/"
+      "source": "https://www.drom.ru/catalog/mazda/capella/g_1974_11368/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/1973_Mazda_616_front_left_Iceland.jpg/960px-1973_Mazda_616_front_left_Iceland.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1973_Mazda_616_front_left_Iceland.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mr.choppers",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "mazda/capella/3",

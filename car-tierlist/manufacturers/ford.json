@@ -22,7 +22,12 @@
     {
       "id": "ford/aspire/1",
       "name": "Ford Aspire, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/aspire/g_1993_21679/"
+      "source": "https://www.drom.ru/catalog/ford/aspire/g_1993_21679/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/1994_Ford_Aspire_in_Blueberry%2C_Front_Left%2C_02-11-2020.jpg/330px-1994_Ford_Aspire_in_Blueberry%2C_Front_Left%2C_02-11-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1994_Ford_Aspire_in_Blueberry%2C_Front_Left%2C_02-11-2020.jpg",
+      "author": "SsmIntrigue",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/b-max/1",
@@ -97,7 +102,12 @@
     {
       "id": "ford/bronco_basecamp/1",
       "name": "Ford Bronco Basecamp, 1 поколение",
-      "source": "https://www.drom.ru/catalog/ford/bronco_basecamp/g_2025_24923/"
+      "source": "https://www.drom.ru/catalog/ford/bronco_basecamp/g_2025_24923/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2026_Ford_Bronco_Basecamp_Outer_Banks_EV_CX835_China_Front_Three_Quarter_View.jpg/330px-2026_Ford_Bronco_Basecamp_Outer_Banks_EV_CX835_China_Front_Three_Quarter_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Ford_Bronco_Basecamp_Outer_Banks_EV_CX835_China_Front_Three_Quarter_View.jpg",
+      "author": "Hyins",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
       "id": "ford/bronco_2/1",
@@ -679,7 +689,12 @@
     {
       "id": "ford/f250/4",
       "name": "Ford F250, 4 поколение",
-      "source": "https://www.drom.ru/catalog/ford/f250/g_2016_15740/"
+      "source": "https://www.drom.ru/catalog/ford/f250/g_2016_15740/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2021_F-250_Super_Duty_XLT_Tremor_in_Carbonized_Gray_%28front%29.jpg/330px-2021_F-250_Super_Duty_XLT_Tremor_in_Carbonized_Gray_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:2021_F-250_Super_Duty_XLT_Tremor_in_Carbonized_Gray_(front).jpg",
+      "author": "Jstoker421",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "ford/f350/1",

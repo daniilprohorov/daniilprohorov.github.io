@@ -4,7 +4,12 @@
     {
       "id": "amc/marlin/1",
       "name": "AMC Marlin, 1 поколение",
-      "source": "https://www.drom.ru/catalog/amc/marlin/g_1965_22292/"
+      "source": "https://www.drom.ru/catalog/amc/marlin/g_1965_22292/",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/1965_Rambler_Marlin%2C_front_right_%282023_ARMCO_Park_Wheels_of_Steel_Car_Cruise%29.jpg/960px-1965_Rambler_Marlin%2C_front_right_%282023_ARMCO_Park_Wheels_of_Steel_Car_Cruise%29.jpg",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:1965_Rambler_Marlin,_front_right_(2023_ARMCO_Park_Wheels_of_Steel_Car_Cruise).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MercurySable99",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "id": "amc/marlin/2",
