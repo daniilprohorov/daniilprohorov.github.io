@@ -14,6 +14,7 @@
     }
     main { max-width: 76rem; margin: auto; padding: 2rem clamp(1rem, 4vw, 3rem); }
     h1 { font: 500 clamp(2rem, 5vw, 3.75rem)/1.1 Georgia, serif; margin: 0 0 1.5rem; }
+    h1 a { text-decoration: none; }
     a { color: inherit; }
     #numbers {
       display: grid;
@@ -106,7 +107,7 @@
 </head>
 <body>
   <main>
-    <h1>Bentley Snowflake Gallery</h1>
+    <h1><a href="#">Bentley Snowflake Gallery</a></h1>
     <ul id="numbers" aria-label="Negative numbers">
       <li><a href="#23" data-photo="outputs/0023/01658_neg_0023.jpg">23</a></li>
       <li><a href="#28a" data-photo="outputs/0028a/01664_neg_0028a.jpg">28a</a></li>
@@ -395,6 +396,10 @@
       return 'outputs/' + folder + '/snowflake-' + folder + '.svg';
     }
 
+    function thumbPath(photoPath) {
+      return photoPath.replace(/[^/]+$/, 'thumb.webp');
+    }
+
     function stlPath(entry) {
       return svgPath(entry).replace(/\.svg$/, '.stl');
     }
@@ -443,12 +448,18 @@
       preview.alt = '';
       preview.loading = 'lazy';
       preview.decoding = 'async';
+      let fellBack = false;
       preview.addEventListener('error', () => {
+        if (!fellBack) {
+          fellBack = true;
+          preview.src = photoPath;
+          return;
+        }
         preview.remove();
         entry.classList.add('no-photo');
-      }, { once: true });
+      });
       entry.prepend(preview);
-      preview.src = photoPath;
+      preview.src = thumbPath(photoPath);
     }
 
     for (const entry of entries) {
