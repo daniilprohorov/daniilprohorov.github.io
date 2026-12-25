@@ -446,7 +446,7 @@
       }
       const preview = document.createElement('img');
       preview.alt = '';
-      preview.loading = 'lazy';
+      preview.loading = 'eager';
       preview.decoding = 'async';
       let fellBack = false;
       preview.addEventListener('error', () => {
